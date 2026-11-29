@@ -1,22 +1,6 @@
 {
-  "generato": "2026-11-29T12:31:18.861574+00:00",
+  "generato": "2026-11-29T18:31:34.440022+00:00",
   "item": [
-    {
-      "sottocategoria": "Squadra",
-      "tipo": "notizia",
-      "titolo": "Volley, l'anno d'oro di Mati: \"Con la Nazionale ho realizzato un sogno. Con Modena sogno in grande\"",
-      "link": "https://www.gazzetta.it/Volley/29-11-2026/volley-pardo-mati-intervista-mi-ispiro-ad-anzani-e-con-il-modena-sogno-in-grande.shtml",
-      "fonte": "Gazzetta — Volley",
-      "data_evento": "2026-11-29"
-    },
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "Tornano a Roma il FIB Awards: tra stelle olimpiche e inclusione, ecco tutti i premi in palio",
-      "link": "https://www.gazzetta.it/bocce/27-11-2026/bocce-a-roma-i-fib-awards.shtml",
-      "fonte": "Gazzetta — Bocce",
-      "data_evento": "2026-11-27"
-    },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
@@ -28,41 +12,57 @@
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Dalle magliette rosse di Santiago allo strappo di Cobolli: tutte le storie delle finali azzurre",
-      "link": "https://www.gazzetta.it/Tennis/Coppa-Davis/storie/29-11-2026/italia-in-finale-di-coppa-davis-tutte-le-finali-azzurre/lundicesima-finale.shtml",
+      "titolo": "Musetti, rimonta da urlo su Jodar: gli highlights di un match epico",
+      "link": "https://video.gazzetta.it/tennis/atp/highlights/video-musetti-jodar-italia-spagna-1-0-highlights-coppa-davis/aced4c83-fc58-467b-a9a2-4f6c223e7xlk",
       "fonte": "Gazzetta — Tennis",
       "data_evento": "2026-11-29"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Roma Vis Nova, derby time con Amref",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/pallanuoto/2026/11/27-152882077/roma_vis_nova_derby_time_con_amref/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-11-27"
+      "titolo": "Il nuoto italiano piange Laura De Renzis, storica ct del sincronizzato azzurro. Aveva 64 anni",
+      "link": "https://www.gazzetta.it/Nuoto/28-11-2026/morta-laura-de-renzis-ex-ct-del-nuoto-sincronizzato-aveva-64-anni.shtml",
+      "fonte": "Gazzetta — Nuoto e Pallanuoto",
+      "data_evento": "2026-11-28"
+    },
+    {
+      "sottocategoria": "Squadra",
+      "tipo": "notizia",
+      "titolo": "Volley, l'anno d'oro di Mati: \"Con la Nazionale ho realizzato un sogno. Con Modena sogno in grande\"",
+      "link": "https://www.gazzetta.it/Volley/29-11-2026/volley-pardo-mati-intervista-mi-ispiro-ad-anzani-e-con-il-modena-sogno-in-grande.shtml",
+      "fonte": "Gazzetta — Volley",
+      "data_evento": "2026-11-29"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Demi Vollering e Tadej Pogacar vincono il Vélo d'Or 2026",
-      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/11/28/demi-vollering-e-tadej-pogacar-vincono-il-velo-dor-2026_7bd120d9-9e93-450c-b602-fa60d06fe4e8.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-11-28"
+      "titolo": "Atletica, nella Carsolina Cross successi di Tharcisse Nizigiyimana e Federica Zanne",
+      "link": "https://www.oasport.it/2026/11/atletica-nella-carsolina-cross-successi-di-tharcisse-nizigiyimana-e-federica-zanne/",
+      "fonte": "OA Sport — Atletica",
+      "data_evento": "2026-11-29"
+    },
+    {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "LIVE Gukesh-Sindarov, Mondiale scacchi 2026 in DIRETTA: l’uzbeko vince e si porta in vantaggio 3-2 nel match!",
+      "link": "https://www.oasport.it/2026/11/live-gukesh-sindarov-mondiale-scacchi-2026-in-diretta-sara-la-quinta-partita-quella-buona-per-spezzare-lequilibrio/",
+      "fonte": "OA Sport — Scacchi",
+      "data_evento": "2026-11-29"
     },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Brignone si prepara alla sua ultima volta sugli sci: \"Vedremo che cosa sarà possibile. Il mio sogno è...\"",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/sci/2026/11/26-152856397/brignone_si_prepara_alla_sua_ultima_volta_sugli_sci_vedremo_che_cosa_sar_possibile_il_mio_sogno_/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-11-26"
+      "titolo": "Sci: slalom donne Killington, in testa Shiffrin con Della Mea 17/a",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/11/29/sci-slalom-donne-killington-in-testa-shiffrin-con-della-mea-17a_3acfc327-10ac-45ab-978d-de34c187dd92.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-11-29"
     },
     {
-      "sottocategoria": "Calcio femminile",
+      "sottocategoria": "Equitazione e ippica",
       "tipo": "notizia",
-      "titolo": "Contributi calcio dilettantistico: consiglio direttivo Lnd ringrazia il ministro Abodi",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/contributi-calcio-dilettantistico-consiglio-direttivo-lnd-ringrazia-il-ministro-abodi_f8799b85-aeac-4bff-9506-f2f2f87e1a79.html",
-      "fonte": "ANSA Sport",
+      "titolo": "A Montegiorgio si corre il 38° Palio dei Comuni",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/11/28-152895004/a_montegiorgio_si_corre_il_38_palio_dei_comuni/",
+      "fonte": "Corriere dello Sport — Altri sport",
       "data_evento": "2026-11-28"
     }
   ]
