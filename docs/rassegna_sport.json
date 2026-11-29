@@ -1,29 +1,45 @@
 {
-  "generato": "2026-11-29T06:31:10.739019+00:00",
+  "generato": "2026-11-29T12:31:18.861574+00:00",
   "item": [
+    {
+      "sottocategoria": "Squadra",
+      "tipo": "notizia",
+      "titolo": "Volley, l'anno d'oro di Mati: \"Con la Nazionale ho realizzato un sogno. Con Modena sogno in grande\"",
+      "link": "https://www.gazzetta.it/Volley/29-11-2026/volley-pardo-mati-intervista-mi-ispiro-ad-anzani-e-con-il-modena-sogno-in-grande.shtml",
+      "fonte": "Gazzetta — Volley",
+      "data_evento": "2026-11-29"
+    },
+    {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "Tornano a Roma il FIB Awards: tra stelle olimpiche e inclusione, ecco tutti i premi in palio",
+      "link": "https://www.gazzetta.it/bocce/27-11-2026/bocce-a-roma-i-fib-awards.shtml",
+      "fonte": "Gazzetta — Bocce",
+      "data_evento": "2026-11-27"
+    },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Hadi, il campione di taekwondo fuggito dall'Iran ora è italiano. \"Ho ritrovato la vita. Ora voglio i Giochi\"",
-      "link": "https://www.gazzetta.it/taekwondo/28-11-2026/hadi-tiranvalipour-dall-iran-alla-cittadinanza-italiana.shtml",
-      "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-11-28"
+      "titolo": "Taekwondo: Dell'Aquila di bronzo al Grand Prix Final \"medaglia è punto di partenza\"",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/11/29/taekwondo-dellaquila-di-bronzo-al-grand-prix-final-medaglia-e-punto-di-partenza_ceb85098-ae1a-48b4-965b-5cbba5ef0168.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-11-29"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Cobolli, l'allenamento in vista della finale di Coppa Davis con Alcaraz",
-      "link": "https://video.gazzetta.it/tennis/atp/video-cobolli-l-allenamento-in-vista-della-finale-di-coppa-davis-con-alcaraz/b4efbba0-4efd-4e20-bec3-b1d746d9cxlk",
+      "titolo": "Dalle magliette rosse di Santiago allo strappo di Cobolli: tutte le storie delle finali azzurre",
+      "link": "https://www.gazzetta.it/Tennis/Coppa-Davis/storie/29-11-2026/italia-in-finale-di-coppa-davis-tutte-le-finali-azzurre/lundicesima-finale.shtml",
       "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-11-28"
+      "data_evento": "2026-11-29"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Il nuoto italiano piange Laura De Renzis, storica ct del sincronizzato azzurro. Aveva 64 anni",
-      "link": "https://www.gazzetta.it/Nuoto/28-11-2026/morta-laura-de-renzis-ex-ct-del-nuoto-sincronizzato-aveva-64-anni.shtml",
-      "fonte": "Gazzetta — Nuoto e Pallanuoto",
-      "data_evento": "2026-11-28"
+      "titolo": "Roma Vis Nova, derby time con Amref",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/pallanuoto/2026/11/27-152882077/roma_vis_nova_derby_time_con_amref/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-11-27"
     },
     {
       "sottocategoria": "Atletica",
@@ -36,10 +52,10 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Sci: stagione al via a Obereggen, attesa per lo slalom di Coppa Europa",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/11/28/sci-stagione-al-via-a-obereggen-attesa-per-lo-slalom-di-coppa-europa_9806bd83-0988-4e23-942d-ab0f1198c2ba.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-11-28"
+      "titolo": "Brignone si prepara alla sua ultima volta sugli sci: \"Vedremo che cosa sarà possibile. Il mio sogno è...\"",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/sci/2026/11/26-152856397/brignone_si_prepara_alla_sua_ultima_volta_sugli_sci_vedremo_che_cosa_sar_possibile_il_mio_sogno_/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-11-26"
     },
     {
       "sottocategoria": "Calcio femminile",
@@ -47,14 +63,6 @@
       "titolo": "Contributi calcio dilettantistico: consiglio direttivo Lnd ringrazia il ministro Abodi",
       "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/contributi-calcio-dilettantistico-consiglio-direttivo-lnd-ringrazia-il-ministro-abodi_f8799b85-aeac-4bff-9506-f2f2f87e1a79.html",
       "fonte": "ANSA Sport",
-      "data_evento": "2026-11-28"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "A Montegiorgio si corre il 38° Palio dei Comuni",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/11/28-152895004/a_montegiorgio_si_corre_il_38_palio_dei_comuni/",
-      "fonte": "Corriere dello Sport — Altri sport",
       "data_evento": "2026-11-28"
     }
   ]
