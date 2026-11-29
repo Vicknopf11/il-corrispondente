@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-11-29",
+      "slug": "trump-sec-super-intelligenza-si-rebranding-ai",
+      "categoria": "AI",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-11-29",
       "slug": "bepicolombo-orbita-mercurio-esa-jaxa-2026",
       "categoria": "Scienza",
       "evidenza": false,
