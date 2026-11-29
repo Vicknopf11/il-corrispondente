@@ -1,6 +1,412 @@
 {
   "edizioni": [
     {
+      "data": "2026-11-29",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Spagna al voto: Feijóo e Vox sfidano otto anni di governo socialista",
+          "slug": "elezioni-spagna-feijoo-vox-sfida-sanchez-2026",
+          "tag": [
+            "spagna",
+            "elezioni",
+            "feijoo",
+            "sanchez"
+          ],
+          "evidenza": true,
+          "fonte": "Adnkronos",
+          "cerca_url": "https://www.google.com/search?q=elezioni+Spagna+29+novembre+2026+Feijoo+Sanchez",
+          "post_x": "La Spagna vota oggi. Otto anni di Sánchez finiscono perché una signora di 87 anni è stata sfrattata. Vox e i popolari aspettano. Chi ci guadagna dal caos abitativo? Chi ha venduto quelle case. #Spagna #ElezioniSpagna",
+          "post_sito": "La Spagna torna alle urne con otto mesi di anticipo non per una crisi di governo ma per uno sfratto: quello di Maricarmen, 87 anni, caccata dal suo appartamento di Madrid da una società immobiliare, evento che ha scatenato un movimento di protesta tale da far cadere il governo socialista in Parlamento. Ironia della storia: i partiti di destra e i secessionisti catalani di Junts — avversari su tutto — si sono trovati uniti nel votare contro il pacchetto casa di Sánchez, aprendo la strada a elezioni anticipate. Chi ci guadagna? Il mercato immobiliare spagnolo, i fondi di investimento che detengono crescenti quote del patrimonio abitativo nelle grandi città, e Vox, che ha trovato nell'immigrazione e nel caos sociale il proprio comburente elettorale. Il contesto storico che il racconto dominante rimuove: la crisi abitativa spagnola è alimentata anche da anni di deregolamentazione turistica e dall'esplosione degli affitti brevi, interessi che nessuno dei due schieramenti principali ha mai davvero toccato.",
+          "fatti": [
+            {
+              "testo": "Le elezioni spagnole del 29 novembre 2026 sono state convocate da Sánchez con otto mesi di anticipo dopo che i catalani di Junts non hanno votato le misure per il diritto alla casa.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/internazionale/esteri/elezioni-oggi-spagna-sanchez-feijoo-sondaggi_7qRdXyMPIBGNA4uKxeBCnF"
+            },
+            {
+              "testo": "Oltre 38 milioni di cittadini spagnoli sono chiamati a votare per il rinnovo del Parlamento.",
+              "fonte": "Quotidiano dei Contribuenti",
+              "url": "https://www.quotidianocontribuenti.com/rassegna-stampa-dei-quotidiani-nazionali-domenica-29-novembre-2026/"
+            },
+            {
+              "testo": "Negli ultimi sondaggi prima del silenzio elettorale, PP e Vox insieme stimavano tra 182 e 199 seggi, sopra la soglia di maggioranza assoluta di 176.",
+              "fonte": "Il Politico Web",
+              "url": "https://www.ilpoliticoweb.it/elezioni-spagna-ultimi-sondaggi-pp-vox-maggioranza-feijoo-sanchez/"
+            },
+            {
+              "testo": "Il Partito Popolare di Feijóo era accreditato intorno al 31% all'avvio della campagna, il PSOE al 27% e Vox al 19%.",
+              "fonte": "Il Politico Web",
+              "url": "https://www.ilpoliticoweb.it/sondaggi-spagna/"
+            }
+          ],
+          "incerto": [
+            "I risultati definitivi delle elezioni non sono ancora disponibili al momento della pubblicazione.",
+            "Non è chiaro se PP e Vox raggiungeranno effettivamente la maggioranza necessaria per formare un governo, o se si apriranno trattative post-voto."
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione di Sánchez e della sinistra",
+              "testo": "Pedro Sánchez ha convocato le elezioni anticipate dopo che il suo pacchetto di misure per il diritto alla casa è stato bocciato in Parlamento dalla coalizione di opposizione e dai separatisti catalani di Junts. Il governo uscente rivendica otto anni di riforme sociali, aumenti del salario minimo e politiche di welfare, e accusa la destra di aver ostacolato misure urgenti per milioni di affittuari in difficoltà. Sánchez punta sulla mobilitazione dell'elettorato progressista e sugli indecisi, sperando in una rimonta rispetto ai sondaggi."
+            },
+            {
+              "etichetta": "La versione di Feijóo e del centrodestra",
+              "testo": "Alberto Núñez Feijóo si presenta come candidato al risanamento istituzionale dopo anni di governo che accusa di corruzione, ingerenze autonomistiche e gestione dell'immigrazione. Il leader del Partido Popular sostiene che l'accordo con i separatisti catalani sia costato alla Spagna stabilità e credibilità democratica. Feijóo ha vinto il confronto televisivo per il 64% degli intervistati, secondo un sondaggio post-dibattito. Vox, alleato indispensabile per la maggioranza, chiede ministeri e politiche più dure sull'immigrazione."
+            },
+            {
+              "etichetta": "La crisi abitativa come causa strutturale",
+              "testo": "Al di là dello scontro partitico, la crisi che ha fatto cadere il governo ha radici strutturali: prezzi degli affitti nelle grandi città spagnole cresciuti a ritmi insostenibili per la classe media, alimentati dall'esplosione degli affitti brevi e dall'ingresso di fondi di investimento nel mercato immobiliare. Lo sfratto di un'anziana di 87 anni a Madrid ha funzionato da detonatore simbolico di una tensione sociale che accomunava milioni di spagnoli indipendentemente dall'orientamento politico."
+            },
+            {
+              "etichetta": "Il fattore Junts e le autonomie catalane",
+              "testo": "La caduta del governo socialista è stata resa possibile dall'uscita di Junts dalla coalizione di governo. I separatisti catalani, che avevano sostenuto Sánchez dal 2023 in cambio di concessioni sull'autonomia, hanno scelto di non appoggiare le misure sulla casa, aprendo di fatto la strada alle elezioni. Questo ha sollevato interrogativi sulla tenuta di qualsiasi futura maggioranza, sia di destra che di sinistra, in un Parlamento fortemente frammentato."
+            }
+          ],
+          "implicazioni": "Se PP e Vox otterranno la maggioranza assoluta, la Spagna vivrà il primo governo di centrodestra con presenza dell'estrema destra dai tempi della Restaurazione democratica. Le politiche migratorie, le autonomie regionali e i diritti civili conquistati negli ultimi anni potrebbero essere rivisti. In caso di risultato incerto, si apriranno complesse trattative che potrebbero richiedere settimane e lasciare il Paese in un limbo istituzionale.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "La Russa avverte la Consulta sul Melonellum: «Bocciarlo sarebbe aiuto alla sinistra»",
+          "slug": "la-russa-consulta-melonellum-legge-elettorale",
+          "tag": [
+            "consulta",
+            "legge-elettorale",
+            "la-russa",
+            "melonellum"
+          ],
+          "evidenza": false,
+          "fonte": "Adnkronos",
+          "cerca_url": "https://www.google.com/search?q=La+Russa+Consulta+legge+elettorale+Melonellum+novembre+2026",
+          "post_x": "La Russa avverte la Corte Costituzionale: bocciare il Melonellum sarebbe «aiuto alla sinistra». Traduzione: i giudici votino giusto, o almeno come ci conviene. La seconda carica dello Stato scopre il conflitto di interessi ma lo chiama Costituzione. #Consulta #Melonellum",
+          "post_sito": "Ignazio La Russa, presidente del Senato e cofondatore di Fratelli d'Italia insieme a Giorgia Meloni, avverte la Corte costituzionale: se boccerà la norma del Melonellum che obbliga a indicare il candidato premier sulla scheda, commetterà «un indebito aiuto alla sinistra» e «una violazione della Costituzione». Il ragionamento è semplice: il centrodestra ha un leader riconosciuto, la sinistra no — quindi è la Consulta a dover tener conto degli equilibri di partito. Chi ci guadagna? Chi ha scritto la legge: una norma con liste bloccate e nome del premier stampato sulla scheda consegna ai vertici di partito — in primis a Meloni stessa — il controllo totale su chi viene eletto e chi governa. Il contesto che si tace: l'Italia ha cambiato legge elettorale sei volte in trent'anni, ogni volta cucita su misura dal partito al potere. Si chiamano Mattarellum, Porcellum, Italicum, Rosatellum, e ora Melonellum: i nomi cambiano, la logica no. La Consulta dovrebbe pronunciarsi entro i primi mesi del 2027.",
+          "fatti": [
+            {
+              "testo": "La Russa ha dichiarato che un eventuale stop della Corte costituzionale all'indicazione del premier sulla scheda sarebbe «un indebito aiuto alla sinistra, una violazione della Costituzione».",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/politica/legge-elettorale-premier-la-russa-meloni_54EcmUgv7WcdMCWSsmHhh1"
+            },
+            {
+              "testo": "Il presidente del PD al Senato Francesco Boccia ha definito le parole di La Russa «di una gravità istituzionale inaudita».",
+              "fonte": "Il Giornale d'Italia",
+              "url": "https://www.ilgiornaleditalia.it/news/politica/841113/legge-elettorale-la-russa-avverte-la-consulta-bocciare-l-indicazione-del-premier-sarebbe-un-indebito-aiuto-alla-sinistra.html"
+            }
+          ],
+          "incerto": [
+            "Non è ancora noto quando esattamente la Corte costituzionale si pronuncerà sul Melonellum né quale sarà il dispositivo della sentenza.",
+            "Restano incerte le tempistiche di eventuali elezioni anticipate, con La Russa che le quota «51 contro 49» mentre gli alleati frenano."
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Legge di bilancio 2027: la «finta guerra» governo-banche e il nodo vero dei fondi",
+          "slug": "legge-bilancio-2027-governo-banche-manovra",
+          "tag": [
+            "manovra",
+            "legge-di-bilancio",
+            "banche",
+            "governo"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano",
+          "cerca_url": "https://www.google.com/search?q=legge+bilancio+2027+governo+banche+manovra+novembre+2026",
+          "post_x": "Anche quest'anno il governo «tassa le banche», le banche protestano, poi si trovano un accordo discreto. Intanto a Piazza Affari una società su due chiuderà il 2026 sopra le previsioni di utile. Strana tassazione. #ManovraFinanziaria #Banche",
+          "post_sito": "Il Fatto Quotidiano titola sulla «finta guerra» tra governo e banche nella legge di bilancio 2027: un copione recitato ogni autunno che si conclude invariabilmente con misure più miti di quelle annunciate, e con il titolo bancario che crolla per due sedute e poi recupera. Nel frattempo, secondo un monitoraggio di Intesa Sanpaolo citato dal Sole 24 Ore, a Piazza Affari una società su due punta a chiudere il 2026 con utili sopra le previsioni — settori finanziario e materie prime in testa. Il beneficio taciuto è evidente: l'annuncio di tassazione straordinaria funge da pressione negoziale, non da politica redistributiva. Il rapporto Cerved sulle PMI racconta invece un'altra economia: produttività ferma, margini che recuperano solo grazie alla discesa del costo del lavoro. Chi ci guadagna dal divario tra le due economie? Chi investe sui mercati finanziari e chi gode di rendite. Chi ci rimette è chi produce con le mani.",
+          "fatti": [
+            {
+              "testo": "Il rapporto Cerved sulle piccole e medie imprese mostra un quadro misto: la produttività resta al palo, mentre i margini recuperano grazie alla discesa del costo del lavoro.",
+              "fonte": "Il Meridiano",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28683-la-rassegna-stampa-del-meridiano-domenica-29-novembre-economia-e-sport-083002.html"
+            },
+            {
+              "testo": "La Stampa apre sui tributi: case, prodotti finanziari e trasferimenti compongono una patrimoniale che vale già cinquanta miliardi di euro.",
+              "fonte": "Il Meridiano",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28678-la-rassegna-stampa-del-meridiano-domenica-29-novembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070002.html"
+            }
+          ],
+          "incerto": [
+            "Il testo definitivo della legge di bilancio 2027 non è ancora stato approvato: le misure sulle banche potrebbero cambiare durante l'iter parlamentare."
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Finale di Coppa Davis: Italia-Spagna a Bologna per la quarta insalatiera di fila",
+          "slug": "finale-coppa-davis-italia-spagna-bologna-2026",
+          "tag": [
+            "coppa-davis",
+            "tennis",
+            "italia",
+            "spagna"
+          ],
+          "evidenza": false,
+          "fonte": "Adnkronos",
+          "cerca_url": "https://www.google.com/search?q=finale+Coppa+Davis+Italia+Spagna+Bologna+29+novembre+2026",
+          "post_x": "Italia-Spagna, finale Coppa Davis a Bologna. Gli azzurri a caccia della quarta insalatiera consecutiva, con Alcaraz dall'altra parte. Visibile gratis su Rai 1 e SuperTennis. Raro caso in cui lo sport non è dietro un paywall. #CoppaDavis #Tennis",
+          "post_sito": "Oggi pomeriggio a Bologna l'Italia di Filippo Volandri affronta la Spagna di David Ferrer nella finale di Coppa Davis, con in palio la quarta insalatiera d'argento consecutiva — un'impresa che farebbe della generazione Sinner-Musetti-Berrettini qualcosa di paragonabile ai grandi cicli storici del tennis italiano. Gli azzurri arrivano dal successo sofferto contro la Repubblica Ceca per 2-1, con il doppio decisivo di Musetti e Vavassori. La finale sarà visibile gratuitamente su Rai 1 e SuperTennis, oltre che in streaming su RaiPlay e sul sito di SuperTennis. Il conto dietro la medaglia esiste ma è meno opaco del solito: la Coppa Davis ha subito una rivoluzione di formato negli ultimi anni, passando dal modello storico a casa-trasferta al format delle Finals in sede unica, con capitali private (Kosmos, la società di Gerard Piqué, per anni sponsor principale) a finanziare l'evento. Quella stagione si è chiusa, ma il tennis italiano ne ha saputo approfittare nel momento giusto, costruendo una generazione capace di riempire la Unipol Arena di Bologna.",
+          "fatti": [
+            {
+              "testo": "La finale di Coppa Davis Italia-Spagna si disputa oggi, 29 novembre 2026, a Bologna, con inizio primo singolare alle 15.",
+              "fonte": "Adnkronos",
+              "url": "https://adnkronos.com/sport/italia-spagna-oggi-finale-coppa-davis-orario-dove-vederla_7epomwscMFVhZEz8HRwN0T"
+            },
+            {
+              "testo": "La finale è visibile in chiaro su SuperTennis e Rai 1, e in streaming su RaiPlay e sul sito di SuperTennis.",
+              "fonte": "Adnkronos",
+              "url": "https://adnkronos.com/sport/italia-spagna-oggi-finale-coppa-davis-orario-dove-vederla_7epomwscMFVhZEz8HRwN0T"
+            },
+            {
+              "testo": "L'Italia conta su Lorenzo Musetti, Flavio Cobolli, Matteo Berrettini, Luciano Darderi e Andrea Vavassori, con Musetti impegnato nel primo singolare contro Rafael Jodar.",
+              "fonte": "Torresette.news",
+              "url": "https://www.torresette.news/24-news/2026/11/29/rassegna-stampa-domenica-29-novembre-giustizia-manovra-maltempo-in-campania-e-finale-di-coppa-davis"
+            },
+            {
+              "testo": "Per la Gazzetta dello Sport il titolo di apertura è «Tutti contro Alcaraz», con l'Italia chiamata a difendere il titolo contro la Spagna.",
+              "fonte": "CalcioAtalanta.it",
+              "url": "https://www.calcioatalanta.it/2026/11/29/le-prime-pagine-dei-quotidiani-sportivi-di-oggi-in-edicola-851/"
+            }
+          ],
+          "incerto": [
+            "L'esito della finale non è ancora noto al momento della pubblicazione."
+          ],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "14enne muore dopo cena in pizzeria a Casalnuovo: ipotesi reazione allergica",
+          "slug": "14enne-morta-pizzeria-casalnuovo-allergia-napoli",
+          "tag": [
+            "cronaca",
+            "allergia",
+            "napoli",
+            "sicurezza-alimentare"
+          ],
+          "evidenza": false,
+          "fonte": "Adnkronos",
+          "cerca_url": "https://www.google.com/search?q=14enne+morta+pizzeria+Casalnuovo+Napoli+allergia+29+novembre+2026",
+          "post_x": "Una ragazza di 14 anni muore dopo una pizza in famiglia a Casalnuovo. Ipotesi: allergia alimentare. Le indagini sono in corso. Nessuna certezza ancora. Ma la domanda è: cosa sapeva il locale delle sue allergie? #SicurezzaAlimentare #Napoli",
+          "post_sito": "Una ragazza di 14 anni è morta nella notte tra il 28 e il 29 novembre dopo una cena in pizzeria a Casalnuovo di Napoli con la famiglia. Trasportata d'urgenza alla clinica Villa dei Fiori di Acerra, è arrivata già senza vita. L'ipotesi dei carabinieri — ancora da verificare — è una reazione allergica ad alimenti ingeriti nel locale. La causa del decesso è al momento incerta e le indagini sono in corso. La causa strutturale rimossa che vale la pena nominare non riguarda questa famiglia e non riguarda questa pizzeria in particolare, ma un problema sistemico: la normativa europea sull'etichettatura degli allergeni nei ristoranti esiste dal 2014, ma i controlli sulla sua applicazione effettiva nei locali italiani restano frammentari, affidati spesso all'autocontrollo degli esercenti. Non è un processo a nessuno: è una domanda sul sistema. Le indagini dei carabinieri di Castello di Cisterna e Acerra chiariranno le responsabilità specifiche.",
+          "fatti": [
+            {
+              "testo": "Una ragazza di 14 anni è morta nella notte tra il 28 e il 29 novembre 2026 dopo una cena in pizzeria a Casalnuovo di Napoli con la famiglia, arrivando già senza vita al pronto soccorso della clinica Villa dei Fiori di Acerra.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/cronaca/ragazza-14-anni-morta-napoli-pizzeria_1WcUj3ZjQYVK7DFtsweI9J"
+            },
+            {
+              "testo": "Secondo una prima ricostruzione dei carabinieri di Castello di Cisterna, la ragazza avrebbe verosimilmente ingerito alimenti a cui era allergica: si tratta di una prima ipotesi in attesa di accertamenti.",
+              "fonte": "Ottopagine.it",
+              "url": "https://www.ottopagine.it/na/cronaca/445328/in-pizzeria-con-la-famiglia-muore-a-soli-14-anni-dopo-aver-mangiato.shtml"
+            },
+            {
+              "testo": "Indagano i carabinieri della stazione di Acerra e della sezione operativa di Castello di Cisterna.",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/napoli/ragazza-di-14-anni-muore-dopo-una-cena-in-pizzeria-con-la-famiglia-nel-napoletano-ipotesi-reazione-allergica/"
+            }
+          ],
+          "incerto": [
+            "La causa del decesso non è ancora stata accertata: l'ipotesi dell'allergia alimentare resta una prima ricostruzione in attesa di riscontri medico-legali.",
+            "Non è ancora chiaro se siano state rispettate le norme sull'indicazione degli allergeni nel locale."
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "BepiColombo in orbita attorno a Mercurio: otto anni, 10 miliardi di chilometri e un problema ai propulsori",
+          "slug": "bepicolombo-orbita-mercurio-esa-jaxa-2026",
+          "tag": [
+            "bepicolombo",
+            "mercurio",
+            "esa",
+            "spazio"
+          ],
+          "evidenza": false,
+          "fonte": "INAF",
+          "cerca_url": "https://www.google.com/search?q=BepiColombo+orbita+Mercurio+21+novembre+2026+ESA+JAXA",
+          "post_x": "BepiColombo è in orbita attorno a Mercurio dopo 8 anni e 10 miliardi di km. Missione ESA-JAXA, nome italiano, risultato europeo. Un motore ha fatto i capricci all'ultimo secondo, ma la sonda c'è arrivata lo stesso. L'Italia che funziona è quella che non fa conferenze stampa. #BepiColombo #Spazio",
+          "post_sito": "Il 21 novembre 2026 la sonda BepiColombo — nome che omaggia il matematico padovano Giuseppe «Bepi» Colombo, che per primo studiò le traiettorie verso Mercurio — ha completato la manovra di inserimento orbitale attorno al pianeta più interno del sistema solare dopo otto anni di viaggio e 10,2 miliardi di chilometri. La missione è frutto della collaborazione tra ESA e JAXA, con due orbiter distinti che si separeranno tra il 9 e il 10 dicembre 2026. Non è andata esattamente come previsto: un problema software ha interrotto prematuramente l'accensione dei propulsori, producendo un'orbita leggermente più ampia del nominale — circa 75 ore di periodo contro le 58 previste. Manovre correttive sono già in programma. Chi ci guadagna dall'hype attorno a questa notizia? Nessuno in particolare, per una volta: è una missione pubblica, finanziata da agenzie governative, con dati che saranno resi disponibili alla comunità scientifica internazionale. Il bastian contrario, per una volta, applaude.",
+          "fatti": [
+            {
+              "testo": "BepiColombo è entrata in orbita attorno a Mercurio il 21 novembre 2026, dopo otto anni di viaggio e 10,2 miliardi di chilometri percorsi.",
+              "fonte": "INAF",
+              "url": "https://www.media.inaf.it/2026/11/23/bepicolombo-inserimento-in-orbita-con-imprevisto/"
+            },
+            {
+              "testo": "Un problema software ha interrotto prematuramente l'accensione dei propulsori, producendo un'orbita con periodo di circa 75 ore rispetto alle 58 inizialmente previste, ma l'ESA ha confermato che la sonda è in un'orbita stabile.",
+              "fonte": "Università di Padova",
+              "url": "https://www.unipd.it/news/bepicolombo-entra-orbita-attorno-mercurio-nella-missione-nome-e-firma-scientifica"
+            },
+            {
+              "testo": "La separazione dei due orbiter, il Mercury Planetary Orbiter (ESA) e Mio (JAXA), è prevista tra il 9 e il 10 dicembre 2026.",
+              "fonte": "Passione Astronomia",
+              "url": "https://www.passioneastronomia.it/bepicolombo-e-arrivata-su-mercurio-riuscita-la-manovra-di-inserimento-orbitale/"
+            },
+            {
+              "testo": "BepiColombo è la seconda sonda a orbitare stabilmente attorno a Mercurio dopo la NASA MESSENGER, operativa tra il 2011 e il 2015.",
+              "fonte": "Astronautinews.it",
+              "url": "https://www.astronautinews.it/2026/11/nonostante-un-problema-bepicolombo-e-arrivata-in-orbita-a-mercurio/"
+            }
+          ],
+          "incerto": [
+            "Non è ancora noto se le manovre correttive riusciran a portare BepiColombo all'orbita nominale prevista per la fase scientifica."
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Trump ordina alla SEC di imporre il termine «super intelligenza» in sostituzione di AI",
+          "slug": "trump-sec-super-intelligenza-si-rebranding-ai",
+          "tag": [
+            "trump",
+            "intelligenza-artificiale",
+            "sec",
+            "rebranding"
+          ],
+          "evidenza": false,
+          "fonte": "Focus America",
+          "cerca_url": "https://www.google.com/search?q=Trump+SEC+super+intelligenza+AI+novembre+2026",
+          "post_x": "Trump ordina alla SEC di usare «super intelligenza» invece di «AI». Non è una politica industriale. È un comunicato stampa che si finge regolamentazione. Intanto Moonshot AI cancella 150 milioni in chip Nvidia per le nuove restrizioni USA. Chi regola conta più di chi rinomina. #AI #Trump",
+          "post_sito": "Il presidente Trump ha dichiarato che la Securities and Exchange Commission, guidata da Paul Atkins, imporrà l'uso obbligatorio della formula «super intelligence» (SI) in sostituzione di «intelligenza artificiale»: è, secondo la Casa Bianca, l'ultimo passo di un tentativo di ridefinire narrativamente la tecnologia per via regolamentare. Chi ci guadagna dall'eufemismo di potere? Le aziende tech vicine all'Amministrazione, che possono riposizionarsi su un termine ancora non associato a rischi normativi, e chi vende l'hype della «superintelligenza» come orizzonte imminente per attrarre investitori. Nel frattempo, sul piano sostanziale, le vere restrizioni si giocano altrove: il Dipartimento del Commercio ha imposto il 19 novembre 2026 nuove regole che tagliano del 45% circa la potenza di calcolo effettiva disponibile ai laboratori cinesi, con Moonshot AI che ha già cancellato un ordine da 150 milioni di dollari in chip Nvidia Blackwell. Rinominare l'intelligenza artificiale «super intelligenza» non cambia i chip. Le restrizioni sì.",
+          "fatti": [
+            {
+              "testo": "Trump ha dichiarato che la SEC guidata da Paul Atkins imporrà l'uso obbligatorio del termine «super intelligence» (SI) al posto di intelligenza artificiale.",
+              "fonte": "Focus America",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-domenica-29-novembre-2026/"
+            },
+            {
+              "testo": "Il Dipartimento del Commercio ha emanato il 19 novembre 2026 nuove restrizioni che richiedono licenze per l'accesso remoto a potenza di calcolo superiore a circa 750 chip Nvidia H100-equivalenti.",
+              "fonte": "Wisevoter",
+              "url": "https://wisevoter.com/world/us/2026/11/26/us-blocks-chinese-remote-access-nvidia-ai-chips"
+            },
+            {
+              "testo": "Moonshot AI ha cancellato un ordine da 150 milioni di dollari per chip Nvidia Blackwell a causa delle nuove restrizioni statunitensi.",
+              "fonte": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today"
+            },
+            {
+              "testo": "Le nuove restrizioni USA eliminano circa il 45% della potenza di calcolo effettiva disponibile ai laboratori cinesi di AI, secondo fonti citate dalla stampa specializzata.",
+              "fonte": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today"
+            }
+          ],
+          "incerto": [
+            "Non è ancora chiaro se la disposizione SEC sul termine «super intelligenza» avrà forza regolamentare effettiva o resterà una dichiarazione d'intenti.",
+            "Non è confermato se Moonshot AI riuscirà a trovare capacità di calcolo alternativa in Europa o tramite produttori cinesi."
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Il wellness vale 2 miliardi in Romagna: ma chi ha costruito il distretto del benessere?",
+          "slug": "wellness-valley-romagna-2-miliardi-technogym-report-2026",
+          "tag": [
+            "wellness",
+            "technogym",
+            "romagna",
+            "industria-benessere"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA",
+          "cerca_url": "https://www.google.com/search?q=Wellness+Valley+Report+2026+Romagna+2+miliardi+Technogym",
+          "post_x": "Il wellness in Romagna vale 2 miliardi, +86% dal 2011 al 2024. Presentato nella sede di Technogym, da Wellness Foundation — fondata da Nerio Alessandri, patron di Technogym. Chi misura il benessere? Chi lo vende. #Wellness #Technogym #Romagna",
+          "post_sito": "Il Wellness Valley Report 2026, elaborato dall'Osservatorio Wellness dell'Emilia-Romagna e presentato nella sede di Technogym a Cesena, fotografa un settore cresciuto dell'86% tra il 2011 e il 2024, per un valore superiore a 2 miliardi di euro. L'iniziativa è promossa dalla Wellness Foundation, fondata nel 2003 da Nerio Alessandri, fondatore e patron di Technogym: la stessa azienda che produce le attrezzature per palestre vendute in tutto il mondo. Il meccanismo da nominare è il beneficio taciuto: chi finanzia, ospita e presenta il report è il principale produttore mondiale di macchine per il fitness, con un interesse diretto a dimostrare che il «distretto del benessere» genera valore misurabile. I dati possono essere reali — e in parte lo sono — ma un osservatorio partecipato dall'azienda leader di settore non è lo stesso di una ricerca indipendente. Non è frode: è marketing con numeri. La domanda che vale è un'altra: nei 2 miliardi di valore del wellness romagnolo, quanto vale la salute delle persone e quanto vale la vendita di prodotti e abbonamenti?",
+          "fatti": [
+            {
+              "testo": "Il settore wellness in Romagna vale oltre 2 miliardi di euro e tra il 2011 e il 2024 ha registrato una crescita dell'86%, secondo il Wellness Valley Report 2026.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/ansacom/notizie/emiliaromagna/2026/11/26/in-romagna-il-settore-wellness-e-cresciuto-dell86-vale-oltre-2-miliardi_59beb550-3de8-48fd-8324-b522734f2300.html"
+            },
+            {
+              "testo": "I dati sono stati diffusi dalla Wellness Foundation nella sede Technogym di Cesena il 26 novembre 2026.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/ansacom/notizie/emiliaromagna/2026/11/26/in-romagna-il-settore-wellness-e-cresciuto-dell86-vale-oltre-2-miliardi_59beb550-3de8-48fd-8324-b522734f2300.html"
+            },
+            {
+              "testo": "La Wellness Foundation è stata fondata nel 2003 da Nerio Alessandri, fondatore e patron di Technogym, e la Wellness Valley mette in rete oltre 450 operatori territoriali.",
+              "fonte": "Il Resto del Carlino",
+              "url": "https://ilrestodelcarlino.it/cesena/cronaca/economia-e-salute-dei-cittadini-dbe02b23"
+            },
+            {
+              "testo": "Nei primi otto mesi del 2026 la Romagna ha registrato oltre 6 milioni di arrivi turistici, con un incremento del 2,3% rispetto allo stesso periodo dell'anno precedente.",
+              "fonte": "Montenapo Daily",
+              "url": "https://montenapodaily.com/2026/11/26/wellness-valley-la-romagna-supera-i-2-miliardi-di-euro-il-settore-cresce-dell86-in-tredici-anni"
+            }
+          ],
+          "incerto": [
+            "Non sono disponibili dati indipendenti che verifichino la metodologia con cui l'Osservatorio calcola il valore aggregato del settore wellness in Romagna."
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Muore Mike Love, cofondatore e ultimo dei Beach Boys: aveva 85 anni",
+          "slug": "morte-mike-love-beach-boys-85-anni",
+          "tag": [
+            "mike-love",
+            "beach-boys",
+            "musica",
+            "obituario"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA",
+          "cerca_url": "https://www.google.com/search?q=Mike+Love+Beach+Boys+morto+85+anni+novembre+2026",
+          "post_x": "Addio a Mike Love, cofondatore dei Beach Boys, morto a 85 anni. L'ultimo dei cugini fondatori. Ha tenuto viva la band per 65 anni, spesso contro tutti. Divisivo in vita, indimenticabile nella storia del pop. #MikeLove #BeachBoys",
+          "post_sito": "Mike Love, cofondatore e frontman dei Beach Boys, è morto il 28 novembre 2026 a Malibu, California, all'età di 85 anni, circondato dalla famiglia. Era l'ultimo dei cugini fondatori della band — dopo la scomparsa di Brian, Carl e Dennis Wilson — e aveva tenuto vivo il nome dei Beach Boys sul palco per più di sei decenni. La causa del decesso non è stata resa nota: nelle settimane precedenti aveva però cancellato gran parte dei concerti del 2026 per problemi di salute, e in ottobre era apparso molto debilitato sul palco. Love è stato uno dei personaggi più controversi del rock americano: ha co-scritto alcuni dei brani più iconici del gruppo, ha citato Brian Wilson per crediti e royalties negli anni Novanta vincendo la causa, e ha tenuto vivi i Beach Boys come touring act quando il genio della band si era ritirato. Chi ci guadagna dal cordoglio mediatico che seguirà? Le piattaforme streaming, che registreranno impennate di ascolti, e la Disney+, che ha prodotto il documentario sui Beach Boys nel 2024. Il catalogo non muore mai: si monetizza.",
+          "fatti": [
+            {
+              "testo": "Mike Love, cofondatore e frontman dei Beach Boys, è morto il 28 novembre 2026 a Malibu, California, all'età di 85 anni, circondato dalla famiglia.",
+              "fonte": "Billboard",
+              "url": "https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/"
+            },
+            {
+              "testo": "La causa del decesso non è stata comunicata; nelle settimane precedenti Love aveva cancellato gran parte dei concerti del 2026 per problemi di salute.",
+              "fonte": "Rolling Stone",
+              "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/"
+            },
+            {
+              "testo": "Love era l'ultimo membro fondatore ancora in attività come Beach Boys dopo il ritiro di Bruce Johnston e la scomparsa degli altri Wilson.",
+              "fonte": "NPR",
+              "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+            },
+            {
+              "testo": "Love è stato indotto nella Rock & Roll Hall of Fame nel 1988 come membro dei Beach Boys e aveva co-scritto molti dei principali successi della band.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/cultura/musica/2026/11/29/e-morto-mike-love-cofondatore-dei-beach-boys_c91f9251-10a4-4833-9705-6a2a088be071.html"
+            }
+          ],
+          "incerto": [
+            "La causa ufficiale del decesso non è stata resa nota dalla famiglia né dal rappresentante."
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 131,
+        "fatti_proposti": 34,
+        "fatti_scartati": 3,
+        "giorni_corretti": [],
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-11-28",
       "post": [
         {
@@ -9475,189 +9881,7 @@
           "redattore": "Il Letterato 1.0"
         }
       ]
-    },
-    {
-      "data": "2026-10-30",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Ucraina sospende attacchi alle raffinerie russe su pressione di Trump",
-          "slug": "ucraina-sospende-attacchi-raffinerie-russia-pressione-trump",
-          "tag": [
-            "ucraina",
-            "russia",
-            "trump",
-            "midterm"
-          ],
-          "evidenza": false,
-          "fonte": "Wall Street Journal / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=ucraina+sospende+attacchi+raffinerie+russe+pressione+trump+2026",
-          "post_x": "Kiev smette di colpire le raffinerie russe. Ordine di Washington. Tempistica: a ridosso delle midterm. Coincidenze, sicuramente. #Ucraina #Trump",
-          "post_sito": "L'Ucraina ha sospeso gli attacchi contro le raffinerie di petrolio russe in seguito a settimane di pressioni diplomatiche esercitate da Washington, e la pausa — rivelata dal Wall Street Journal — dovrebbe protrarsi almeno fino alle elezioni di metà mandato americane o alla fine di novembre. Il villain di comodo è, come sempre, Putin. Ma chi ci guadagna dal petrolio russo che continua a fluire indisturbato? Le compagnie energetiche europee che ne acquistano i derivati attraverso triangolazioni nei Paesi terzi, e i fondi speculativi che avevano scommesso sul rialzo del Brent — che oggi supera i 112 dollari al barile. La narrativa dominante racconta di una pausa umanitaria; il contesto rimuove che Kiev ha colpito quelle raffinerie per settimane con il pieno supporto occidentale, salvo decidere ora che disturba il calendario elettorale americano. La guerra si combatte, la pace si annuncia — ma i calendari elettorali si rispettano sempre.",
-          "editoriale": false,
-          "redattore": "Il Corrispondente Estero 1.0"
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Manovre sulla Rai: la maggioranza punta a blindare i vertici abbassando il quorum",
-          "slug": "manovre-rai-maggioranza-quorum-presidenza-matone",
-          "tag": [
-            "rai",
-            "governance",
-            "centrodestra",
-            "informazione"
-          ],
-          "evidenza": false,
-          "fonte": "La Notizia / Lettera43",
-          "cerca_url": "https://www.google.com/search?q=riforma+RAI+quorum+presidenza+Matone+Chiocci+2026",
-          "post_x": "La Rai aspetta un presidente da due anni. Soluzione trovata: abbassare il quorum. Con un nome già pronto. E un mandato che copre quasi tutta la prossima legislatura. Trasparenza.",
-          "post_sito": "Da due anni la Rai è priva di un presidente perché la maggioranza non raggiungerebbe i due terzi della Commissione di Vigilanza richiesti dalla legge vigente. La soluzione individuata dal centrodestra non è cercare un candidato più largo, ma riformare le regole: dalle terza votazione in poi, basterà la maggioranza assoluta. Circolano già i nomi: per la presidenza Simonetta Matone, appena transitata dalla Lega a Forza Italia; per l'amministratore delegato, il direttore del Tg1 Gian Marco Chiocci. Il mandante invisibile di questa operazione non è solo il governo — è la logica di chi vuole blindare il servizio pubblico per quasi tutta la prossima legislatura, a ridosso di elezioni anticipate che più d'uno già dà per imminenti. L'European Media Freedom Act — che imporrebbe di sganciarsi dall'influenza governativa — viene citato come giustificazione formale della riforma: un eufemismo di potere di rara eleganza.",
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La posizione della maggioranza",
-              "testo": "Il centrodestra sostiene che la riforma della governance Rai è necessaria per adeguarsi all'European Media Freedom Act europeo, entrato in vigore nel 2025. La modifica del quorum — due terzi nelle prime due votazioni, maggioranza assoluta dalla terza — è presentata come uno strumento per evitare stalli istituzionali prolungati, non come un aggiramento delle opposizioni. I relatori sottolineano che il presidente continuerà a essere nominato dal Cda e ratificato dalla Vigilanza, e che i due consiglieri di nomina governativa non coincidono necessariamente con le figure apicali."
-            },
-            {
-              "etichetta": "Le obiezioni delle opposizioni",
-              "testo": "I gruppi di opposizione contestano che la riduzione del quorum svuoti di fatto il ruolo della Commissione di Vigilanza come contrappeso democratico. Secondo le opposizioni, la nomina governativa di due consiglieri e il meccanismo di abbassamento progressivo del quorum configurano un controllo politico sull'emittente pubblica analogo o superiore a quello già esistente, in contraddizione con le finalità dichiarate dell'European Media Freedom Act. Le opposizioni denunciano anche la tempistica: la riforma arriva a pochi mesi da possibili elezioni anticipate."
-            },
-            {
-              "etichetta": "Il profilo dei candidati ipotizzati",
-              "testo": "Secondo ricostruzioni giornalistiche, per la presidenza Rai circola il nome di Simonetta Matone, deputata ed ex magistrata di Cassazione, da poco transitata dalla Lega a Forza Italia. Per l'amministratore delegato, ambienti meloniani indicano Gian Marco Chiocci, attuale direttore del Tg1. Nessuna delle due candidature è stata ufficializzata, e i diretti interessati non hanno confermato né smentito."
-            }
-          ],
-          "implicazioni": "Se la riforma venisse approvata entro Natale 2026, come previsto nel cronoprogramma del centrodestra, la nuova governance Rai potrebbe essere insediata nei primi mesi del 2027 con un mandato quadriennale, coprendo buona parte della prossima legislatura indipendentemente dall'esito elettorale. Questo ridurrebbe la leva delle future opposizioni parlamentari sul servizio pubblico televisivo.",
-          "redattore": "Il Bastian Contrario 1.0"
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Cassazione: l'ex Ilva di Taranto deve spegnere gli altiforni",
-          "slug": "cassazione-ilva-taranto-stop-altiforni-definitivo",
-          "tag": [
-            "ilva",
-            "taranto",
-            "acciaio",
-            "cassazione"
-          ],
-          "evidenza": true,
-          "fonte": "Il Post / ANSA / Il Fatto Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=Cassazione+ex+Ilva+Taranto+stop+altiforni+definitivo+2026",
-          "post_x": "La Cassazione chiude l'Ilva. 2.140 tonnellate di amianto negli altiforni. Trent'anni di sentenze, governi, commissari e scudi penali. Alla fine ha vinto chi abitava a Taranto. Quasi.",
-          "post_sito": "Le Sezioni Unite Civili della Cassazione hanno rigettato i ricorsi di Ilva e Acciaierie d'Italia, confermando il fermo dell'area a caldo del siderurgico di Taranto: 2.140 tonnellate di amianto negli altiforni, emissioni di polveri sottili in atmosfera, impianti definiti dai giudici «obsoleti e fatiscenti». È la fine del ciclo integrale dell'acciaio in Italia. Il beneficio taciuto è tutto da cercare altrove: negli anni in cui lo Stato ha prolungato l'agonia dello stabilimento con commissariamenti, scudi penali, autorizzazioni integrate ambientali rinnovate nonostante le condanne, i fondi pubblici versati sono stati ingenti mentre i tumori a Taranto restavano statisticamente anomali. ArcelorMittal — che ha gestito l'impianto fino al 2024 — se n'è andata lasciando il conto ai commissari e ai contribuenti. La responsabilità diffusa ha attraversato governi di ogni colore: chi ha firmato lo scudo penale nel 2012, chi lo ha prorogato, chi ha continuato a garantire l'AIA mentre i residenti di Taranto si ammalavano. La notizia vera non è la chiusura: è che ci sono voluti trent'anni per arrivarci.",
-          "editoriale": false,
-          "redattore": "L'Analista 1.0"
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Italia agli Europei di curling: tre gare sul ghiaccio di Ostrava",
-          "slug": "italia-europei-curling-ostrava-2026",
-          "tag": [
-            "curling",
-            "europei",
-            "sport-invernali",
-            "italia"
-          ],
-          "evidenza": false,
-          "fonte": "OA Sport",
-          "cerca_url": "https://www.google.com/search?q=europei+curling+Ostrava+Italia+30+ottobre+2026",
-          "post_x": "Oggi l'Italia scende sul ghiaccio di Ostrava per tre incontri agli Europei di curling. Sport che richiede più strategia di qualunque consiglio di amministrazione. Copertura: quasi zero.",
-          "post_sito": "Mentre le prime pagine sportive celebrano il nuovo Generali Stadium e i veleni della Juventus, l'Italia scende sul ghiaccio di Ostrava per la fase a gironi degli Europei di curling — uno sport che richiede una lettura tattica del campo che farebbe invidia a molti allenatori di serie A. Tre incontri in programma oggi, visibili su The Curling Channel in streaming. La copertura mediatica è, prevedibilmente, quella riservata a ciò che non porta pubblicità televisiva. Il conto dietro la medaglia qui funziona al contrario: senza diritti televisivi milionari, senza sponsor in maglia, senza agenti e procuratori, atleti che si allenano con risorse proprie e rappresentano il paese in silenzio. Il bastian contrario non è dubitare del loro valore — è chiedersi perché lo scopriamo solo quando vincono l'oro olimpico.",
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0"
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Sciopero generale USB: cortei in 50 città, zone rosse e città blindate",
-          "slug": "sciopero-generale-usb-30-ottobre-cortei-zone-rosse",
-          "tag": [
-            "sciopero",
-            "usb",
-            "carovita",
-            "riarmo"
-          ],
-          "evidenza": false,
-          "fonte": "Sky TG24 / Il Mattino / TGCom24",
-          "cerca_url": "https://www.google.com/search?q=sciopero+generale+USB+30+ottobre+2026+cortei+zone+rosse",
-          "post_x": "Sciopero generale oggi: 50 piazze, zone rosse, intelligence in piazza. Contro carovita e riarmo. Il Viminale «isola i violenti». Il governo fa finta di non sapere chi sono i precari.",
-          "post_sito": "L'Unione Sindacale di Base ha proclamato uno sciopero generale contro il carovita, la perdita del potere d'acquisto di salari e pensioni e le politiche di riarmo, con cortei previsti in oltre 50 città e una risposta istituzionale che parla da sola: zone rosse in otto città, intelligence dispiegata, il Viminale che promette di «isolare i violenti» e Salvini che precetta gli autisti. La causa strutturale rimossa dal racconto dominante è quella che l'Ipsos Cost of Living Monitor 2026 fotografa senza ambiguità: solo il 30% degli italiani dichiara di gestire senza problemi la propria situazione economica. La manovra in discussione — con il taglio Irpef che vale tra 8 e 41 euro al mese per i redditi medi — difficilmente cambia questa proporzione. L'indignazione a costo zero appartiene a chi commenta i cortei dalla poltrona, non a chi cammina su un selciato in ottobre per una busta paga che non basta.",
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0"
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Vaccino mRNA contro il melanoma: riduce del 42% il rischio di recidiva",
-          "slug": "vaccino-mrna-melanoma-moderna-merck-42-percento-recidiva",
-          "tag": [
-            "vaccino",
-            "melanoma",
-            "mrna",
-            "oncologia"
-          ],
-          "evidenza": false,
-          "fonte": "Internazionale / LaPresse / CNN",
-          "cerca_url": "https://www.google.com/search?q=vaccino+mRNA+melanoma+Moderna+Merck+42+percento+recidiva+ESMO+2026",
-          "post_x": "Vaccino mRNA contro il melanoma: -42% di recidive nello studio di fase 3. Moderna vola in borsa. La scienza avanza. Gli azionisti pure. #melanoma #mRNA",
-          "post_sito": "I risultati finali dello studio di fase 3 sul vaccino personalizzato a mRNA sviluppato da Moderna e Merck, presentati al congresso ESMO di Madrid, indicano una riduzione del 42% del rischio di recidiva o morte nei pazienti con melanoma avanzato rispetto al solo trattamento immunoterapico standard con Keytruda. È il primo annuncio di risultati positivi di fase 3 per una terapia oncologica basata su mRNA: un passaggio scientifico genuinamente significativo. Il meccanismo del beneficio taciuto non nega il dato — lo contestualizza: le azioni di Moderna sono più che raddoppiate in borsa dopo l'annuncio di agosto, e Merck vende Keytruda a prezzi che rendono l'accesso al trattamento combinato inaccessibile per la maggior parte dei sistemi sanitari pubblici europei. Il vaccino è personalizzato — costruito sulle mutazioni specifiche del tumore di ogni paziente — il che rende ancora più complessa e costosa la catena produttiva. Chi deciderà i prezzi di rimborso e i criteri di accesso è una domanda che i comunicati stampa di Moderna non pongono.",
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0"
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Alphabet crolla in borsa del 13%: l'AI divora i margini di Google",
-          "slug": "alphabet-crollo-borsa-ai-margini-google-trimestrale",
-          "tag": [
-            "alphabet",
-            "google",
-            "intelligenza-artificiale",
-            "wall-street"
-          ],
-          "evidenza": false,
-          "fonte": "Il Sole 24 Ore / FIRSTonline / Teleborsa",
-          "cerca_url": "https://www.google.com/search?q=Alphabet+Google+crollo+borsa+13+percento+AI+trimestrale+ottobre+2026",
-          "post_x": "Google brucia 500 miliardi di capitalizzazione in un giorno. L'AI costa più di quanto rende. Gemini ha un miliardo di utenti. Il free cash flow è negativo per la prima volta in 22 anni. Prego.",
-          "post_sito": "Le azioni Alphabet sono crollate di quasi il 13% il 29 ottobre, bruciando circa 500 miliardi di dollari di capitalizzazione di mercato in una sola seduta: i ricavi trimestrali di 127,6 miliardi di dollari — in crescita del 25% — non hanno impedito all'utile netto di scendere da 35 a 26,2 miliardi, mentre il free cash flow è diventato negativo per la prima volta in 22 anni. La causa: gli investimenti nell'intelligenza artificiale tra 195 e 205 miliardi di dollari previsti per il 2026, destinati ad aumentare ancora nel 2027. Il coro compatto che per anni ha celebrato la corsa all'AI come inevitabile e redditizia ora si interroga per la prima volta sulla sostenibilità del modello. Il paradosso è nitido: Gemini ha raggiunto un miliardo di utenti — la crescita più rapida mai registrata da un prodotto Google — ma quell'utente naviga gratis, e i costi dei data center che lo servono li paga chi ha in portafoglio le azioni. Chi ci guadagna davvero sono i costruttori di chip, i fornitori di energia per i data center e i gestori di infrastrutture cloud — tutti beneficiari di una spesa che le big tech non riescono più a frenare.",
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0"
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Solo il 30% degli italiani vive senza problemi economici: l'industria del benessere non lo sa",
-          "slug": "italiani-difficolta-economiche-ipsos-2026-wellness-industria",
-          "tag": [
-            "benessere",
-            "economia-familiare",
-            "carovita",
-            "industria-wellness"
-          ],
-          "evidenza": false,
-          "fonte": "La Notizia / Ipsos Cost of Living Monitor 2026",
-          "cerca_url": "https://www.google.com/search?q=Ipsos+Cost+of+Living+Monitor+2026+italiani+difficolta+economiche+30+percento",
-          "post_x": "Solo il 30% degli italiani sta bene economicamente. L'industria del benessere continua a venderci smoothie a 12 euro e abbonamenti di mindfulness. Priorità chiare.",
-          "post_sito": "Il Cost of Living Monitor 2026 di Ipsos certifica che solo il 30% degli italiani dichiara di gestire senza problemi la propria situazione economica: sette persone su dieci «tirano avanti» o affrontano difficoltà concrete. In questo contesto, l'industria del wellness — mercato globale che vale centinaia di miliardi di dollari — continua a proporre soluzioni individuali a un problema strutturale: retreat di mindfulness, integratori premium, abbonamenti a piattaforme di meditazione, programmi di self-care che presuppongono tempo libero e potere d'acquisto che la maggioranza degli italiani non ha. L'eufemismo di potere qui è «prendersi cura di sé»: un invito alla responsabilità personale che sistematicamente oscura la domanda su chi sia responsabile del carovita, dei salari fermi e dei tagli alla sanità pubblica — l'unico sistema di benessere accessibile a chi non può permettersi il modello premium.",
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0"
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Il nuovo San Siro si chiama Generali Stadium: 650 milioni per cancellare un nome",
-          "slug": "generali-stadium-nuovo-san-siro-naming-rights-650-milioni",
-          "tag": [
-            "san-siro",
-            "generali-stadium",
-            "naming-rights",
-            "calcio"
-          ],
-          "evidenza": false,
-          "fonte": "Milano Finanza / ESPN / Il Fatto Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=Generali+Stadium+nuovo+San+Siro+naming+rights+650+milioni+Inter+Milan+2026",
-          "post_x": "San Siro non si chiamerà più San Siro. Si chiamerà Generali Stadium. 650 milioni, 20 anni. La storia si vende. Il Meazza si demolisce. I tifosi applaudono o protestano, ma non decidono nulla.",
-          "post_sito": "Inter e Milan hanno annunciato l'accordo di naming rights con il gruppo assicurativo Generali per il nuovo stadio da 71.500 posti che aprirà nel 2031: 650 milioni di euro in vent'anni, circa 30 milioni a stagione a club. Il mandante invisibile dell'operazione è duplice: RedBird Capital Partners per il Milan e Oaktree per l'Inter — due fondi di investimento americani che non hanno sentimentalismi per il Giuseppe Meazza e molto interesse per i ricavi da stadio, voce che in Italia è strutturalmente più bassa che in Premier League o Bundesliga. L'operazione culturale è quella di trasformare uno dei luoghi più iconici della cultura popolare italiana — il catino dove Maradona ha giocato, dove si è cantato e pianto per decenni — in un asset immobiliare con naming rights ventennale. Nelle partite UEFA il nome tornerà a essere «Milano Stadium»: la storia vale, ma solo dove la guardano i broadcaster internazionali. La demolizione del Meazza viene venduta come rigenerazione urbana di 281 mila metri quadrati: un eufemismo di potere che trasforma la perdita di un patrimonio collettivo in un'opportunità di sviluppo commerciale.",
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0"
-        }
-      ]
     }
   ],
-  "ultimo_aggiornamento": "2026-11-28T08:24:46.236084+00:00"
+  "ultimo_aggiornamento": "2026-11-29T08:21:18.166392+00:00"
 }
