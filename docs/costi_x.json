@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-11-29",
+      "slug": "14enne-morta-pizzeria-casalnuovo-allergia-napoli",
+      "categoria": "Cronaca",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-11-29",
       "slug": "finale-coppa-davis-italia-spagna-bologna-2026",
       "categoria": "Sport",
       "evidenza": false,
