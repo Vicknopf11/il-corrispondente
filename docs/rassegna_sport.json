@@ -1,10 +1,10 @@
 {
-  "generato": "2026-11-28T18:31:09.287167+00:00",
+  "generato": "2026-11-29T06:31:10.739019+00:00",
   "item": [
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Hadi, dall'addio all'Iran alla maglia azzurra: \"L’Italia mi ha restituito una vita, sogno Los Angeles 2028\"",
+      "titolo": "Hadi, il campione di taekwondo fuggito dall'Iran ora è italiano. \"Ho ritrovato la vita. Ora voglio i Giochi\"",
       "link": "https://www.gazzetta.it/taekwondo/28-11-2026/hadi-tiranvalipour-dall-iran-alla-cittadinanza-italiana.shtml",
       "fonte": "Gazzetta — Sport Vari",
       "data_evento": "2026-11-28"
@@ -26,10 +26,18 @@
       "data_evento": "2026-11-28"
     },
     {
+      "sottocategoria": "Atletica",
+      "tipo": "notizia",
+      "titolo": "Demi Vollering e Tadej Pogacar vincono il Vélo d'Or 2026",
+      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/11/28/demi-vollering-e-tadej-pogacar-vincono-il-velo-dor-2026_7bd120d9-9e93-450c-b602-fa60d06fe4e8.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-11-28"
+    },
+    {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Sci: Cdm donne; Shiffrin in testa al gigante di Killington, azzurra Della Mea 6/a",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/28/sci-cdm-donne-shiffrin-in-testa-al-gigante-di-killington-azzurra-della-mea_444deeb3-dce0-4794-985e-e3ae63d2960a.html",
+      "titolo": "Sci: stagione al via a Obereggen, attesa per lo slalom di Coppa Europa",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/11/28/sci-stagione-al-via-a-obereggen-attesa-per-lo-slalom-di-coppa-europa_9806bd83-0988-4e23-942d-ab0f1198c2ba.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-11-28"
     },
