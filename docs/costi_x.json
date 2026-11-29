@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-11-29",
+      "slug": "elezioni-spagna-feijoo-vox-sfida-sanchez-2026",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-11-28",
       "slug": "corrado-augias-ricordo-auditorium-roma-musica",
       "categoria": "Cultura",
