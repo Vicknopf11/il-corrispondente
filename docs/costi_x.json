@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-11-30",
+      "slug": "spagna-pp-vox-maggioranza-assoluta-sanchez-sconfitto",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-11-29",
       "slug": "morte-mike-love-beach-boys-85-anni",
       "categoria": "Cultura",
