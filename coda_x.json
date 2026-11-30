@@ -1,77 +1,77 @@
 {
-  "data": "2026-11-29",
+  "data": "2026-11-30",
   "tweet": [
     {
-      "testo": "La Spagna vota oggi. Otto anni di Sánchez finiscono perché una signora di 87 anni è stata sfrattata. Vox e i popolari aspettano. Chi ci guadagna dal caos abitativo? Chi ha venduto quelle case. #Spagna #ElezioniSpagna",
-      "url": "https://corrispondente.filoclastos.it/2026/11/29/elezioni-spagna-feijoo-vox-sfida-sanchez-2026/",
-      "slug": "elezioni-spagna-feijoo-vox-sfida-sanchez-2026",
+      "testo": "La Spagna «svolta a destra» — titolano tutti. Domanda che nessuno fa: chi ci guadagna economicamente da un governo PP-Vox? Risposta: le stesse lobby energetiche e immobiliari che già finanziavano la destra. Il coro è compatto. #Spagna2026",
+      "url": "https://corrispondente.filoclastos.it/2026/11/30/spagna-pp-vox-maggioranza-assoluta-sanchez-sconfitto/",
+      "slug": "spagna-pp-vox-maggioranza-assoluta-sanchez-sconfitto",
       "categoria": "Politica Internazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "La Russa avverte la Corte Costituzionale: bocciare il Melonellum sarebbe «aiuto alla sinistra». Traduzione: i giudici votino giusto, o almeno come ci conviene. La seconda carica dello Stato scopre il conflitto di interessi ma lo chiama Costituzione. #Consulta #Melonellum",
-      "url": "https://corrispondente.filoclastos.it/2026/11/29/la-russa-consulta-melonellum-legge-elettorale/",
-      "slug": "la-russa-consulta-melonellum-legge-elettorale",
+      "testo": "Giuli rinnova le commissioni che decidono i fondi pubblici al cinema. Dentro Marzullo, dentro ex colleghe del Foglio del ministro stesso. «Più trasparenza», assicura. Già. #Cinema #Giuli #Nomine",
+      "url": "https://corrispondente.filoclastos.it/2026/11/30/giuli-commissioni-cinema-marzullo-nomine-destra/",
+      "slug": "giuli-commissioni-cinema-marzullo-nomine-destra",
       "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Anche quest'anno il governo «tassa le banche», le banche protestano, poi si trovano un accordo discreto. Intanto a Piazza Affari una società su due chiuderà il 2026 sopra le previsioni di utile. Strana tassazione. #ManovraFinanziaria #Banche",
-      "url": "https://corrispondente.filoclastos.it/2026/11/29/legge-bilancio-2027-governo-banche-manovra/",
-      "slug": "legge-bilancio-2027-governo-banche-manovra",
+      "testo": "Nvidia apre la conferenza GTC mentre i suoi chip vietati spuntano in un data center di Shanghai. Jensen Huang verso il Congresso. I chip pesavano due tonnellate: «Non li metti in uno zaino», disse. Qualcuno evidentemente ha trovato un altro modo. #Nvidia #Blackwell",
+      "url": "https://corrispondente.filoclastos.it/2026/11/30/nvidia-chip-blackwell-shanghai-huang-congresso/",
+      "slug": "nvidia-chip-blackwell-shanghai-huang-congresso",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Italia-Spagna, finale Coppa Davis a Bologna. Gli azzurri a caccia della quarta insalatiera consecutiva, con Alcaraz dall'altra parte. Visibile gratis su Rai 1 e SuperTennis. Raro caso in cui lo sport non è dietro un paywall. #CoppaDavis #Tennis",
-      "url": "https://corrispondente.filoclastos.it/2026/11/29/finale-coppa-davis-italia-spagna-bologna-2026/",
-      "slug": "finale-coppa-davis-italia-spagna-bologna-2026",
+      "testo": "Italia campione di Davis per la quarta volta di fila, senza Sinner infortunato, in finale contro la Spagna di Alcaraz. Decisivo il doppio Musetti-Vavassori. Volandri 4, resto del mondo 0. Però adesso qualcuno spieghi perché Sinner era assente. #CoppaDavis",
+      "url": "https://corrispondente.filoclastos.it/2026/11/30/italia-coppa-davis-2026-quarta-vittoria-consecutiva/",
+      "slug": "italia-coppa-davis-2026-quarta-vittoria-consecutiva",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Una ragazza di 14 anni muore dopo una pizza in famiglia a Casalnuovo. Ipotesi: allergia alimentare. Le indagini sono in corso. Nessuna certezza ancora. Ma la domanda è: cosa sapeva il locale delle sue allergie? #SicurezzaAlimentare #Napoli",
-      "url": "https://corrispondente.filoclastos.it/2026/11/29/14enne-morta-pizzeria-casalnuovo-allergia-napoli/",
-      "slug": "14enne-morta-pizzeria-casalnuovo-allergia-napoli",
+      "testo": "Michelle Valentino, 14 anni, muore per shock anafilattico dopo aver tolto la mozzarella da un trancio di pizza. Aveva un'allergia grave alle proteine del latte. Oggi i funerali a Casalnuovo. Una morte evitabile — se la legge sugli allergeni nei locali venisse davvero applicata.",
+      "url": "https://corrispondente.filoclastos.it/2026/11/30/michelle-valentino-14anni-morta-shock-anafilattico-pizza-casalnuovo/",
+      "slug": "michelle-valentino-14anni-morta-shock-anafilattico-pizza-casalnuovo",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "BepiColombo è in orbita attorno a Mercurio dopo 8 anni e 10 miliardi di km. Missione ESA-JAXA, nome italiano, risultato europeo. Un motore ha fatto i capricci all'ultimo secondo, ma la sonda c'è arrivata lo stesso. L'Italia che funziona è quella che non fa conferenze stampa. #BepiColombo #Spazio",
-      "url": "https://corrispondente.filoclastos.it/2026/11/29/bepicolombo-orbita-mercurio-esa-jaxa-2026/",
-      "slug": "bepicolombo-orbita-mercurio-esa-jaxa-2026",
+      "testo": "ChatGPT compie 4 anni oggi. Partì come «anteprima di ricerca gratuita». Oggi ha 1,2 miliardi di utenti settimanali e accetta pagamenti. Domanda: a chi appartengono i dati con cui si è allenato negli ultimi 4 anni? Risposta: non a voi. #ChatGPT #OpenAI",
+      "url": "https://corrispondente.filoclastos.it/2026/11/30/chatgpt-quattro-anni-miliardi-utenti-openai/",
+      "slug": "chatgpt-quattro-anni-miliardi-utenti-openai",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Trump ordina alla SEC di usare «super intelligenza» invece di «AI». Non è una politica industriale. È un comunicato stampa che si finge regolamentazione. Intanto Moonshot AI cancella 150 milioni in chip Nvidia per le nuove restrizioni USA. Chi regola conta più di chi rinomina. #AI #Trump",
-      "url": "https://corrispondente.filoclastos.it/2026/11/29/trump-sec-super-intelligenza-si-rebranding-ai/",
-      "slug": "trump-sec-super-intelligenza-si-rebranding-ai",
+      "testo": "Voci di corridoio: Anthropic avrebbe fatto un passo avanti nella crittoanalisi che preoccupa i ricercatori. Il MIT ha convocato un panel d'emergenza. Nessun paper pubblicato, nessuna prova. Ma 21 crittografi indipendenti si sono già riuniti. L'hype o la minaccia? #Anthropic #AI",
+      "url": "https://corrispondente.filoclastos.it/2026/11/30/anthropic-crittoanalisi-mit-panel-sicurezza/",
+      "slug": "anthropic-crittoanalisi-mit-panel-sicurezza",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il wellness in Romagna vale 2 miliardi, +86% dal 2011 al 2024. Presentato nella sede di Technogym, da Wellness Foundation — fondata da Nerio Alessandri, patron di Technogym. Chi misura il benessere? Chi lo vende. #Wellness #Technogym #Romagna",
-      "url": "https://corrispondente.filoclastos.it/2026/11/29/wellness-valley-romagna-2-miliardi-technogym-report-2026/",
-      "slug": "wellness-valley-romagna-2-miliardi-technogym-report-2026",
+      "testo": "Il settore wellness in Romagna vale 2 miliardi e cresce dell'86% in 13 anni, dice il report presentato nella sede di Technogym a Cesena. Il fondatore di Technogym siede nella fondazione che produce il report. Chiamarla indipendente è ottimistico. #Wellness #Technogym",
+      "url": "https://corrispondente.filoclastos.it/2026/11/30/wellness-valley-report-2026-romagna-due-miliardi-technogym/",
+      "slug": "wellness-valley-report-2026-romagna-due-miliardi-technogym",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Addio a Mike Love, cofondatore dei Beach Boys, morto a 85 anni. L'ultimo dei cugini fondatori. Ha tenuto viva la band per 65 anni, spesso contro tutti. Divisivo in vita, indimenticabile nella storia del pop. #MikeLove #BeachBoys",
-      "url": "https://corrispondente.filoclastos.it/2026/11/29/morte-mike-love-beach-boys-85-anni/",
-      "slug": "morte-mike-love-beach-boys-85-anni",
+      "testo": "Stasera finale del Grande Fratello Vip su Canale 5. Endemol intasca i diritti, Mediaset intasca la pubblicità, il televoto intasca i click. I concorrenti intascano la notorietà. Lo spettatore intasca... la serata. #GFVip #Mediaset",
+      "url": "https://corrispondente.filoclastos.it/2026/11/30/grande-fratello-vip-finale-30-novembre-2026-canale5/",
+      "slug": "grande-fratello-vip-finale-30-novembre-2026-canale5",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }
