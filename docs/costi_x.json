@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-11-30",
+      "slug": "anthropic-crittoanalisi-mit-panel-sicurezza",
+      "categoria": "AI",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-11-30",
       "slug": "chatgpt-quattro-anni-miliardi-utenti-openai",
       "categoria": "Scienza",
       "evidenza": false,
