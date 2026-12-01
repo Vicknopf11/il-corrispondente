@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-01",
+      "slug": "pnrr-decima-rata-28-miliardi-italia-572-obiettivi",
+      "categoria": "Economia",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
+      "data": "2026-12-01",
       "slug": "decreto-cortei-emendamento-delmastro-maggioranza-divisa",
       "categoria": "Politica Nazionale",
       "evidenza": false,
