@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-01",
+      "slug": "sara-curtis-record-italiano-100-dorso-mondiali-pechino-2026",
+      "categoria": "Sport",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-01",
       "slug": "pnrr-decima-rata-28-miliardi-italia-572-obiettivi",
       "categoria": "Economia",
       "evidenza": true,
