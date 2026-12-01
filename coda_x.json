@@ -1,77 +1,77 @@
 {
-  "data": "2026-11-30",
+  "data": "2026-12-01",
   "tweet": [
     {
-      "testo": "La Spagna «svolta a destra» — titolano tutti. Domanda che nessuno fa: chi ci guadagna economicamente da un governo PP-Vox? Risposta: le stesse lobby energetiche e immobiliari che già finanziavano la destra. Il coro è compatto. #Spagna2026",
-      "url": "https://corrispondente.filoclastos.it/2026/11/30/spagna-pp-vox-maggioranza-assoluta-sanchez-sconfitto/",
-      "slug": "spagna-pp-vox-maggioranza-assoluta-sanchez-sconfitto",
+      "testo": "Sarkozy condannato a 5 anni per i fondi di Gheddafi. Non andrà in carcere. Nel 2007 bombardava la Libia, nel 2011 la distruggeva, nel 2026 viene condannato per essersela comprata. Quarant'anni dopo, la giustizia arriva. Piano.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/01/sarkozy-condanna-appello-fondi-libia-5-anni/",
+      "slug": "sarkozy-condanna-appello-fondi-libia-5-anni",
       "categoria": "Politica Internazionale",
-      "evidenza": true,
-      "pubblicato": true
+      "evidenza": false,
+      "pubblicato": false
     },
     {
-      "testo": "Giuli rinnova le commissioni che decidono i fondi pubblici al cinema. Dentro Marzullo, dentro ex colleghe del Foglio del ministro stesso. «Più trasparenza», assicura. Già. #Cinema #Giuli #Nomine",
-      "url": "https://corrispondente.filoclastos.it/2026/11/30/giuli-commissioni-cinema-marzullo-nomine-destra/",
-      "slug": "giuli-commissioni-cinema-marzullo-nomine-destra",
+      "testo": "Il decreto Cortei arriva in aula e la destra moderata si ribella all'ala dura. 45 emendamenti, zero accordo. Il governo che doveva essere granitico scopre che anche i muri hanno le crepe. #DecretoCortei",
+      "url": "https://corrispondente.filoclastos.it/2026/12/01/decreto-cortei-emendamento-delmastro-maggioranza-divisa/",
+      "slug": "decreto-cortei-emendamento-delmastro-maggioranza-divisa",
       "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Nvidia apre la conferenza GTC mentre i suoi chip vietati spuntano in un data center di Shanghai. Jensen Huang verso il Congresso. I chip pesavano due tonnellate: «Non li metti in uno zaino», disse. Qualcuno evidentemente ha trovato un altro modo. #Nvidia #Blackwell",
-      "url": "https://corrispondente.filoclastos.it/2026/11/30/nvidia-chip-blackwell-shanghai-huang-congresso/",
-      "slug": "nvidia-chip-blackwell-shanghai-huang-congresso",
+      "testo": "L'UE sblocca 28,4 miliardi di PNRR per l'Italia: «Centrati tutti i 572 obiettivi». Bravo. Ora qualcuno spieghi dove sono finiti i 194 miliardi già incassati, e soprattutto chi ha vinto gli appalti.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/01/pnrr-decima-rata-28-miliardi-italia-572-obiettivi/",
+      "slug": "pnrr-decima-rata-28-miliardi-italia-572-obiettivi",
       "categoria": "Economia",
-      "evidenza": false,
-      "pubblicato": true
+      "evidenza": true,
+      "pubblicato": false
     },
     {
-      "testo": "Italia campione di Davis per la quarta volta di fila, senza Sinner infortunato, in finale contro la Spagna di Alcaraz. Decisivo il doppio Musetti-Vavassori. Volandri 4, resto del mondo 0. Però adesso qualcuno spieghi perché Sinner era assente. #CoppaDavis",
-      "url": "https://corrispondente.filoclastos.it/2026/11/30/italia-coppa-davis-2026-quarta-vittoria-consecutiva/",
-      "slug": "italia-coppa-davis-2026-quarta-vittoria-consecutiva",
+      "testo": "Sara Curtis: 55\"31 nei 100 dorso, record italiano abbassato di 1\"26. Mondiali di nuoto a Pechino, prima giornata, prima mattina. Nessun patrocinio milionario, nessun prime-time garantito. Solo un cronometro.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/01/sara-curtis-record-italiano-100-dorso-mondiali-pechino-2026/",
+      "slug": "sara-curtis-record-italiano-100-dorso-mondiali-pechino-2026",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Michelle Valentino, 14 anni, muore per shock anafilattico dopo aver tolto la mozzarella da un trancio di pizza. Aveva un'allergia grave alle proteine del latte. Oggi i funerali a Casalnuovo. Una morte evitabile — se la legge sugli allergeni nei locali venisse davvero applicata.",
-      "url": "https://corrispondente.filoclastos.it/2026/11/30/michelle-valentino-14anni-morta-shock-anafilattico-pizza-casalnuovo/",
-      "slug": "michelle-valentino-14anni-morta-shock-anafilattico-pizza-casalnuovo",
+      "testo": "La stessa magistratura che condannò Stasi ora chiede di rivedere la condanna. 19 anni, 16 anni di reclusione quasi scontati, e cinque nuovi elementi. La giustizia è lenta. Talvolta torna sui propri passi. Sempre in ritardo.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/01/garlasco-revisione-condanna-stasi-procura-milano/",
+      "slug": "garlasco-revisione-condanna-stasi-procura-milano",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "ChatGPT compie 4 anni oggi. Partì come «anteprima di ricerca gratuita». Oggi ha 1,2 miliardi di utenti settimanali e accetta pagamenti. Domanda: a chi appartengono i dati con cui si è allenato negli ultimi 4 anni? Risposta: non a voi. #ChatGPT #OpenAI",
-      "url": "https://corrispondente.filoclastos.it/2026/11/30/chatgpt-quattro-anni-miliardi-utenti-openai/",
-      "slug": "chatgpt-quattro-anni-miliardi-utenti-openai",
+      "testo": "Giornata mondiale contro l'AIDS: in Italia 6 diagnosi di HIV su 10 arrivano quando il sistema immunitario è già compromesso. E i finanziamenti internazionali calano. Abbiamo la cura. Mancano i soldi. Per chi?",
+      "url": "https://corrispondente.filoclastos.it/2026/12/01/giornata-aids-diagnosi-ritardo-italia-fondi-tagliati/",
+      "slug": "giornata-aids-diagnosi-ritardo-italia-fondi-tagliati",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Voci di corridoio: Anthropic avrebbe fatto un passo avanti nella crittoanalisi che preoccupa i ricercatori. Il MIT ha convocato un panel d'emergenza. Nessun paper pubblicato, nessuna prova. Ma 21 crittografi indipendenti si sono già riuniti. L'hype o la minaccia? #Anthropic #AI",
-      "url": "https://corrispondente.filoclastos.it/2026/11/30/anthropic-crittoanalisi-mit-panel-sicurezza/",
-      "slug": "anthropic-crittoanalisi-mit-panel-sicurezza",
+      "testo": "Jensen Huang al Congresso per spiegare come i chip Nvidia siano arrivati in Cina. Trump lo ha reintegrato CEO. I mercati hanno festeggiato +30%. Il Congresso fa domande. Chi tira i fili è abbastanza evidente.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/01/jensen-huang-congresso-usa-nvidia-chip-cina-spionaggio/",
+      "slug": "jensen-huang-congresso-usa-nvidia-chip-cina-spionaggio",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il settore wellness in Romagna vale 2 miliardi e cresce dell'86% in 13 anni, dice il report presentato nella sede di Technogym a Cesena. Il fondatore di Technogym siede nella fondazione che produce il report. Chiamarla indipendente è ottimistico. #Wellness #Technogym",
-      "url": "https://corrispondente.filoclastos.it/2026/11/30/wellness-valley-report-2026-romagna-due-miliardi-technogym/",
-      "slug": "wellness-valley-report-2026-romagna-due-miliardi-technogym",
+      "testo": "Esiste un farmaco che previene il contagio da HIV quasi al 100%. In Italia, il primo ambulatorio PrEP in Emilia-Romagna apre oggi, 1 dicembre 2026. Il primo. In Emilia-Romagna. Nel 2026. Coraggio, dice Treccani.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/01/prep-prevenzione-hiv-italia-accesso-limitato-2026/",
+      "slug": "prep-prevenzione-hiv-italia-accesso-limitato-2026",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Stasera finale del Grande Fratello Vip su Canale 5. Endemol intasca i diritti, Mediaset intasca la pubblicità, il televoto intasca i click. I concorrenti intascano la notorietà. Lo spettatore intasca... la serata. #GFVip #Mediaset",
-      "url": "https://corrispondente.filoclastos.it/2026/11/30/grande-fratello-vip-finale-30-novembre-2026-canale5/",
-      "slug": "grande-fratello-vip-finale-30-novembre-2026-canale5",
+      "testo": "Treccani sceglie «coraggio» come parola del 2026. L'anno delle guerre, dei tagli alla sanità, dei fondi PNRR da tracciare e dei chip spiati. «Coraggio», appunto. Ci vuole.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/01/treccani-parola-anno-2026-coraggio/",
+      "slug": "treccani-parola-anno-2026-coraggio",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }

@@ -1,6 +1,395 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-01",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Sarkozy condannato in appello: 5 anni per i fondi di Gheddafi, ma niente carcere",
+          "slug": "sarkozy-condanna-appello-fondi-libia-5-anni",
+          "tag": [
+            "sarkozy",
+            "libia",
+            "francia",
+            "corruzione"
+          ],
+          "evidenza": false,
+          "fonte": "Il Post",
+          "cerca_url": "https://www.google.com/search?q=Sarkozy+condanna+appello+fondi+Libia+5+anni+2026",
+          "post_x": "Sarkozy condannato a 5 anni per i fondi di Gheddafi. Non andrà in carcere. Nel 2007 bombardava la Libia, nel 2011 la distruggeva, nel 2026 viene condannato per essersela comprata. Quarant'anni dopo, la giustizia arriva. Piano.",
+          "post_sito": "La Corte d'appello di Parigi ha confermato la condanna a 5 anni per associazione a delinquere all'ex presidente Nicolas Sarkozy, con una multa di 100mila euro e 5 anni di interdizione dai diritti civili — ma nessuna carcerazione immediata, in attesa del ricorso in Cassazione. Il meccanismo è antico quanto la République: il potere si prende tutto il tempo necessario. Il dato che nessun titolo mette in primo piano è quello cronologico: Sarkozy avrebbe cercato i fondi libici nel 2007, poi nel 2011 è stato tra i più ardenti promotori dell'intervento militare che ha distrutto lo Stato libico e ucciso Gheddafi — il testimone scomodo più utile. Chi ci ha guadagnato da quel conflitto? Contractor, industrie degli armamenti, compagnie petrolifere che hanno potuto rinegoziare le concessioni nel caos post-Gheddafi. La storia dei fondi libici non è solo la storia di un politico corrotto: è la storia di un intero sistema in cui il finanziamento occulto e la politica estera si intrecciano con interessi economici che restano fuori dai processi.",
+          "fatti": [
+            {
+              "testo": "La Corte d'appello di Parigi ha confermato la condanna di Nicolas Sarkozy a 5 anni di carcere per associazione a delinquere finalizzata a ottenere finanziamenti libici per la campagna del 2007.",
+              "fonte": "Il Post",
+              "url": "https://www.ilpost.it/2026/11/30/nicolas-sarkozy-colpevole-sentenza-processo-appello-finanziamenti-libia-francia-2007/"
+            },
+            {
+              "testo": "Sarkozy è stato anche condannato a una multa di 100mila euro e privato del diritto di voto per 5 anni; lui e altri due coimputati dovranno restituire alla Libia quasi 5 milioni di euro.",
+              "fonte": "Il Globo",
+              "url": "https://ilglobo.com/news/sarkozy-confermata-in-appello-la-condanna-a-cinque-anni-di-carcere-155497/"
+            },
+            {
+              "testo": "La condanna di primo grado del 2025 aveva portato Sarkozy nel carcere della Santé per 20 giorni, prima della scarcerazione in attesa dell'appello.",
+              "fonte": "Il Globo",
+              "url": "https://ilglobo.com/news/sarkozy-confermata-in-appello-la-condanna-a-cinque-anni-di-carcere-155497/"
+            }
+          ],
+          "incerto": [
+            "L'esito del ricorso in Cassazione e i tempi di eventuale esecuzione della pena restano da definire.",
+            "Un secondo procedimento su altri capi d'accusa, tra cui la corruzione, è ancora pendente e potrebbe portare a pene fino a 10 anni."
+          ],
+          "editoriale": false,
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Decreto Cortei, la maggioranza si inceppa sull'emendamento Delmastro",
+          "slug": "decreto-cortei-emendamento-delmastro-maggioranza-divisa",
+          "tag": [
+            "decreto-cortei",
+            "delmastro",
+            "maggioranza",
+            "sicurezza"
+          ],
+          "evidenza": false,
+          "fonte": "Il Manifesto",
+          "cerca_url": "https://www.google.com/search?q=decreto+cortei+emendamento+Delmastro+maggioranza+1+dicembre+2026",
+          "post_x": "Il decreto Cortei arriva in aula e la destra moderata si ribella all'ala dura. 45 emendamenti, zero accordo. Il governo che doveva essere granitico scopre che anche i muri hanno le crepe. #DecretoCortei",
+          "post_sito": "A quattro giorni dall'approdo del decreto Cortei alla Camera, la maggioranza non ha ancora trovato un accordo sui propri 45 emendamenti — e la frattura non è tra governo e opposizione, ma interna alla coalizione. L'emendamento Delmastro, che punta a inasprire ulteriormente le misure, non piace alla destra moderata: Forza Italia e una parte della Lega frenano. La domanda che nessun titolo si pone è: chi trae vantaggio politico da questo caos interno? I giochi di corrente in un partito come FdI, che governa con una coalizione eterogenea, producono spesso mosse che appaiono ideologiche ma servono a rafforzare posizioni interne. L'inasprimento delle norme sui cortei colpisce l'opposizione di piazza e rafforza la narrativa della «sicurezza», ma il vero mandante invisibile del decreto è il consenso di un elettorato che chiede ordine — e che nessun partito di governo può permettersi di deludere, pena la fuga verso partiti più radicali. Nel frattempo, la BCE ha già bocciato la manovra economica, e questa notizia rischia di passare in second'ordine.",
+          "fatti": [
+            {
+              "testo": "A quattro giorni dall'approdo del decreto Cortei in aula alla Camera, le forze di maggioranza non hanno ancora trovato un accordo sui loro 45 emendamenti.",
+              "fonte": "Il Manifesto",
+              "url": "https://www.musicletter.it/home/2026/12/01/rassegna-stampa-prime-pagine-quotidiani-nazionali-oggi/"
+            },
+            {
+              "testo": "La BCE, interpellata formalmente dal ministro Giorgetti, ha avvertito che alcune misure della manovra italiana sul settore bancario potrebbero frenare il credito e la crescita.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/01/prime-pagine-quotidiani-oggi-1-dicembre"
+            },
+            {
+              "testo": "Secondo la BCE, il rinvio della compensazione dei crediti d'imposta (tra cui quelli del Superbonus spalmati su 10 anni) aumenta l'incertezza giuridica e rischia di generare un ampio contenzioso.",
+              "fonte": "Today.it",
+              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-1-dicembre-2026.html"
+            }
+          ],
+          "incerto": [
+            "Non è noto se e quando la maggioranza raggiungerà un accordo sugli emendamenti al decreto Cortei prima del voto in aula."
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "PNRR: via libera alla decima rata da 28,4 miliardi. L'Italia centra tutti i 572 obiettivi",
+          "slug": "pnrr-decima-rata-28-miliardi-italia-572-obiettivi",
+          "tag": [
+            "pnrr",
+            "ue",
+            "miliardi",
+            "recovery-fund"
+          ],
+          "evidenza": true,
+          "fonte": "Milano Finanza",
+          "cerca_url": "https://www.google.com/search?q=PNRR+decima+rata+28+miliardi+Italia+572+obiettivi+1+dicembre+2026",
+          "post_x": "L'UE sblocca 28,4 miliardi di PNRR per l'Italia: «Centrati tutti i 572 obiettivi». Bravo. Ora qualcuno spieghi dove sono finiti i 194 miliardi già incassati, e soprattutto chi ha vinto gli appalti.",
+          "post_sito": "La Commissione europea ha dato il via libera alla decima rata del PNRR per l'Italia: 28,4 miliardi di euro, dopo il raggiungimento di tutti i 572 obiettivi previsti, per un totale complessivo di 194,4 miliardi incassati dal 2021. Il coro dei comunicati istituzionali è, prevedibilmente, trionfale. Ma la domanda che il racconto dominante non si pone è quella più antica del giornalismo economico: chi ha vinto gli appalti? La storia dei fondi europei in Italia è da decenni inseparabile dalla storia delle infiltrazioni nelle gare pubbliche — un elemento strutturale documentato da decine di relazioni antimafia — e nessun annuncio di «obiettivi centrati» risponde alla domanda su chi abbia concretamente costruito, ristrutturato, digitalizzato. La BCE, nello stesso giorno, boccia la manovra finanziaria italiana avvertendo che le misure sulle banche «possono frenare il credito e la crescita»: una schizofrenia perfetta, fondi in entrata e regole contestate in uscita, che produce l'unica certezza di questo sistema — l'incertezza per i cittadini, non per chi gestisce i flussi.",
+          "fatti": [
+            {
+              "testo": "La Commissione europea ha approvato la decima rata del PNRR per l'Italia da 28,4 miliardi di euro, dopo il raggiungimento di tutti i 572 obiettivi concordati.",
+              "fonte": "Milano Finanza",
+              "url": "https://video.milanofinanza.it/video/borse-oggi-jensen-huang-al-congresso-le-critiche-bce-alla-manovra-italiana-e-le-altre-storie-xc1dcsu"
+            },
+            {
+              "testo": "Il totale dei fondi PNRR incassati dall'Italia con questa rata sale a 194,4 miliardi di euro.",
+              "fonte": "Milano Finanza",
+              "url": "https://video.milanofinanza.it/video/borse-oggi-jensen-huang-al-congresso-le-critiche-bce-alla-manovra-italiana-e-le-altre-storie-xc1dcsu"
+            },
+            {
+              "testo": "La Commissione europea ha approvato complessivamente 40 miliardi del Next Generation EU per Italia, Romania e Slovacchia.",
+              "fonte": "eu24news",
+              "url": "https://eu24news.eu/la-rassegna-stampa-europea-del-1-dicembre-2026-via-libera-a-40-miliardi-del-next-generation-eu-piano-ue-sullia-inflazione-al-4-e-nuovi-bandi/"
+            },
+            {
+              "testo": "La BCE ha avvertito che le misure sulla rateizzazione del Superbonus su 10 anni aumentano l'incertezza giuridica e rischiano di ridurre la capacità delle banche di erogare prestiti all'economia reale.",
+              "fonte": "Today.it",
+              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-1-dicembre-2026.html"
+            }
+          ],
+          "incerto": [
+            "Non è verificabile, con i dati attualmente disponibili, la distribuzione degli appalti PNRR per soggetti aggiudicatari e aree geografiche.",
+            "L'impatto concreto delle misure bancarie contestate dalla BCE sulla manovra è ancora oggetto di negoziato politico."
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione del governo",
+              "testo": "Il governo italiano ha presentato il raggiungimento di tutti i 572 obiettivi della decima rata come un risultato di governance eccezionale, sottolineando che l'Italia è tra i Paesi europei che hanno rispettato con maggiore puntualità le scadenze del Piano. Il ministro dell'Economia Giancarlo Giorgetti ha indicato il via libera della Commissione come conferma della solidità del percorso di riforme avviato."
+            },
+            {
+              "etichetta": "Le riserve della BCE sulla manovra",
+              "testo": "Nello stesso giorno, la Banca Centrale Europea — interpellata formalmente dal ministro Giorgetti in base agli obblighi previsti dai Trattati UE — ha espresso riserve significative su alcune misure della legge di bilancio italiana. In particolare, la BCE segnala che la rateizzazione su 10 anni dei crediti d'imposta legati al Superbonus genera incertezza giuridica e potrebbe ridurre la capacità del sistema bancario di erogare credito all'economia reale. Il parere non è giuridicamente vincolante, ma ha un peso politico rilevante."
+            },
+            {
+              "etichetta": "Il nodo della qualità della spesa",
+              "testo": "Organizzazioni di monitoraggio civico e diversi economisti ricordano che il raggiungimento degli obiettivi formali del PNRR — misurati su indicatori quantitativi concordati con Bruxelles — non equivale automaticamente a un'allocazione efficiente delle risorse. Il dibattito sulla trasparenza degli appalti pubblici, sulla concentrazione dei beneficiari e sul rischio di infiltrazioni criminali nella gestione dei fondi è documentato in numerose relazioni istituzionali, dalla Corte dei Conti all'Autorità Anticorruzione, e rimane aperto."
+            },
+            {
+              "etichetta": "Il contesto europeo",
+              "testo": "Il via libera all'Italia arriva mentre il vertice sul bilancio pluriennale dell'UE si è chiuso senza intesa e l'inflazione nell'area euro è risalita al 4%, trascinata dai prezzi dell'energia. Von der Leyen ha nel frattempo annunciato l'obiettivo di portare al 15% la quota europea sulla capacità globale di calcolo per l'intelligenza artificiale entro il 2030: segnale che parte consistente degli investimenti futuri sarà orientata in quella direzione, con potenziali implicazioni per la destinazione dei prossimi fondi comunitari."
+            }
+          ],
+          "implicazioni": "Il via libera alla decima rata completa il ciclo di finanziamenti PNRR previsto per l'Italia, che ha incassato complessivamente 194,4 miliardi. Le risorse restano vincolate ai progetti approvati, ma la contestazione BCE sulle misure bancarie della manovra potrebbe complicare le trattative sui prossimi dossier europei e sulle condizioni di accesso ai futuri strumenti comuni di finanziamento. Sul piano interno, la coesistenza di un risultato positivo sul PNRR e di una bocciatura tecnica sulla legge di bilancio pone il governo di fronte a due narrazioni difficili da conciliare.",
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Sara Curtis polverizza il record italiano dei 100 dorso ai Mondiali di Pechino",
+          "slug": "sara-curtis-record-italiano-100-dorso-mondiali-pechino-2026",
+          "tag": [
+            "nuoto",
+            "mondiali",
+            "sara-curtis",
+            "record-italiano"
+          ],
+          "evidenza": false,
+          "fonte": "OA Sport",
+          "cerca_url": "https://www.google.com/search?q=Sara+Curtis+record+italiano+100+dorso+Mondiali+Pechino+2026",
+          "post_x": "Sara Curtis: 55\"31 nei 100 dorso, record italiano abbassato di 1\"26. Mondiali di nuoto a Pechino, prima giornata, prima mattina. Nessun patrocinio milionario, nessun prime-time garantito. Solo un cronometro.",
+          "post_sito": "Al Water Cube di Pechino — la stessa vasca olimpica dove Federica Pellegrini scrisse la storia — Sara Curtis ha aperto i Mondiali di nuoto in vasca corta 2026 con un record italiano nei 100 dorso da 55\"31, migliorando di 1\"26 il primato di Margherita Panziera che resisteva dal 2019. Curtis ha chiuso seconda nel crono assoluto delle batterie, a soli 5 centesimi dall'americana Katharine Berkoff. I mondiali di nuoto in vasca corta sono trasmessi in diretta gratuita su RaiSport HD e in streaming su RaiPlay e Eurovision Sport: una delle poche eccezioni in un panorama sportivo sempre più frammentato tra abbonamenti. Il risultato di Curtis arriva in un'edizione italiana ricca: oltre a lei, Alberto Razzetti è in finale nei 200 misti e le due staffette 4x100 stile libero hanno superato le batterie. Vale la pena ricordarlo in un giorno in cui i giornali sportivi aprono quasi tutti sul Milan.",
+          "fatti": [
+            {
+              "testo": "Sara Curtis ha nuotato i 100 dorso in 55\"31 nelle batterie dei Mondiali di vasca corta a Pechino, stabilendo il nuovo record italiano e migliorando di 1\"26 il primato di Margherita Panziera del 2019.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/nuoto-sara-curtis-riscrive-il-record-italiano-a-pechino-razzetti-e-le-due-4x100-in-finale/"
+            },
+            {
+              "testo": "I Mondiali di nuoto in vasca corta 2026 si svolgono al National Aquatics Center di Pechino dal 1° al 6 dicembre e sono trasmessi in diretta su RaiSport HD, con streaming gratuito su RaiPlay ed Eurovision Sport.",
+              "fonte": "OA Sport",
+              "url": "https://oasport.it/2026/12/a-che-ora-i-mondiali-di-nuoto-oggi-in-tv-orari-finali-1-dicembre-streaming-azzurri-in-gara"
+            }
+          ],
+          "incerto": [
+            "Il risultato di Curtis nella semifinale del pomeriggio (ore 12:00 italiane) non era ancora noto al momento della ricerca."
+          ],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Caso Garlasco: la Procura generale di Milano chiede la revisione della condanna di Stasi",
+          "slug": "garlasco-revisione-condanna-stasi-procura-milano",
+          "tag": [
+            "garlasco",
+            "stasi",
+            "revisione",
+            "giustizia"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24",
+          "cerca_url": "https://www.google.com/search?q=Garlasco+Stasi+revisione+condanna+Procura+Milano+2026",
+          "post_x": "La stessa magistratura che condannò Stasi ora chiede di rivedere la condanna. 19 anni, 16 anni di reclusione quasi scontati, e cinque nuovi elementi. La giustizia è lenta. Talvolta torna sui propri passi. Sempre in ritardo.",
+          "post_sito": "A 19 anni dall'omicidio di Chiara Poggi a Garlasco, la Procura generale di Milano ha depositato alla Corte d'Appello di Brescia la richiesta di revisione della condanna a 16 anni inflitta ad Alberto Stasi — pena ormai quasi interamente scontata. L'istanza si fonda su cinque nuovi elementi: il DNA sulle unghie della vittima, l'impronta numero 33 (attribuita da nuove consulenze ad Andrea Sempio), i tappetini dell'auto di Stasi privi di qualsiasi traccia di sangue, e le presunte anomalie degli accertamenti svolti 19 anni fa dai Ris di Parma. Nello stesso giorno, anche la difesa di Stasi ha depositato una propria istanza separata. La presunzione di innocenza impone cautela: né la richiesta di revisione né le nuove consulenze equivalgono a un'assoluzione. La Corte d'appello di Brescia dovrà prima pronunciarsi sull'ammissibilità. Va anche segnalato che la causa strutturale rimossa dal racconto mediatico è quella di sempre: un sistema indiziario che condanna senza prove materiali decisive, e che impiega quasi vent'anni a interrogarsi sui propri errori — quando la pena è quasi espiata.",
+          "fatti": [
+            {
+              "testo": "La Procura Generale presso la Corte d'Appello di Milano, nella persona della procuratrice Francesca Nanni, ha depositato alla Corte d'Appello di Brescia la richiesta di revisione della condanna a 16 anni di Alberto Stasi per l'omicidio di Chiara Poggi.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/01/garlasco-revisione-processo-stasi-news"
+            },
+            {
+              "testo": "L'istanza si fonda su cinque gruppi di elementi nuovi, tra cui il DNA sui margini ungueali della vittima, l'impronta 33, i tappetini dell'auto di Stasi e presunte anomalie nelle indagini biologiche del 2007 dei Ris di Parma.",
+              "fonte": "Leggo",
+              "url": "https://www.leggo.it/schede/01_dicembre_2026_garlasco_revisione_cosa_sta_succedendo_sempio_stasi_innocente-9923178.html"
+            },
+            {
+              "testo": "Anche la difesa di Stasi ha depositato, nello stesso giorno, una propria istanza di revisione.",
+              "fonte": "Sarnò Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-1-dicembre-2026/"
+            },
+            {
+              "testo": "La condanna definitiva a 16 anni risale al 2015; Stasi sta attualmente finendo di scontarla in regime di affidamento in prova.",
+              "fonte": "Today.it",
+              "url": "https://www.today.it/cronaca/caso-garlasco-cinque-elementi-revisione-condanna-stasi.html"
+            }
+          ],
+          "incerto": [
+            "La Corte d'appello di Brescia deve ancora pronunciarsi sull'ammissibilità delle istanze: solo con l'ok all'ammissibilità partirà il processo di revisione, che potrebbe durare mesi.",
+            "Andrea Sempio, indicato come possibile autore alternativo, è attualmente indagato dalla Procura di Pavia, ma non è stato condannato né è a processo per l'omicidio."
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Giornata mondiale contro l'AIDS: in Italia 6 diagnosi su 10 arrivano in ritardo, i fondi calano",
+          "slug": "giornata-aids-diagnosi-ritardo-italia-fondi-tagliati",
+          "tag": [
+            "aids",
+            "hiv",
+            "salute-globale",
+            "finanziamenti"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA",
+          "cerca_url": "https://www.google.com/search?q=Giornata+AIDS+2026+Italia+diagnosi+ritardo+fondi",
+          "post_x": "Giornata mondiale contro l'AIDS: in Italia 6 diagnosi di HIV su 10 arrivano quando il sistema immunitario è già compromesso. E i finanziamenti internazionali calano. Abbiamo la cura. Mancano i soldi. Per chi?",
+          "post_sito": "Il primo dicembre, Giornata mondiale contro l'AIDS, porta con sé una doppia notizia scomoda: in Italia il 59% delle nuove diagnosi di HIV viene registrato quando il sistema immunitario è già compromesso — spesso con AIDS conclamato — e il Paese ha ridotto il proprio contributo al Fondo globale da 185 a 150 milioni di euro per il triennio 2026-2028. Chi ci guadagna dall'allarme? Chi ci guadagna dal silenzio? La risposta del mercato farmaceutico è chiara: una terapia iniettiva semestrale che protegge dal contagio — la PrEP di nuova generazione — costa oltre 28.000 dollari l'anno per paziente nei Paesi ad alto reddito, mentre grazie ai farmaci generici il costo potrebbe scendere a 40 dollari. Il beneficio taciuto è quello delle case farmaceutiche che, in assenza di volontà politica di espandere l'accesso ai generici, mantengono un mercato protetto. In Italia vivono con l'infezione circa 150mila persone, e il racconto dominante — quello della «battaglia vinta» grazie alle terapie moderne — rimuove sistematicamente la causa strutturale: il ritardo diagnostico non è un fatto biologico, è il risultato di decenni di sottoinvestimento nella prevenzione.",
+          "fatti": [
+            {
+              "testo": "In Italia, il 59% delle nuove diagnosi di HIV viene registrato quando il sistema immunitario è già compromesso, in molti casi con AIDS conclamato.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/in-italia-6-diagnosi-hiv-su-10-in-ritardo-e-150mila-con-virus-la-giornata-mondiale_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html"
+            },
+            {
+              "testo": "In Italia vivono con l'infezione da HIV circa 150mila persone.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/salute-e-benessere/2026/12/01/giornata-lotta-aids-dati-italia-europa-2026"
+            },
+            {
+              "testo": "L'Italia ha annunciato uno stanziamento di 150 milioni di euro al Fondo globale per il triennio 2026-2028, in diminuzione rispetto ai 185 milioni del triennio precedente.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/salute-e-benessere/2026/12/01/giornata-lotta-aids-dati-italia-europa-2026"
+            },
+            {
+              "testo": "The One Campaign, co-fondata da Bono Vox, ha segnalato che una terapia iniettiva semestrale contro l'HIV costa oltre 28.000 dollari l'anno per paziente, ma grazie ai farmaci generici il costo potrebbe scendere a 40 dollari.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/salute-e-benessere/2026/12/01/giornata-lotta-aids-dati-italia-europa-2026"
+            }
+          ],
+          "incerto": [
+            "L'impatto concreto del taglio dei finanziamenti italiani al Fondo globale sulla disponibilità di terapie nei Paesi a basso reddito è difficile da quantificare con i dati attuali."
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Jensen Huang al Congresso USA: chip, spionaggio cinese e il rebus Nvidia",
+          "slug": "jensen-huang-congresso-usa-nvidia-chip-cina-spionaggio",
+          "tag": [
+            "nvidia",
+            "jensen-huang",
+            "congresso-usa",
+            "chip"
+          ],
+          "evidenza": false,
+          "fonte": "Euronews",
+          "cerca_url": "https://www.google.com/search?q=Jensen+Huang+Congresso+USA+1+dicembre+2026+Nvidia+Cina",
+          "post_x": "Jensen Huang al Congresso per spiegare come i chip Nvidia siano arrivati in Cina. Trump lo ha reintegrato CEO. I mercati hanno festeggiato +30%. Il Congresso fa domande. Chi tira i fili è abbastanza evidente.",
+          "post_sito": "Oggi, 1 dicembre, Jensen Huang siede davanti a tre commissioni della Camera americana — Intelligence, Affari Esteri e Commissione speciale sul Partito Comunista Cinese — in un'audizione a porte chiuse. Al centro: i sospetti che chip Nvidia di fascia alta siano stati esportati verso la Cina attraverso Megaspeed, società singaporiana guidata da Alice Huang, sospettata dai servizi di intelligence di lavorare per Pechino. Il mandante invisibile di questa storia ha molti nomi. Il primo è Trump: che ha reintegrato Huang come CEO nonostante lo scandalo, con una mossa che ha fatto schizzare il titolo del 30% in un giorno. Il secondo è il mercato: Nvidia vale, secondo Forbes, circa 143 miliardi di patrimonio personale per il solo Huang. Il terzo è il Congresso stesso, che aveva minacciato la citazione coattiva. Prima dell'audizione, Nvidia ha già annunciato un «aggiornamento» della sua politica di controllo sull'export, compreso l'obbligo per i clienti cloud esteri di tracciare la posizione dei chip. Una mossa che sembra una risposta, non un'iniziativa. L'eufemismo di potere è: «revisione della politica export». Il significato concreto è: sapevate benissimo dove andavano quei chip.",
+          "fatti": [
+            {
+              "testo": "Il CEO di Nvidia Jensen Huang è stato ascoltato il 1° dicembre a porte chiuse, in audizione congiunta verbalizzata, da tre commissioni della Camera USA: Intelligence, Affari Esteri e Commissione speciale sul Partito Comunista Cinese.",
+              "fonte": "Euronews",
+              "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal"
+            },
+            {
+              "testo": "Al centro delle audizioni i sospetti che chip Nvidia siano stati dirottati verso la Cina attraverso Megaspeed, società guidata da Alice Huang, sospettata di lavorare per i servizi segreti cinesi.",
+              "fonte": "Euronews",
+              "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal"
+            },
+            {
+              "testo": "Alla vigilia dell'audizione, Nvidia ha annunciato una revisione della propria politica di controllo sull'export, con l'obbligo per alcuni clienti cloud esteri di tracciare la posizione dei chip.",
+              "fonte": "Euronews",
+              "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal"
+            },
+            {
+              "testo": "Huang è stato reintegrato come CEO da Trump dopo le dimissioni di novembre 2026; il titolo Nvidia è salito di oltre il 30% nel giorno del reintegro.",
+              "fonte": "La Voce di New York",
+              "url": "https://lavocedinewyork.com/news/2026/11/30/nvidia-jensen-huang-alla-prova-del-congresso-dopo-il-reintegro-voluto-da-trump/"
+            }
+          ],
+          "incerto": [
+            "I contenuti dell'audizione a porte chiuse non sono stati resi pubblici al momento della ricerca.",
+            "Giovedì 3 dicembre è prevista un'audizione pubblica di Huang davanti alla Commissione bancaria del Senato: l'esito è ignoto."
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "AIDS 2026: la PrEP è efficace al 99%, ma in Italia i centri prescrittori sono ancora pochi",
+          "slug": "prep-prevenzione-hiv-italia-accesso-limitato-2026",
+          "tag": [
+            "prep",
+            "hiv",
+            "prevenzione",
+            "sanita-pubblica"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA",
+          "cerca_url": "https://www.google.com/search?q=PrEP+Italia+accesso+centri+2026+giornata+AIDS",
+          "post_x": "Esiste un farmaco che previene il contagio da HIV quasi al 100%. In Italia, il primo ambulatorio PrEP in Emilia-Romagna apre oggi, 1 dicembre 2026. Il primo. In Emilia-Romagna. Nel 2026. Coraggio, dice Treccani.",
+          "post_sito": "Oggi, Giornata mondiale contro l'AIDS, apre a Modena il primo ambulatorio dedicato alla PrEP — la profilassi pre-esposizione all'HIV — in tutta l'Emilia-Romagna, tra le prime strutture di questo tipo in Italia. La PrEP è una terapia farmacologica che, assunta correttamente, riduce il rischio di contagio da HIV in maniera drastica. Il mercato wellness, intanto, propone ogni anno integratori, diete e ritiri per «rafforzare il sistema immunitario» a prezzi che possono sfiorare il migliaio di euro per un weekend. L'industria del benessere cresce, quella della prevenzione reale fa fatica ad aprire un ambulatorio per regione. Il bersaglio satirico non sono le persone che scelgono percorsi di benessere — ognuno ha il diritto di curarsi come crede — ma il sistema che investe in marketing della salute e disinveste nella sanità pubblica di prevenzione. Chi ci guadagna? Chi vende la salute come aspirazione individuale, non come diritto collettivo.",
+          "fatti": [
+            {
+              "testo": "Il 1° dicembre 2026 ha aperto a Modena il primo ambulatorio dedicato alla PrEP (profilassi pre-esposizione all'HIV) in Emilia-Romagna, tra i primi in Italia.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/in-italia-6-diagnosi-hiv-su-10-in-ritardo-e-150mila-con-virus-la-giornata-mondiale_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html"
+            },
+            {
+              "testo": "L'Azienda sanitaria dell'Alto Adige organizza dal 1° al 3 dicembre la campagna di prevenzione «STOP HIV!» con test rapidi gratuiti e anonimi a Bolzano, Merano e Brunico.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/in-italia-6-diagnosi-hiv-su-10-in-ritardo-e-150mila-con-virus-la-giornata-mondiale_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html"
+            }
+          ],
+          "incerto": [
+            "Il numero complessivo di centri prescrittori PrEP attivi in Italia al 1° dicembre 2026 non è stato verificabile con precisione dalle fonti disponibili."
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Treccani sceglie «coraggio» come parola dell'anno 2026",
+          "slug": "treccani-parola-anno-2026-coraggio",
+          "tag": [
+            "treccani",
+            "lingua-italiana",
+            "parola-anno",
+            "cultura"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA",
+          "cerca_url": "https://www.google.com/search?q=Treccani+parola+anno+2026+coraggio",
+          "post_x": "Treccani sceglie «coraggio» come parola del 2026. L'anno delle guerre, dei tagli alla sanità, dei fondi PNRR da tracciare e dei chip spiati. «Coraggio», appunto. Ci vuole.",
+          "post_sito": "L'Istituto della Enciclopedia Italiana Treccani ha scelto «coraggio» come parola dell'anno 2026, definendola «incoraggiamento e stimolo di fronte alle crescenti incertezze — sociali, economiche, geopolitiche e culturali — del mondo contemporaneo». La scelta arriva dopo «Fiducia» (2025) e «Rispetto» (2024): una traiettoria che, letta in sequenza, racconta un Paese che prima ha perso il rispetto, poi la fiducia, e ora cerca il coraggio. La Treccani è un'istituzione pubblica finanziata con fondi statali e privati, e la «parola dell'anno» è anche un prodotto culturale e comunicativo con un suo mercato: genera articoli, dibattiti, copertine. Il coro compatto dei media che ogni anno trasforma questa scelta in un evento è, in parte, indotto dalla stessa Treccani attraverso un comunicato studiato. Non c'è nulla di male — è giornalismo culturale — ma vale la pena notare che la parola viene scelta dall'istituzione, non eletta dai parlanti. «Coraggio» è una bella parola. Chissà se basta.",
+          "fatti": [
+            {
+              "testo": "L'Istituto della Enciclopedia Italiana Treccani ha scelto «coraggio» come parola dell'anno 2026, quale «incoraggiamento e stimolo di fronte alle crescenti incertezze del mondo contemporaneo».",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/30/treccani-e-coraggio-la-parola-per-il-2026_462ea5d2-c657-41f9-97e8-a3f667ff050d.html"
+            },
+            {
+              "testo": "Le parole precedenti scelte dalla Treccani erano state «Fiducia» nel 2025 e «Rispetto» nel 2024.",
+              "fonte": "Libreriamo",
+              "url": "https://libreriamo.it/lingua-italiana/coraggio-parola-treccani-anno-2026/"
+            }
+          ],
+          "incerto": [],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 114,
+        "fatti_proposti": 30,
+        "fatti_scartati": 2,
+        "giorni_corretti": [],
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-11-30",
       "post": [
         {
@@ -9914,189 +10303,7 @@
           "redattore": "Il Letterato 1.0"
         }
       ]
-    },
-    {
-      "data": "2026-11-01",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Trump minaccia l'Iran: «Bastano 10 minuti» — ma a due giorni dal midterm",
-          "slug": "trump-minaccia-iran-10-minuti-midterm",
-          "tag": [
-            "iran",
-            "trump",
-            "midterm",
-            "industria-bellica"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / La Stampa",
-          "cerca_url": "https://www.google.com/search?q=Trump+Iran+obiettivi+attaccare+10+minuti+novembre+2026",
-          "post_x": "Trump: «Abbiamo un paio di siti iraniani da colpire, bastano 10 minuti». A 48 ore dal midterm. Coincidenze: zero. Contractors: in attesa. #Iran #Midterm",
-          "post_sito": "Donald Trump annuncia che gli Stati Uniti hanno «ancora un paio di obiettivi da colpire» in Iran, citando persino la «Pickaxe Mountain» a 200 chilometri da Teheran. Lo fa a 48 ore dalle elezioni di metà mandato, con i sondaggi che vedono i repubblicani in bilico in Michigan, Texas e Alaska. Il coro dei media si concentra sulla minaccia; nessuno nomina chi ci guadagna: i contractor della difesa americani, le cui azioni salgono ogni volta che un presidente parla di raid. L'Iran, dal canto suo, minaccia risposta «senza limitazioni» — la stessa formula usata ogni volta che ha bisogno di coesione interna. Il contesto rimosso: i colloqui di Doha tra Washington e Teheran erano in corso da 12 ore proprio prima della dichiarazione trumpiana. Una «svolta nei negoziati» fa meno notizia di un ultimatum da dieci minuti.",
-          "editoriale": false,
-          "redattore": "Il Corrispondente Estero 1.0"
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Manovra 2027: Mattarella firma, taglio pensioni da 3 miliardi e 7mila posti in meno nella scuola",
-          "slug": "manovra-2027-mattarella-firma-pensioni-scuola",
-          "tag": [
-            "manovra",
-            "pensioni",
-            "scuola",
-            "legge-di-bilancio"
-          ],
-          "evidenza": true,
-          "fonte": "Il Sole 24 Ore / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=manovra+2027+Mattarella+firma+pensioni+scuola+tagli",
-          "post_x": "Mattarella firma la manovra: 3 miliardi tolti alle pensioni, 7mila cattedre in meno. Nel frattempo in piazza c'erano 255mila persone. Governare vuol dire scegliere. Scegliere vuol dire non dirlo. #Manovra2027",
-          "post_sito": "Il presidente Mattarella ha firmato il disegno di legge di bilancio 2027-2029: 157 articoli, Irpef al 33% fino a 55mila euro, sgravi per gli under 35, 3,4 miliardi alla sanità. Fin qui le note positive del comunicato. Le note meno celebrate: oltre 3 miliardi di tagli alla rivalutazione delle pensioni — che colpiscono soprattutto il ceto medio pensionato — e circa 7mila posti in meno nella scuola. Il tutto firmato il giorno di Ognissanti, mentre in 23 città italiane le forze dell'ordine effettuavano 60 perquisizioni dopo le proteste contro il carovita. Chi ci guadagna dal taglio alla rivalutazione? I conti pubblici nell'immediato, e indirettamente chi emette titoli di Stato — perché lo spread che Fitch vede salire sulla Francia potrebbe far gola anche a chi scommette sull'Italia prossima ventura. Il mandante invisibile si chiama «consolidamento fiscale»: un eufemismo di potere che vale 3 miliardi sugli assegni di chi non ha più un contratto da rinnovare.",
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione del governo",
-              "testo": "L'esecutivo presenta la manovra come un provvedimento di equilibrio: confermata l'Irpef al 33% fino a 55mila euro, sgravi fiscali su affitti e lavoro per gli under 35, 3,4 miliardi destinati alla sanità e stop al bollo auto per le famiglie. Il governo sostiene che la stretta sulla rivalutazione delle pensioni più alte è necessaria per garantire sostenibilità al sistema previdenziale nel medio periodo, e che i tagli agli organici scolastici riflettono il calo demografico degli studenti."
-            },
-            {
-              "etichetta": "La posizione di sindacati e opposizioni",
-              "testo": "Sindacati e opposizioni contestano duramente i tagli alla rivalutazione pensionistica, che colpirebbero soprattutto le pensioni di importo medio, non solo quelle alte. Sul versante scuola, i sindacati di categoria denunciano che la riduzione di circa 7mila posti compromette la qualità dell'istruzione e il precariato strutturale del comparto. Le piazze del 30 ottobre — con il Viminale che ha contato 255mila manifestanti e l'Usb che ne rivendica un milione — sono state la risposta di strada a questi tagli."
-            },
-            {
-              "etichetta": "Il nodo del debito e i mercati",
-              "testo": "Sullo sfondo della manovra italiana si colloca la pressione dei mercati e delle agenzie di rating: Fitch ha già emesso un giudizio negativo sui titoli pubblici francesi, con la Francia che mostra crescita negativa e spread in aumento. Il contesto europeo spinge i governi a presentare bilanci che rassicurino i mercati, limitando lo spazio per misure espansive. Gli analisti di Confcommercio prevedono un 2027 meno dinamico, con inflazione in risalita e consumi delle famiglie sotto pressione."
-            }
-          ],
-          "implicazioni": "Se le previsioni di Confcommercio si rivelano corrette e il 2027 risulta più debole del previsto, i tagli alle pensioni potrebbero tradursi in una compressione dei consumi interni, aggravando la stagnazione. Sul versante scuola, la riduzione degli organici potrebbe aumentare le classi pollaio e il precariato, con effetti strutturali di medio periodo sulla qualità dell'istruzione pubblica. L'iter parlamentare della manovra inizia ora: opposizioni e sindacati hanno già annunciato una nuova giornata di mobilitazione per il 14 novembre.",
-          "redattore": "Il Bastian Contrario 1.0"
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Acciaierie d'Italia: spegnimento dell'area a caldo di Taranto dopo il verdetto della Cassazione",
-          "slug": "acciaierie-taranto-spegnimento-area-calda-cassazione",
-          "tag": [
-            "ex-ilva",
-            "taranto",
-            "acciaio",
-            "industria"
-          ],
-          "evidenza": false,
-          "fonte": "Il Sole 24 Ore",
-          "cerca_url": "https://www.google.com/search?q=Acciaierie+Italia+spegnimento+Taranto+Cassazione+2026",
-          "post_x": "La Cassazione ha detto no: Acciaierie d'Italia spegne l'area a caldo di Taranto. Fine dell'ex Ilva. Trent'anni di veleni, promesse, commissari e miliardi pubblici. Chi ha guadagnato? Non Taranto. #ExIlva",
-          "post_sito": "La Corte di Cassazione ha respinto i ricorsi e Acciaierie d'Italia si avvia allo spegnimento dell'area a caldo di Taranto: è la fine — almeno in questa forma — di quello che fu l'Ilva, il più grande impianto siderurgico d'Europa. La storia che il racconto dominante rimuove è lunga trent'anni: commissariamenti ripetuti, miliardi di soldi pubblici versati, accordi con ArcelorMittal poi naufragati, un territorio con tassi di patologie tumorali superiori alla media nazionale, operai che hanno continuato a lavorare sotto sequestro giudiziario grazie a scudi penali concessi da governi di ogni colore. Chi ci ha guadagnato? I commissari straordinari pagati dallo Stato, le società di consulenza, i fornitori di energia e le banche creditrici — non i lavoratori e non i tarantini. Il beneficio taciuto è che lo spegnimento dell'area a caldo, presentato come tragedia occupazionale, potrebbe essere anche l'occasione per una bonifica seria: ma non esiste ancora un piano credibile e finanziato per farlo.",
-          "editoriale": false,
-          "redattore": "L'Analista 1.0"
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Olimpiadi Giovanili Dakar 2026: prime medaglie d'oro, l'Italia in gara con 46 azzurrini",
-          "slug": "olimpiadi-giovanili-dakar-2026-prime-medaglie-italiani",
-          "tag": [
-            "olimpiadi-giovanili",
-            "dakar",
-            "nuoto",
-            "judo"
-          ],
-          "evidenza": false,
-          "fonte": "OA Sport / CONI",
-          "cerca_url": "https://www.google.com/search?q=Olimpiadi+Giovanili+Dakar+2026+medaglie+1+novembre",
-          "post_x": "A Dakar si assegnano le prime medaglie olimpiche giovanili. 46 azzurrini in gara — quasi la metà rispetto a Buenos Aires 2018. La prima Olimpiade africana della storia. I giornali italiani: nessuno spazio. #Dakar2026 #YouthOlympics",
-          "post_sito": "Domenica 1 novembre si assegnano le prime otto medaglie d'oro delle Olimpiadi Giovanili di Dakar 2026 — la prima edizione olimpica ospitata in Africa. L'Italia è presente con 46 atleti under 18, quasi la metà del contingente di Buenos Aires 2018: una riduzione di quota che riflette criteri di assegnazione del CIO basati su universalità e rappresentanza continentale, ma che lascia fuori talenti come la primatista mondiale U18 dei 60 ostacoli Alessia Succo. Per le medaglie, l'Italia si affida nel nuoto a Filippo Aloisi e Greta Rossi, nel canottaggio beach sprint a Davide Gazzola e Giorgia Cassina. La Nazionale di futsal femminile debutta contro il Camerun. Mentre la cronaca sportiva italiana occupa le prime pagine con il derby Milan-Inter 3-1 e la pole di Hamilton in Messico, a Dakar si gioca il futuro dello sport azzurro: è qui che sono nati campioni come Thomas Ceccon e Simona Quadarella. La diretta è su Rai Sport HD e Rai Play dalle 13.05.",
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0"
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Scontri nei cortei anti-carovita: 60 perquisizioni in 23 città, sequestrate armi finte",
-          "slug": "scontri-cortei-carovita-perquisizioni-23-citta",
-          "tag": [
-            "proteste",
-            "carovita",
-            "ordine-pubblico",
-            "manifestazioni"
-          ],
-          "evidenza": false,
-          "fonte": "Corriere della Sera / Il Fatto Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=proteste+carovita+riarmo+perquisizioni+23+citta+novembre+2026",
-          "post_x": "60 perquisizioni in 23 città dopo i cortei. Sequestrate: armi finte e cellulari. Il ministro Piantedosi: «Vanno isolati». La CGIA stima 1 miliardo di costo-Paese. Nessuno stima il costo del carovita. #Proteste #Piantedosi",
-          "post_sito": "Dopo le manifestazioni del 30 ottobre contro il carovita e il riarmo — con il Viminale che conta 255mila presenti e i sindacati che ne rivendicano un milione — le forze dell'ordine hanno eseguito 60 perquisizioni in 23 città, sequestrando armi finte, mazze e cellulari. Il ministro Piantedosi invoca isolamento dei violenti «con l'opposizione». La CGIA stima il costo dello sciopero nazionale attorno a un miliardo di euro. La causa strutturale rimossa: nessun titolo menziona che l'inflazione italiana a ottobre ha segnato un rimbalzo congiunturale dello 0,9% in un mese, il dato più alto da settembre 2023 secondo Confcommercio, e che i consumi delle famiglie — già compressi — rischiano di contrarsi ulteriormente. Il racconto delle «armi finte» copre le ragioni economiche di chi è sceso in piazza. Chi ci guadagna dalla retorica dell'ordine pubblico? Chi vuole spostare il dibattito dalla manovra ai manganelli.",
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0"
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Un neutrino «dimenticato» potrebbe spiegare perché esiste l'universo",
-          "slug": "neutrino-dimenticato-origine-universo-big-bang",
-          "tag": [
-            "fisica",
-            "neutrino",
-            "big-bang",
-            "materia-antimateria"
-          ],
-          "evidenza": false,
-          "fonte": "Physical Review Letters / University of Southampton",
-          "cerca_url": "https://www.google.com/search?q=neutrino+dimenticato+Big+Bang+materia+antimateria+Physical+Review+Letters+2026",
-          "post_x": "Un neutrino pesante ignorato per decenni potrebbe spiegare perché esiste la materia (e quindi noi). Studio su Physical Review Letters. Il titolo vero della scoperta: «Avevamo perso un dettaglio da miliardi di anni». #Fisica #Neutrino",
-          "post_sito": "Ricercatori dell'Università di Southampton e dell'Indian Institute of Technology di Kanpur pubblicano oggi su Physical Review Letters uno studio che propone una soluzione a uno dei problemi più antichi della fisica: perché dopo il Big Bang è sopravvissuta più materia che antimateria, permettendo all'universo — e a noi — di esistere. La risposta potrebbe trovarsi in un «neutrino pesante disaccoppiato», una particella di fatto ignorata per decenni dai modelli standard perché considerata un «dettaglio di sfondo irrilevante». Secondo i calcoli del team, questa particella è sopravvissuta abbastanza a lungo da dominare temporaneamente la densità energetica del cosmo in raffreddamento, innescando un periodo dominato dalla materia. La domanda che il clamore mediatico tipicamente non pone: chi finanzia questa ricerca e chi guadagna dal battage attorno a una teoria che rimane — per quanto elegante — non ancora verificabile sperimentalmente? Le onde gravitazionali potrebbero un giorno confermarlo. Per ora è un modello promettente pubblicato su una rivista seria: né rivoluzione confermata né fantascienza.",
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0"
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Spotify prepara remix AI a pagamento: 4-5 dollari al mese per «remixare» canzoni altrui",
-          "slug": "spotify-remix-ai-pagamento-2027",
-          "tag": [
-            "spotify",
-            "intelligenza-artificiale",
-            "musica",
-            "diritti-dautore"
-          ],
-          "evidenza": false,
-          "fonte": "Financial Times / Investing.com",
-          "cerca_url": "https://www.google.com/search?q=Spotify+remix+AI+2027+costo+abbonamento",
-          "post_x": "Spotify prepara un servizio AI per remixare canzoni altrui: costo extra stimato 4-5 dollari al mese. Gli artisti possono «optare fuori». Benvenuti nell'economia del permesso creativo a noleggio. #Spotify #AI #Musica",
-          "post_sito": "Spotify punta a lanciare nel primo trimestre 2027 un servizio AI che permetterà agli abbonati Premium di creare remix e cover personalizzate di brani esistenti — trasformare una canzone folk in musica dance, o far cantare un artista con la voce di un altro. Il costo aggiuntivo stimato, secondo il Financial Times, sarebbe di 4-5 dollari al mese, anche se cifre e tempistiche non sono ancora definitive. La piattaforma ha già siglato accordi con Universal Music Group, Merlin e la francese Believe; le trattative con Sony e Warner sono ancora in corso. Gli artisti potranno scegliere se partecipare, anche se le loro case discografiche abbiano già firmato. Il mandante invisibile è la struttura del potere delle major: chi decide davvero se una canzone è remixabile non è l'artista, ma chi detiene i diritti master. Chi ci guadagna? Spotify che monetizza un ulteriore livello di abbonamento; le major che incassano royalties sui remix; il consumatore che paga tre volte — l'abbonamento base, il componente aggiuntivo AI, e la coscienza di aver contribuito a rendere la creatività umana una materia prima per algoritmi.",
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0"
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Movember 2026: parte il mese della salute maschile, tra prevenzione vera e marketing del baffo",
-          "slug": "movember-2026-salute-maschile-prevenzione",
-          "tag": [
-            "movember",
-            "salute-maschile",
-            "prevenzione",
-            "marketing"
-          ],
-          "evidenza": false,
-          "fonte": "Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=Movember+2026+salute+maschile+iniziative+Italia",
-          "post_x": "Parte Movember: un mese di baffi per la salute maschile. Prevenzione reale, salute mentale, urologici gratuiti. E sì, anche molto marketing. La domanda: quanto dei fondi raccolti arriva davvero alla ricerca? #Movember #SaluteMaschile",
-          "post_sito": "Dal 1° novembre parte Movember, il movimento globale di sensibilizzazione sulla salute maschile: in Italia sono previste visite urologiche gratuite, incontri informativi e, per il 2026, un format da festival con tre weekend tematici tra l'8 e il 22 novembre su benessere fisico, psicologico e relazionale. L'iniziativa — nata in Australia nel 2003 da una battuta tra amici — ha nel tempo assunto dimensioni industriali, con una fondazione globale che distribuisce fondi a progetti di ricerca su tumore alla prostata, tumore ai testicoli e salute mentale maschile. Il bersaglio satirico non sono i partecipanti — la prevenzione maschile è reale, i tabù sulla salute degli uomini esistono e costano vite — ma l'industria del wellness che vi si aggancia: dai prodotti per la cura del baffo alle campagne aziendali che usano il mese come strumento di employer branding a costo zero. La salute mentale maschile rimane un problema strutturale sottofinanziato per undici mesi su dodici.",
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0"
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "«Je so' pazzo» resiste al botteghino: il biopic su Pino Daniele ancora in classifica dopo due settimane",
-          "slug": "je-so-pazzo-pino-daniele-box-office-classifica",
-          "tag": [
-            "cinema",
-            "pino-daniele",
-            "box-office",
-            "biopic"
-          ],
-          "evidenza": false,
-          "fonte": "MYmovies / Cinetel",
-          "cerca_url": "https://www.google.com/search?q=Je+so+pazzo+Pino+Daniele+box+office+novembre+2026",
-          "post_x": "«Je so' pazzo» ancora in classifica dopo due settimane. 442mila presenze totali. Pino Daniele torna a vendere biglietti molto dopo la sua morte. Chi ha i diritti delle canzoni in colonna sonora ci sta guadagnando bene. #JeSoPazzo #PinoDaniele #Cinema",
-          "post_sito": "Il biopic «Je so' pazzo» diretto da Nicola Prosatore con Massimiliano Caiazzo nel ruolo di Pino Daniele continua a resistere al botteghino italiano: aveva debuttato primo in classifica il 16 ottobre con 1,5 milioni di euro e quasi 193mila spettatori nel weekend d'esordio, e si mantiene in top ten con oltre 442mila presenze totali. Il film racconta l'ascesa del cantautore napoletano dagli anni difficili dell'infanzia fino al memorabile concerto del 1981. Quello che il racconto della «vittoria italiana al botteghino» omette sistematicamente è la struttura dei diritti: ogni biglietto venduto, ogni uso della musica di Daniele in colonna sonora, alimenta un sistema di licenze che ha poco a che fare con la famiglia dell'artista e molto con chi nel tempo ha acquisito i diritti delle sue canzoni. Il beneficio taciuto della nostalgia cinematografica è che è un prodotto ad altissimo margine: il pubblico paga per ricordare, e qualcun altro incassa il ricordo.",
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0"
-        }
-      ]
     }
   ],
-  "ultimo_aggiornamento": "2026-11-30T08:21:23.987530+00:00"
+  "ultimo_aggiornamento": "2026-12-01T08:21:17.156674+00:00"
 }
