@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-01",
+      "slug": "garlasco-revisione-condanna-stasi-procura-milano",
+      "categoria": "Cronaca",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-01",
       "slug": "sara-curtis-record-italiano-100-dorso-mondiali-pechino-2026",
       "categoria": "Sport",
       "evidenza": false,
