@@ -1,50 +1,50 @@
 {
-  "generato": "2026-12-02T06:31:23.749638+00:00",
+  "generato": "2026-12-02T12:31:17.380199+00:00",
   "item": [
-    {
-      "sottocategoria": "Acqua",
-      "tipo": "notizia",
-      "titolo": "LIVE Mondiali in vasca corta, sette azzurri avanti nelle batterie. Alle 12 Curtis per l'oro nei 100 dorso",
-      "link": "https://www.gazzetta.it/Nuoto/02-12-2026/nuoto-mondiali-vasca-corta-pechino-2026-live-risultati-medaglie-oggi-2-dicembre.shtml",
-      "fonte": "Gazzetta — Nuoto e Pallanuoto",
-      "data_evento": "2026-12-02"
-    },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Scherma, la sciabola cerca il riscatto ad Orléans. La spada attende conferme a Tashkent",
-      "link": "https://www.oasport.it/2026/12/scherma-la-sciabola-cerca-il-riscatto-ad-orleans-la-spada-attende-conferme-a-tashkent/",
-      "fonte": "OA Sport — Scherma",
+      "titolo": "Mma, Sho Sekihara morto dopo 21 giorni di coma: il VIDEO del colpo fatale",
+      "link": "https://video.gazzetta.it/sport-vari/mma-giappone-sho-sekihara-morto-dopo-21-giorni-di-coma-il-video-del-colpo-fatale/6a3b7dae-faca-4508-8823-0b9eaab50xlk",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-02"
+    },
+    {
+      "sottocategoria": "Acqua",
+      "tipo": "notizia",
+      "titolo": "Camozzi da Tomba al nuoto: \"Alberto era un trascinatore, ora non dormo per guardare mio figlio Andrea in vasca\"",
+      "link": "https://www.gazzetta.it/Nuoto/02-12-2026/ivano-camozzi-intervista-andrea-campione-tomba-sci.shtml",
+      "fonte": "Gazzetta — Nuoto e Pallanuoto",
       "data_evento": "2026-12-02"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Cobolli, novità in vista: terminata la collaborazione con due membri dello staff",
-      "link": "https://www.gazzetta.it/Tennis/01-12-2026/cobolli-cambia-il-team-via-l-assistente-allenatore-e-il-preparatore-atletico.shtml",
+      "titolo": "\"Se continui così qualcuno ti ammazza\": lite furibonda a fine match, gli avversari si picchiano",
+      "link": "https://video.gazzetta.it/tennis/atp/highlights/video-challenger-egitto-litigio-tra-agostini-e-reguig/1a00c2e9-a738-4ab1-ba1e-02b2a27ebxlk",
       "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-01"
+      "data_evento": "2026-12-02"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Champions donne, Egonu show: Milano vince in casa del Vasas Budapest. E ora tocca al Fenerbahce",
-      "link": "https://www.gazzetta.it/Volley/01-12-2026/champions-contro-vasas-budapest-tutto-facile-per-numia-milano-e-ora-tocca-al-fenerbahce.shtml",
-      "fonte": "Gazzetta — Volley",
-      "data_evento": "2026-12-01"
+      "titolo": "Pallamano femminile: l’Italia chiude il Torneo di Ankara con un pari contro la Finlandia",
+      "link": "https://www.oasport.it/2026/11/pallamano-femminile-litalia-chiude-il-torneo-di-ankara-con-un-pari-contro-la-finlandia/",
+      "fonte": "OA Sport — Pallamano",
+      "data_evento": "2026-11-29"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "O'Connor investito da un'auto ad Andorra, l'appello social: \"Ti troveremo, sei un codardo\"",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ciclismo/2026/12/01-152972533/o_connor_investito_da_un_auto_ad_andorra_l_appello_social_ti_troveremo_sei_un_codardo/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-01"
+      "titolo": "Asafa Powell torna a Rieti, nel 2007 stabilì il primato mondiale dei 100 metri",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/02/asafa-powell-torna-a-rieti-nel-2007-stabili-il-primato-mondiale-dei_a6376bdb-d5a3-43c3-87d5-8bde9b9c4d4a.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-02"
     },
     {
       "sottocategoria": "Mente e nicchia",
       "tipo": "notizia",
-      "titolo": "LIVE Gukesh-Sindarov, Mondiale scacchi 2026 in DIRETTA: l’uzbeko può dare la spallata",
+      "titolo": "LIVE Gukesh-Sindarov, Mondiale scacchi 2026 in DIRETTA: l’indiano prova la rimonta",
       "link": "https://www.oasport.it/2026/12/live-gukesh-sindarov-mondiale-scacchi-2026-in-diretta-luzbeko-puo-dare-la-spallata/",
       "fonte": "OA Sport — Scacchi",
       "data_evento": "2026-12-02"
@@ -52,8 +52,8 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "LIVE Sci alpino, Seconda prova discesa Beaver Creek 2026 in DIRETTA: ultima rifinitura per Paris e Franzoni",
-      "link": "https://www.oasport.it/2026/12/live-sci-alpino-seconda-prova-discesa-beaver-creek-2026-in-diretta-ultima-rifinitura-per-paris-e-franzoni/",
+      "titolo": "Biathlon, Coppa del Mondo femminile Hochfilzen 2026. Tre successi per le italiane in un feudo tedesco",
+      "link": "https://www.oasport.it/2026/12/biathlon-coppa-del-mondo-femminile-hochfilzen-2026-tre-successi-per-italiane-in-un-feudo-tedesco/",
       "fonte": "OA Sport — Sport invernali",
       "data_evento": "2026-12-02"
     },
