@@ -1,6 +1,415 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-02",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Coloni israeliani incendiano tre chiese in Cisgiordania: condanne e reazioni",
+          "slug": "coloni-israeliani-chiese-cisgiordania-condanne",
+          "tag": [
+            "israele",
+            "cisgiordania",
+            "coloni",
+            "chiese"
+          ],
+          "evidenza": true,
+          "fonte": "Corriere della Sera / La Stampa / ANSA",
+          "cerca_url": "https://www.google.com/search?q=coloni+israeliani+bruciano+chiese+Cisgiordania+2+dicembre+2026",
+          "post_x": "Coloni bruciano tre chiese in Cisgiordania. Condanna unanime: Vaticano, Cei, Meloni, Ben Gvir. Tutti inorriditi. Nessuno che si chieda da anni chi copre gli insediamenti. #Israele",
+          "post_sito": "Tre chiese cristiane date alle fiamme da coloni israeliani a Taybeh, Aboud e nel monastero di San Caritone: condanna corale da Vaticano, Cei, governo italiano e persino dai ministri dell'ultradestra Ben Gvir e Smotrich. Giorgia Meloni parla di «atto di terrorismo», il ministro Tajani annuncia la valutazione di nuove sanzioni al prossimo Consiglio Ue. Il coro dell'indignazione è compatto — fin troppo. Quello che manca nel racconto dominante è il contesto: gli insediamenti illegali in Cisgiordania crescono da decenni con finanziamenti pubblici israeliani e tolleranza occidentale, e i coloni violenti sono una minoranza che agisce dentro un sistema che li ha nutriti. La vera domanda — beneficio taciuto — è chi ha interesse a che questa violenza rimanga un'eccezione condannabile invece di diventare la prova di un sistema. Nel frattempo, Eisenkot si prepara a formare un governo senza Netanyahu: cambio di facciata o cambio di politica? La storia degli insediamenti suggerisce la prima ipotesi.",
+          "fatti": [
+            {
+              "testo": "Coloni israeliani hanno incendiato tre chiese cristiane a Taybeh, Aboud e nel monastero di San Caritone in Cisgiordania.",
+              "fonte": "La Verità",
+              "url": "https://www.laverita.info/oggi-in-edicola/oggi-in-edicola-2026-12-02"
+            },
+            {
+              "testo": "Il ministro degli Esteri Antonio Tajani ha annunciato che al prossimo Consiglio Affari esteri dell'Ue l'Italia valuterà sanzioni più dure contro i coloni violenti.",
+              "fonte": "Sarno Notizie / Il Messaggero",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-2-dicembre-2026/"
+            },
+            {
+              "testo": "Per la prima volta anche i ministri dell'ultradestra Itamar Ben Gvir e Bezalel Smotrich hanno condannato gli assalti definendoli atti criminali.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-2-dicembre-2026/"
+            },
+            {
+              "testo": "Gadi Eisenkot, ex capo di Stato maggiore israeliano, ha annunciato su X l'accordo di coalizione con il Blocco del cambiamento per formare un governo senza Netanyahu.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-2-dicembre-2026/"
+            }
+          ],
+          "incerto": [
+            "Non è ancora confermato se l'Italia aderirà formalmente alle sanzioni Ue sui prodotti degli insediamenti al prossimo Consiglio Affari esteri.",
+            "Non è chiara la tempistica né la composizione definitiva del governo Eisenkot."
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione del governo italiano",
+              "testo": "Il governo Meloni ha reagito con fermezza: la premier ha definito gli attacchi un «atto vile e intollerabile» e un «atto di terrorismo», mentre il ministro Tajani ha annunciato che l'Italia valuterà al prossimo Consiglio Affari esteri dell'Ue sanzioni più severe contro i coloni violenti e l'adesione a quelle sui prodotti degli insediamenti. È una posizione più netta del solito per un governo che tradizionalmente mantiene una linea di sostegno a Israele."
+            },
+            {
+              "etichetta": "La posizione israeliana e il cambio politico in corso",
+              "testo": "La condanna è arrivata anche da esponenti dell'ultradestra israeliana come Ben Gvir e Smotrich, in un contesto in cui Gadi Eisenkot — ex capo di Stato maggiore e leader del partito centrista Yashar — sta finalizzando un accordo di coalizione per formare un governo senza Netanyahu. Il presidente Herzog ha parlato di «macchia morale». La transizione politica in corso apre interrogativi sulla continuità delle politiche verso gli insediamenti, che negli ultimi anni hanno ricevuto finanziamenti pubblici crescenti anche sotto governi di diverso orientamento."
+            },
+            {
+              "etichetta": "Il contesto degli insediamenti e la comunità cristiana palestinese",
+              "testo": "Gli attacchi si inseriscono in un quadro di violenza dei coloni in Cisgiordania documentato da anni da organizzazioni internazionali e ONG israeliane. La comunità cristiana palestinese — una minoranza all'interno della popolazione palestinese — è particolarmente vulnerabile sia alla violenza dei coloni sia alle restrizioni alla mobilità. Il cardinale Pizzaballa ha precisato che gli attacchi vanno letti come «attacchi ai palestinesi», sottolineando la dimensione politica oltre che religiosa della violenza."
+            },
+            {
+              "etichetta": "Le reazioni internazionali e il nodo delle sanzioni",
+              "testo": "La condanna è stata pressoché universale: Vaticano, Cei, governo italiano, Unione europea. Tuttavia il meccanismo delle sanzioni Ue contro i coloni — già esistente ma poco applicato — rimane al centro di un dibattito su quanta pressione effettiva l'Europa intenda esercitare su Israele. La distinzione tra condanna verbale e misure concrete è al momento l'elemento più controverso nel dibattito diplomatico europeo."
+            }
+          ],
+          "implicazioni": "Se l'Italia dovesse effettivamente spingere per sanzioni più stringenti in sede Ue, si aprirebbe una frattura significativa con la tradizionale linea filo-israeliana della destra europea. Sul piano interno israeliano, la formazione di un governo Eisenkot potrebbe modificare — almeno retoricamente — l'approccio agli insediamenti, ma le strutture di finanziamento e le pressioni politiche interne rendono incerto qualsiasi cambiamento reale nel breve periodo.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Atreju, Meloni riunisce la destra europea: Le Pen e Abascal sul palco",
+          "slug": "atreju-meloni-le-pen-abascal-destra-europea",
+          "tag": [
+            "meloni",
+            "atreju",
+            "destra-europea",
+            "le-pen"
+          ],
+          "evidenza": false,
+          "fonte": "la Repubblica / la Stampa",
+          "cerca_url": "https://www.google.com/search?q=Atreju+Meloni+Le+Pen+Abascal+destra+europea+2+dicembre+2026",
+          "post_x": "Meloni invita Le Pen e Abascal ad Atreju dopo la vittoria della destra in Spagna. Internazionale è. Solo che finché governava Sánchez si chiamava «deriva autoritaria». Ora si chiama «laboratorio». #Atreju",
+          "post_sito": "Dopo la sconfitta di Pedro Sánchez in Spagna, Giorgia Meloni ha riavvicinato Marine Le Pen — condannata in primo grado in Francia — e ha invitato lei e il leader di Vox Santiago Abascal sul palco di Atreju, la festa di Fratelli d'Italia che si apre al Circo Massimo. La narrazione dominante celebra «il laboratorio della svolta a destra dell'Ue»: ma chi ci guadagna davvero? La risposta è semplice — Meloni consolida la sua leadership nell'arco delle destre continentali proprio mentre la presidenza italiana del consiglio Ue si avvicina alla fine e le trattative sui commissari europei entrano nel vivo. mandante invisibile: dietro l'immagine da convention internazionale c'è una partita di potere su nomine, fondi strutturali e orientamento della Commissione. Il coro compatto dei media progressisti che si indigna per «il campo nero» fa da contraltare speculare all'entusiasmo della destra: entrambi alimentano lo spettacolo, nessuno nomina i fondi di investimento e le lobby industriali che trattano con ogni governo, qualunque sia il colore.",
+          "fatti": [
+            {
+              "testo": "La premier Meloni ha invitato Marine Le Pen e il leader di Vox Santiago Abascal sul palco di Atreju, la festa di Fratelli d'Italia che si apre sabato al Circo Massimo di Roma.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-2-dicembre-2026/"
+            },
+            {
+              "testo": "La Repubblica apre sulla politica internazionale raccontando di un patto e di contatti riservati tra Giorgia Meloni e Marine Le Pen per una campagna parallela.",
+              "fonte": "Il Meridiano",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28809-la-rassegna-stampa-del-meridiano-mercoledi-2-dicembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070002.html"
+            },
+            {
+              "testo": "Il voto spagnolo, con la sconfitta di Pedro Sánchez, viene letto come acceleratore del riposizionamento della destra europea.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/02/prime-pagine-quotidiani-oggi-2-dicembre"
+            },
+            {
+              "testo": "Un emendamento dei relatori di Forza Italia e Fratelli d'Italia nel decreto Sicurezza prevede di portare fino a 7 anni la pena per i responsabili di «violenza organizzata».",
+              "fonte": "Today.it",
+              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-2-dicembre-2026.html"
+            }
+          ],
+          "incerto": [
+            "Non è chiaro se Atreju produrrà una piattaforma programmatica comune delle destre europee o resterà un evento di immagine.",
+            "Non è confermata la partecipazione di rappresentanti MAGA americani all'evento."
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Antitrust dà il via libera con condizioni all'acquisizione di MPS da parte di Intesa Sanpaolo",
+          "slug": "antitrust-intesa-sanpaolo-acquisizione-mps-condizioni",
+          "tag": [
+            "intesa-sanpaolo",
+            "mps",
+            "antitrust",
+            "banche"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / AGI / Il Messaggero",
+          "cerca_url": "https://www.google.com/search?q=Antitrust+Intesa+Sanpaolo+acquisizione+MPS+condizioni+2+dicembre+2026",
+          "post_x": "Antitrust ok a Intesa su MPS «con condizioni». Sportelli ceduti a Unipol, paletti su Generali. La banca più grande d'Italia diventa ancora più grande. «Tutela della concorrenza», certo. #MPS #Intesa",
+          "post_sito": "L'Autorità garante della concorrenza ha autorizzato l'acquisizione di Banca Monte dei Paschi di Siena da parte di Intesa Sanpaolo, subordinandola a misure strutturali e comportamentali: cessione di numerosi sportelli principalmente a Unipol Assicurazioni, e vincoli stringenti sulla governance di Generali per evitare che Intesa ne influenzi le scelte strategiche. Il via libera arriva al termine dell'istruttoria sull'offerta pubblica di acquisto e scambio totalitaria su tutte le azioni ordinarie di MPS. Beneficio taciuto: chi guadagna concretamente? Unipol, che si aggiudica sportelli a condizioni negoziate, e Intesa stessa, che consolida la sua posizione di primo operatore bancario italiano. MPS — salvata con 5,4 miliardi di denaro pubblico tra il 2017 e il 2022 — viene così privatizzata a favore di un operatore privato già dominante: il cerchio si chiude con i contribuenti che hanno pagato il risanamento e un grande gruppo che ne raccoglie i frutti. L'eufemismo di potere di turno si chiama «tutela della concorrenza».",
+          "fatti": [
+            {
+              "testo": "L'Autorità garante della concorrenza e del mercato ha autorizzato con condizioni l'acquisizione del controllo di Banca Monte dei Paschi di Siena da parte di Intesa Sanpaolo.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/flash/2026/12/02/-lantitrust-autorizza-con-condizioni-intesa-allacquisizione-di-mps-_eac86e4b-0824-48cd-9834-e3a37c312deb.html"
+            },
+            {
+              "testo": "Intesa Sanpaolo dovrà cedere numerosi sportelli bancari di MPS principalmente a Unipol Assicurazioni, in forza di un accordo già concluso.",
+              "fonte": "AGI",
+              "url": "https://www.agi.it/economia/news/2026-12-02/intesa-mps-ok-antitrust-40273499/"
+            },
+            {
+              "testo": "Intesa Sanpaolo dovrà adottare misure per preservare l'autonomia competitiva di Generali e impedire la circolazione di informazioni commercialmente sensibili tra i due gruppi.",
+              "fonte": "LaPresse",
+              "url": "https://www.lapresse.it/economia/2026/12/02/mps-lantitrust-autorizza-lacquisizione-da-parte-di-intesa-sp-con-condizioni/"
+            },
+            {
+              "testo": "Il rispetto delle misure imposte sarà sottoposto alla supervisione di un monitoring trustee indipendente, approvato dall'Autorità.",
+              "fonte": "L'Adige",
+              "url": "https://www.ladige.it/attualita/lantitrust-autorizza-con-condizioni-intesa-allacquisizione-di-mps-g2mcaj3f"
+            }
+          ],
+          "incerto": [
+            "Non sono ancora stati identificati gli operatori terzi a cui Intesa dovrà cedere la quota residuale di sportelli MPS oltre a quelli già destinati a Unipol.",
+            "Non sono note le tempistiche esatte per il completamento delle cessioni imposte come condizione."
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Mondiali di nuoto in vasca corta a Pechino: Curtis e Pilato in semifinale, Italia cerca medaglie",
+          "slug": "mondiali-nuoto-vasca-corta-pechino-2026-italia",
+          "tag": [
+            "nuoto",
+            "mondiali",
+            "pechino",
+            "italia"
+          ],
+          "evidenza": false,
+          "fonte": "OA Sport / Sky Sport / Eurosport",
+          "cerca_url": "https://www.google.com/search?q=mondiali+nuoto+vasca+corta+Pechino+2026+seconda+giornata+Italia",
+          "post_x": "Mondiali nuoto a Pechino: Curtis e Menicucci in semifinale nei 100 sl, Cerasuolo e Martinenghi nei 100 rana. L'Italia nuota. I giornali sportivi parlano di Provedel. Va bene così. #Nuoto #Pechino2026",
+          "post_sito": "Al Water Cube di Pechino — la piscina olimpica del 2008 — è in corso la seconda giornata dei Mondiali di nuoto in vasca corta 2026. Nella sessione mattutina Sara Curtis ed Emma Virginia Menicucci hanno staccato il pass per le semifinali dei 100 stile libero, Simone Cerasuolo e Nicolò Martinenghi hanno fatto lo stesso nei 100 rana. Nel pomeriggio italiano alle 12:00 si disputano le finali, con l'Italia che può puntare a più di un podio dopo il bronzo conquistato ieri da Alberto Razzetti nei 200 misti. Notizia di interesse sportivo reale, trattata con le briciole: l'Italia ha portato 26 atleti a Pechino, a Budapest 2024 vinse nove medaglie, Benedetta Pilato è una delle raniste più forti al mondo. Il conto dietro la medaglia da tenere a mente: queste competizioni si disputano in Cina, dove il nuoto è sport di stato con investimenti strutturali enormi, mentre la federazione italiana lavora con risorse nettamente inferiori. I risultati degli azzurri ne rendono il valore ancora più significativo.",
+          "fatti": [
+            {
+              "testo": "I Mondiali di nuoto in vasca corta 2026 si disputano al National Aquatics Center (Water Cube) di Pechino dall'1 al 6 dicembre.",
+              "fonte": "SwimSwam",
+              "url": "https://swimswam.com/mondiali-di-pechino-in-vasca-corta-2026-iscrizioni-azzurre-e-guida-completa-allevento/"
+            },
+            {
+              "testo": "Sara Curtis ed Emma Virginia Menicucci sono passate in semifinale nei 100 stile libero, mentre Simone Cerasuolo e Nicolò Martinenghi hanno superato le batterie nei 100 rana.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/live-nuoto-mondiali-vasca-corta-2026-in-diretta-curtis-chiamata-agli-straordinari-tra-50-e-100-dorso/"
+            },
+            {
+              "testo": "Alberto Razzetti ha conquistato il bronzo nei 200 misti nella prima giornata, prima medaglia azzurra della competizione.",
+              "fonte": "Sky Sport",
+              "url": "https://sport.sky.it/altri-sport/nuoto/2026/12/01/medagliere-mondiali-nuoto-vasca-corta-2026"
+            },
+            {
+              "testo": "Le semifinali e le finali dei Mondiali sono visibili in diretta su Rai Sport, con batterie alle ore 3 italiane e finali alle ore 12.",
+              "fonte": "Sportface / Fanpage",
+              "url": "https://www.fanpage.it/sport/nuoto/mondiali-nuoto-vasca-corta-2026-pechino-programma-italia-orari-dove-vedere-tv-streaming/"
+            }
+          ],
+          "incerto": [
+            "Non sono ancora noti i risultati delle finali della seconda giornata, in programma dalle ore 12:00 italiane."
+          ],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Caso De Gennaro: tre procure riunite alla DNA per coordinare le indagini su via D'Amelio",
+          "slug": "de-gennaro-procure-dna-via-damelyo-indagini",
+          "tag": [
+            "de-gennaro",
+            "via-damelyo",
+            "antimafia",
+            "borsellino"
+          ],
+          "evidenza": false,
+          "fonte": "TGCom24 / ANSA / Il Fatto Quotidiano",
+          "cerca_url": "https://www.google.com/search?q=De+Gennaro+vertice+procure+DNA+2+dicembre+2026",
+          "post_x": "Oggi le procure di Grosseto, Firenze e Caltanissetta si incontrano alla DNA per coordinare le indagini su De Gennaro. Via D'Amelio, strage del 1992. 34 anni dopo. La verità ha i suoi tempi. #DéGennaro #BorsellIno",
+          "post_sito": "Oggi, 2 dicembre, le procure di Grosseto, Firenze e Caltanissetta si incontrano alla Direzione Nazionale Antimafia — su input del procuratore nazionale Giovanni Melillo — per coordinare le indagini legate alla morte di Gianni De Gennaro, l'ex capo della polizia morto suicida nella sua villa in Toscana lo scorso novembre. I tre filoni: Grosseto indaga per istigazione al suicidio e ha acquisito lettere e un hard disk lasciati dall'ex prefetto; Caltanissetta indagava De Gennaro per il presunto depistaggio delle indagini sulla strage di via D'Amelio del 19 luglio 1992, in cui morirono il giudice Paolo Borsellino e cinque agenti della scorta; la DDA di Firenze lavora sulle stragi del 1993 e su una presunta fuga di notizie attribuita a De Gennaro. La causa strutturale rimossa che questo caso porta in superficie è brutale: l'Italia non ha ancora una verità giudiziaria accertata su chi deviò le indagini sulla morte di Borsellino — una delle massime autorità antimafia dello Stato — trentaquattro anni dopo. Ogni notizia sulla strage di via D'Amelio è, prima di tutto, la cronaca di qualcosa che non avrebbe dovuto essere possibile.",
+          "fatti": [
+            {
+              "testo": "Il 2 dicembre si è tenuto alla Direzione Nazionale Antimafia il vertice tra le procure di Grosseto, Firenze e Caltanissetta, convocato dal procuratore nazionale Giovanni Melillo.",
+              "fonte": "TGCom24",
+              "url": "https://www.tgcom24.mediaset.it/cronaca/de-gennaro-vertice-procure-antimafia_119615938-202602k.shtml"
+            },
+            {
+              "testo": "La procura di Grosseto indaga per istigazione al suicidio e ha acquisito le lettere e l'hard disk lasciati da De Gennaro prima di morire.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/caso-de-gennaro-mercoledi-vertice-tra-procure-alla-direzione-nazionale-antimafia_4f0822c9-e184-4cb3-9399-1acb7f9a7b9f.html"
+            },
+            {
+              "testo": "La procura di Caltanissetta indagava De Gennaro per il presunto depistaggio delle indagini sulla strage di via D'Amelio e sulla scomparsa dell'agenda rossa di Paolo Borsellino.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/11/21/strage-via-amelio-de-gennaro-suicidio-depistaggio-notizie/8579330/"
+            },
+            {
+              "testo": "La DDA di Firenze partecipa al vertice in quanto impegnata nelle indagini sulle stragi mafiose del 1993 e su una presunta fuga di notizie attribuita a De Gennaro riguardo al collaboratore di giustizia Salvatore Cancemi.",
+              "fonte": "Il Globo",
+              "url": "https://ilglobo.com/news/caso-de-gennaro-il-2-dicembre-si-terra-un-vertice-tra-tre-procure-alla-direzione-nazionale-antimafia-155493/"
+            }
+          ],
+          "incerto": [
+            "Non è ancora noto il contenuto delle lettere e dell'hard disk lasciati da De Gennaro, né se la loro trasmissione tra procure sarà autorizzata dai giudici del Riesame.",
+            "La procura di Caltanissetta ha chiesto ai giudici del Riesame di dichiarare l'improcedibilità per morte dell'indagato: l'esito di questa richiesta non è ancora stato fissato."
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Vaccini mRNA contro il cancro: BioNTech attende i dati dei quattro trial di fase 3 entro fine 2026",
+          "slug": "vaccini-mrna-cancro-biontech-trial-fase-3-2026",
+          "tag": [
+            "vaccini-mrna",
+            "cancro",
+            "biontech",
+            "oncologia"
+          ],
+          "evidenza": false,
+          "fonte": "Mondosanità / Futuro Prossimo / The Social Post",
+          "cerca_url": "https://www.google.com/search?q=vaccino+mRNA+cancro+BioNTech+trial+fase+3+risultati+2026",
+          "post_x": "BioNTech attende entro fine 2026 i dati di quattro trial di fase 3 su vaccini mRNA contro melanoma, pancreas, prostata e testa-collo. Moderna-MSD ci hanno già messo il brand. Il paziente aspetta. Il brevetto è già depositato. #Oncologia",
+          "post_sito": "Mentre i media celebrano la «rivoluzione» dei vaccini mRNA contro il cancro, il quadro è più sfumato: BioNTech ha quattro candidati in fase 3 contemporaneamente — contro melanoma, tumori della testa e del collo HPV-positivi, carcinoma pancreatico e carcinoma prostatico — e i primi dati definitivi sono attesi entro fine 2026 o inizio 2027. Il vaccino Intismeran di Moderna e MSD ha mostrato risultati promettenti contro il melanoma, presentati all'ESMO 2026 di Madrid, con riduzione dei tassi di recidiva in combinazione con pembrolizumab. La distinzione cruciale che il coro dell'entusiasmo mediatico tende ad appiattire: non si parla di prevenzione del cancro nel senso tradizionale, ma di terapia post-chirurgica personalizzata per ridurre le recidive. Il beneficio taciuto è di portata enorme: Moderna, BioNTech e MSD stanno costruendo brevetti su terapie che dovranno essere rimborsate dai sistemi sanitari pubblici dopo che la tecnologia mRNA è stata affinata proprio grazie ai vaccini Covid, sviluppati con finanziamenti pubblici miliardari. Chi ha pagato lo sviluppo e chi raccoglierà i proventi è una domanda che nessuno sta ponendo nel clamore della notizia.",
+          "fatti": [
+            {
+              "testo": "BioNTech ha quattro candidati vaccini mRNA in fase 3 contemporaneamente contro melanoma, tumori testa-collo HPV+, carcinoma pancreatico e carcinoma prostatico, con dati attesi tra il quarto trimestre 2026 e il primo trimestre 2027.",
+              "fonte": "Futuro Prossimo (en)",
+              "url": "https://en.futuroprossimo.it/2026/03/vaccino-mrna-contro-4-tumori-i-risultati-arrivano-questanno/"
+            },
+            {
+              "testo": "Il vaccino a mRNA Intismeran, sviluppato da Moderna in sinergia con MSD, ha mostrato riduzioni significative nei tassi di recidiva del melanoma ad alto rischio in combinazione con gli inibitori dei checkpoint immunitari, secondo dati presentati all'ESMO 2026 di Madrid.",
+              "fonte": "The Social Post",
+              "url": "https://www.thesocialpost.it/2026/10/26/vaccino-anti-cancro-stop-rischio-recidiva-e-morte-scoperta-strabiliante/"
+            },
+            {
+              "testo": "Il programma americano di vaccinazione oncologica personalizzata dovrebbe concentrarsi inizialmente su tumori pancreatici, epatici, colorettali e neoplasie pediatriche.",
+              "fonte": "Mondosanità",
+              "url": "https://www.mondosanita.it/news/europa---mondo/111692/il-vaccino-contro-il-cancro-non-e-piu-fantascienza-ma-chi-potra-permetterselo.html"
+            }
+          ],
+          "incerto": [
+            "I dati definitivi dei quattro trial BioNTech in fase 3 non sono ancora stati pubblicati e i risultati potrebbero non confermare le aspettative.",
+            "Non è ancora noto il prezzo di accesso ai vaccini mRNA oncologici personalizzati né i criteri di rimborso da parte dei sistemi sanitari nazionali."
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "AI Act: dal 2 dicembre vietati i deepfake intimi senza consenso e nuovi obblighi per le aziende",
+          "slug": "ai-act-deepfake-intimi-divieto-ue-2-dicembre-2026",
+          "tag": [
+            "ai-act",
+            "deepfake",
+            "unione-europea",
+            "regolazione-ai"
+          ],
+          "evidenza": false,
+          "fonte": "AI4Business / Xiaomi Today / AlexTech.ai",
+          "cerca_url": "https://www.google.com/search?q=AI+Act+deepfake+intimi+divieto+2+dicembre+2026",
+          "post_x": "Dal 2/12 l'UE vieta le app AI che creano deepfake intimi senza consenso. Benissimo. Nel frattempo i sistemi AI per selezione del personale — ad alto rischio secondo lo stesso AI Act — avranno obblighi solo dal 2027. Chi aspetta chi? #AIAct",
+          "post_sito": "Dal 2 dicembre 2026 entrano in vigore due nuove disposizioni dell'AI Act europeo, modificato dal cosiddetto «Omnibus digitale» di luglio: il divieto di applicazioni AI che generano o manipolano contenuti intimi senza il consenso della persona ritratta, e l'estensione degli obblighi di marcatura ai sistemi AI già in commercio prima del 2 agosto. La misura sui deepfake intimi è concreta e attesa — le vittime sono in larghissima parte donne. L'eufemismo di potere da decifrare è nell'architettura temporale del regolamento: i sistemi AI usati per selezionare e gestire il personale — classificati come ad alto rischio dallo stesso AI Act — avranno obblighi operativi solo dal 2 dicembre 2027, cioè un anno dopo. Chi beneficia di questo sfasamento temporale? Le imprese che già usano algoritmi di selezione del personale e che hanno un anno in più per adeguarsi — o per fare lobbying per ulteriori proroghe. Il 2 dicembre è un passo reale, ma il calendario della norma porta la firma di chi ha seduto ai tavoli di Bruxelles più a lungo e con più risorse dei singoli lavoratori.",
+          "fatti": [
+            {
+              "testo": "Dal 2 dicembre 2026 nell'Unione europea diventano applicabili nuovi divieti contro la generazione e la manipolazione di contenuti intimi senza consenso, previsti dal regolamento UE 2026/1744 noto come AI Omnibus.",
+              "fonte": "Xiaomi Today",
+              "url": "https://www.xiaomitoday.it/ai-act-divieto-deepfake-intimi-senza-consenso-2-dicembre.html"
+            },
+            {
+              "testo": "Dal 2 dicembre anche i sistemi AI entrati in commercio prima del 2 agosto 2026 sono soggetti agli obblighi di marcatura dell'AI Act.",
+              "fonte": "AI4Business",
+              "url": "https://www.ai4business.it/intelligenza-artificiale/ai-dal-2-dicembre-2026-nuove-regole-e-piu-tutele/"
+            },
+            {
+              "testo": "I sistemi AI usati per selezionare e gestire il personale, classificati come ad alto rischio dall'AI Act, avranno obblighi operativi solo dal 2 dicembre 2027.",
+              "fonte": "AI4Business",
+              "url": "https://www.ai4business.it/intelligenza-artificiale/ai-dal-2-dicembre-2026-nuove-regole-e-piu-tutele/"
+            }
+          ],
+          "incerto": [
+            "Non sono ancora chiari i meccanismi concreti di enforcement e le sanzioni effettive per chi viola il divieto sui deepfake intimi nei diversi Stati membri.",
+            "Non è noto se la Commissione europea preveda ulteriori proroghe per gli obblighi relativi ai sistemi AI ad alto rischio nel settore delle risorse umane."
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Un giovane su quattro si confida con l'AI per la salute mentale: chi ci guadagna dal terapeuta algoritmico",
+          "slug": "giovani-ai-salute-mentale-confidarsi-algoritmo",
+          "tag": [
+            "salute-mentale",
+            "intelligenza-artificiale",
+            "wellness",
+            "giovani"
+          ],
+          "evidenza": false,
+          "fonte": "Il Sole 24 Ore Salute",
+          "cerca_url": "https://www.google.com/search?q=giovani+confidarsi+AI+salute+mentale+2026",
+          "post_x": "Un giovane su quattro chiede aiuto psicologico all'AI. Chi si confida con l'algoritmo soffre di più, dice lo studio. L'industria del benessere digitale chiede: «E allora compra il piano premium.» #SaluteMentale #AIWellness",
+          "post_sito": "Un giovane su quattro si rivolge a sistemi di intelligenza artificiale per ricevere supporto psicologico, secondo dati riportati da Il Sole 24 Ore Salute. Il dato che dovrebbe far riflettere — e che viene aggiunto quasi come nota a margine — è che chi si confida con l'algoritmo soffre di più. L'industria del benessere digitale — app di meditazione, chatbot terapeutici, assistenti per la salute mentale — vale miliardi e cresce su un terreno preciso: la carenza strutturale di psicologi e psichiatri nei sistemi sanitari pubblici, le liste d'attesa spesso superiori a sei mesi, il costo proibitivo della terapia privata. Il beneficio taciuto è evidente: l'algoritmo non sostituisce il terapeuta, ma riempie il vuoto creato da decenni di sottofinanziamento della salute mentale nel servizio pubblico. Chi guadagna da questo vuoto? Le aziende tech che vendono abbonamenti mensili a prodotti il cui effetto terapeutico reale non è dimostrato da trial clinici indipendenti. Il bersaglio non sono i ragazzi che cercano aiuto dove possono trovarlo — il bersaglio è il sistema che li ha lasciati soli a parlare con una macchina.",
+          "fatti": [
+            {
+              "testo": "Secondo dati riportati da Il Sole 24 Ore Salute, un giovane su quattro chiede aiuto psicologico all'AI, e chi si confida con l'algoritmo risulta soffrire di più.",
+              "fonte": "Il Sole 24 Ore Salute",
+              "url": "https://www.ilsole24ore.com/sez/salute"
+            }
+          ],
+          "incerto": [
+            "Non è stato possibile verificare la fonte primaria dello studio citato da Il Sole 24 Ore Salute sul dato «un giovane su quattro»: il dato va considerato con cautela fino alla pubblicazione dello studio originale.",
+            "Non è chiaro se l'associazione tra uso dell'AI per il supporto psicologico e maggiore sofferenza sia causale o rifletta una selezione (chi sta peggio cerca aiuto anche in luoghi non convenzionali)."
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Addio a Michael Caine, morto a 93 anni: il lavoratore che diventò mito",
+          "slug": "michael-caine-morto-93-anni-addio",
+          "tag": [
+            "michael-caine",
+            "cinema",
+            "obituario",
+            "cinema-britannico"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / Quotidiano Nazionale / NPR",
+          "cerca_url": "https://www.google.com/search?q=Michael+Caine+morto+93+anni+1+dicembre+2026",
+          "post_x": "È morto Michael Caine, 93 anni. Figlio di uno scaricatore di porto e di una donna di servizio, diventato Sir Michael. Due Oscar, 160 film, accento cockney mai nascosto. Una carriera che è anche una storia di classe. Addio. #MichaelCaine",
+          "post_sito": "Michael Caine si è spento il 1° dicembre 2026 a Londra, all'età di 93 anni, circondato dalla famiglia. Nato Maurice Joseph Micklewhite nel 1933 alla periferia sud di Londra da una madre donna di servizio e un padre scaricatore di porto al mercato del pesce, fu tra i primi attori britannici a conquistare il centro della scena con un accento cockney proletario che non nascose mai. Due Oscar, oltre 160 film, una carriera che attraversò sette decenni: da «Alfie» (1966) alla trilogia di Batman di Christopher Nolan, passando per «The Italian Job» e «Hannah e le sue sorelle». Il mandante invisibile che nessuno nomina nelle commemorazioni di circostanza è l'industria culturale che Caine stesso smontò spesso con ironia: «Faccio film buoni e cattivi» disse una volta — «quelli buoni per la reputazione, quelli cattivi per pagare la villa». Una lucidità sul meccanismo economico del cinema che è diventata leggenda quanto i film stessi. Con lui muore l'ultimo rappresentante di una generazione in cui la mobilità sociale britannica passava, almeno in parte, anche per la cultura popolare.",
+          "fatti": [
+            {
+              "testo": "Michael Caine, nato Maurice Joseph Micklewhite il 14 marzo 1933, è morto il 1° dicembre 2026 a Londra all'età di 93 anni.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/spettacolo/cinema/2026/12/01/michael-caine-morto"
+            },
+            {
+              "testo": "La notizia è stata comunicata dalla famiglia con un comunicato: «È con grande tristezza che annunciamo la morte di Sir Michael Caine, avvenuta serenamente questa mattina, a casa, circondato dalla sua famiglia».",
+              "fonte": "Quotidiano Nazionale",
+              "url": "https://www.quotidiano.net/magazine/e-morto-micheal-caine-lattore-premio-oscar-aveva-93-anni-xpo4gisp"
+            },
+            {
+              "testo": "Caine ha recitato in oltre 160 film e ha vinto due premi Oscar per «Hannah e le sue sorelle» e «The Cider House Rules».",
+              "fonte": "The List",
+              "url": "https://www.thelist.com/423128/michael-caine-legendary-british-actor-dead/"
+            },
+            {
+              "testo": "Nel 2000 la regina Elisabetta gli aveva conferito il titolo di Knight Bachelor per i suoi meriti cinematografici, sotto il suo vero nome Sir Maurice Micklewhite.",
+              "fonte": "TGCom24",
+              "url": "https://www.tgcom24.mediaset.it/spettacolo/e--morto-l-attore-michael-caine-aveva-93-anni_119653973-202602k.shtml"
+            }
+          ],
+          "incerto": [
+            "La causa ufficiale della morte di Michael Caine non è stata resa nota dalla famiglia."
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 112,
+        "fatti_proposti": 31,
+        "fatti_scartati": 0,
+        "giorni_corretti": [],
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-01",
       "post": [
         {
@@ -10117,193 +10526,7 @@
           "redattore": "Il Letterato 1.0"
         }
       ]
-    },
-    {
-      "data": "2026-11-02",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Midterm USA: Trump minaccia il veto, i democratici sognano il Congresso",
-          "slug": "midterm-usa-trump-veto-democratici-congresso",
-          "tag": [
-            "usa",
-            "midterm",
-            "trump",
-            "elezioni"
-          ],
-          "evidenza": false,
-          "fonte": "Corriere della Sera / focusamerica.it",
-          "cerca_url": "https://www.google.com/search?q=midterm+USA+2026+Trump+veto+democratici",
-          "post_x": "Trump promette il veto se perde il Congresso. I democratici sognano già la rivincita. Nel mezzo, 5.000 dollari promessi a ogni americano adulto. Il solito teatro, con la solita platea che applaude senza chiedersi chi paga il biglietto.",
-          "post_sito": "A 24 ore dal voto di metà mandato, Donald Trump annuncia che diventerà «Mr Veto» in caso di sconfitta repubblicana — e promette 5.000 dollari a ogni americano adulto se la sua parte vince. L'ultimo sondaggio NBC dà i democratici avanti 52% a 45%: panico alla Casa Bianca, scrivono i cronisti, come se la Casa Bianca non fosse abituata a governare con un Congresso ostile. Il meccanismo del villain di comodo è già in moto: si parla di Trump contro i democratici, raramente di chi finanzia le campagne di entrambi — fondi speculativi, lobby farmaceutiche, industria della difesa — che vince comunque, qualunque sia il risultato. Nel frattempo, una deputata democratica del Michigan ha ritirato il sostegno al candidato del suo partito per appoggiare il repubblicano, in un episodio che dice più sulla frammentazione reale del bipartitismo americano di qualsiasi sondaggio. Il vero spettacolo non è chi vince: è scoprire chi ha scritto il copione.",
-          "editoriale": false,
-          "redattore": "Il Corrispondente Estero 1.0"
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Manovra 2027: scontro su magistrati, medici e insegnanti, iter alla Camera",
-          "slug": "manovra-2027-scontro-magistrati-medici-insegnanti",
-          "tag": [
-            "manovra",
-            "magistratura",
-            "sanita",
-            "scuola"
-          ],
-          "evidenza": true,
-          "fonte": "Il Fatto Quotidiano / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=manovra+2027+magistrati+medici+insegnanti+Camera",
-          "post_x": "La manovra arriva alla Camera: tagli ai docenti, stretta sugli stipendi dei magistrati, sanità con 3,4 mld in più (le Regioni ne chiedevano 6,8). Il governo chiama tutto «record». L'ANM chiama tutto altro. Il contribuente guarda e tace.",
-          "post_sito": "Da oggi inizia l'iter parlamentare della legge di Bilancio 2027: sul tavolo ci sono tagli a oltre 5.000 docenti e personale ATA, una modifica al meccanismo di adeguamento automatico degli stipendi di magistrati e avvocati dello Stato, e un aumento del Fondo sanitario nazionale di 3,4 miliardi — che porta il totale a 146,3 miliardi — a fronte di una richiesta delle Regioni di almeno 6,8 miliardi. Il governo presenta i 3,4 miliardi come «un altro record»; chi li chiede li chiama insufficienti. Intanto la Caritas avverte che la manovra rischia di spingere le fasce più deboli verso il privato, mentre l'Associazione nazionale magistrati mette in guardia: tagliare gli stipendi delle toghe, dice, mette a rischio l'indipendenza della giurisdizione. Il meccanismo dell'eufemismo di potere è in piena efficienza: ciò che viene chiamato «riordino» e «razionalizzazione» si traduce, per chi ci lavora, in meno soldi. Il mandante invisibile di questa manovra sono i vincoli imposti dal Patto di stabilità europeo — ma è più comodo litigare sui singoli tagli che nominare Bruxelles.",
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione del governo",
-              "testo": "Il governo ha approvato la manovra con una dotazione complessiva di circa 26 miliardi di euro per il 2027. Sul fronte sanitario, l'aumento di 3,4 miliardi al Fondo sanitario nazionale — sommato a 1,6 miliardi per il voucher da 300 euro destinato agli over 75 con pensione fino a 28mila euro — porta a 5 miliardi le risorse totali per la salute. La premier Meloni ha definito il risultato «un altro record». L'articolo 67 che modifica il meccanismo di adeguamento degli stipendi delle toghe viene presentato come un intervento di razionalizzazione contabile, non come una riduzione delle retribuzioni."
-            },
-            {
-              "etichetta": "Chi protesta",
-              "testo": "I sindacati, la Caritas e Cgil contestano i tagli ai docenti e al personale ATA, stimati in oltre 5.000 unità, e la stretta sulle retribuzioni nel pubblico impiego. L'Associazione nazionale magistrati ha avvertito che la modifica al sistema di indicizzazione degli stipendi delle toghe potrebbe compromettere l'indipendenza della magistratura. Le Regioni denunciano che i 3,4 miliardi aggiuntivi alla sanità coprono meno della metà dei 6,8 miliardi richiesti per mantenere i livelli di servizio attuali."
-            },
-            {
-              "etichetta": "Il nodo delle coperture",
-              "testo": "Circa 12 miliardi di copertura derivano dalla flessibilità concessa dall'Unione Europea tramite le clausole di salvaguardia nazionali; 5,5 miliardi provengono da banche, assicurazioni e dall'aumento della Tobin Tax sulle transazioni finanziarie. Il settore dei giochi contribuisce con 700 milioni. I tagli alle spese dei ministeri valgono circa un miliardo. La dipendenza dalle clausole europee pone un interrogativo sulla sostenibilità delle misure se il quadro macroeconomico dovesse peggiorare."
-            },
-            {
-              "etichetta": "Il nodo legale sulla magistratura",
-              "testo": "La modifica al calcolo degli adeguamenti automatici degli stipendi di magistrati e avvocati dello Stato, introdotta dall'articolo 67 con decorrenza 2027, è al centro di un dibattito costituzionale. L'ANM sostiene che la tutela delle retribuzioni dei giudici è condizione per la salvaguardia dell'indipendenza della giurisdizione, principio sancito dalla Costituzione. Il governo replica che si tratta di un intervento tecnico, non di una riduzione nominale degli stipendi. Il merito della questione dovrà essere valutato dalle commissioni parlamentari e, in caso di ricorso, dalla Corte costituzionale."
-            }
-          ],
-          "implicazioni": "L'iter parlamentare della manovra dovrà concludersi entro fine dicembre. Le tensioni con la magistratura e i sindacati potrebbero tradursi in emendamenti correttivi — già Tajani ha fissato un incontro con la CISL — ma anche in scioperi e azioni legali. Sul fronte sanitario, l'insufficienza delle risorse rispetto alle richieste delle Regioni potrebbe accelerare il ricorso a prestazioni a pagamento in alcune aree del Paese, con effetti concreti sulle liste d'attesa.",
-          "redattore": "Il Bastian Contrario 1.0"
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Petrolio in calo, borse europee in rialzo: mercati attendono midterm e risultati Apple",
-          "slug": "petrolio-calo-borse-europee-midterm-apple-trimestrali",
-          "tag": [
-            "petrolio",
-            "borse",
-            "apple",
-            "midterm"
-          ],
-          "evidenza": false,
-          "fonte": "Milano Finanza / Borse.it",
-          "cerca_url": "https://www.google.com/search?q=petrolio+calo+borse+europee+2+novembre+2026",
-          "post_x": "Petrolio -2,8% perché Trump vuole trattare con l'Iran. Borse europee su. Apple stasera pubblica i conti. I mercati ballano al ritmo della geopolitica, come sempre. Chi ci guadagna dall'oscillazione lo sa già da venerdì.",
-          "post_sito": "Il prezzo del petrolio scende di circa il 2,8% dopo la notizia che Trump preferisce la strada diplomatica con l'Iran, almeno fino a dopo il voto di domani. Le borse europee aprono in rialzo — future sull'Eurostoxx50 a +0,23% — mentre i futures americani salgono, offrendo sollievo dopo i forti ribassi della scorsa settimana, in buona parte causati dai risultati deludenti di Amazon e Intel. Il beneficio taciuto di questa giornata è tutto nel mercato delle opzioni: ogni oscillazione geopolitica è un'opportunità di guadagno per i fondi che shortano o comprano petrolio e titoli energetici nelle ore precedenti all'annuncio. L'inflazione percepita dagli italiani nel frattempo viaggia al 13,3%, secondo Il Sole 24 Ore, contro il 5,4% rilevato dall'Istat: un divario che racconta meglio di qualsiasi PMI manifatturiero a che punto siamo con il potere d'acquisto reale. Stasera tocca ad Apple: i mercati aspettano i trimestrali come un verdetto, dimenticando che il titolo sconta già le stime da mesi.",
-          "editoriale": false,
-          "redattore": "L'Analista 1.0"
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Kimi Antonelli campione del mondo di Formula 1 a 20 anni",
-          "slug": "kimi-antonelli-campione-mondo-formula1-20-anni",
-          "tag": [
-            "formula1",
-            "antonelli",
-            "mercedes",
-            "motorsport"
-          ],
-          "evidenza": false,
-          "fonte": "Sportmediaset / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=Kimi+Antonelli+campione+mondo+Formula+1+2026",
-          "post_x": "Kimi Antonelli campione del mondo a 20 anni. Il più giovane di sempre. L'ultimo italiano era Ascari nel 1953. Terzo in gara, primo nel Mondiale. Domani si torna a parlare d'altro, ma per un momento il paddock ha parlato italiano.",
-          "post_sito": "Andrea Kimi Antonelli, pilota bolognese della Mercedes, ha conquistato matematicamente il titolo mondiale di Formula 1 al Gran Premio del Messico, chiudendo la gara al terzo posto dietro alla Red Bull di Max Verstappen e alla Ferrari di Lewis Hamilton. A 20 anni è il campione più giovane nella storia della categoria, e il primo italiano a vincere il titolo dai tempi di Alberto Ascari nel 1953: settantatré anni di attesa. La Mercedes porta a casa un costruttori che si aggiunge a un curriculum già pesante; meno visibile, ma concreto, il conto dietro la medaglia: il contratto di Antonelli è stato sottoscritto dalla casa di Stoccarda quando aveva sedici anni, un modello di investimento precoce sui talenti che ridisegna il mercato del motorsport e solleva domande serie sulla tutela dei giovani atleti nelle trattative con le grandi scuderie. Per oggi, però, Kimi piange sul podio e l'Italia festeggia. Il resto può aspettare.",
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0"
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Blitz nazionale contro le baby gang: 575 arresti, 69 minorenni",
-          "slug": "blitz-baby-gang-575-arresti-minorenni",
-          "tag": [
-            "baby-gang",
-            "criminalita-giovanile",
-            "polizia",
-            "minori"
-          ],
-          "evidenza": false,
-          "fonte": "Adnkronos / ANSA",
-          "cerca_url": "https://www.google.com/search?q=blitz+baby+gang+575+arresti+minorenni+2+novembre+2026",
-          "post_x": "575 arresti in tutta Italia contro le baby gang, 69 dei quali minorenni. Sequestrate 28 armi da fuoco e oltre 269mila euro in contanti. Operazione spettacolare. La domanda che nessuno fa: come ci sono arrivati, a vent'anni, con una pistola in mano?",
-          "post_sito": "Una vasta operazione coordinata dalle Questure italiane ha portato a 575 arresti — di cui 69 minorenni — e 1.695 giovani denunciati, tra cui 373 minori. Nel corso delle perquisizioni sono state sequestrate 28 armi da fuoco, 210 armi bianche, 69,4 chili di cocaina e oltre 269mila euro in contanti. Controllate 299 abitazioni, 365 sale giochi, quasi 900 esercizi commerciali e 1.149 luoghi di aggregazione giovanile. Il blitz è reale, i dati sono verificati. Quello che il comunicato istituzionale non dice è altrettanto reale: la causa strutturale rimossa da questa narrazione è la desertificazione dei servizi educativi e sociali nei quartieri periferici, i tagli ai centri di aggregazione giovanile degli ultimi quindici anni, l'assenza di prospettive lavorative concrete per chi è cresciuto senza reti. Arrestare i ragazzi è necessario quando commettono reati gravi. Chiamarlo «soluzione» è un'altra cosa.",
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0"
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Nectome: conservare il cervello dopo la morte per 250.000 dollari, «senza garanzie»",
-          "slug": "nectome-conservazione-cervello-morte-250000-dollari",
-          "tag": [
-            "nectome",
-            "neuroscienze",
-            "immortalita",
-            "startup"
-          ],
-          "evidenza": false,
-          "fonte": "Giornale Tecnologico / futuroprossimo.it",
-          "cerca_url": "https://www.google.com/search?q=Nectome+conservazione+cervello+250000+dollari+2026",
-          "post_x": "Nectome offre la conservazione del cervello dopo la morte per 250.000 dollari. Garanzie di riuscita: nessuna. Garanzie che qualcuno troverà l'affare della vita nella paura della morte altrui: molte.",
-          "post_sito": "La startup statunitense Nectome ha annunciato nel 2026 un servizio di conservazione post-mortem del corpo e del cervello al prezzo di 250.000 dollari, con l'obiettivo dichiarato di affidare alla medicina del futuro il compito di «ricostruire una persona». La tecnologia utilizza sostanze chimiche e basse temperature per mantenere la struttura microscopica dei tessuti cerebrali; il protocollo è compatibile con la morte assistita, ed è stato testato su maiali. Nessuno sa ancora se ricordi, identità e coscienza siano effettivamente codificati nel connectoma in modo da poter essere recuperati — e i neuroscienziati stimano che la tecnologia necessaria potrebbe non essere disponibile prima del 2125. Il beneficio taciuto è evidente: Nectome vende speranza a chi ha i mezzi per acquistarla, trasformando l'angoscia della mortalità in un prodotto finanziario. Chi non può permettersi 250.000 dollari resterà semplicemente morto nel modo tradizionale. La domanda che la scienza dovrebbe porsi non è «può funzionare?» ma «chi decide chi merita una seconda possibilità?».",
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0"
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Musk pubblica il primo episodio dell'«Odissea» generata da Grok: 7 minuti, nessun lungometraggio in vista",
-          "slug": "musk-grok-odissea-ai-primo-episodio-7-minuti",
-          "tag": [
-            "grok",
-            "musk",
-            "ai-generativa",
-            "cinema"
-          ],
-          "evidenza": false,
-          "fonte": "Variety / Fastweb Plus",
-          "cerca_url": "https://www.google.com/search?q=Grok+Musk+Odissea+AI+primo+episodio+2026",
-          "post_x": "Musk prometteva un film completo dell'Odissea generato dall'IA entro fine 2026. È uscito un episodio di 7 minuti. Le recensioni parlano di «narrazione incoerente» e «cliché». Omero, almeno, non può querelare.",
-          "post_sito": "Grok Imagine, lo strumento di generazione video legato a xAI di Elon Musk, ha pubblicato il primo episodio di una versione dell'Odissea realizzata con intelligenza artificiale: circa sette minuti di video, prodotto in collaborazione con Wonder Studios e il regista Dev Walker. Il progetto era stato annunciato in luglio come risposta al film di Christopher Nolan — che Musk aveva criticato anche per le scelte di casting — con la promessa di un lungometraggio «storicamente accurato e fedele ad Omero» entro fine anno. Nessun comunicato accompagna l'uscita, nessuna data per gli episodi successivi. Le critiche segnalano narrazione poco coerente, montaggio caotico e scarsa capacità emotiva; i fan più indulgenti riconoscono qualità tecnica nelle sequenze di battaglia. Il beneficio taciuto è duplice: Musk usa il progetto per tenere alta l'attenzione su xAI in un momento in cui Grok Bot è stato limitato per costi «insostenibili», e per alimentare la narrativa del ribelle contro l'establishment culturale hollywoodiano. Omero ha resistito tremila anni. Sette minuti di render in 4K non sembrano una minaccia imminente.",
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0"
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Voucher sanitario da 300 euro per gli over 75: la sanità pubblica che si privatizza un buono alla volta",
-          "slug": "voucher-sanitario-300-euro-over-75-manovra-privatizzazione",
-          "tag": [
-            "sanita",
-            "voucher",
-            "anziani",
-            "privatizzazione"
-          ],
-          "evidenza": false,
-          "fonte": "Quotidiano Sanità / ItaliaOggi",
-          "cerca_url": "https://www.google.com/search?q=voucher+sanitario+300+euro+over+75+manovra+2027",
-          "post_x": "300 euro di voucher sanitario per gli over 75 con pensione sotto i 28mila euro: per usarli fuori dal SSN. Il governo chiama questa misura «aiuto concreto». La Caritas la chiama «spinta verso il privato». Chi ha ragione lo decidono le liste d'attesa.",
-          "post_sito": "La manovra 2027 introduce un voucher da 300 euro per le spese sanitarie degli over 75 con pensione annua non superiore a 28.000 euro, utilizzabile per visite specialistiche, farmaci e prestazioni non coperte dal Servizio Sanitario Nazionale. Il governo la presenta come misura di sostegno; la Caritas e i sindacati la leggono come un segnale che lo Stato si ritira dalla sanità pubblica e delega al mercato ciò che non riesce più a garantire direttamente. L'eufemismo di potere è preciso: si parla di «libertà di scelta» e «aiuto concreto», raramente del fatto che un voucher esiste perché una prestazione nel pubblico non c'è, o non arriva in tempo. Nel 2026, le liste d'attesa per una visita oncologica in molte Regioni superano già i sei mesi. L'industria della sanità privata — cliniche, laboratori, assicurazioni integrative — è il beneficiario non citato di ogni euro che esce dal circuito pubblico. Trecentonovantanove non bastano a comprare una visita specialistica in molte città italiane: bastano, però, a giustificare il titolo «5 miliardi per la salute».",
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0"
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "«Je so' pazzo» supera 3,4 milioni al box office: Pino Daniele torna e il cinema italiano respira",
-          "slug": "je-so-pazzo-pino-daniele-box-office-34-milioni",
-          "tag": [
-            "cinema",
-            "pino-daniele",
-            "box-office",
-            "biopic"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / MYmovies",
-          "cerca_url": "https://www.google.com/search?q=Je+so+pazzo+Pino+Daniele+box+office+incassi+2026",
-          "post_x": "«Je so' pazzo», biopic su Pino Daniele, supera 3,4 milioni di euro al box office: film italiano più visto degli ultimi mesi. Il pubblico vuole storie vere. L'industria le produce quando c'è un anniversario utile. Nel mezzo, Caiazzo è bravo e Napoli piange.",
-          "post_sito": "Il biopic «Je so' pazzo», diretto da Nicola Prosatore con Massimiliano Caiazzo nel ruolo di Pino Daniele, ha superato quota 3,4 milioni di euro al botteghino italiano — con oltre 442mila spettatori — diventando il film italiano più visto dalla scorsa estate. Ha debuttato primo in classifica il 15 ottobre con 1,5 milioni nel solo weekend d'esordio, resistendo a nuove uscite internazionali per settimane. Il dato è concreto e verificato; il meccanismo culturale che ci sta dietro lo è altrettanto: il cinema italiano riesce a competere con Hollywood non quando prova a imitarla, ma quando racconta una storia italiana irripetibile. Pino Daniele — napoletano, meticcio culturale tra blues e tammurriata, morto a 59 anni nel 2015 — è esattamente questo. Il mandante invisibile del successo non è l'industria cinematografica: è un pubblico che ha aspettato dieci anni che qualcuno raccontasse quella storia sul serio. 01 Distribution ci ha messo i soldi. Il pubblico ha risposto. Ogni tanto funziona.",
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0"
-        }
-      ]
     }
   ],
-  "ultimo_aggiornamento": "2026-12-01T08:21:17.156674+00:00"
+  "ultimo_aggiornamento": "2026-12-02T08:21:16.795071+00:00"
 }
