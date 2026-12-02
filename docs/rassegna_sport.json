@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-02T12:31:17.380199+00:00",
+  "generato": "2026-12-02T18:31:36.676523+00:00",
   "item": [
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Mma, Sho Sekihara morto dopo 21 giorni di coma: il VIDEO del colpo fatale",
-      "link": "https://video.gazzetta.it/sport-vari/mma-giappone-sho-sekihara-morto-dopo-21-giorni-di-coma-il-video-del-colpo-fatale/6a3b7dae-faca-4508-8823-0b9eaab50xlk",
+      "titolo": "Una stella per Marta: a Frascati vince sul fil di lana la squadra verde di Arianna Errigo",
+      "link": "https://www.gazzetta.it/Sport-Vari/02-12-2026/scherma-una-stella-per-marta-a-frascati-vince-la-squadra-di-arianna-errigo.shtml",
       "fonte": "Gazzetta — Sport Vari",
       "data_evento": "2026-12-02"
     },
@@ -18,20 +18,12 @@
       "data_evento": "2026-12-02"
     },
     {
-      "sottocategoria": "Racchette e precisione",
-      "tipo": "notizia",
-      "titolo": "\"Se continui così qualcuno ti ammazza\": lite furibonda a fine match, gli avversari si picchiano",
-      "link": "https://video.gazzetta.it/tennis/atp/highlights/video-challenger-egitto-litigio-tra-agostini-e-reguig/1a00c2e9-a738-4ab1-ba1e-02b2a27ebxlk",
-      "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-02"
-    },
-    {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Pallamano femminile: l’Italia chiude il Torneo di Ankara con un pari contro la Finlandia",
-      "link": "https://www.oasport.it/2026/11/pallamano-femminile-litalia-chiude-il-torneo-di-ankara-con-un-pari-contro-la-finlandia/",
-      "fonte": "OA Sport — Pallamano",
-      "data_evento": "2026-11-29"
+      "titolo": "Eurolega, in arrivo le franchigie: perché le licenze non saranno permanenti ma di lungo termine",
+      "link": "https://www.gazzetta.it/Eurolega/02-12-2026/basket-eurolega-le-franchigie-saranno-licenze-di-15-anni-piu-10-roma-e-napoli-aspettano.shtml",
+      "fonte": "Gazzetta — Basket",
+      "data_evento": "2026-12-02"
     },
     {
       "sottocategoria": "Atletica",
@@ -42,9 +34,17 @@
       "data_evento": "2026-12-02"
     },
     {
+      "sottocategoria": "Racchette e precisione",
+      "tipo": "notizia",
+      "titolo": "Tennis: Cobolli cambia coach assistant e preparatore",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/02/tennis-cobolli-cambia-coach-assistant-e-preparatore_64b3419f-c0aa-4942-aec4-399c5c027508.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-02"
+    },
+    {
       "sottocategoria": "Mente e nicchia",
       "tipo": "notizia",
-      "titolo": "LIVE Gukesh-Sindarov, Mondiale scacchi 2026 in DIRETTA: l’indiano prova la rimonta",
+      "titolo": "LIVE Gukesh-Sindarov, Mondiale scacchi 2026 in DIRETTA: si riflette ancora dopo la 40a",
       "link": "https://www.oasport.it/2026/12/live-gukesh-sindarov-mondiale-scacchi-2026-in-diretta-luzbeko-puo-dare-la-spallata/",
       "fonte": "OA Sport — Scacchi",
       "data_evento": "2026-12-02"
@@ -52,9 +52,9 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Biathlon, Coppa del Mondo femminile Hochfilzen 2026. Tre successi per le italiane in un feudo tedesco",
-      "link": "https://www.oasport.it/2026/12/biathlon-coppa-del-mondo-femminile-hochfilzen-2026-tre-successi-per-italiane-in-un-feudo-tedesco/",
-      "fonte": "OA Sport — Sport invernali",
+      "titolo": "Sci: Paris e Franzoni all'esordio degli uomini jet a Beaver Creek",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/02/sci-paris-e-franzoni-allesordio-degli-uomini-jet-a-beaver-creek_f93ef0a1-3eb1-402e-bd58-ac306af4f52c.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-02"
     },
     {
