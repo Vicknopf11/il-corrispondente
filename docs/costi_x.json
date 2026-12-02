@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-02",
+      "slug": "atreju-meloni-le-pen-abascal-destra-europea",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-02",
       "slug": "coloni-israeliani-chiese-cisgiordania-condanne",
       "categoria": "Politica Internazionale",
       "evidenza": true,
