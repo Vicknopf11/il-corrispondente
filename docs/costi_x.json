@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-02",
+      "slug": "coloni-israeliani-chiese-cisgiordania-condanne",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-01",
       "slug": "treccani-parola-anno-2026-coraggio",
       "categoria": "Cultura",
