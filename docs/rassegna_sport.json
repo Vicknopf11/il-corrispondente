@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-02T18:31:36.676523+00:00",
+  "generato": "2026-12-03T06:31:30.955766+00:00",
   "item": [
     {
       "sottocategoria": "Combattimento",
@@ -12,17 +12,17 @@
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Camozzi da Tomba al nuoto: \"Alberto era un trascinatore, ora non dormo per guardare mio figlio Andrea in vasca\"",
-      "link": "https://www.gazzetta.it/Nuoto/02-12-2026/ivano-camozzi-intervista-andrea-campione-tomba-sci.shtml",
+      "titolo": "LIVE Strepitosa Curtis! Firma il record del mondo nei 50 dorso ai Mondiali in vasca corta",
+      "link": "https://www.gazzetta.it/Nuoto/03-12-2026/nuoto-mondiali-vasca-corta-pechino-2026-live-risultati-medaglie-oggi.shtml",
       "fonte": "Gazzetta — Nuoto e Pallanuoto",
-      "data_evento": "2026-12-02"
+      "data_evento": "2026-12-03"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Eurolega, in arrivo le franchigie: perché le licenze non saranno permanenti ma di lungo termine",
-      "link": "https://www.gazzetta.it/Eurolega/02-12-2026/basket-eurolega-le-franchigie-saranno-licenze-di-15-anni-piu-10-roma-e-napoli-aspettano.shtml",
-      "fonte": "Gazzetta — Basket",
+      "titolo": "Champions donne, doppio successo italiano: Conegliano domina a Dresda, Novara vince al tie-break",
+      "link": "https://www.gazzetta.it/Volley/02-12-2026/volley-femminile-conegliano-e-novara-vincono-in-champions-league-i-risultati.shtml",
+      "fonte": "Gazzetta — Volley",
       "data_evento": "2026-12-02"
     },
     {
@@ -36,26 +36,26 @@
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Tennis: Cobolli cambia coach assistant e preparatore",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/02/tennis-cobolli-cambia-coach-assistant-e-preparatore_64b3419f-c0aa-4942-aec4-399c5c027508.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-02"
+      "titolo": "Tiro a volo, Italia ambiziosa alle Finali di Coppa del Mondo di Roma",
+      "link": "https://www.oasport.it/2026/12/tiro-a-volo-italia-ambiziosa-alle-finali-di-coppa-del-mondo-di-roma/",
+      "fonte": "OA Sport — Tiro a volo",
+      "data_evento": "2026-12-03"
     },
     {
       "sottocategoria": "Mente e nicchia",
       "tipo": "notizia",
-      "titolo": "LIVE Gukesh-Sindarov, Mondiale scacchi 2026 in DIRETTA: si riflette ancora dopo la 40a",
-      "link": "https://www.oasport.it/2026/12/live-gukesh-sindarov-mondiale-scacchi-2026-in-diretta-luzbeko-puo-dare-la-spallata/",
+      "titolo": "LIVE Gukesh-Sindarov, Mondiale scacchi 2026 in DIRETTA: ottava partita da giro di boa, l’iridato riprova il recupero",
+      "link": "https://www.oasport.it/2026/12/live-gukesh-sindarov-mondiale-scacchi-2026-in-diretta-ottava-partita-da-giro-di-boa-liridato-riprova-il-recupero/",
       "fonte": "OA Sport — Scacchi",
-      "data_evento": "2026-12-02"
+      "data_evento": "2026-12-03"
     },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Sci: Paris e Franzoni all'esordio degli uomini jet a Beaver Creek",
-      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/02/sci-paris-e-franzoni-allesordio-degli-uomini-jet-a-beaver-creek_f93ef0a1-3eb1-402e-bd58-ac306af4f52c.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-02"
+      "titolo": "LIVE Sci alpino, Discesa Beaver Creek 2026 in DIRETTA: Franzoni e Paris ci provano, Alliod e Schieder per stupire con pettorali bassi",
+      "link": "https://www.oasport.it/2026/12/live-sci-alpino-discesa-beaver-creek-2026-in-diretta-franzoni-e-paris-sfidano-gli-svizzeri-sulla-birds-of-prey/",
+      "fonte": "OA Sport — Sport invernali",
+      "data_evento": "2026-12-03"
     },
     {
       "sottocategoria": "Equitazione e ippica",
