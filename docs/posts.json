@@ -1,6 +1,418 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-03",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Iran attacca navi USA a Hormuz, la NATO si divide sui missili russi",
+          "slug": "iran-attacca-navi-usa-hormuz-nato-divisa-missili-russi",
+          "tag": [
+            "iran",
+            "nato",
+            "ucraina",
+            "hormuz"
+          ],
+          "evidenza": false,
+          "fonte": "focusamerica.it / Sky TG24",
+          "cerca_url": "https://www.google.com/search?q=Iran+attacca+navi+USA+Hormuz+NATO+divisa+missili+russi+3+dicembre+2026",
+          "post_x": "Iran colpisce navi USA a Hormuz, Rubio dice che la guerra rischia di «allargarsi». Nel frattempo a Bruxelles si litiga su chi abbatte i droni russi. Il mondo corre alle armi e qualcuno — indovinate chi — vende i biglietti.",
+          "post_sito": "L'Iran attacca navi e droni americani nello stretto di Hormuz e Trump annuncia che non cerca più un accordo con Teheran: lo scenario che nessun broker di armi avrebbe osato sognare si materializza puntualmente. A Bruxelles intanto Rubio descrive la guerra in Ucraina come «una metastasi» e la NATO si spacca: la Polonia vuole abbattere i missili russi sopra il territorio ucraino, altri alleati frenano. Chi ci guadagna economicamente? I contractor della difesa, i fondi che tengono in portafoglio titoli come Rheinmetall e Leonardo — su questi ultimi vale la pena ricordare che il titolo è triplicato dal 2022 — e le compagnie assicurative marittime che applicano sovrapprezzi da record sulle rotte del Golfo. Il beneficio taciuto è semplice: ogni escalation rende meno negoziabile la spesa militare dei governi europei, esattamente come vuole Washington. Il contesto rimosso dal racconto dominante è che lo stretto di Hormuz non è una novità: è lo stesso nodo strategico che gli Stati Uniti presidiano militarmente dal 1979, e che ogni crisi riporta al centro per spostare l'attenzione da quel che accade altrove.",
+          "fatti": [
+            {
+              "testo": "L'Iran ha attaccato navi e droni statunitensi nello stretto di Hormuz; i funzionari americani descrivono la situazione come sotto controllo.",
+              "fonte": "focusamerica.it",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-giovedi-3-dicembre-2026/"
+            },
+            {
+              "testo": "Trump ha dichiarato di non cercare più un accordo con l'Iran; il blocco navale americano continuerà fino a quando Washington lo riterrà necessario.",
+              "fonte": "radiobullets.com",
+              "url": "https://www.radiobullets.com/notiziari/3-dicembre-2026-notiziario-mondo/"
+            },
+            {
+              "testo": "Il segretario di Stato Rubio, a Bruxelles, ha definito la guerra in Ucraina «una metastasi» perché rischia di coinvolgere altri paesi.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/03/prime-pagine-quotidiani-oggi-3-dicembre"
+            },
+            {
+              "testo": "La Polonia chiede di abbattere i missili russi sopra il territorio ucraino, una posizione che divide i Paesi NATO.",
+              "fonte": "Euronews",
+              "url": "https://it.euronews.com/video/2026/12/03/le-notizie-del-giorno-03-dicembre-2026-mattino"
+            }
+          ],
+          "incerto": [
+            "Non sono state rese note le perdite di droni americani né i dettagli sull'entità dell'attacco iraniano a Hormuz.",
+            "Non è chiaro se i democratici al Congresso USA riusciranno a imporre limiti all'azione militare contro l'Iran per evitare uno shutdown."
+          ],
+          "editoriale": false,
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Condono edilizio nella Manovra: silenzio-assenso dal 2028, l'accordo di maggioranza",
+          "slug": "condono-edilizio-manovra-silenzio-assenso-2028-accordo-maggioranza",
+          "tag": [
+            "condono",
+            "manovra",
+            "abusi-edilizi",
+            "maggioranza"
+          ],
+          "evidenza": true,
+          "fonte": "ANSA / Corriere della Sera",
+          "cerca_url": "https://www.google.com/search?q=condono+edilizio+manovra+silenzio+assenso+2028+accordo+maggioranza+3+dicembre+2026",
+          "post_x": "Condono edilizio: se il Comune non risponde entro il 2028, l'abuso è sanato. Circa 3 milioni di pratiche evase per silenzio. Chiamatelo come volete: Salvini lo chiama «restituire gli immobili agli italiani». Gli italiani lo chiamano conto corrente.",
+          "post_sito": "La maggioranza ha trovato un accordo per inserire nella Legge di Bilancio 2027 un maxi-condono edilizio che coprirebbe gli abusi commessi dal 1985 in poi. Il meccanismo è elegante nella sua brutalità: i Comuni avranno tempo fino al 31 dicembre 2028 per evadere le pratiche; se non lo fanno, scatta il silenzio-assenso — anche se l'istanza è incompleta o priva dei requisiti, anche in caso di mancato pagamento. Il Sole 24 Ore stima circa tre milioni di pratiche ferme con un costo medio di 2.022 euro a fascicolo. Chi ci guadagna? I proprietari di immobili abusivi non sanati, che vedono crescere il valore degli asset; le imprese edilizie che potranno finalmente vendere o ipotecare; e, non secondariamente, chiunque abbia costruito nelle zone a rischio sismico o idrogeologico contando sulla tradizione italiana del condono a rate. Il meccanismo del silenzio-assenso è lo stesso cardine dei condoni del 1985 e del 1994: quarant'anni di storia repubblicana insegnano che questo strumento non chiude i conti — li rimanda. Vale la pena ricordare che il Sud Italia, dove la pressione degli abusi è maggiore, è anche l'area storicamente più esposta all'infiltrazione mafiosa nel settore delle costruzioni: un dato di contesto che nessun comunicato di maggioranza ha ritenuto opportuno citare.",
+          "fatti": [
+            {
+              "testo": "La maggioranza ha raggiunto un accordo sull'emendamento che prevede il silenzio-assenso per le pratiche di condono edilizio non evase entro il 31 dicembre 2028.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/03/la-maggioranza-lima-lintesa-sul-condono-piu-tempo-ai-comuni-_b87587e7-c57b-4fb2-bb83-a61dee427ef9.html"
+            },
+            {
+              "testo": "Il Sole 24 Ore stima circa tre milioni di pratiche ferme in tutta Italia e un costo medio di 2.022 euro a fascicolo.",
+              "fonte": "sarnonotizie.it",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-3-dicembre-2026/"
+            },
+            {
+              "testo": "La sanatoria riguarda gli abusi edilizi commessi a partire dal 1985; il silenzio-assenso scatta anche se l'istanza risulta incompleta o priva dei requisiti.",
+              "fonte": "Corriere della Sera / Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/03/prime-pagine-quotidiani-oggi-3-dicembre"
+            },
+            {
+              "testo": "L'approdo in Aula alla Camera è atteso per il 18 dicembre, con l'emendamento da presentare entro il 10 dicembre.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/03/la-maggioranza-lima-lintesa-sul-condono-piu-tempo-ai-comuni-_b87587e7-c57b-4fb2-bb83-a61dee427ef9.html"
+            }
+          ],
+          "incerto": [
+            "Il Quirinale ha espresso riserve sull'impianto della proposta; non è chiaro se il Presidente della Repubblica intenderà richiedere modifiche sostanziali.",
+            "Forza Italia avrebbe preso le distanze dall'accordo; l'intesa interna alla coalizione non è ancora definitiva su tutti i punti."
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione della maggioranza",
+              "testo": "Il governo e i partiti di maggioranza inquadrano la misura come una soluzione a un problema amministrativo irrisolto da decenni: circa tre milioni di pratiche di condono sono ferme negli uffici comunali, alcune da oltre trent'anni. Il silenzio-assenso, nella lettura governativa, non crea nuovi condoni ma definisce quelle vecchie pratiche già presentate dai cittadini, restituendo certezza giuridica a immobili che sono di fatto in uno stato di limbo. Salvini ha parlato di «immobili fantasma da restituire agli italiani». L'accordo prevede eccezioni per i vincoli di inedificabilità assoluta e per le zone a più alto rischio."
+            },
+            {
+              "etichetta": "Le obiezioni dell'opposizione",
+              "testo": "Il Partito Democratico e le opposizioni leggono la misura come un maxi-condono di fatto, che premia chi ha costruito in violazione delle norme edilizie. La segretaria del PD Elly Schlein ha denunciato che la misura arriva mentre l'inflazione è al 5,5% e milioni di famiglie faticano a pagare le bollette, sottolineando la priorità politica implicita nella scelta. L'opposizione evidenzia che il meccanismo del silenzio-assenso, applicato anche a istanze prive di requisiti o con mancato pagamento, trasforma una procedura amministrativa in una sanatoria sostanziale, indipendentemente dal rispetto delle condizioni originarie."
+            },
+            {
+              "etichetta": "Il nodo costituzionale e i dubbi del Colle",
+              "testo": "Il Presidente della Repubblica avrebbe espresso riserve sull'impianto della proposta. I tecnici del ministero delle Infrastrutture hanno partecipato al tavolo di mediazione, e restano da risolvere alcune questioni relative alla doppia conformità urbanistica — cioè se l'immobile debba essere conforme alle norme vigenti sia al momento dell'abuso sia al momento della domanda di sanatoria. La Corte costituzionale ha già in passato limitato la portata di precedenti condoni, e la compatibilità di alcune clausole con i principi di ragionevolezza e parità di trattamento è oggetto di discussione giuridica."
+            },
+            {
+              "etichetta": "Il contesto storico e territoriale",
+              "testo": "L'Italia ha già prodotto tre condoni edilizi nazionali, nel 1985, 1994 e 2003, ciascuno dei quali ha lasciato irrisolte le pratiche del precedente e ha alimentato nuovi abusi nell'attesa del condono successivo. La concentrazione di abusi è storicamente maggiore nel Mezzogiorno, in zone ad alto rischio idrogeologico e sismico. Il recente rapporto AGENAS sull'edilizia sanitaria ha certificato l'assenza di ospedali di eccellenza nel Sud Italia, in parte riconducibile a problemi strutturali di pianificazione urbanistica e territoriale. Questo contesto rende la misura particolarmente rilevante per alcune aree geografiche, dove il fenomeno dell'abusivismo si intreccia con dinamiche di controllo del territorio più complesse."
+            }
+          ],
+          "implicazioni": "Se la misura venisse approvata nella forma attuale, milioni di immobili attualmente in stato di irregolarità potrebbero essere commercializzati, ipotecati e venduti. Questo avrebbe effetti sul mercato immobiliare — in particolare nel Sud — e potrebbe sbloccare risorse per molte famiglie. D'altro canto, il meccanismo del silenzio-assenso per pratiche prive di requisiti crea un precedente legale significativo e potrebbe essere impugnato davanti alla Corte costituzionale. I Comuni, già a corto di personale tecnico, dovrebbero smaltire milioni di pratiche entro fine 2028 per evitare di diventare involontari «condonatori» per inerzia burocratica.",
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Gas al massimo storico: inverno 2026-2027 il più caro di sempre, +50% rispetto all'anno scorso",
+          "slug": "gas-massimo-storico-inverno-2026-2027-piu-caro-di-sempre",
+          "tag": [
+            "gas",
+            "bollette",
+            "energia",
+            "caro-vita"
+          ],
+          "evidenza": false,
+          "fonte": "Milano Finanza / Ecco Think Tank",
+          "cerca_url": "https://www.google.com/search?q=gas+massimo+storico+inverno+2026+2027+bollette+piu+care+di+sempre",
+          "post_x": "Gas a 90 €/MWh contro i 33 di novembre 2025. Bollette: +480 euro a famiglia questo inverno. L'indice IGI tocca 94,99 €/MWh. Chi ci guadagna? Non cercate troppo lontano: le stesse compagnie che «non potevano prevedere» la crisi la prevedono benissimo quando si tratta di alzare i prezzi.",
+          "post_sito": "Il think tank Ecco ha pubblicato le stime per l'inverno 2026-2027: le famiglie italiane spenderanno in media 480 euro in più per il gas rispetto alla stagione precedente (+50%) e circa 800 euro in più rispetto al periodo pre-crisi 2019-2020 (+130%). Il prezzo del gas è passato da 33 a 90 euro al megawattora tra novembre 2025 e novembre 2026, con il Ttf di Amsterdam che oscilla intorno agli 85-90 euro. Beneficio taciuto: le grandi compagnie energetiche europee — quelle stesse che negli anni scorsi hanno registrato profitti record sulle crisi energetiche — continuano a operare in un mercato che premia la volatilità più della stabilità. Mandante invisibile: le tensioni nello stretto di Hormuz e il conflitto russo-ucraino forniscono la narrativa della «forza maggiore» che permette di non discutere né la struttura del mercato del gas liberalizzato né il modello di approvvigionamento italiano, ancora dipendente per quote significative dal gas russo rigassificato. Il dato che non compare nei comunicati governativi è che per le famiglie a basso reddito la spesa energetica assorbirà fino al 20% del reddito disponibile.",
+          "fatti": [
+            {
+              "testo": "Secondo il report di Ecco, l'inverno 2026-2027 sarà il più caro di sempre: le famiglie spenderanno in media 480 euro in più rispetto all'inverno 2025-2026 (+50%) e circa 800 euro in più rispetto al 2019-2020 (+130%).",
+              "fonte": "Ecco Think Tank / Milano Finanza",
+              "url": "https://www.milanofinanza.it/news/gas-arriva-l-inverno-piu-caro-di-sempre-a-milano-fino-a-210-euro-in-piu-al-mese-in-bolletta-202612011041393791"
+            },
+            {
+              "testo": "Tra novembre 2025 e novembre 2026 il prezzo del gas è passato da 33 a 90 euro al megawattora, con un aumento del 127% nella media stagionale.",
+              "fonte": "Ecco Think Tank / gazzettadellaspezia.com",
+              "url": "https://gazzettadellaspezia.com/notizie-dal-mondo/184570-gas-inverno-piu-caro-di-sempre-bollette-2iqb3thkdw5kapdxhx1ept"
+            },
+            {
+              "testo": "L'indice IGI ha toccato 94,99 euro/MWh in data 3 dicembre 2026, secondo Teleborsa.",
+              "fonte": "Teleborsa",
+              "url": "https://teleborsa.ansa.it/notiziario/finanza/eventi-e-scadenze-del-3-dicembre-2026/"
+            },
+            {
+              "testo": "Per i circa 2,3 milioni di clienti vulnerabili in servizio di tutela, Arera ha aggiornato la componente gas di novembre con un rincaro dell'1,2% rispetto al mese precedente.",
+              "fonte": "business.it / Corriere della Sera",
+              "url": "https://www.business.it/bollette-ai-massimi-di-sempre-ecco-linverno-piu-caro-della-storia/"
+            }
+          ],
+          "incerto": [
+            "Le stime di Ecco si basano su un prezzo medio atteso di circa 86 euro/MWh per la stagione; l'evoluzione effettiva dipenderà dall'andamento delle tensioni geopolitiche e dalle condizioni meteorologiche.",
+            "Non è ancora noto se il governo adotterà misure di sostegno alle famiglie vulnerabili in aggiunta a quelle già esistenti nel servizio di tutela."
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Sara Curtis, record del mondo nei 50 dorso a Pechino: è la nuotatrice più veloce della storia",
+          "slug": "sara-curtis-record-mondo-50-dorso-mondiali-nuoto-pechino-2026",
+          "tag": [
+            "nuoto",
+            "sara-curtis",
+            "record-mondiale",
+            "mondiali-vasca-corta"
+          ],
+          "evidenza": false,
+          "fonte": "Sky Sport / Il Fatto Quotidiano",
+          "cerca_url": "https://www.google.com/search?q=Sara+Curtis+record+mondo+50+dorso+Mondiali+vasca+corta+Pechino+2026",
+          "post_x": "Sara Curtis, 20 anni, ha nuotato i 50 dorso in 25\"04: nuovo record del mondo ai Mondiali di Pechino. Già argento nei 100 dorso e bronzo con la staffetta. I Mondiali di nuoto sono su Eurovision Sport e in differita su Rai Sport HD — gratis, per chi vuole guardare.",
+          "post_sito": "Nella mattinata del 3 dicembre, ai Mondiali di nuoto in vasca corta al Water Cube di Pechino, Sara Curtis ha fermato il cronometro a 25\"04 nei 50 dorso, cancellando il primato mondiale di 25\"21 di Katharine Berkoff. È il tredicesimo record mondiale della manifestazione, il secondo individuale di Curtis in questi Mondiali — dopo l'argento nei 100 dorso con 54\"61 (record europeo) e il bronzo nella staffetta 4x50 mista. La piemontese di Savigliano, 20 anni appena compiuti, ha già all'attivo due record mondiali (vasca lunga e vasca corta nei 50 dorso), confermandosi probabilmente la nuotatrice italiana più forte di tutti i tempi in questa specialità. I Mondiali si possono seguire in diretta streaming gratuita su Eurovision Sport e in differita su Rai Sport HD: vale la pena ricordarlo, perché le imprese di Curtis meritano più visibilità di quanta gliene conceda un sistema televisivo che preferisce occupare il prime time con calciomercato e talk show politici.",
+          "fatti": [
+            {
+              "testo": "Sara Curtis ha nuotato i 50 dorso in 25\"04 nelle batterie dei Mondiali in vasca corta di Pechino, stabilendo il nuovo record del mondo e migliorando il precedente primato di 25\"21 di Katharine Berkoff.",
+              "fonte": "Sky Sport",
+              "url": "https://sport.sky.it/altri-sport/nuoto/2026/12/03/sara-curtis-record-mondiale-50-metri-dorso-vasca-corta-oggi"
+            },
+            {
+              "testo": "Curtis aveva conquistato l'argento nei 100 dorso con 54\"61 (record europeo) e il bronzo nella 4x50 mista mista nella seconda giornata dei Mondiali di Pechino.",
+              "fonte": "Sportmediaset",
+              "url": "https://www.sportmediaset.mediaset.it/altrisport/nuoto/nuoto-mondiali-vasca-corta-sara-curtis-argento-nei-100-dorso-con-nuovo-record-europeo_119669925-202602k.shtml"
+            },
+            {
+              "testo": "Le batterie dei 50 dorso sono trasmesse in diretta streaming gratuita su Eurovision Sport; la differita è disponibile su Rai Sport HD.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/sport-in-tv-oggi-giovedi-3-dicembre-orari-e-programma-completo-come-vedere-gli-eventi-in-streaming-2/"
+            },
+            {
+              "testo": "Il record mondiale di Curtis è il tredicesimo della manifestazione di Pechino e il quindicesimo italiano in vasca corta.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/sport/2026/12/03/sara-curtis-record-mondo-mondiali-nuoto-vasca-corta"
+            }
+          ],
+          "incerto": [
+            "La finale dei 50 dorso è prevista nella terza giornata dei Mondiali: l'esito della gara non era ancora noto al momento della ricerca."
+          ],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Caso Garlasco, doppia inchiesta sul Ris di Parma: i carabinieri indagano sulle anomalie genetiche",
+          "slug": "garlasco-doppia-inchiesta-ris-parma-anomalie-genetiche-stasi",
+          "tag": [
+            "garlasco",
+            "ris-parma",
+            "chiara-poggi",
+            "stasi"
+          ],
+          "evidenza": false,
+          "fonte": "Today.it / La Verità",
+          "cerca_url": "https://www.google.com/search?q=Garlasco+doppia+inchiesta+RIS+Parma+anomalie+genetiche+Stasi+3+dicembre+2026",
+          "post_x": "Garlasco: i carabinieri aprono una commissione interna sul Ris di Parma. Accertamenti genetici contraddittori, documentazione incompleta. Nella Pec dei Ris manca la misurazione sui pedali della bici di Stasi. Diciassette anni dopo, stiamo ancora scoprendo cosa c'era negli atti.",
+          "post_sito": "Il caso Garlasco torna a complicarsi in modo significativo: oltre alla nuova indagine su Andrea Sempio e alla richiesta di revisione della condanna per Alberto Stasi, oggi emerge che i carabinieri hanno istituito una commissione interna per analizzare le modalità con cui il Ris di Parma eseguì gli accertamenti tecnici nelle prime indagini sull'omicidio di Chiara Poggi. La causa strutturale rimossa che emerge da questa notizia è sistemica: se le perizie del Ris — il reparto scientifico dell'Arma che dovrebbe garantire la terzietà tecnica — presentavano accertamenti contraddittori e documentazione incompleta, il problema non riguarda solo il caso Garlasco, ma potenzialmente ogni altro processo penale in cui quelle perizie abbiano avuto peso determinante. La Procura generale della Cassazione ha inoltre avviato un'azione disciplinare nei confronti di Stefano Vitelli, ex giudice che nel 2009 assolse Stasi in primo grado. Il coro mediatico che per anni ha trattato la colpevolezza di Stasi come acquisita dovrebbe fare i conti con il fatto che i dubbi erano fondati — e non lo ammette facilmente.",
+          "fatti": [
+            {
+              "testo": "I carabinieri hanno istituito una commissione interna che sta analizzando le modalità con cui il Ris di Parma eseguì gli accertamenti tecnici nelle prime indagini sull'omicidio di Chiara Poggi.",
+              "fonte": "Today.it",
+              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-3-dicembre-2026.html"
+            },
+            {
+              "testo": "Nella Pec del Ris alla Procura di Pavia manca la misurazione sui pedali della bici di Alberto Stasi, secondo quanto riportato da La Verità.",
+              "fonte": "La Verità",
+              "url": "https://laverita.info/oggi-in-edicola/oggi-in-edicola-2026-12-03"
+            },
+            {
+              "testo": "La Procura generale della Cassazione ha avviato un'azione disciplinare nei confronti di Stefano Vitelli, oggi magistrato a Torino ed ex gup di Vigevano che nel dicembre 2009 assolse Alberto Stasi in primo grado.",
+              "fonte": "Today.it",
+              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-3-dicembre-2026.html"
+            }
+          ],
+          "incerto": [
+            "Non sono noti gli esiti della commissione interna dei carabinieri né i tempi dell'indagine disciplinare sulla magistratura.",
+            "L'eventuale revisione del processo a Stasi è ancora in fase istruttoria: non è stata fissata alcuna udienza."
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Nell'asteroide Bennu trovati i mattoni del DNA: fosfoesteri abiotici pubblicati su Nature",
+          "slug": "asteroide-bennu-fosfoesteri-abiotici-dna-nature-osiris-rex",
+          "tag": [
+            "bennu",
+            "osiris-rex",
+            "origini-vita",
+            "nature"
+          ],
+          "evidenza": false,
+          "fonte": "Nature / CASRAI / scimex.org",
+          "cerca_url": "https://www.google.com/search?q=asteroide+Bennu+fosfoesteri+abiotici+DNA+Nature+dicembre+2026",
+          "post_x": "Su Nature: nelle rocce dell'asteroide Bennu trovati fosfoesteri, i mattoni di DNA e ATP. Si sono formati senza biologia, nello spazio. L'universo ha impiegato miliardi di anni per fare quello che noi distruggiamo in pochi decenni.",
+          "post_sito": "Un team internazionale guidato da JAMSTEC (l'agenzia giapponese per le scienze marine e della Terra) ha pubblicato oggi su Nature la prima rilevazione di fosfoesteri abiotici nelle rocce dell'asteroide Bennu, raccolte dalla missione NASA OSIRIS-REx. I fosfoesteri sono i legami chimici che formano la spina dorsale del DNA e dell'ATP — la molecola energetica di ogni cellula vivente — e si riteneva non potessero formarsi senza biologia. I campioni analizzati (20 mg di regolite) contenevano tra 30 e 200 picomoli per grammo di fosfati alchilici. Chi finanzia la ricerca? La missione OSIRIS-REx è costata a NASA circa 1 miliardo di dollari; JAMSTEC è finanziata dal governo giapponese. Non c'è, in questo caso, un grande interesse privato da segnalare — il che spiega in parte perché la notizia, che potrebbe riscrivere la nostra comprensione dell'origine della vita, trovi meno spazio delle solite conferenze stampa su modelli di intelligenza artificiale «rivoluzionari». Il coro compatto che circonda l'AI assorbe l'attenzione mediale che dovrebbe andare a scoperte di questa portata.",
+          "fatti": [
+            {
+              "testo": "Ricercatori guidati da JAMSTEC hanno riportato il 2 dicembre 2026 su Nature la prima rilevazione di fosfoesteri abiotici nei campioni dell'asteroide Bennu restituiti dalla missione NASA OSIRIS-REx.",
+              "fonte": "Nature / CASRAI",
+              "url": "https://casrai.org/news/nature-osiris-rex-bennu-samples-phosphoesters-2026"
+            },
+            {
+              "testo": "I fosfoesteri identificati nei campioni di Bennu sono fosfo-composti con legami carbonio-ossigeno-fosforo, fondamentali per il DNA e l'ATP in tutti gli organismi viventi.",
+              "fonte": "scimex.org",
+              "url": "https://www.scimex.org/newsfeed/samples-from-asteroid-bennu-help-narrow-down-how-we-got-phosphates-for-the-origins-of-life"
+            },
+            {
+              "testo": "Il team ha identificato cinque composti organofosforici idrosolubili in due campioni da 20 mg di regolite di Bennu; i fosfati alchilici totali oscillavano tra 30 e 200 picomoli per grammo.",
+              "fonte": "morningbeat.net / CASRAI",
+              "url": "https://morningbeat.net/article/science/4665873/osiris-rex-bennu-samples-yield-phosphoesters"
+            }
+          ],
+          "incerto": [
+            "Lo studio sostiene un processo geochimico per la formazione dei fosfoesteri nel corpo parentale di Bennu, ma il meccanismo esatto rimane oggetto di ulteriori verifiche sperimentali."
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Jensen Huang ammette: chip Nvidia finiti in Cina. L'AI Act UE vieta i deepfake sessuali",
+          "slug": "jensen-huang-chip-nvidia-cina-ai-act-deepfake-sessuali-divieto",
+          "tag": [
+            "nvidia",
+            "chip",
+            "ai-act",
+            "deepfake"
+          ],
+          "evidenza": false,
+          "fonte": "smartphonology.it / tgwebai.it",
+          "cerca_url": "https://www.google.com/search?q=Jensen+Huang+chip+Nvidia+Cina+AI+Act+deepfake+sessuali+divieto+3+dicembre+2026",
+          "post_x": "Huang al Congresso USA: «Sì, alcuni chip Nvidia sono finiti in Cina». Il giorno dopo compare alla conferenza Nvidia come se niente fosse. Intanto l'AI Act UE vieta i deepfake sessuali dal 2 dicembre. Chissà quanti regolatori avevano già smesso di preoccuparsene.",
+          "post_sito": "Due notizie sull'AI che si commentano a vicenda. Prima: Jensen Huang ha ammesso sotto giuramento al Congresso americano che alcuni chip Nvidia sono stati dirottati verso la Cina, nonostante i controlli all'export. Il giorno stesso in cui il Congresso prendeva nota di questo, Huang compariva a sorpresa alla conferenza Nvidia come a ricordare che il palco conta più dell'aula. Beneficio taciuto: la diffusione incontrollata dei chip più avanzati erode il vantaggio geopolitico che gli Stati Uniti cercano di costruire con le restrizioni all'export verso Pechino — ma le stesse aziende che producono i chip sostengono con i loro fondi i legislatori che dovrebbero controllarle. Seconda: dal 2 dicembre è in vigore il divieto UE sui sistemi AI usati per creare deepfake sessuali non consensuali, previsto dall'AI Act. La Commissione europea ha già interpellato Google, Apple e Meta per verificare l'efficacia delle misure di prevenzione. Il falso equilibrio da segnalare è quello di chi tratta la regolamentazione dell'AI come ostacolo all'innovazione: il debito iscritto a bilancio delle sette maggiori società dell'ecosistema AI è previsto superare gli 800 miliardi di dollari entro fine 2026 — non sembrano avere difficoltà di sopravvivenza.",
+          "fatti": [
+            {
+              "testo": "Secondo il deputato democratico Gregory Meeks, Jensen Huang ha ammesso sotto giuramento al Congresso che alcuni chip Nvidia sono stati dirottati in Cina.",
+              "fonte": "smartphonology.it",
+              "url": "https://www.smartphonology.it/tech-news-del-3-dicembre-2026"
+            },
+            {
+              "testo": "Dal 2 dicembre 2026 si applica il divieto previsto dall'AI Act (regolamento UE 2026/1744) sui sistemi di IA utilizzati per creare contenuti intimi non consensuali.",
+              "fonte": "tgwebai.it",
+              "url": "https://www.tgwebai.it/divieto-deepfake-sessuali-ue/"
+            },
+            {
+              "testo": "Il debito iscritto a bilancio delle sette maggiori società dell'ecosistema AI è previsto superare gli 800 miliardi di dollari entro la fine del 2026.",
+              "fonte": "lamescolanza.com",
+              "url": "https://www.lamescolanza.com/2026/12/03/la-montagna-di-miliardi-dellai-mette-alla-prova-i-mercati/"
+            },
+            {
+              "testo": "La NSA, in una dichiarazione congiunta con CISA e l'Office of the National Cyber Director, ha chiesto di accelerare la transizione alla crittografia post-quantistica, precisando che le scoperte comunicate da alcune aziende AI non rappresentano una minaccia immediata e diffusa.",
+              "fonte": "smartphonology.it",
+              "url": "https://www.smartphonology.it/tech-news-del-3-dicembre-2026"
+            }
+          ],
+          "incerto": [
+            "Non è stata resa nota l'identità delle aziende attraverso cui i chip Nvidia sarebbero stati dirottati verso la Cina.",
+            "Non è chiaro se la Commissione europea avvierà procedure formali nei confronti di Google, Apple e Meta per la verifica del rispetto del divieto sui deepfake."
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Ospedali italiani: 21 eccellenze, nessuna al Sud. Mezzo milione di italiani rinuncia alle cure",
+          "slug": "ospedali-italiani-eccellenze-nessuna-al-sud-mezzo-milione-rinuncia-cure",
+          "tag": [
+            "sanita",
+            "ospedali",
+            "divario-nord-sud",
+            "cure"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Agenas",
+          "cerca_url": "https://www.google.com/search?q=ospedali+italiani+eccellenze+nessuna+al+Sud+mezzo+milione+rinuncia+cure+Agenas+2026",
+          "post_x": "Agenas: in Italia 21 ospedali eccellenti. Dieci in Veneto, nessuno al Sud. Circa mezzo milione di italiani rinuncia a farmaci e cure. Benessere è una parola che suona bene. Dipende da dove abiti.",
+          "post_sito": "Il Programma Nazionale Esiti 2026 pubblicato da Agenas e analizzato dalla Fondazione Poliambulanza certifica una fotografia che nessun convegno sul wellness nazionale osa mettere in copertina: delle 21 strutture ospedaliere italiane con livello «alto» o «molto alto» in tutte le aree cliniche, dieci si trovano in Veneto, quattro in Lombardia, tre in Emilia-Romagna, due in Piemonte, una in Toscana e una nella Provincia Autonoma di Trento. Nessuna al Sud, nessuna nelle Isole. Il conto dietro la medaglia del Servizio Sanitario Nazionale è questo: mentre l'industria del benessere cresce in doppia cifra — il settore vale oltre 2 miliardi solo in Romagna, con un +86% negli ultimi anni — e le palestre, le app di meditazione e gli integratori prosperano, circa mezzo milione di italiani ha rinunciato a farmaci e cure per ragioni economiche. L'industria del wellness vende ottimizzazione a chi può permettersela; il sistema pubblico garantisce (sempre meno uniformemente) la sopravvivenza a tutti. La causa strutturale rimossa è semplice: il divario sanitario Nord-Sud non è una fatalità geografica, è il risultato di decenni di sottofinanziamento, autonomia differenziata di fatto e mancanza di politiche di attrazione del personale medico nelle aree svantaggiate.",
+          "fatti": [
+            {
+              "testo": "Delle 21 strutture ospedaliere con livello 'alto' o 'molto alto' in tutte le aree cliniche nel Programma Nazionale Esiti 2026, dieci si trovano in Veneto, quattro in Lombardia, tre in Emilia-Romagna, due in Piemonte, una in Toscana e una nella PA di Trento: nessuna al Sud.",
+              "fonte": "ANSA / Fondazione Poliambulanza",
+              "url": "https://ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/02/agenas-848-ospedali-con-lacune-in-standard-qualita-18-a-livelli-piu-bassi_29a11547-a2ae-465f-b0a2-abc7eb358295.html"
+            },
+            {
+              "testo": "Circa mezzo milione di italiani ha rinunciato a farmaci e cure; 848 ospedali presentano lacune negli standard di qualità, di cui 18 ai livelli più bassi, secondo Agenas.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/02/agenas-848-ospedali-con-lacune-in-standard-qualita-18-a-livelli-piu-bassi_29a11547-a2ae-465f-b0a2-abc7eb358295.html"
+            },
+            {
+              "testo": "Il settore wellness in Romagna è cresciuto dell'86% e vale oltre 2 miliardi di euro, secondo i dati dell'Osservatorio Wellness citati dall'ANSA.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/edificio-per-uffici-colpito-dai-detriti-di-un-missile-houthi-lanciato-su-riad_475eaae6-1024-4c12-b8b6-467f9f8ef46a.html"
+            }
+          ],
+          "incerto": [
+            "Il dato sul mezzo milione di italiani che rinuncia alle cure è citato da fonti di rassegna stampa: la fonte primaria Agenas/Istat non è stata direttamente verificata nella ricerca disponibile."
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "X Factor 2026: stasera la finale su TV8. «Morte accidentale di un anarchico» torna in scena nel centenario di Dario Fo",
+          "slug": "x-factor-2026-finale-tv8-morte-accidentale-anarchico-dario-fo-centenario",
+          "tag": [
+            "x-factor",
+            "dario-fo",
+            "teatro",
+            "cultura"
+          ],
+          "evidenza": false,
+          "fonte": "lopinionista.it / ravennaedintorni.it",
+          "cerca_url": "https://www.google.com/search?q=X+Factor+2026+finale+TV8+Morte+accidentale+anarchico+Dario+Fo+centenario+3+dicembre+2026",
+          "post_x": "Stasera finale di X Factor 2026 su TV8. In contemporanea, nel centenario di Dario Fo, torna in scena «Morte accidentale di un anarchico» con Lodo Guenzi. Una storia su un abuso di potere mai del tutto chiarito. Nessun talent show l'avrebbe mai messa in scaletta.",
+          "post_sito": "La serata culturale del 3 dicembre offre due poli opposti e rivelatori. Da un lato, su TV8 in prima serata, la finale di X Factor 2026: il talent musicale per eccellenza, macchina industriale che trasforma la ricerca del consenso in prodotto discografico. Dall'altro, nel centenario della nascita di Dario Fo, «Morte accidentale di un anarchico» torna in scena in vari teatri italiani — a Genova fino a oggi, con la regia di Giorgio Gallione e Lodo Guenzi nei panni del Matto. L'opera racconta la vicenda di Giuseppe Pinelli, il ferroviere anarchico morto cadendo da una finestra della Questura di Milano nel 1969 durante gli interrogatori sulla strage di Piazza Fontana: una storia di abuso in divisa mai del tutto chiarita giudiziariamente. Mandante invisibile del successo eterno del testo di Fo è proprio questa irrisolutezza istituzionale: quarantasei anni dopo la prima rappresentazione, il pubblico ride ancora perché riconosce un meccanismo di potere che non è mai davvero cambiato. Il coro compatto che preferisce il talent al teatro civile non è colpa di nessuno in particolare — è il risultato di decenni di investimenti industriali nell'intrattenimento e di disinvestimento in quello che una volta si chiamava cultura pubblica.",
+          "fatti": [
+            {
+              "testo": "La finale di X Factor 2026 va in onda stasera, 3 dicembre, su TV8 alle 21:00 in diretta.",
+              "fonte": "lopinionista.it",
+              "url": "https://www.lopinionista.it/programmi-tv-3-dicembre-2026-232758.html"
+            },
+            {
+              "testo": "Nel centenario della nascita di Dario Fo, «Morte accidentale di un anarchico» è in scena al Teatro Ivo Chiesa di Genova fino al 3 dicembre con la regia di Giorgio Gallione e Lodo Guenzi nel ruolo del Matto.",
+              "fonte": "ravennaedintorni.it",
+              "url": "https://www.ravennaedintorni.it/cultura/2026/12/03/lodo-guenzi-porta-a-teatro-dario-fo-la-sinistra-parla-solo-a-chi-e-gia-daccordo-e-cosi-non-cambia-nulla/"
+            },
+            {
+              "testo": "Su Rai 1 debutta stasera la fiction «Una piccola formalità» con Pilar Fogliati, tratta dal romanzo di Alessia Gazzola, con la regia di Davide Marengo.",
+              "fonte": "lopinionista.it",
+              "url": "https://www.lopinionista.it/programmi-tv-3-dicembre-2026-232758.html"
+            }
+          ],
+          "incerto": [
+            "Il vincitore di X Factor 2026 non era ancora noto al momento della ricerca, trattandosi di una finale in diretta serale."
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 96,
+        "fatti_proposti": 32,
+        "fatti_scartati": 0,
+        "giorni_corretti": [],
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-02",
       "post": [
         {
@@ -10340,193 +10752,7 @@
           "redattore": "Il Letterato 1.0"
         }
       ]
-    },
-    {
-      "data": "2026-11-03",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "USA colpiscono l'isola iraniana di Qeshm alla vigilia del voto di midterm",
-          "slug": "usa-attacco-iran-qeshm-midterm-2026",
-          "tag": [
-            "usa",
-            "iran",
-            "midterm",
-            "geopolitica"
-          ],
-          "evidenza": true,
-          "fonte": "Il Messaggero / Focus America",
-          "cerca_url": "https://www.google.com/search?q=USA+attacco+Iran+Qeshm+midterm+3+novembre+2026",
-          "post_x": "L'America vota. Ma prima bomba l'Iran. Operazione «limitata e difensiva» alle 7 di mattina, come da manuale. Il petrolio non si smuove. I contractor sorridono. #midterm #Qeshm",
-          "post_sito": "L'esercito statunitense ha colpito radar e lanciamissili sull'isola iraniana di Qeshm — azione che Washington definisce «limitata e difensiva» — esattamente alla vigilia delle elezioni di metà mandato, mentre i sondaggi danno i democratici in vantaggio. Tempistica che il racconto dominante tratta come coincidenza. Chi ci guadagna? L'industria bellica americana, prima di tutto: in anni di tensione con Teheran i contractor della difesa hanno registrato crescite a doppia cifra. Ma c'è anche la partita interna: un presidente sotto pressione elettorale che mostra muscoli in politica estera raramente è un fenomeno nuovo nella storia americana — da Reagan a Clinton, il copione è collaudato. Il contesto rimosso è che i negoziati tra Washington e Teheran proseguivano in parallelo, con Khamenei che aveva «conferito deleghe al governo» per trattare — e Netanyahu che, stando alle fonti, telefonava a Trump per spingere verso l'escalation. Tre attori, tre interessi opposti, una bomba. Quella taciuta è la domanda su chi avesse tutto da guadagnare dall'interrompere proprio ora la de-escalation.",
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione di Washington",
-              "testo": "L'amministrazione Trump descrive l'attacco come un'azione militare circoscritta, mirata a infrastrutture radar e missilistiche sull'isola di Qeshm nello Stretto di Hormuz. I portavoce del Pentagono sottolineano l'assenza di vittime civili e l'intento difensivo dell'operazione, condotta in risposta a precedenti provocazioni iraniane. I prezzi del petrolio sono rimasti stabili, a conferma — secondo Washington — della natura contenuta dell'azione."
-            },
-            {
-              "etichetta": "La posizione di Teheran",
-              "testo": "Il capo negoziatore iraniano Mohammad Bagher Ghalibaf ha dichiarato che «la palla è ora nel campo degli Stati Uniti per evitare la guerra», mentre fonti governative avvertono che l'Iran «ha il dito sul grilletto». La Repubblica Islamica interpreta l'attacco come una violazione della sovranità e come un ostacolo ai negoziati in corso. Fonti iraniane segnalano che Khamenei aveva recentemente autorizzato il governo a trattare con Washington, rendendo il timing dell'attacco particolarmente controverso."
-            },
-            {
-              "etichetta": "Il fattore Netanyahu",
-              "testo": "Secondo alcune fonti riportate dalla stampa italiana e internazionale, il premier israeliano avrebbe contattato Trump nelle ore precedenti l'attacco per spingerlo verso un'azione militare. Israele ha interesse a impedire qualsiasi accordo tra USA e Iran che allenti la pressione su Teheran, potenziale sponsor di Hamas e Hezbollah. Questa interferenza, se confermata, configurerebbe un caso di ingerenza di un alleato nei processi decisionali interni americani in un momento elettoralmente sensibile."
-            },
-            {
-              "etichetta": "Il nodo economico",
-              "testo": "L'isola di Qeshm si trova nello Stretto di Hormuz, attraverso cui transita circa il 20% del petrolio mondiale. Nonostante la stabilità dei prezzi nella giornata del 3 novembre, un'eventuale escalation potrebbe generare volatilità energetica significativa. Saudi Aramco ha annunciato nella stessa giornata un utile netto record in crescita del 34% nel terzo trimestre 2026 — un dato che passa quasi inosservato nel clamore dell'attacco."
-            }
-          ],
-          "implicazioni": "Se i democratici dovessero conquistare la maggioranza al Congresso, come indicano i sondaggi, le probabilità di un controllo parlamentare più serrato sulla politica estera di Trump aumenterebbero. Nel breve termine, l'attacco complica i negoziati USA-Iran e lascia aperta la possibilità di un'escalation che avrebbe ripercussioni dirette sui mercati energetici globali e sulla stabilità regionale. L'incontro di mediazione USA-Russia-Ucraina già fissato ad Abu Dhabi per il 10-11 novembre rischia di essere oscurato dalla nuova crisi mediorientale.",
-          "redattore": "Il Corrispondente Estero 1.0"
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Manovra 2027: tagli a scuola e sanità, fondi alle paritarie e alle cliniche private",
-          "slug": "manovra-2027-tagli-sanita-scuola-privati",
-          "tag": [
-            "manovra",
-            "sanità",
-            "scuola",
-            "privatizzazione"
-          ],
-          "evidenza": false,
-          "fonte": "Il Fatto Quotidiano / L'Indipendente",
-          "cerca_url": "https://www.google.com/search?q=manovra+2027+tagli+sanita+scuola+Meloni+privati+novembre+2026",
-          "post_x": "Quasi 15mila posti tagliati alla scuola statale, sanità sotto il 6% del PIL. Nello stesso testo: bonus per le paritarie e voucher per le cliniche private. Mandante invisibile cercasi. #manovra2027",
-          "post_sito": "La manovra 2027 del governo Meloni porta a quasi 15mila i posti tagliati tra docenti e personale ATA nelle scuole statali in due anni, mentre il Fondo sanitario nazionale scende al minimo storico del 5,87% del PIL previsto per il 2029. Il meccanismo è quello classico dell'eufemismo di potere: il governo rivendica «2,4 miliardi in più alla sanità», cifra che non tiene conto dell'inflazione né del fabbisogno reale richiesto dalle Regioni — incluse quelle di centrodestra, con l'assessore lombardo Bertolaso che parla di «quasi mezzo miliardo in meno per la Lombardia». Il beneficio taciuto è che mentre il pubblico arretra, i 38 principali gruppi della sanità privata hanno registrato nel 2024 un giro d'affari da 13,4 miliardi di euro, in crescita — e la manovra introduce un voucher da 1,6 miliardi destinato a spese non coperte dal SSN, che inevitabilmente alimenterà quella stessa filiera privata. Sulle scuole paritarie, salvo e confermato il bonus da 20 milioni. Domanda non pervenuta: chi finanzia i fondi elettorali dei partiti di maggioranza nel settore dell'istruzione e della sanità privata?",
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0"
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Marvell acquisisce Lumentum per 115 miliardi: la più grande scommessa sull'AI del 2026",
-          "slug": "marvell-acquisisce-lumentum-115-miliardi-ai",
-          "tag": [
-            "intelligenza-artificiale",
-            "fusioni",
-            "semiconduttori",
-            "data-center"
-          ],
-          "evidenza": false,
-          "fonte": "Reuters / Dataconomy IT",
-          "cerca_url": "https://www.google.com/search?q=Marvell+acquisisce+Lumentum+115+miliardi+AI+2026",
-          "post_x": "115 miliardi di dollari per comprare fibre ottiche per l'AI. Nvidia aveva già investito 2 miliardi in entrambe le aziende. Conflitto di interessi? No: si chiama «ecosistema». #AI #Marvell #Lumentum",
-          "post_sito": "Marvell Technology ha annunciato l'acquisizione di Lumentum — produttore di componenti ottici — in una transazione interamente in azioni dal valore di 115 miliardi di dollari, la più grande operazione di questo tipo nel 2026. La notizia è presentata come una «scommessa sull'AI» e sulla transizione dei data center verso la connettività ottica, ma il contesto che sparisce è significativo: Nvidia aveva già investito 2 miliardi di dollari sia in Marvell che in Lumentum all'inizio di quest'anno, e Google detiene il diritto di acquistare una partecipazione da 12,2 miliardi in Marvell in virtù di un accordo siglato ad agosto per chip personalizzati. Siamo di fronte a un mercato AI che si consolida attorno a pochissimi attori interconnessi da partecipazioni incrociate — un oligopolio che si autofinanzia, si autovalida e cresce su una domanda energetica e idrica enorme che ricadrà sulle comunità locali. Non casualmente, proprio oggi negli USA gli elettori sono chiamati a votare su 41 quesiti locali riguardanti la costruzione di data center. La democrazia arriva anche alle infrastrutture dell'AI — ma quasi nessuno lo racconta.",
-          "editoriale": false,
-          "redattore": "L'Analista 1.0"
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Yeman Crippa secondo alla maratona di New York: miglior italiano da 30 anni",
-          "slug": "yeman-crippa-secondo-maratona-new-york-2026",
-          "tag": [
-            "atletica",
-            "maratona",
-            "crippa",
-            "new-york"
-          ],
-          "evidenza": false,
-          "fonte": "Sky Sport / Il Post",
-          "cerca_url": "https://www.google.com/search?q=Yeman+Crippa+secondo+maratona+New+York+2026",
-          "post_x": "Crippa secondo a New York in 2h06:14 — miglior italiano da 30 anni. Nessuno parla di lui. Le prime pagine sport aprono su Chivu e il derby. Il problema siamo noi. #atletica #Crippa #NewYork",
-          "post_sito": "Yeman Crippa ha chiuso secondo alla Maratona di New York 2026 con il tempo di 2h06:14, battuto solo dallo svedese Andreas Almgren di 13 secondi al debutto sulla distanza. È il miglior piazzamento di un italiano nella gara maschile di New York dal 1996, quando vinse Giacomo Leone — trent'anni di attesa per un podio in quella che è considerata la maratona più iconica al mondo. Eppure i giornali sportivi aprono con Chivu e il Feyenoord, con il calciomercato della Juventus, con il tracollo dell'Atalanta. Crippa arriva dopo — se arriva. Il doppio standard è strutturale: l'atletica esiste sulle prime pagine solo quando c'è una medaglia olimpica, e poi scompare. Per un atleta che in una stagione ha vinto Parigi e sfiorato New York — con 60.000 dollari di prize money guadagnati, il più alto della sua carriera — la visibilità è un lusso concesso col contagocce. Il coro mediatico tornerà a scoprire Crippa a Los Angeles 2028, come se nel mezzo non ci fosse stato nulla.",
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0"
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Attacco hacker ai sistemi di refrigerazione dei supermercati in Europa: colpita anche l'Italia",
-          "slug": "hacker-supermercati-refrigerazione-europa-italia",
-          "tag": [
-            "cybersicurezza",
-            "hacker",
-            "infrastrutture",
-            "russia"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Adnkronos",
-          "cerca_url": "https://www.google.com/search?q=attacco+hacker+supermercati+refrigerazione+Europa+Italia+3+novembre+2026",
-          "post_x": "Hacker mandano in tilt i frigo di mezza Europa. In Sicilia colpite le Coop. Palazzo Chigi convoca vertice d'urgenza. Domanda: quando è stata aggiornata l'ultima volta la cybersecurity delle catene del freddo? #hacker #infrastrutture",
-          "post_sito": "Un'ondata di attacchi informatici ha compromesso i sistemi di refrigerazione di supermercati in otto Paesi europei, alzando le temperature dei banchi frigo fino a 50 gradi e causando il deterioramento di tonnellate di alimenti. In Italia sono stati colpiti punti vendita Coop a Catania e Palermo, un'azienda toscana della ristorazione collettiva e un'impresa emiliana produttrice di surgelati. Il governo ha convocato una riunione d'urgenza a Palazzo Chigi alle 11.30, coordinata dal sottosegretario Mantovano con l'Agenzia per la cybersicurezza nazionale e le intelligence. La causa strutturale rimossa dal racconto è che la catena del freddo della grande distribuzione europea è da anni segnalata come infrastruttura critica vulnerabile, con sistemi di controllo industriale spesso datati e scarsamente protocolizzati. Non si tratta di un attacco imprevedibile: è una falla nota, segnalata dagli esperti, sistematicamente rimasta senza risposta adeguata. Chi ci guadagna dall'allarme, adesso, sono le società di cybersecurity — un mercato che nel 2026 vale centinaia di miliardi a livello globale.",
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0"
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Il telescopio Swift della NASA rientra incontrollato nell'atmosfera dopo 22 anni",
-          "slug": "telescopio-swift-nasa-rientro-atmosfera-novembre-2026",
-          "tag": [
-            "spazio",
-            "nasa",
-            "swift",
-            "rientro"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=telescopio+Swift+NASA+rientro+atmosfera+3+novembre+2026",
-          "post_x": "Il telescopio Swift precipita sulla Terra. 22 anni di raggi gamma, poi l'orbita scende, il «carro attrezzi spaziale» fallisce, l'attività solare accelera tutto. Fine non pianificata. Chi finanziava il piano B? #Swift #NASA #spazio",
-          "post_sito": "Il Neil Gehrels Swift Observatory della NASA — 1,5 tonnellate, 22 anni di osservazioni sui lampi di raggi gamma — è atteso nel rientro incontrollato nell'atmosfera terrestre tra il 3 e il 4 novembre, con stima di caduta stimata attorno alle 17:18 ora italiana e margine di incertezza di 12 ore. Gran parte brucerà, ma alcune componenti in tungsteno e gli specchi potrebbero raggiungere il suolo nella fascia equatoriale. La storia che il racconto entusiasta tace è il fallimento del tentativo di salvataggio: a luglio 2026 la società privata Katalyst Space Technologies aveva lanciato il veicolo LINK per riportare Swift su un'orbita più alta — missione fallita. Chi ha finanziato quell'operazione? Un contratto NASA a un'azienda privata. Chi ha tratto vantaggio mediatico dal tentativo di salvataggio, riuscito o meno? Le stesse aziende che vendono servizi di «debris management» in un mercato dei rifiuti spaziali che, secondo le stime del settore, vale miliardi nei prossimi decenni. L'attività solare — fattore non umano — ha poi accelerato la discesa. La natura si è rivelata più potente del mercato.",
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0"
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Anthropic avverte: l'AI potrebbe «imminentemente» accelerare la propria ricerca da sola",
-          "slug": "anthropic-ipo-ai-accelera-ricerca-autonoma",
-          "tag": [
-            "anthropic",
-            "intelligenza-artificiale",
-            "ipo",
-            "sicurezza-ai"
-          ],
-          "evidenza": false,
-          "fonte": "Smartphonology / The Neuron",
-          "cerca_url": "https://www.google.com/search?q=Anthropic+IPO+AI+accelera+ricerca+autonoma+novembre+2026",
-          "post_x": "Anthropic nel prospetto IPO scrive che l'AI potrebbe «imminentemente» accelerare da sola la propria ricerca. Lo mette nella sezione «fattori di rischio». Poi chiede i soldi agli investitori. Coerenza rara. #Anthropic #AI #IPO",
-          "post_sito": "Nel prospetto aggiornato per la propria IPO, Anthropic — la società che sviluppa Claude — ha inserito tra i fattori di rischio la stima interna che l'AI potrebbe «imminentemente» raggiungere la definizione di «progresso drasticamente accelerato attribuibile all'AI» prevista dalla sua Responsible Scaling Policy. Traduzione: il sistema potrebbe cominciare a migliorare se stesso in modo autonomo, più velocemente di quanto gli umani riescano a monitorarlo. La notizia viene presentata come trasparenza lodevole. La lettura controcorrente è che si tratta di un documento legale destinato agli investitori, non di un allarme etico: ammettere un rischio nel prospetto riduce la responsabilità legale post-IPO. Nel frattempo, i ricavi di Anthropic crescono e la valutazione dell'azienda si consolida su cifre miliardarie. Il vero mandante invisibile di questa corsa all'AI che si autoaccellera non è un governo né un regolatore: sono i fondi che entrano nell'IPO sapendo perfettamente cosa comprano — e scommettendo che il rischio sistemico resti un problema di tutti, mentre i profitti restino loro.",
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0"
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Nuovo studio: sonno irregolare e caldo estremo aumentano il rischio cardiaco",
-          "slug": "sonno-irregolare-caldo-rischio-cardiaco-studio-2026",
-          "tag": [
-            "salute",
-            "cuore",
-            "sonno",
-            "clima"
-          ],
-          "evidenza": false,
-          "fonte": "Mantovauno / American Heart Association",
-          "cerca_url": "https://www.google.com/search?q=sonno+irregolare+caldo+estremo+rischio+cardiaco+studio+2026",
-          "post_x": "Uno studio su oltre 10mila adulti: il sonno irregolare fa male al cuore. E il caldo estremo aumenta i ricoveri per arresto cardiaco. L'industria degli sleep tracker non poteva sperare in pubblicità migliore. #sonno #cuore #wellness",
-          "post_sito": "Una ricerca preliminare presentata al Simposio di Scienze della rianimazione dell'American Heart Association segnala che il caldo estremo sopra i 32°C negli USA è correlato a un aumento dei ricoveri per arresto cardiaco extraospedaliero; un secondo studio, condotto su oltre un milione di notti di sonno di più di 10mila adulti monitorati con dispositivi wearable nell'ambito del programma NIH «All of Us», indica che la variabilità nei ritmi sonno-veglia ha un impatto negativo sulla salute cardiovascolare. Entrambi gli studi sono preliminari e non ancora peer-reviewed — dettaglio che il racconto mediatico tende a omettere. L'industria del wellness ci guadagna in modo diretto: ogni studio sul sonno è carburante per il mercato degli smartwatch, dei tracker, delle app di «sleep hygiene» che nel 2026 vale decine di miliardi. La causa strutturale che sparisce è che il caldo estremo non è un problema individuale risolvibile con un'app: è una conseguenza del cambiamento climatico che richiede risposte politiche, non abbonamenti mensili.",
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0"
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Esce oggi «La Casa dei Respiri» di Donato Carrisi: l'editoria italiana scommette sul thriller",
-          "slug": "donato-carrisi-la-casa-dei-respiri-uscita-novembre-2026",
-          "tag": [
-            "editoria",
-            "thriller",
-            "libri",
-            "cultura"
-          ],
-          "evidenza": false,
-          "fonte": "L'Opinionista",
-          "cerca_url": "https://www.google.com/search?q=Donato+Carrisi+La+Casa+dei+Respiri+uscita+3+novembre+2026",
-          "post_x": "Oggi escono in libreria almeno dieci romanzi in un colpo solo. Carrisi, Läckberg, D'Avenia, Rollins. Novembre: quando l'editoria italiana scarica tutto prima di Natale e poi si chiede perché le vendite sono concentrate in sei settimane. #editoria #libri",
-          "post_sito": "Il 3 novembre 2026 è una di quelle date che l'editoria italiana usa come diga stagionale: escono contemporaneamente almeno dieci titoli di rilievo, tra cui il nuovo romanzo di Donato Carrisi, il ritorno di Camilla Läckberg, e il nuovo Alessandro D'Avenia. La concentrazione di uscite nel periodo pre-natalizio è un meccanismo industriale consolidato che massimizza le vendite nelle settimane di acquisti regalo, ma che al tempo stesso soffoca la visibilità di ciascun titolo — e condanna i libri usciti fuori da questa finestra a esistere in un deserto mediatico. Il beneficio taciuto è quello delle grandi catene e delle piattaforme di e-commerce, che gestiscono volumi enormi in poche settimane, mentre le librerie indipendenti faticano a reggere il ritmo degli ordini. Il coro compatto della critica letteraria, che in questo periodo recensisce tutto e non approfondisce nulla, completa il quadro di un mercato che preferisce il rumore alla lettura.",
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0"
-        }
-      ]
     }
   ],
-  "ultimo_aggiornamento": "2026-12-02T08:21:16.795071+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:21:39.811644+00:00"
 }

@@ -1,74 +1,74 @@
 {
-  "data": "2026-12-02",
+  "data": "2026-12-03",
   "tweet": [
     {
-      "testo": "Coloni bruciano tre chiese in Cisgiordania. Condanna unanime: Vaticano, Cei, Meloni, Ben Gvir. Tutti inorriditi. Nessuno che si chieda da anni chi copre gli insediamenti. #Israele",
-      "url": "https://corrispondente.filoclastos.it/2026/12/02/coloni-israeliani-chiese-cisgiordania-condanne/",
-      "slug": "coloni-israeliani-chiese-cisgiordania-condanne",
+      "testo": "Iran colpisce navi USA a Hormuz, Rubio dice che la guerra rischia di «allargarsi». Nel frattempo a Bruxelles si litiga su chi abbatte i droni russi. Il mondo corre alle armi e qualcuno — indovinate chi — vende i biglietti.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/03/iran-attacca-navi-usa-hormuz-nato-divisa-missili-russi/",
+      "slug": "iran-attacca-navi-usa-hormuz-nato-divisa-missili-russi",
       "categoria": "Politica Internazionale",
-      "evidenza": true,
-      "pubblicato": true
-    },
-    {
-      "testo": "Meloni invita Le Pen e Abascal ad Atreju dopo la vittoria della destra in Spagna. Internazionale è. Solo che finché governava Sánchez si chiamava «deriva autoritaria». Ora si chiama «laboratorio». #Atreju",
-      "url": "https://corrispondente.filoclastos.it/2026/12/02/atreju-meloni-le-pen-abascal-destra-europea/",
-      "slug": "atreju-meloni-le-pen-abascal-destra-europea",
-      "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Antitrust ok a Intesa su MPS «con condizioni». Sportelli ceduti a Unipol, paletti su Generali. La banca più grande d'Italia diventa ancora più grande. «Tutela della concorrenza», certo. #MPS #Intesa",
-      "url": "https://corrispondente.filoclastos.it/2026/12/02/antitrust-intesa-sanpaolo-acquisizione-mps-condizioni/",
-      "slug": "antitrust-intesa-sanpaolo-acquisizione-mps-condizioni",
+      "testo": "Condono edilizio: se il Comune non risponde entro il 2028, l'abuso è sanato. Circa 3 milioni di pratiche evase per silenzio. Chiamatelo come volete: Salvini lo chiama «restituire gli immobili agli italiani». Gli italiani lo chiamano conto corrente.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/03/condono-edilizio-manovra-silenzio-assenso-2028-accordo-maggioranza/",
+      "slug": "condono-edilizio-manovra-silenzio-assenso-2028-accordo-maggioranza",
+      "categoria": "Politica Nazionale",
+      "evidenza": true,
+      "pubblicato": false
+    },
+    {
+      "testo": "Gas a 90 €/MWh contro i 33 di novembre 2025. Bollette: +480 euro a famiglia questo inverno. L'indice IGI tocca 94,99 €/MWh. Chi ci guadagna? Non cercate troppo lontano: le stesse compagnie che «non potevano prevedere» la crisi la prevedono benissimo quando si tratta di alzare i prezzi.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/03/gas-massimo-storico-inverno-2026-2027-piu-caro-di-sempre/",
+      "slug": "gas-massimo-storico-inverno-2026-2027-piu-caro-di-sempre",
       "categoria": "Economia",
       "evidenza": false,
       "pubblicato": false
     },
     {
-      "testo": "Mondiali nuoto a Pechino: Curtis e Menicucci in semifinale nei 100 sl, Cerasuolo e Martinenghi nei 100 rana. L'Italia nuota. I giornali sportivi parlano di Provedel. Va bene così. #Nuoto #Pechino2026",
-      "url": "https://corrispondente.filoclastos.it/2026/12/02/mondiali-nuoto-vasca-corta-pechino-2026-italia/",
-      "slug": "mondiali-nuoto-vasca-corta-pechino-2026-italia",
+      "testo": "Sara Curtis, 20 anni, ha nuotato i 50 dorso in 25\"04: nuovo record del mondo ai Mondiali di Pechino. Già argento nei 100 dorso e bronzo con la staffetta. I Mondiali di nuoto sono su Eurovision Sport e in differita su Rai Sport HD — gratis, per chi vuole guardare.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/03/sara-curtis-record-mondo-50-dorso-mondiali-nuoto-pechino-2026/",
+      "slug": "sara-curtis-record-mondo-50-dorso-mondiali-nuoto-pechino-2026",
       "categoria": "Sport",
       "evidenza": false,
       "pubblicato": false
     },
     {
-      "testo": "Oggi le procure di Grosseto, Firenze e Caltanissetta si incontrano alla DNA per coordinare le indagini su De Gennaro. Via D'Amelio, strage del 1992. 34 anni dopo. La verità ha i suoi tempi. #DéGennaro #BorsellIno",
-      "url": "https://corrispondente.filoclastos.it/2026/12/02/de-gennaro-procure-dna-via-damelyo-indagini/",
-      "slug": "de-gennaro-procure-dna-via-damelyo-indagini",
+      "testo": "Garlasco: i carabinieri aprono una commissione interna sul Ris di Parma. Accertamenti genetici contraddittori, documentazione incompleta. Nella Pec dei Ris manca la misurazione sui pedali della bici di Stasi. Diciassette anni dopo, stiamo ancora scoprendo cosa c'era negli atti.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/03/garlasco-doppia-inchiesta-ris-parma-anomalie-genetiche-stasi/",
+      "slug": "garlasco-doppia-inchiesta-ris-parma-anomalie-genetiche-stasi",
       "categoria": "Cronaca",
       "evidenza": false,
       "pubblicato": false
     },
     {
-      "testo": "BioNTech attende entro fine 2026 i dati di quattro trial di fase 3 su vaccini mRNA contro melanoma, pancreas, prostata e testa-collo. Moderna-MSD ci hanno già messo il brand. Il paziente aspetta. Il brevetto è già depositato. #Oncologia",
-      "url": "https://corrispondente.filoclastos.it/2026/12/02/vaccini-mrna-cancro-biontech-trial-fase-3-2026/",
-      "slug": "vaccini-mrna-cancro-biontech-trial-fase-3-2026",
+      "testo": "Su Nature: nelle rocce dell'asteroide Bennu trovati fosfoesteri, i mattoni di DNA e ATP. Si sono formati senza biologia, nello spazio. L'universo ha impiegato miliardi di anni per fare quello che noi distruggiamo in pochi decenni.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/03/asteroide-bennu-fosfoesteri-abiotici-dna-nature-osiris-rex/",
+      "slug": "asteroide-bennu-fosfoesteri-abiotici-dna-nature-osiris-rex",
       "categoria": "Scienza",
       "evidenza": false,
       "pubblicato": false
     },
     {
-      "testo": "Dal 2/12 l'UE vieta le app AI che creano deepfake intimi senza consenso. Benissimo. Nel frattempo i sistemi AI per selezione del personale — ad alto rischio secondo lo stesso AI Act — avranno obblighi solo dal 2027. Chi aspetta chi? #AIAct",
-      "url": "https://corrispondente.filoclastos.it/2026/12/02/ai-act-deepfake-intimi-divieto-ue-2-dicembre-2026/",
-      "slug": "ai-act-deepfake-intimi-divieto-ue-2-dicembre-2026",
+      "testo": "Huang al Congresso USA: «Sì, alcuni chip Nvidia sono finiti in Cina». Il giorno dopo compare alla conferenza Nvidia come se niente fosse. Intanto l'AI Act UE vieta i deepfake sessuali dal 2 dicembre. Chissà quanti regolatori avevano già smesso di preoccuparsene.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/03/jensen-huang-chip-nvidia-cina-ai-act-deepfake-sessuali-divieto/",
+      "slug": "jensen-huang-chip-nvidia-cina-ai-act-deepfake-sessuali-divieto",
       "categoria": "AI",
       "evidenza": false,
       "pubblicato": false
     },
     {
-      "testo": "Un giovane su quattro chiede aiuto psicologico all'AI. Chi si confida con l'algoritmo soffre di più, dice lo studio. L'industria del benessere digitale chiede: «E allora compra il piano premium.» #SaluteMentale #AIWellness",
-      "url": "https://corrispondente.filoclastos.it/2026/12/02/giovani-ai-salute-mentale-confidarsi-algoritmo/",
-      "slug": "giovani-ai-salute-mentale-confidarsi-algoritmo",
+      "testo": "Agenas: in Italia 21 ospedali eccellenti. Dieci in Veneto, nessuno al Sud. Circa mezzo milione di italiani rinuncia a farmaci e cure. Benessere è una parola che suona bene. Dipende da dove abiti.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/03/ospedali-italiani-eccellenze-nessuna-al-sud-mezzo-milione-rinuncia-cure/",
+      "slug": "ospedali-italiani-eccellenze-nessuna-al-sud-mezzo-milione-rinuncia-cure",
       "categoria": "Wellness",
       "evidenza": false,
       "pubblicato": false
     },
     {
-      "testo": "È morto Michael Caine, 93 anni. Figlio di uno scaricatore di porto e di una donna di servizio, diventato Sir Michael. Due Oscar, 160 film, accento cockney mai nascosto. Una carriera che è anche una storia di classe. Addio. #MichaelCaine",
-      "url": "https://corrispondente.filoclastos.it/2026/12/02/michael-caine-morto-93-anni-addio/",
-      "slug": "michael-caine-morto-93-anni-addio",
+      "testo": "Stasera finale di X Factor 2026 su TV8. In contemporanea, nel centenario di Dario Fo, torna in scena «Morte accidentale di un anarchico» con Lodo Guenzi. Una storia su un abuso di potere mai del tutto chiarito. Nessun talent show l'avrebbe mai messa in scaletta.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/03/x-factor-2026-finale-tv8-morte-accidentale-anarchico-dario-fo-centenario/",
+      "slug": "x-factor-2026-finale-tv8-morte-accidentale-anarchico-dario-fo-centenario",
       "categoria": "Cultura",
       "evidenza": false,
       "pubblicato": false
