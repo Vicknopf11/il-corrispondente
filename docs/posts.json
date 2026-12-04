@@ -1,6 +1,412 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-04",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Witkoff e Kushner incontrano gli europei: la pace in Ucraina passa per Washington",
+          "slug": "witkoff-kushner-europei-ucraina-pace-washington",
+          "tag": [
+            "ucraina",
+            "russia",
+            "usa",
+            "diplomazia"
+          ],
+          "evidenza": false,
+          "fonte": "Diario del Web / Italpress",
+          "cerca_url": "https://www.google.com/search?q=Witkoff+Kushner+europei+Ucraina+4+dicembre+2026",
+          "post_x": "Kushner e Witkoff incontrano Francia, Germania e UK per la pace in Ucraina. Tutti «costruttivi», nessun accordo. Nel frattempo i droni bruciano un porto e un centro commerciale. La diplomazia è lo spettacolo, la guerra è il prodotto.",
+          "post_sito": "Mentre i droni russi colpivano un centro commerciale a Kiev e quelli ucraini prendevano di mira il porto di Temryuk — snodo cruciale per l'export di gas e petrolio russo — a Washington Jared Kushner e Steve Witkoff incontravano i consiglieri per la sicurezza nazionale di Francia, Germania e Regno Unito. L'esito: «costruttivo», senza annunci. Il copione è rodato: ogni nuovo giro diplomatico viene descritto come un passo avanti, ogni notte di bombardamenti come una risposta inevitabile. Chi ci guadagna? L'industria della difesa su entrambi i fronti — e le grandi compagnie energetiche americane che aspettano il momento giusto per riempire il vuoto lasciato dal gas russo in Europa. Il segretario di Stato Rubio nel frattempo ha confidato agli alleati NATO che Mosca non è seriamente intenzionata a negoziare: affermazione utile a giustificare nuove forniture di armi, non a fermare la guerra. Il contesto storico rimosso: il porto di Temryuk esporta il gas che l'Europa ha comprato per decenni e che non sa ancora come sostituire completamente.",
+          "fatti": [
+            {
+              "testo": "Steve Witkoff e Jared Kushner hanno incontrato a Washington i consiglieri per la sicurezza nazionale di Francia, Germania e Regno Unito per discutere gli sforzi diplomatici sull'Ucraina, descrivendo il confronto come costruttivo senza annunciare alcun accordo.",
+              "fonte": "Diario del Web",
+              "url": "https://diariodelweb.it/esteri/russia/guerra-ucraina-russia-diretta-4-dicembre-2026"
+            },
+            {
+              "testo": "Raid russi con droni su Kiev hanno causato auto in fiamme e danni all'Ambasciata tedesca e vicino al Teatro dell'Opera Nazionale; Mosca ha colpito infrastrutture nella regione di Dnipro.",
+              "fonte": "Italpress",
+              "url": "https://www.italpress.com/guerra-russia-ucraina-aggiornamenti-notizie-oggi-4-dicembre-2026/"
+            },
+            {
+              "testo": "Esplosioni sono state segnalate nei pressi di Temryuk, città costiera russa e principale snodo di esportazione per gas, petrolio e merci della Russia meridionale, colpita da droni ucraini.",
+              "fonte": "Italpress",
+              "url": "https://www.italpress.com/guerra-russia-ucraina-aggiornamenti-notizie-oggi-4-dicembre-2026/"
+            },
+            {
+              "testo": "Il segretario di Stato Marco Rubio avrebbe detto agli omologhi della NATO che la Russia non è seriamente intenzionata a negoziare un accordo per porre fine alla guerra in Ucraina.",
+              "fonte": "Focus America",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-venerdi-4-dicembre-2026/"
+            }
+          ],
+          "incerto": [
+            "Non è stato annunciato alcun impegno concreto né un'intesa tra Kyiv e Mosca all'esito dell'incontro di Washington.",
+            "Non è confermato se le esplosioni a Temryuk abbiano causato danni significativi alle infrastrutture di esportazione energetica."
+          ],
+          "editoriale": false,
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Condono edilizio in manovra: 4,2 milioni di pratiche e 19 miliardi di euro nel cassetto",
+          "slug": "condono-edilizio-manovra-pratiche-silenzio-assenso",
+          "tag": [
+            "condono",
+            "manovra",
+            "abusi-edilizi",
+            "lega-fdi"
+          ],
+          "evidenza": true,
+          "fonte": "TGCom24 / Il Fatto Quotidiano / Sky TG24",
+          "cerca_url": "https://www.google.com/search?q=condono+edilizio+manovra+2027+silenzio+assenso+4+dicembre+2026",
+          "post_x": "La maggioranza trova l'intesa sul condono edilizio: silenzio-assenso per 4,2 milioni di pratiche ferme da decenni. FdI e Lega che urlavano «galera non condoni» ora scrivono la sanatoria. Nella politica italiana il tempo è galantuomo: aspetta e poi ci porta tutti allo stesso posto.",
+          "post_sito": "La maggioranza ha raggiunto un'intesa di massima sul condono edilizio da inserire in manovra: meccanismo di silenzio-assenso per oltre 4,2 milioni di domande pendenti, alcune ferme dal 1985 — anno del primo condono di Craxi. Il beneficio taciuto è massiccio: secondo le stime del Centro studi Sogeea, i mancati introiti tra oblazioni, oneri e diritti non riscossi superano i 19 miliardi di euro. Chi ci guadagna? Chi possiede un immobile con un abuso «storico» — spesso patrimoni familiari che attendevano solo la finestra giusta. La Campania da sola conta oltre 656mila pratiche inevase, perché la legge regionale del 2004 bloccò gli effetti del condono 2003. Il dato che il racconto dominante rimuove è il doppio standard: Lega e FdI urlavano «galera non condoni» fino a ieri; oggi presentano la sanatoria più ampia degli ultimi vent'anni. L'opposizione attacca, ma dimentica che i condoni del 1985 e del 1994 portano la firma di governi a guida socialista e democristiana — la stessa tradizione che il «campo largo» ha ereditato senza troppe cerimonie. Chi tira i fili veri sono i proprietari immobiliari organizzati nelle lobby di settore e i Comuni, che sperano di incassare finalmente una parte di quei miliardi di oblazioni mai versate.",
+          "fatti": [
+            {
+              "testo": "La maggioranza ha raggiunto un'intesa di massima sul condono edilizio basato sul meccanismo del silenzio-assenso, da tradurre in emendamento entro il 10 dicembre 2026.",
+              "fonte": "TGCom24",
+              "url": "https://www.tgcom24.mediaset.it/economia/manovra-intesa-condono-edilizio_119688920-202602k.shtml"
+            },
+            {
+              "testo": "Secondo il Centro studi Sogeea, in Italia risultano 4.263.897 domande di condono ancora pendenti, circa un terzo delle oltre 15 milioni di istanze presentate attraverso le tre sanatorie del 1985, 1994 e 2003.",
+              "fonte": "Statoquotidiano / PMI.it",
+              "url": "https://www.statoquotidiano.it/03/12/2026/manovra-intesa-sul-condono-edilizio/1370382/"
+            },
+            {
+              "testo": "I mancati introiti per le casse pubbliche sono stimati in circa 19 miliardi di euro tra oblazioni, oneri e diritti non riscossi sulle domande di condono pendenti.",
+              "fonte": "Statoquotidiano",
+              "url": "https://www.statoquotidiano.it/03/12/2026/manovra-intesa-sul-condono-edilizio/1370382/"
+            }
+          ],
+          "incerto": [
+            "Il testo definitivo dell'emendamento governativo non è ancora stato depositato: il termine per la presentazione è il 10 dicembre 2026.",
+            "Non è ancora nota la valutazione del Quirinale sul provvedimento."
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione della maggioranza",
+              "testo": "Il governo e i relatori di maggioranza (FdI, Lega, Forza Italia) sostengono che il provvedimento non è un nuovo condono ma uno strumento per dare certezza giuridica a oltre 4 milioni di cittadini che hanno già presentato domanda e pagato le oblazioni previste, alcuni anche quarant'anni fa, senza ricevere risposta dalla pubblica amministrazione. Il meccanismo del silenzio-assenso fisserebbe un termine — il 31 dicembre 2028 — entro cui i Comuni dovrebbero pronunciarsi sulle pratiche pendenti; in mancanza di risposta, la domanda si intende accettata. Salvini ha precisato che non si tratta di sanare nuovi abusi ma di sbloccare un arretrato burocratico che costa al Paese decine di miliardi di entrate non incassate."
+            },
+            {
+              "etichetta": "Le obiezioni delle opposizioni e dei critici",
+              "testo": "Le opposizioni — Pd, M5S, AVS — contestano che il meccanismo del silenzio-assenso possa di fatto legittimare abusi edilizi gravi, compresi immobili costruiti in zone a rischio idrogeologico o su vincoli paesaggistici, in quanto molti Comuni non dispongono del personale necessario per istruire milioni di pratiche nel termine fissato. Il deputato Angelo Bonelli (AVS) ha ricordato che già dopo i tre precedenti condoni le domande rimaste inevase erano nell'ordine di milioni, dimostrando che il meccanismo non risolve il problema strutturale ma lo rinvia. L'Antitrust e alcune associazioni ambientaliste hanno segnalato il rischio che immobili in aree protette o a rischio possano essere regolarizzati per via amministrativa senza una reale valutazione tecnica."
+            },
+            {
+              "etichetta": "Il nodo dei Comuni e delle risorse",
+              "testo": "Molti enti locali — soprattutto nel Sud — segnalano che non dispongono né delle risorse umane né delle competenze tecniche per smaltire in due anni un arretrato accumulato in quattro decenni. Il provvedimento prevede un fondo da 100 milioni di euro per sostenere i Comuni, ma le associazioni degli enti locali lo giudicano insufficiente rispetto al volume delle pratiche. Resta aperta la questione dei vincoli ambientali e paesaggistici: le pratiche che li riguardano richiedono pareri di altre amministrazioni (Soprintendenze, autorità di bacino) che il semplice silenzio-assenso comunale non può sostituire."
+            },
+            {
+              "etichetta": "L'impatto sul mercato immobiliare",
+              "testo": "Secondo gli operatori del settore immobiliare, la regolarizzazione delle pratiche pendenti libererebbe un significativo stock di immobili finora difficilmente vendibili o ipotecabili a causa dell'irregolarità urbanistica. Questo potrebbe avere un effetto positivo sulla liquidità del mercato, ma anche esercitare pressione sui prezzi nelle aree dove gli abusi edilizi sono più concentrati, come alcune zone costiere e periurbane del Mezzogiorno."
+            }
+          ],
+          "implicazioni": "Se il meccanismo del silenzio-assenso venisse approvato nella legge di bilancio, gli immobili con domande di condono pendenti dal 1985 al 2003 potrebbero essere regolarizzati entro fine 2028 senza una pronuncia esplicita dei Comuni. Questo sblocca potenzialmente milioni di compravendite e rende ipotecabili immobili finora esclusi dal mercato del credito, ma espone anche i Comuni a rischi di responsabilità per pratiche istruite in modo sommario. La valutazione del Quirinale sulla compatibilità costituzionale del provvedimento è attesa e potrebbe modificarne la portata.",
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "IntesaSanpaolo-MPS: l'OPA da 31,4 miliardi ridisegna il credito italiano",
+          "slug": "intesa-sanpaolo-opa-mps-miliardi-credito-italiano",
+          "tag": [
+            "banche",
+            "monte-dei-paschi",
+            "intesa-sanpaolo",
+            "finanza"
+          ],
+          "evidenza": false,
+          "fonte": "Borsa Italiana / Il Fatto Quotidiano / Open",
+          "cerca_url": "https://www.google.com/search?q=IntesaSanpaolo+OPAS+Monte+Paschi+Siena+dicembre+2026",
+          "post_x": "IntesaSanpaolo offre 31,4 miliardi per Monte dei Paschi. La banca più antica del mondo — fondata nel 1472 — assorbita dalla prima banca italiana. L'Antitrust ha detto sì. Il Tesoro ha esultato. Chi ha pagato i salvataggi di MPS negli anni? I contribuenti. Chi incassa adesso? Gli azionisti di Intesa.",
+          "post_sito": "L'offerta pubblica di acquisto e scambio di IntesaSanpaolo su Monte dei Paschi di Siena — 31,4 miliardi di euro, periodo di adesione dal 24 novembre 2026 al 22 gennaio 2027 — è in corso e l'Antitrust ha già dato il via libera con condizioni. Il beneficio taciuto è che la banca più antica del mondo, salvata più volte con denaro pubblico, viene ora ceduta in un'operazione privata che creerà un gruppo con oltre 27 milioni di clienti e circa 2.000 miliardi di asset entro il 2029. Chi ci guadagna? IntesaSanpaolo, che acquisisce quote di mercato al prezzo di un premio del 12,5% sul valore di borsa, e Unipol-Bper, che eredita 635 filiali cedute per soddisfare le prescrizioni antitrust. Il mandante invisibile è il Ministero del Tesoro, che vuole dismettere la quota pubblica rimasta in MPS dopo i ripetuti salvataggi — l'ultimo dei quali nel 2017 costò allo Stato circa 5,4 miliardi di euro. La causa strutturale rimossa dalla narrazione trionfalistica: MPS è arrivata debole all'offerta dopo anni di gestione travagliata, scandali sui derivati Alexandria e Santorini, e una governance mai del tutto risanata. L'operazione razionalizza il sistema, ma concentra ulteriormente il credito nelle mani di pochissimi attori.",
+          "fatti": [
+            {
+              "testo": "L'8 giugno 2026 IntesaSanpaolo ha annunciato un'offerta pubblica di acquisto e scambio volontaria sulla totalità delle azioni di Monte dei Paschi di Siena per un controvalore di 31,4 miliardi di euro, con periodo di adesione dal 24 novembre 2026 al 22 gennaio 2027.",
+              "fonte": "Borsa Italiana / Teleborsa",
+              "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/intesa-sanpaolo-al-via-oggi-l-opas-su-mps-39_2026-11-24_TLB.html"
+            },
+            {
+              "testo": "L'Antitrust italiano ha autorizzato IntesaSanpaolo ad acquisire il controllo di MPS con una serie di condizioni vincolanti, tra cui la cessione di ulteriori sportelli oltre alle 635 filiali già previste nell'accordo con Unipol-Bper.",
+              "fonte": "Open Online",
+              "url": "https://www.open.online/2026/12/02/banche-antitrust-ok-intesa-opas-mps-cosa-cambia/"
+            },
+            {
+              "testo": "Il corrispettivo unitario previsto è di 1,250 euro in contanti e 1,664 nuove azioni IntesaSanpaolo per ogni azione MPS portata in adesione, con un premio di circa il 12,5% rispetto al prezzo di borsa del 5 giugno 2026.",
+              "fonte": "Soldionline / IntesaSanpaolo",
+              "url": "https://www.soldionline.it/notizie/azioni-italia/opas-intesasp-mps-andamento-adesioni"
+            }
+          ],
+          "incerto": [
+            "Non è ancora noto se IntesaSanpaolo raggiungerà la soglia minima del 66,67% del capitale MPS necessaria per il perfezionamento dell'offerta.",
+            "L'esito finale delle cessioni di filiali richieste dall'Antitrust a Unipol-Bper non è ancora definito nei dettagli."
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Mondiali nuoto vasca corta Pechino: Sara Curtis sfiora il mondiale, Italia in finale con 4 medaglie",
+          "slug": "mondiali-nuoto-vasca-corta-pechino-curtis-italia-medaglie",
+          "tag": [
+            "nuoto",
+            "mondiali",
+            "vasca-corta",
+            "sara-curtis"
+          ],
+          "evidenza": false,
+          "fonte": "Sky Sport / OA Sport / Eurosport",
+          "cerca_url": "https://www.google.com/search?q=mondiali+nuoto+vasca+corta+Pechino+2026+Italia+4+dicembre",
+          "post_x": "Sara Curtis firma il record del mondo nei 50 dorso mattino, Claire Curzan glielo porta via nel pomeriggio per un centesimo. L'Italia chiude con 4 medaglie in bacheca e 4 finali in serata. Al Water Cube di Pechino i nostri ragazzi nuotano. E il calcio guarda.",
+          "post_sito": "Alla quarta giornata dei Mondiali di nuoto in vasca corta a Pechino, Sara Curtis ha scritto il proprio nome nella storia fermando il cronometro in 25\"13 nei 50 dorso — record del mondo — durante la semifinale mattutina, salvo vederselo strappare poche ore dopo dall'americana Claire Curzan (25\"03). L'Italia si presenta alla sessione serale con quattro finali: la staffetta 4×50 mista (qualificata con il quinto tempo), i 50 dorso con Curtis, i 100 misti con Costanza Cocconcelli (record italiano: 58\"14) e i 200 farfalla con Alberto Razzetti, quarto in semifinale. Nel medagliere gli azzurri sono ottavi con un argento e tre bronzi. Il conto dietro la medaglia vale la pena di essere letto: questi risultati arrivano dopo anni di investimenti nella formazione tecnica del nuoto italiano, con un modello federale che ha prodotto una generazione di atleti capace di competere con USA, Australia e Cina anche senza i budget monstre di quei paesi. Una storia che merita più di un trafiletto tra un'analisi tattica di Serie A e l'altra.",
+          "fatti": [
+            {
+              "testo": "Sara Curtis ha nuotato 25\"13 nei 50 dorso in semifinale mattutina ai Mondiali di vasca corta a Pechino, firmando il record del mondo, poi abbassato di un centesimo (25\"03) da Claire Curzan nella seconda semifinale pomeridiana.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/live-nuoto-mondiali-vasca-corta-2026-in-diretta-curtis-ci-riprova-nei-100-sl-e-inizia-la-caccia-nei-50-dorso/"
+            },
+            {
+              "testo": "L'Italia si presenta alla sessione serale del 4 dicembre con quattro posti in finale e un medagliere di 1 argento e 3 bronzi, occupando l'ottavo posto.",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/sport/live/mondiali-nuoto-vasca-corta-2026-italia-pechino-diretta-tv-streaming-4-dicembre/"
+            },
+            {
+              "testo": "Costanza Cocconcelli ha centrato la finale dei 100 misti con il sesto tempo e il record italiano di 58\"14.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/live-nuoto-mondiali-vasca-corta-2026-in-diretta-curtis-ci-riprova-nei-100-sl-e-inizia-la-caccia-nei-50-dorso/"
+            }
+          ],
+          "incerto": [
+            "I risultati delle finali serali del 4 dicembre (50 dorso, 100 misti, 200 farfalla, staffetta 4×50 mista) non erano ancora noti al momento della rilevazione."
+          ],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Sciopero generale 4 dicembre: il decimo venerdì di fila, sindacati di base e rabbia strutturale",
+          "slug": "sciopero-generale-4-dicembre-decimo-venerdi-sindacati-base",
+          "tag": [
+            "sciopero",
+            "sindacati",
+            "trasporti",
+            "lavoro"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Il Messaggero / Adnkronos",
+          "cerca_url": "https://www.google.com/search?q=sciopero+generale+4+dicembre+2026+sindacati+base+trasporti",
+          "post_x": "Decimo venerdì consecutivo di sciopero in Italia. Sindacati di base, lavoratori fermi, pendolari in panne. Il governo parla di condoni edilizi e bilancio UE. La coesione sociale, quella vera, si misura sul treno delle 7:30 che non arriva.",
+          "post_sito": "Oggi è il decimo venerdì consecutivo di sciopero in Italia: la mobilitazione dei sindacati di base — CUB, SGB, SGC, USB e altre sigle — ha paralizzato per 24 ore treni (stop dalle 21 di ieri), bus, metro, aerei, autostrade e persino i lavoratori del Teatro alla Scala. Le motivazioni ufficiali: carovita, investimenti in armi, salari fermi, welfare insufficiente. La causa strutturale rimossa dalla narrazione dominante è che dieci venerdì consecutivi di astensioni non nascono dal nulla: nascono da una crisi industriale che il presidente di Confindustria Orsini definisce «di sistema», da bollette del gas triplicate nel settore chimico e ceramico, e da salari reali che non tengono il passo dell'inflazione accumulata negli ultimi tre anni. Il fatto che ogni venerdì di sciopero produca «enormi disservizi anche con pochi aderenti» — come nota la stampa locale siciliana — è un problema di regolamentazione, non di legittimità. L'eufemismo di potere in circolazione è «disagio per i pendolari»: dietro c'è un conflitto distributivo che nessuna legge di bilancio ha ancora affrontato di petto.",
+          "fatti": [
+            {
+              "testo": "Lo sciopero generale del 4 dicembre 2026, proclamato da CUB, SGB, SGC, USB e altre sigle di base, ha coinvolto per 24 ore tutti i settori pubblici e privati; per i treni lo stop è iniziato giovedì 3 dicembre alle 21.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/sciopero-di-24-ore-dei-sindacati-di-base-disagi-per-bus-e-metro_bb99e888-040b-42e5-9421-a132b6ec6bbc.html"
+            },
+            {
+              "testo": "Con quello del 4 dicembre, sono dieci i venerdì consecutivi di sciopero in Italia da ottobre 2026.",
+              "fonte": "La Nazione Siciliana",
+              "url": "https://lanazionesiciliana.eu/notiziario-del-4-dicembre-2026"
+            },
+            {
+              "testo": "I sindacati protestano contro il carovita e gli investimenti in armi, chiedendo aumenti salariali, più risorse su welfare, sanità e scuola pubblica.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/economia/2026/12/04/sciopero-di-24-ore-dei-sindacati-di-base-disagi-per-bus-e-metro_bb99e888-040b-42e5-9421-a132b6ec6bbc.html"
+            },
+            {
+              "testo": "A Milano scioperano anche i lavoratori delle maestranze del Teatro alla Scala, che contestano la mancanza di risposte sugli aumenti salariali e la precarietà.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/economia/sciopero-4-dicembre-2026-treni-aerei-garantiti_1dnwjAGeoRlh0BmeSxb7Xv"
+            }
+          ],
+          "incerto": [
+            "Non sono ancora noti i dati definitivi sulle percentuali di adesione nelle singole categorie e città."
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Daraxonrasib sul pancreas: l'AIFA approva, gli ospedali possono comprarlo da oggi",
+          "slug": "daraxonrasib-tumore-pancreas-aifa-approvazione-gratuito",
+          "tag": [
+            "oncologia",
+            "tumore-pancreas",
+            "daraxonrasib",
+            "aifa"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Open Online / Euronews",
+          "cerca_url": "https://www.google.com/search?q=daraxonrasib+AIFA+via+libera+pancreas+gratuito+dicembre+2026",
+          "post_x": "L'AIFA autorizza il daraxonrasib per il tumore al pancreas: gratuito per tutti i pazienti eleggibili in tutta Italia. Una buona notizia. Detto questo: la petizione online da 70mila firme ha accelerato qualcosa che le istituzioni avrebbero impiegato mesi in più. La pressione mediatica non è sempre un difetto.",
+          "post_sito": "Dal 4 dicembre 2026 il daraxonrasib — farmaco sviluppato dall'americana Revolution Medicines — è inserito nell'elenco dei medicinali erogabili a carico del Servizio Sanitario Nazionale ai sensi della legge 648/1996: gli ospedali possono acquistarlo da oggi. Lo studio di fase 3 RASolute 302 ha mostrato che il farmaco quasi raddoppia la sopravvivenza rispetto alla chemioterapia standard nei pazienti adulti con tumore del pancreas metastatico già sottoposti ad almeno una terapia. La notizia è genuinamente positiva — circa 3.000 pazienti l'anno potrebbero beneficiarne secondo gli oncologi — ma il meccanismo dietro la corsia preferenziale merita attenzione: alcune Regioni (Lazio per prima, poi Lombardia e Veneto) avevano già acquistato autonomamente il farmaco, mentre una petizione su Change.org raggiungeva 70mila firme. Il mandante invisibile della velocizzazione dell'iter AIFA è stata la pressione mediatica e politica, non una procedura d'urgenza strutturata. Il beneficio taciuto riguarda Revolution Medicines: l'accesso al mercato italiano, uno dei più grandi d'Europa, apre la strada alla negoziazione del prezzo definitivo di rimborsabilità — che verrà concordata in un secondo momento e determinerà quanto lo Stato pagherà davvero per ogni confezione.",
+          "fatti": [
+            {
+              "testo": "L'AIFA ha inserito il daraxonrasib nell'elenco dei medicinali erogabili ai sensi della legge 648/1996 il 3 dicembre 2026; il provvedimento è stato pubblicato in Gazzetta Ufficiale il 4 dicembre, consentendo agli ospedali di avviare gli acquisti.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/03/aifa-via-libera-a-farmaco-daraxonrasib-per-tumore-pancreas-a-carico-sistema_4855107c-d3c2-4da4-a7ab-2832e3cab7a5.html"
+            },
+            {
+              "testo": "Lo studio di fase 3 RASolute 302 ha mostrato che il daraxonrasib quasi raddoppia la sopravvivenza rispetto alla chemioterapia standard nei pazienti adulti con tumore del pancreas metastatico già sottoposti ad almeno una terapia precedente.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/03/aifa-via-libera-a-farmaco-daraxonrasib-per-tumore-pancreas-a-carico-sistema_4855107c-d3c2-4da4-a7ab-2832e3cab7a5.html"
+            },
+            {
+              "testo": "Una petizione su Change.org intitolata «Mia madre ha un tumore al pancreas. Il farmaco esiste, ma non in Italia» ha raccolto 70mila firme in pochi giorni, contribuendo ad accelerare la decisione dell'AIFA.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/03/aifa-via-libera-a-farmaco-daraxonrasib-per-tumore-pancreas-a-carico-sistema_4855107c-d3c2-4da4-a7ab-2832e3cab7a5.html"
+            },
+            {
+              "testo": "L'accesso al farmaco è subordinato a specifici criteri clinici (pazienti adulti con adenocarcinoma pancreatico metastatico già sottoposti ad almeno una terapia precedente) e non è esteso indistintamente a tutti i malati di tumore al pancreas.",
+              "fonte": "Euronews",
+              "url": "https://it.euronews.com/2026/12/03/tumore-al-pancreas-metastatico-aifa-da-il-via-libera-al-daraxonrasib-gratis-in-tutta-itali"
+            }
+          ],
+          "incerto": [
+            "Il prezzo definitivo di rimborsabilità del daraxonrasib a regime non è ancora stato negoziato tra AIFA e Revolution Medicines; l'accesso attuale è in regime di accesso precoce ai sensi della legge 648/1996."
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Jensen Huang al Senato USA: «I nostri chip sono contrabbandati in Cina»",
+          "slug": "jensen-huang-senato-usa-chip-nvidia-cina-contrabbando",
+          "tag": [
+            "nvidia",
+            "chip",
+            "cina",
+            "intelligenza-artificiale"
+          ],
+          "evidenza": false,
+          "fonte": "Il Post / Euronews / Smartphonology",
+          "cerca_url": "https://www.google.com/search?q=Jensen+Huang+Senato+USA+chip+Nvidia+Cina+contrabbando+4+dicembre+2026",
+          "post_x": "Huang al Senato USA ammette: «Credo che computer con i nostri chip vengano contrabbandati in Cina». Tre ore di domande bipartisan. Trump lo difende su Truth Social. Il chip più potente del pianeta finisce dove non dovrebbe — e il CEO dice di non sapere né come né quanti. Plausibile.",
+          "post_sito": "Per quasi tre ore, davanti alla Commissione bancaria del Senato americano, Jensen Huang ha risposto a domande bipartisan sul contrabbando di chip Nvidia verso la Cina, sulla relazione con Alice Huang — donna ritenuta da report dell'intelligence statunitense legata a reti di spionaggio cinesi — e sui controlli sulle esportazioni. Per la prima volta Huang ha riconosciuto pubblicamente che «computer contenenti i nostri chip vengono contrabbandati», pur negando qualsiasi ruolo consapevole di Nvidia. Il coro compatto in questo caso è bipartisan: democratici e repubblicani si sono mostrati ugualmente duri — segnale interessante in un Congresso spaccato su quasi tutto, e indizio che dietro ci sono interessi industriali e militari che trascendono la faziosità. Il beneficio taciuto è che questa vicenda mette in discussione la tesi — sostenuta da Nvidia stessa — secondo cui diffondere la tecnologia americana nel mondo è sempre un vantaggio geopolitico per gli USA. La domanda che nessuno ha posto esplicitamente: quanti chip H100 e Blackwell sono già nelle infrastrutture di IA cinesi, e da quanto tempo? Il senatore Banks ha sollevato il tema dei satelliti cinesi usati dall'Iran contro le forze americane con tecnologia Nvidia a bordo. Trump nel frattempo ha difeso Huang su Truth Social — l'ennesimo segnale che l'industria dei chip, da sola, vale più di qualsiasi linea di partito.",
+          "fatti": [
+            {
+              "testo": "Jensen Huang ha dichiarato sotto giuramento davanti alla Commissione bancaria del Senato USA di ritenere che computer dotati di chip avanzati Nvidia siano stati contrabbandati in Cina, pur negando che l'azienda abbia venduto sapendo che i chip sarebbero stati dirottati.",
+              "fonte": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/04/huang-senato-interrogatorio-rivelazioni"
+            },
+            {
+              "testo": "L'audizione pubblica è durata circa tre ore davanti alla commissione bancaria del Senato; in precedenza Huang era stato interrogato a porte chiuse per circa 11 ore dalla Camera dei Rappresentanti.",
+              "fonte": "Paeseroma / Lamescolanza",
+              "url": "https://www.paeseroma.it/esteri/2026/12/04/%E2%88%9A/"
+            },
+            {
+              "testo": "Il senatore repubblicano Jim Banks ha sollevato durante l'audizione la questione del presunto utilizzo di tecnologie Nvidia da parte della Cina per applicazioni satellitari successivamente impiegate dall'Iran contro forze statunitensi.",
+              "fonte": "La Mescolanza",
+              "url": "https://www.lamescolanza.com/2026/12/04/nvidia-huang-ammette-il-contrabbando-di-chip-verso-la-cina-trump-difende-il-ceo/"
+            },
+            {
+              "testo": "Durante l'audizione il presidente Trump ha difeso Huang attraverso Truth Social, ribadendo il proprio sostegno all'amministratore delegato di Nvidia.",
+              "fonte": "La Mescolanza",
+              "url": "https://www.lamescolanza.com/2026/12/04/nvidia-huang-ammette-il-contrabbando-di-chip-verso-la-cina-trump-difende-il-ceo/"
+            }
+          ],
+          "incerto": [
+            "Non è verificato che Alice Huang sia una spia cinese, né che i chip Nvidia siano finiti in Cina per responsabilità diretta dell'azienda: sono ipotesi oggetto di indagine federale.",
+            "Non è nota l'entità del contrabbando né il numero di chip avanzati eventualmente presenti in infrastrutture cinesi."
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Stati Generali della Prevenzione: il Ministero della Salute convoca, le industrie ascoltano",
+          "slug": "stati-generali-prevenzione-ministero-salute-roma-2026",
+          "tag": [
+            "prevenzione",
+            "salute",
+            "ministero-salute",
+            "piano-nazionale"
+          ],
+          "evidenza": false,
+          "fonte": "LaPresse / Torrinomedica",
+          "cerca_url": "https://www.google.com/search?q=Stati+Generali+Prevenzione+Roma+4+dicembre+2026+Schillaci",
+          "post_x": "Il Ministero della Salute convoca oggi a Roma gli Stati Generali della Prevenzione. Piano 2026-2031, nuova piattaforma dati, campagna RAI «La Prevenzione è cura». Tutto benissimo. La prevenzione che funziona davvero — smettere di fumare, camminare, mangiare — non richiede una piattaforma. Richiede tempo libero e reddito sufficiente.",
+          "post_sito": "Oggi a Roma il ministro della Salute Orazio Schillaci apre la seconda edizione degli Stati Generali della Prevenzione: in agenda la presentazione del Piano nazionale della prevenzione 2026-2031, il lancio del National Health Prevention Hub — una piattaforma per rendere più efficace l'interrogazione dei dati del sistema sanitario — e la campagna istituzionale RAI «La Prevenzione è cura». Tutto condivisibile sulla carta. Il bersaglio satirico non è la prevenzione in sé, ma il modo in cui viene sistematicamente trasformata in un mercato: ogni campagna ministeriale genera appalti per agenzie di comunicazione, ogni piattaforma dati genera contratti per fornitori IT, ogni «hub» aggiunge uno strato burocratico che raramente raggiunge chi ha meno accesso alle cure. L'eufemismo di potere di turno è «equità di accesso»: il gap nella mortalità evitabile tra il Sud e il Nord Italia non si chiude con una app né con una campagna televisiva, ma con infrastrutture sanitarie, medici di base e redditi che permettano di non rimandare la visita. Il coro compatto attorno all'evento è istituzionale: associazioni di pazienti, ordini professionali, società scientifiche. Chi è silenzioso? L'industria farmaceutica e quella della diagnostica, che dal Piano nazionale della prevenzione trae commesse miliardarie e che non è mai menzionata tra i relatori, ma è sempre tra i finanziatori degli eventi collaterali.",
+          "fatti": [
+            {
+              "testo": "Il 4 dicembre 2026 a Roma si svolge la seconda edizione degli Stati Generali della Prevenzione, promossa dal Ministero della Salute con l'apertura del ministro Orazio Schillaci.",
+              "fonte": "LaPresse",
+              "url": "https://lapresse.it/salute/2026/12/03/prevenzione-il-4-dicembre-a-roma-la-seconda-edizione-degli-stati-generali"
+            },
+            {
+              "testo": "Saranno presentati il National Health Prevention Hub — una nuova piattaforma per rendere più efficace l'interrogazione dei dati del sistema sanitario — e il Piano nazionale della prevenzione 2026-2031.",
+              "fonte": "LaPresse",
+              "url": "https://lapresse.it/salute/2026/12/03/prevenzione-il-4-dicembre-a-roma-la-seconda-edizione-degli-stati-generali"
+            },
+            {
+              "testo": "In collaborazione con la Regione Lazio e la ASL Roma 2 saranno offerti gratuitamente, su prenotazione, visite e controlli medici.",
+              "fonte": "LaPresse",
+              "url": "https://lapresse.it/salute/2026/12/03/prevenzione-il-4-dicembre-a-roma-la-seconda-edizione-degli-stati-generali"
+            }
+          ],
+          "incerto": [
+            "Non sono ancora noti i contenuti dettagliati del Piano nazionale della prevenzione 2026-2031 né i fondi stanziati per la sua attuazione."
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Anna Netrebko debutta in Italia nel Barbablù di Bartók: serata esaurita al Costanzi",
+          "slug": "anna-netrebko-barbablu-bartok-teatro-costanzi-roma",
+          "tag": [
+            "opera",
+            "netrebko",
+            "bartok",
+            "teatro-costanzi"
+          ],
+          "evidenza": false,
+          "fonte": "Spettacolo.eu / Opera per tutti / Lextra.news",
+          "cerca_url": "https://www.google.com/search?q=Anna+Netrebko+Barbablu+Bartok+Teatro+Costanzi+Roma+4+dicembre+2026",
+          "post_x": "Anna Netrebko debutta in Italia nel Barbablù di Bartók al Teatro Costanzi: serata già esaurita, unica tappa italiana della tournée. Soprano russo, opera ungherese, orchestra di Budapest, main sponsor Banca del Fucino. L'arte unisce i popoli. La finanza li finanzia.",
+          "post_sito": "Questa sera alle 20 al Teatro Costanzi di Roma, Anna Netrebko interpreta per la prima volta in Italia il ruolo di Judit nel «Castello del principe Barbablù» di Béla Bartók, in forma di concerto con la Hungarian Radio Symphony Orchestra diretta da Henrik Nánási — unica tappa italiana della tournée. La serata è già esaurita. Il fatto culturale è indiscutibile: è un evento raro, con uno dei grandi soprani viventi in un'opera raramente eseguita in forma scenica. Ma il mandante invisibile della serata merita un appunto: la serata è sostenuta da Banca del Fucino, che a novembre ha rinnovato per altre tre stagioni il ruolo di main partner della Fondazione dell'Opera di Roma. L'arte sopravvive perché le banche la comprano — e le banche la comprano perché la cultura è un investimento di immagine che vale molto di più del costo di un'orchestra. Il dato che il racconto celebrativo omette: Netrebko è stata al centro di polemiche per la sua vicinanza al Cremlino nei primi anni della guerra in Ucraina, che le costarono la cancellazione da diversi palcoscenici internazionali tra il 2022 e il 2024. Il suo «ritorno» nei grandi teatri — incluso questo debutto italiano — è di per sé una storia su come la cultura e la politica si ricompattano quando il pubblico vuole dimenticare.",
+          "fatti": [
+            {
+              "testo": "Il 4 dicembre 2026 alle 20 Anna Netrebko debutta in Italia nel ruolo di Judit nel «Castello del principe Barbablù» di Béla Bartók al Teatro Costanzi di Roma, in forma di concerto con la Hungarian Radio Symphony Orchestra diretta da Henrik Nánási; è l'unica tappa italiana della tournée.",
+              "fonte": "Spettacolo.eu",
+              "url": "https://www.spettacolo.eu/anna-netrebko-castello-principe-barbablu-opera-roma/"
+            },
+            {
+              "testo": "La serata risultava esaurita prima del 4 dicembre; al fianco di Netrebko il basso Alexander Köpeczi nel ruolo di Barbablù e l'attore Zsolt Bogdan nel ruolo del narratore.",
+              "fonte": "Opera per tutti",
+              "url": "https://www.operapertutti.it/2026/11/21/anna-netrebko-castello-barbablu-opera-roma-4-dicembre/"
+            },
+            {
+              "testo": "Il concerto è sostenuto da Banca del Fucino, che a novembre 2026 ha rinnovato per altre tre stagioni il ruolo di main partner della Fondazione Teatro dell'Opera di Roma.",
+              "fonte": "Opera per tutti",
+              "url": "https://www.operapertutti.it/2026/11/21/anna-netrebko-castello-barbablu-opera-roma-4-dicembre/"
+            }
+          ],
+          "incerto": [
+            "Non è noto il numero definitivo di spettatori né l'incasso della serata."
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 119,
+        "fatti_proposti": 32,
+        "fatti_scartati": 1,
+        "giorni_corretti": [],
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-03",
       "post": [
         {
@@ -10566,193 +10972,7 @@
           "redattore": "Il Letterato 1.0"
         }
       ]
-    },
-    {
-      "data": "2026-11-04",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Midterm USA: i democratici conquistano Camera e Senato, Trump accetta la sconfitta",
-          "slug": "midterm-usa-democratici-camera-senato-trump-sconfitto",
-          "tag": [
-            "usa",
-            "midterm",
-            "trump",
-            "democratici"
-          ],
-          "evidenza": true,
-          "fonte": "Sky TG24 / Quotidiano.net",
-          "cerca_url": "https://www.google.com/search?q=midterm+usa+2026+democratici+vincono+camera+senato",
-          "post_x": "Trump sconfitto alle Midterm. I dem prendono tutto. Lui «accetta il risultato». Nel frattempo Wall Street trema e l'oro sale. Chi ci guadagna davvero dall'«onda blu»? Chiedete ai fondi obbligazionari. #Midterm2026",
-          "post_sito": "I democratici conquistano Camera e Senato nelle elezioni di Midterm 2026, infliggendo a Donald Trump la più netta sconfitta dalla metà del suo mandato. Il presidente, con un'ammissione insolita per lui, dichiara al New York Times di accettare il risultato e di essere pronto a collaborare con l'opposizione. Il racconto dominante celebra il «ritorno della democrazia», ma il contesto che scompare è questo: i mercati azionari arretrano, Tokyo perde l'1,5%, le criptovalute cedono, mentre l'oro corre e i Treasury salgono — segnali che i grandi capitali si mettono al riparo, non festeggiano. Chi ci guadagna davvero? I gestori di fondi obbligazionari e chi scommetteva su un Congresso diviso che avrebbe bloccato le spese federali più aggressive. Vale la pena ricordare che Trump aveva già perduto il controllo della Camera nel 2018, senza che questo cambiasse granché nella sua agenda esecutiva: la storia suggerisce che due anni di Congresso ostile producono più rumore che sostanza. La partita più concreta è sull'Ucraina: una maggioranza democratica può ostacolare eventuali concessioni a Mosca, ma anche qui i mandanti invisibili sono i contractor della difesa, che finanziano entrambi i partiti e non hanno alcun interesse a una pace rapida.",
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La lettura istituzionale",
-              "testo": "La vittoria democratica alla Camera e al Senato è presentata da larga parte dei media come un voto di sfiducia nei confronti della gestione Trump: alta affluenza negli Stati in bilico, crollo repubblicano in collegi tradizionalmente sicuri, e persino la perdita del Texas con la governatrice Abbott sconfitta. Trump ha dichiarato di accettare i risultati e di voler collaborare con i democratici, un'apertura insolita rispetto ai suoi precedenti storici dopo una sconfitta elettorale."
-            },
-            {
-              "etichetta": "Le conseguenze sui dossier aperti",
-              "testo": "Una maggioranza democratica al Congresso modifica gli equilibri su almeno tre fronti: può bloccare o condizionare gli stanziamenti militari verso Israele (Trump ha già annunciato che dal 2027 gli USA non forniranno più aiuti militari a Tel Aviv), può ostacolare eventuali accordi con la Russia sull'Ucraina, e può avviare procedimenti di impeachment. Sul fronte internazionale, la NATO e i leader UE si sono riuniti oggi a Bruxelles per coordinare le posizioni, ma Giorgia Meloni è assente: il gruppo spinge per l'invio di truppe in Ucraina, posizione che il governo italiano non condivide."
-            },
-            {
-              "etichetta": "La reazione dei mercati",
-              "testo": "I mercati finanziari hanno risposto con cautela: le Borse asiatiche sono andate in ordine sparso (Tokyo -1,5%, Shanghai +1,9%), i futures europei hanno aperto negativi, l'oro è salito come bene rifugio. Milano ha aperto positiva a +0,53% ma il quadro europeo resta incerto. Gli investitori temono soprattutto l'imprevedibilità della risposta di Trump e l'eventuale blocco delle politiche economiche dell'amministrazione nei due anni restanti."
-            },
-            {
-              "etichetta": "Il precedente storico",
-              "testo": "Non è la prima volta che un presidente in carica subisce una pesante sconfitta alle Midterm: Obama nel 2010, Clinton nel 1994, Reagan nel 1986 persero il controllo del Congresso senza che il loro mandato ne risultasse irreversibilmente compromesso. La storia mostra che il potere esecutivo mantiene ampi margini di azione attraverso decreti, nomine e politica estera, aree su cui il Congresso ha influenza limitata. Il vero test sarà nei prossimi mesi, quando si apriranno le trattative sui bilanci federali e sulle autorizzazioni agli aiuti militari."
-            }
-          ],
-          "implicazioni": "Nei prossimi mesi il Congresso a maggioranza democratica potrà condizionare concretamente i finanziamenti militari a Israele e all'Ucraina, oltre ad avviare inchieste sull'amministrazione. Per l'Europa, una posizione americana più allineata alle richieste NATO potrebbe riaprire il dossier del contributo europeo alla difesa. Sul fronte interno USA, il rischio di una paralisi legislativa nei prossimi due anni è reale, con possibili ricadute sui mercati e sulle politiche commerciali.",
-          "redattore": "Il Corrispondente Estero 1.0"
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "FdI spinge il condono edilizio in Campania nella manovra: vecchia promessa elettorale cerca nuova copertura legislativa",
-          "slug": "fdi-condono-edilizio-campania-manovra-emendamento",
-          "tag": [
-            "manovra",
-            "condono-edilizio",
-            "campania",
-            "fratelli-ditalia"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Quifinanza / Today.it",
-          "cerca_url": "https://www.google.com/search?q=condono+edilizio+Campania+emendamento+manovra+FdI+2026",
-          "post_x": "FdI vuole riaprire il condono edilizio del 2003 per la Campania, via emendamento alla manovra. Edmondo Cirielli lo aveva promesso in campagna elettorale. Puntuale come un abuso. #Manovra2027 #CondonoEdilizio",
-          "post_sito": "Fratelli d'Italia starebbe lavorando a un emendamento alla legge di bilancio per riaprire in Campania i termini del condono edilizio del 2003, da cui la regione rimase esclusa per volontà dell'allora governatore Antonio Bassolino. Il veicolo scelto è la manovra finanziaria, strumento che permette di inserire misure anche non strettamente economiche nell'iter parlamentare a tempi definiti. Il meccanismo è trasparente: si tratta di una promessa fatta in campagna elettorale dall'allora candidato FdI Edmondo Cirielli, che ora cerca un contenitore normativo. La domanda che il racconto dominante non si pone è: chi ci guadagna? Non i cittadini con piccole irregolarità pregresse, ma i grandi proprietari di immobili edificati in violazione dei piani regolatori, che tramite il condono acquisirebbero valore catastale e commerciale. In Campania — territorio con una storia documentata di intrecci tra edilizia illegale, politica locale e criminalità organizzata — aprire una sanatoria non è una semplice misura tecnica. La Regione guidata da Roberto Fico avrebbe 60 giorni per aderire o meno: sarà interessante osservare chi, nella maggioranza e nell'opposizione regionale, farà pressione in quale direzione.",
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0"
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Intesa Sanpaolo: utile record da 8,2 miliardi nei nove mesi, stima oltre 10 miliardi per fine anno",
-          "slug": "intesa-sanpaolo-utili-record-82-miliardi-nove-mesi-2026",
-          "tag": [
-            "banche",
-            "intesa-sanpaolo",
-            "utili",
-            "sistema-bancario"
-          ],
-          "evidenza": false,
-          "fonte": "Il Sole 24 Ore / AGI / Fortune Italia",
-          "cerca_url": "https://www.google.com/search?q=Intesa+Sanpaolo+utili+record+8+miliardi+nove+mesi+2026",
-          "post_x": "Intesa Sanpaolo: 8,2 miliardi di utile nei nove mesi, stima oltre 10 miliardi a fine anno. Il miglior risultato di sempre. 7,8 miliardi già destinati agli azionisti. E intanto le liste d'attesa in sanità crescono. #Banche #Economia",
-          "post_sito": "Intesa Sanpaolo chiude i primi nove mesi del 2026 con un utile netto record di 8,2 miliardi di euro, in crescita dell'8,1% rispetto allo stesso periodo del 2025, e alza la previsione per l'intero esercizio a «ben oltre 10 miliardi». Il CEO Carlo Messina celebra il «miglior risultato netto di sempre». Il dato che scompare dal comunicato istituzionale è il seguente: 7,8 miliardi di euro di distribuzione maturata nei primi nove mesi sono già destinati agli azionisti, di cui 6,1 miliardi in dividendi. Nello stesso periodo, il costo/ricavi è sceso al 36,7% — record europeo di efficienza, in un settore che ha beneficiato di margini di interesse gonfiati da tassi alti mentre i mutui dei clienti diventavano più pesanti. Il beneficio taciuto è strutturale: le banche italiane hanno moltiplicato i profitti in un ciclo di tassi crescenti senza che il legislatore imponesse una redistribuzione significativa verso i depositanti o verso chi ha mutui variabili. La «tassa sulle banche» della Legge di Bilancio 2026, citata da Messina come «impatto di 900 milioni», va letta in questo contesto: su 8,2 miliardi di utile, 900 milioni rappresentano meno dell'11%. Il mandante invisibile di questo ciclo profittevole non è il merito gestionale, ma la politica monetaria della BCE — che ora, con i tassi in discesa, potrebbe invertire il vento.",
-          "editoriale": false,
-          "redattore": "L'Analista 1.0"
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "SuperLega volley maschile, 4ª giornata: Verona-Milano stasera in diretta su Rai Sport",
-          "slug": "superlega-volley-verona-milano-4a-giornata-rai-sport",
-          "tag": [
-            "pallavolo",
-            "superlega",
-            "verona",
-            "milano"
-          ],
-          "evidenza": false,
-          "fonte": "OA Sport / Lega Volley / Tuttosport",
-          "cerca_url": "https://www.google.com/search?q=Verona+Milano+SuperLega+volley+4+novembre+2026",
-          "post_x": "Stasera al Pala Magis di Verona c'è il big match di SuperLega: Rana Verona-Allianz Milano, in diretta gratuita su Rai Sport alle 20:30. Il volley esiste. Anche quando non vince nessuna medaglia olimpica. #SuperLega #Volley",
-          "post_sito": "Questa sera alle 20:30 il Pala Magis di Verona ospita la sfida della quarta giornata di SuperLega tra Rana Verona e Allianz Milano, trasmessa in diretta gratuita su Rai Sport oltre che su VBTV in streaming. È la partita numero 39 tra i due club, con gli scaligeri avanti nei precedenti per 24 vittorie a 14. Milano arriva da due vittorie consecutive e occupa una posizione più alta in classifica nonostante il deludente esordio stagionale; Verona cerca continuità dopo la sconfitta con Modena. Tra i dettagli degni di nota: Leonardo Scanferla raggiunge stasera la presenza numero 500 con Verona in SuperLega. Il conto dietro la medaglia vale anche qui: la pallavolo maschile italiana è tra le più competitive d'Europa, con la Nazionale campione del mondo, eppure fatica a trovare sistematicamente spazio nei palinsesti televisivi generalisti — la diretta su Rai Sport è già un segnale di attenzione che vale la pena segnalare, soprattutto in un giorno in cui la Champions League di calcio occupa il resto dello schermo.",
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0"
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Blitz anticamorra a Pianura (Napoli): 28 misure cautelari contro tre clan",
-          "slug": "blitz-anticamorra-pianura-napoli-28-arresti-tre-clan",
-          "tag": [
-            "camorra",
-            "napoli",
-            "antimafia",
-            "pianura"
-          ],
-          "evidenza": false,
-          "fonte": "Il Mattino / ITALPRESS / La Provincia",
-          "cerca_url": "https://www.google.com/search?q=blitz+anticamorra+Pianura+Napoli+28+arresti+4+novembre+2026",
-          "post_x": "All'alba a Pianura (Napoli): 28 misure cautelari contro tre clan di camorra. Associazione mafiosa, estorsione, traffico di droga, armi. Puntuale come ogni 4 novembre, la Repubblica celebra se stessa mentre la Repubblica fa i suoi conti. #Camorra #Napoli",
-          "post_sito": "All'alba del 4 novembre — Giornata dell'Unità Nazionale — la Squadra Mobile di Napoli, coordinata dalla Procura Distrettuale Antimafia, ha eseguito 28 misure cautelari contro esponenti di tre clan camorristici attivi nel quartiere Pianura. Le accuse, a vario titolo, comprendono associazione di stampo mafioso, estorsione, traffico e spaccio di stupefacenti, detenzione e porto abusivo di armi da fuoco, tutti aggravati dal metodo mafioso. La notizia arriva in un giorno dedicato alla retorica patriottica — cerimonie al Quirinale, spettacoli al Circo Massimo — e rischia di essere sepolta sotto il diluvio di comunicati istituzionali. La causa strutturale rimossa è quella che vale la pena nominare: Pianura è uno dei quartieri in cui la presenza dello Stato, nei decenni, è stata inversamente proporzionale alla presenza delle organizzazioni criminali. Ogni blitz smantella strutture che si ricostituiscono, perché le cause che le alimentano — assenza di occupazione legale, controllo del territorio da parte dei clan, connivenze che la magistratura continua a documentare — non vengono affrontate con la stessa determinazione con cui si eseguono le ordinanze. Nessun verdetto sui 28 indagati, che restano innocenti fino a prova contraria.",
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0"
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Sangue di dinosauro conservato da 115 milioni di anni: globuli rossi identificati in un fossile brasiliano",
-          "slug": "sangue-dinosauro-fossile-115-milioni-anni-aratasaurus-pnas",
-          "tag": [
-            "paleontologia",
-            "dinosauri",
-            "fossili",
-            "curtin-university"
-          ],
-          "evidenza": false,
-          "fonte": "Il Fatto Quotidiano / Sci.News / Gazzetta del Sud",
-          "cerca_url": "https://www.google.com/search?q=sangue+dinosauro+fossile+115+milioni+anni+Aratasaurus+PNAS+2026",
-          "post_x": "Trovati globuli rossi di dinosauro conservati da 115 milioni di anni in un fossile brasiliano. Studio su PNAS firmato da Curtin University. Niente DNA, niente Jurassic Park — ma la biologia molecolare dei fossili non sarà più la stessa. #Scienza #Dinosauri",
-          "post_sito": "Un gruppo internazionale guidato dalla Curtin University in Australia ha identificato per la prima volta con certezza chimica strutture riconducibili a globuli rossi — eritrociti mineralizzati e molecole del gruppo eme, componente dell'emoglobina — nelle ossa fossilizzate di un esemplare di Aratasaurus museunacionali, dinosauro carnivoro vissuto 115 milioni di anni fa nel Brasile nordorientale. Lo studio è pubblicato sulla rivista PNAS (Proceedings of the National Academy of Sciences). Vale la pena leggere con attenzione il comunicato: i ricercatori non hanno trovato DNA recuperabile né tessuti integri, solo tracce molecolari. Il clamore mediatico intorno alla «scoperta del sangue dei dinosauri» tende a gonfiare la portata reale, che pure rimane significativa: sfida l'assunto consolidato che certe biomolecole non possano sopravvivere su scale temporali geologiche, e apre nuove strade alla paleontologia molecolare. Chi finanzia la Curtin University? È un'università pubblica australiana con fondi statali e privati, e la ricerca è stata condotta senza evidenti conflitti di interesse industriali — dettaglio non irrilevante in un campo in cui la promessa di «estrarre DNA antico» attira speculatori biotecnologici. La scoperta, in questo caso, appare solida nei limiti che gli stessi autori si danno.",
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0"
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Marvell acquista Lumentum per 115 miliardi di dollari: la più grande acquisizione nella storia dei semiconduttori per l'AI",
-          "slug": "marvell-acquisisce-lumentum-115-miliardi-dollari-semiconduttori-ai",
-          "tag": [
-            "intelligenza-artificiale",
-            "semiconduttori",
-            "marvell",
-            "acquisizioni"
-          ],
-          "evidenza": false,
-          "fonte": "Bloomberg / HWUpgrade / Investing.com",
-          "cerca_url": "https://www.google.com/search?q=Marvell+acquisisce+Lumentum+115+miliardi+dollari+2026",
-          "post_x": "Marvell compra Lumentum per 115 miliardi di dollari in azioni — tra le più grandi acquisizioni tech della storia. Obiettivo: dominare la connettività ottica per i datacenter AI. NVIDIA aveva già investito 2 miliardi in entrambe. Coincidenze. #AI #Semiconduttori",
-          "post_sito": "Il 2 novembre Marvell Technology ha annunciato l'accordo per acquisire Lumentum Holdings in una operazione interamente in azioni del valore implicito di 115 miliardi di dollari — tra le maggiori nella storia del settore tecnologico, con chiusura attesa nel primo semestre del 2028. Lumentum produce laser ad alte prestazioni e transponder ottici usati nei grandi centri di calcolo per l'intelligenza artificiale; Marvell fornisce chip personalizzati, reti e interconnessioni. La combinazione punta a un mercato potenziale dichiarato di 550 miliardi di dollari, con sinergie annuali attese superiori a 1 miliardo. Il beneficio taciuto sta in un dettaglio: sia Marvell che Lumentum avevano ricevuto 2 miliardi di dollari di investimento da NVIDIA prima dell'annuncio dell'acquisizione. La domanda che i comunicati stampa non si pongono è chi consolida davvero il potere in questo ecosistema: non i consumatori di AI, non i lavoratori dei datacenter, ma un circuito ristretto di grandi player che si comprano a vicenda con azioni proprie — pagando in carta stampata, non in cassa (Marvell aveva solo 3,9 miliardi di liquidità). I piccoli azionisti di Marvell, che hanno visto il titolo scendere del 5% dopo l'annuncio, stanno già pagando il conto di un'operazione che premia chi era già dentro il circuito. L'euforia AI maschera una concentrazione industriale che nessuna autorità regolatoria sembra voler fermare.",
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0"
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Influenza 2026-2027: l'AIFA segnala 331.000 casi in una settimana e la stagione è appena iniziata",
-          "slug": "influenza-2026-2027-331mila-casi-settimana-aifa-influzione",
-          "tag": [
-            "influenza",
-            "salute-pubblica",
-            "aifa",
-            "stagione-influenzale"
-          ],
-          "evidenza": false,
-          "fonte": "AIFA / Torrinomedica / My-PersonalTrainer",
-          "cerca_url": "https://www.google.com/search?q=influenza+2026+2027+casi+AIFA+InfluNet+novembre",
-          "post_x": "AIFA: 331.000 casi di sindromi influenzali in una settimana, stagione appena cominciata. Stima per l'inverno: tra 12 e 14 milioni di casi. Il vaccino è gratuito per le categorie a rischio. L'industria farmaceutica ha già fatto i conti. #Influenza #Salute",
-          "post_sito": "I dati InfluNet dell'AIFA segnalano circa 331.000 casi di sindromi influenzali stimati in una sola settimana, con la curva epidemica già in crescita all'inizio di novembre — in anticipo rispetto alle stagioni precedenti. Per l'intera stagione 2026-2027 il virologo Fabrizio Pregliasco (Università di Milano) stima tra 12 e 14 milioni di casi complessivi. L'industria del benessere sta già reagendo: integratori immunitari, app di monitoraggio dei sintomi e abbonamenti a piattaforme di telemedicina riempiono i banner pubblicitari prima ancora che la febbre si diffonda. Il dato che conviene ricordare è che la vaccinazione antinfluenzale è offerta gratuitamente dal SSN alle categorie prioritarie — anziani, persone con patologie croniche, donne in gravidanza, operatori sanitari. Nella stagione precedente si è vaccinato poco più del 20% degli italiani, con una copertura del 38% tra gli over 60: numeri che non reggono il confronto con i paesi del Nord Europa. Chi ci guadagna dalla bassa copertura vaccinale non è una mente criminale ma un mercato: ogni italiano non vaccinato che si ammala è un potenziale cliente per antipiretici, integratori, DAD e visite private urgenti. Il coro compatto dei consigli wellness stagionali raramente nomina la misura più efficace — il vaccino gratuito — preferendo le soluzioni che si vendono.",
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0"
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "«Je so' pazzo» resta primo al botteghino: il biopic su Pino Daniele resiste nelle sale",
-          "slug": "je-so-pazzo-film-pino-daniele-botteghino-primo-caiazzo",
-          "tag": [
-            "cinema",
-            "pino-daniele",
-            "biopic",
-            "botteghino"
-          ],
-          "evidenza": false,
-          "fonte": "ComingSoon / Artribune / MYmovies",
-          "cerca_url": "https://www.google.com/search?q=Je+so+pazzo+film+Pino+Daniele+botteghino+novembre+2026",
-          "post_x": "«Je so' pazzo» — il biopic su Pino Daniele con Massimiliano Caiazzo — resta primo al botteghino italiano. Prodotto da Rai Cinema. Distribuito da 01 Distribution. Il mito si vende bene. La domanda è: chi possiede la memoria? #Cinema #PinoDaniele",
-          "post_sito": "«Je so' pazzo», il biopic diretto da Nicola Prosatore e interpretato da Massimiliano Caiazzo nei panni del giovane Pino Daniele, si conferma primo nella classifica italiana del botteghino dopo quasi tre settimane di programmazione, resistendo all'uscita di nuovi titoli. Il film racconta gli anni di formazione del cantautore napoletano dal 1976 al 1981, fino al leggendario concerto di Piazza del Plebiscito davanti a 200.000 persone. La produzione è affidata a Rai Cinema e Tartare Film, con distribuzione 01 Distribution: un circuito tutto pubblico-privato istituzionale, figlio della biografia ufficiale scritta dal figlio Alessandro Daniele. Vale la pena chiedersi — senza nulla togliere alla qualità del film che la critica valuta positivamente — chi detiene il controllo narrativo di un'icona culturale popolare. Il biopic «autorizzato» è per definizione una versione curata dalla famiglia e dai produttori, non una lettura critica o indipendente. Pino Daniele era un artista che cantava la Napoli reale, contraddittoria, non quella da cartolina: il successo commerciale del film è anche una misura di quanto quella tensione originale sia stata addomesticata in un prodotto culturale sicuro, esportabile, festivaliero. Il mandante invisibile non è il regista, ma il mercato della nostalgia — che in Italia vale miliardi ogni anno.",
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0"
-        }
-      ]
     }
   ],
-  "ultimo_aggiornamento": "2026-12-03T08:21:39.811644+00:00"
+  "ultimo_aggiornamento": "2026-12-04T08:21:45.318164+00:00"
 }
