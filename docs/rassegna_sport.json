@@ -1,20 +1,20 @@
 {
-  "generato": "2026-12-05T12:31:25.472626+00:00",
+  "generato": "2026-12-05T18:31:14.609592+00:00",
   "item": [
-    {
-      "sottocategoria": "Acqua",
-      "tipo": "notizia",
-      "titolo": "Il pianto di gioia del papà di Sara Curtis: \"L'ho vista vincere dal camion, è stata un'emozione unica\"",
-      "link": "https://www.gazzetta.it/Nuoto/05-12-2026/sara-curtis-l-intervista-al-papa-l-ho-vista-vincere-dal-camion.shtml",
-      "fonte": "Gazzetta — Nuoto e Pallanuoto",
-      "data_evento": "2026-12-05"
-    },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Judo, Francesca Milani a ridosso della top5 al Grand Slam di Tokyo. Uta Abe sconfitta dalla sua bestia nera",
-      "link": "https://www.oasport.it/2026/12/judo-francesca-milani-a-ridosso-della-top5-al-grand-slam-di-tokyo-uta-abe-sconfitta-dalla-sua-bestia-nera/",
-      "fonte": "OA Sport — Judo",
+      "titolo": "Pugilato a mani nude, Janusz Magdoń muore dopo un colpo al busto: la procura indaga",
+      "link": "https://www.gazzetta.it/Sport-Vari/05-12-2026/polonia-il-pugile-janusz-magdon-muore-dopo-un-colpo-al-busto.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-05"
+    },
+    {
+      "sottocategoria": "Acqua",
+      "tipo": "notizia",
+      "titolo": "Sara Curtis regina a Pechino: dopo l'oro, un argento e una nomination",
+      "link": "https://www.gazzetta.it/Nuoto/05-12-2026/mondiali-vasca-corta-sara-curtis-regina-a-pechino-oro-argento-e-nomination.shtml",
+      "fonte": "Gazzetta — Nuoto e Pallanuoto",
       "data_evento": "2026-12-05"
     },
     {
@@ -28,9 +28,9 @@
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Marcell Jacobs: \"Non farò la stagione indoor. Metterò in diretta streaming i miei allenamenti\"",
-      "link": "https://www.gazzetta.it/Atletica/05-12-2026/jacobs-non-faro-la-stagione-indoor-l-obiettivo-saranno-i-mondiali-in-cina.shtml",
-      "fonte": "Gazzetta — Atletica",
+      "titolo": "Marcell Jacobs annuncia il suo rientro: pianificato il programma per il 2027. Un obiettivo è prioritario",
+      "link": "https://www.oasport.it/2026/12/marcell-jacobs-annuncia-il-suo-rientro-pianificato-il-programma-per-il-2027-un-obiettivo-e-prioritario/",
+      "fonte": "OA Sport — Atletica",
       "data_evento": "2026-12-05"
     },
     {
@@ -52,8 +52,8 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Biathlon: Vittozzi ai piedi del podio, a Hochfilzen vince Simon",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/05/biathlon-vittozzi-ai-piedi-del-podio-a-hochfilzen-vince-simon_dcbd21f2-7ccc-4d4e-a0e2-30e2a6258eb7.html",
+      "titolo": "Da Vittozzi a Tabanelli, gli azzurri e l'onda lunga vincente dei Giochi",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/05/da-vittozzi-a-tabanelli-gli-azzurri-e-londa-lunga-vincente-dei-giochi_a6117398-793e-42e1-8241-c1c7e375843a.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-05"
     },
