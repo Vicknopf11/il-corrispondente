@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-05",
+      "slug": "ai-minaccia-crittografia-nsa-big-tech-allarme",
+      "categoria": "Scienza",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-05",
       "slug": "garlasco-indagato-colonnello-ris-marino-false-dichiarazioni",
       "categoria": "Cronaca",
       "evidenza": false,
