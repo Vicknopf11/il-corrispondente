@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-05",
+      "slug": "censis-2026-italiani-tagliano-cibo-disuguaglianza",
+      "categoria": "Economia",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-05",
       "slug": "atreju-meloni-le-pen-asse-destre-europee",
       "categoria": "Politica Nazionale",
       "evidenza": false,
