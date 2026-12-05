@@ -1,74 +1,74 @@
 {
-  "data": "2026-12-04",
+  "data": "2026-12-05",
   "tweet": [
     {
-      "testo": "Kushner e Witkoff incontrano Francia, Germania e UK per la pace in Ucraina. Tutti «costruttivi», nessun accordo. Nel frattempo i droni bruciano un porto e un centro commerciale. La diplomazia è lo spettacolo, la guerra è il prodotto.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/04/witkoff-kushner-europei-ucraina-pace-washington/",
-      "slug": "witkoff-kushner-europei-ucraina-pace-washington",
+      "testo": "Cinque morti a Sarov, cuore dell'arsenale atomico russo. «Nessun rischio» dice Mosca. Peccato che lo dicano sempre — anche quando c'è rischio. #Russia #Nucleare",
+      "url": "https://corrispondente.filoclastos.it/2026/12/05/esplosione-centro-nucleare-sarov-russia-cinque-morti/",
+      "slug": "esplosione-centro-nucleare-sarov-russia-cinque-morti",
       "categoria": "Politica Internazionale",
-      "evidenza": false,
-      "pubblicato": true
-    },
-    {
-      "testo": "La maggioranza trova l'intesa sul condono edilizio: silenzio-assenso per 4,2 milioni di pratiche ferme da decenni. FdI e Lega che urlavano «galera non condoni» ora scrivono la sanatoria. Nella politica italiana il tempo è galantuomo: aspetta e poi ci porta tutti allo stesso posto.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/04/condono-edilizio-manovra-pratiche-silenzio-assenso/",
-      "slug": "condono-edilizio-manovra-pratiche-silenzio-assenso",
-      "categoria": "Politica Nazionale",
       "evidenza": true,
       "pubblicato": false
     },
     {
-      "testo": "IntesaSanpaolo offre 31,4 miliardi per Monte dei Paschi. La banca più antica del mondo — fondata nel 1472 — assorbita dalla prima banca italiana. L'Antitrust ha detto sì. Il Tesoro ha esultato. Chi ha pagato i salvataggi di MPS negli anni? I contribuenti. Chi incassa adesso? Gli azionisti di Intesa.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/04/intesa-sanpaolo-opa-mps-miliardi-credito-italiano/",
-      "slug": "intesa-sanpaolo-opa-mps-miliardi-credito-italiano",
+      "testo": "Meloni e Le Pen insieme ad Atreju per «ridisegnare l'Europa», titola il Telegraph. Peccato che Le Pen in patria dica stop ai soldi a Zelensky e Meloni a Miami la settimana prossima. L'asse dura quanto dura il palco. #Atreju #Meloni #LePen",
+      "url": "https://corrispondente.filoclastos.it/2026/12/05/atreju-meloni-le-pen-asse-destre-europee/",
+      "slug": "atreju-meloni-le-pen-asse-destre-europee",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "pubblicato": false
+    },
+    {
+      "testo": "Censis: 1 italiano su 5 taglia il cibo. Il 5% più ricco ha metà della ricchezza. L'OCSE abbassa la crescita italiana allo 0,8%. La premier dice che gli stipendi sono aumentati. Qualcuno mente, qualcuno no. #Censis2026",
+      "url": "https://corrispondente.filoclastos.it/2026/12/05/censis-2026-italiani-tagliano-cibo-disuguaglianza/",
+      "slug": "censis-2026-italiani-tagliano-cibo-disuguaglianza",
       "categoria": "Economia",
       "evidenza": false,
       "pubblicato": false
     },
     {
-      "testo": "Sara Curtis firma il record del mondo nei 50 dorso mattino, Claire Curzan glielo porta via nel pomeriggio per un centesimo. L'Italia chiude con 4 medaglie in bacheca e 4 finali in serata. Al Water Cube di Pechino i nostri ragazzi nuotano. E il calcio guarda.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/04/mondiali-nuoto-vasca-corta-pechino-curtis-italia-medaglie/",
-      "slug": "mondiali-nuoto-vasca-corta-pechino-curtis-italia-medaglie",
+      "testo": "Sara Curtis, 20 anni, vince l'oro mondiale nei 50 dorso a Pechino con 25\"05. Prima italiana a farlo in questa specialità. La Gazzetta parla di scudetto. Il nuoto preferisce le bracciate vere. #SaraCurtis #Nuoto",
+      "url": "https://corrispondente.filoclastos.it/2026/12/05/sara-curtis-oro-mondiale-50-dorso-pechino-2026/",
+      "slug": "sara-curtis-oro-mondiale-50-dorso-pechino-2026",
       "categoria": "Sport",
       "evidenza": false,
       "pubblicato": false
     },
     {
-      "testo": "Decimo venerdì consecutivo di sciopero in Italia. Sindacati di base, lavoratori fermi, pendolari in panne. Il governo parla di condoni edilizi e bilancio UE. La coesione sociale, quella vera, si misura sul treno delle 7:30 che non arriva.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/04/sciopero-generale-4-dicembre-decimo-venerdi-sindacati-base/",
-      "slug": "sciopero-generale-4-dicembre-decimo-venerdi-sindacati-base",
+      "testo": "Garlasco: indagato il colonnello del Ris che ai tempi esaminò le prove. False dichiarazioni sui pedali della bici di Stasi. Diciannove anni dopo, l'inchiesta sull'inchiesta. #Garlasco #Ris #Giustizia",
+      "url": "https://corrispondente.filoclastos.it/2026/12/05/garlasco-indagato-colonnello-ris-marino-false-dichiarazioni/",
+      "slug": "garlasco-indagato-colonnello-ris-marino-false-dichiarazioni",
       "categoria": "Cronaca",
       "evidenza": false,
       "pubblicato": false
     },
     {
-      "testo": "L'AIFA autorizza il daraxonrasib per il tumore al pancreas: gratuito per tutti i pazienti eleggibili in tutta Italia. Una buona notizia. Detto questo: la petizione online da 70mila firme ha accelerato qualcosa che le istituzioni avrebbero impiegato mesi in più. La pressione mediatica non è sempre un difetto.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/04/daraxonrasib-tumore-pancreas-aifa-approvazione-gratuito/",
-      "slug": "daraxonrasib-tumore-pancreas-aifa-approvazione-gratuito",
+      "testo": "NSA avverte: l'AI può violare la crittografia che protegge banche e segreti di Stato. Otto Big Tech firmano la stessa dichiarazione. Strano che chi produce il problema si offra anche come soluzione. #Crittografia #AI #NSA",
+      "url": "https://corrispondente.filoclastos.it/2026/12/05/ai-minaccia-crittografia-nsa-big-tech-allarme/",
+      "slug": "ai-minaccia-crittografia-nsa-big-tech-allarme",
       "categoria": "Scienza",
       "evidenza": false,
       "pubblicato": false
     },
     {
-      "testo": "Huang al Senato USA ammette: «Credo che computer con i nostri chip vengano contrabbandati in Cina». Tre ore di domande bipartisan. Trump lo difende su Truth Social. Il chip più potente del pianeta finisce dove non dovrebbe — e il CEO dice di non sapere né come né quanti. Plausibile.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/04/jensen-huang-senato-usa-chip-nvidia-cina-contrabbando/",
-      "slug": "jensen-huang-senato-usa-chip-nvidia-cina-contrabbando",
+      "testo": "Jensen Huang: «non ricordo» 138 volte in 12 ore di audizione al Congresso USA. Nvidia rinvia il report SEC citando «debolezze nei controlli interni». Il titolo perde il 7,81%. La memoria selettiva costa cara. #Nvidia #Huang #AI",
+      "url": "https://corrispondente.filoclastos.it/2026/12/05/nvidia-huang-testimonianza-253-pagine-sec-rinvio/",
+      "slug": "nvidia-huang-testimonianza-253-pagine-sec-rinvio",
       "categoria": "AI",
       "evidenza": false,
       "pubblicato": false
     },
     {
-      "testo": "Il Ministero della Salute convoca oggi a Roma gli Stati Generali della Prevenzione. Piano 2026-2031, nuova piattaforma dati, campagna RAI «La Prevenzione è cura». Tutto benissimo. La prevenzione che funziona davvero — smettere di fumare, camminare, mangiare — non richiede una piattaforma. Richiede tempo libero e reddito sufficiente.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/04/stati-generali-prevenzione-ministero-salute-roma-2026/",
-      "slug": "stati-generali-prevenzione-ministero-salute-roma-2026",
+      "testo": "Medici, infermieri e studenti in piazza a Roma per il SSN. Chiedono la spesa sanitaria al 7% del PIL, oggi al 6,3%. Il governo è ad Atreju. Priorità chiare. #SSN #Sanità #Manifestazione",
+      "url": "https://corrispondente.filoclastos.it/2026/12/05/manifestazione-roma-ssn-sanita-pubblica-5-dicembre-2026/",
+      "slug": "manifestazione-roma-ssn-sanita-pubblica-5-dicembre-2026",
       "categoria": "Wellness",
       "evidenza": false,
       "pubblicato": false
     },
     {
-      "testo": "Anna Netrebko debutta in Italia nel Barbablù di Bartók al Teatro Costanzi: serata già esaurita, unica tappa italiana della tournée. Soprano russo, opera ungherese, orchestra di Budapest, main sponsor Banca del Fucino. L'arte unisce i popoli. La finanza li finanzia.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/04/anna-netrebko-barbablu-bartok-teatro-costanzi-roma/",
-      "slug": "anna-netrebko-barbablu-bartok-teatro-costanzi-roma",
+      "testo": "Eshkol Nevo, scrittore israeliano critico di Netanyahu, arriva alla presentazione del suo libro a Roma. La location lo caccia all'ultimo secondo. Feltrinelli: «censura». Il pubblico era già in sala. #Nevo #Censura #Cultura",
+      "url": "https://corrispondente.filoclastos.it/2026/12/05/eshkol-nevo-censurato-palazzo-san-lorenzo-roma/",
+      "slug": "eshkol-nevo-censurato-palazzo-san-lorenzo-roma",
       "categoria": "Cultura",
       "evidenza": false,
       "pubblicato": false

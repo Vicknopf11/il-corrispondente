@@ -1,6 +1,460 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-05",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Esplosione al centro nucleare di Sarov: cinque morti, Mosca rassicura",
+          "slug": "esplosione-centro-nucleare-sarov-russia-cinque-morti",
+          "tag": [
+            "russia",
+            "nucleare",
+            "ucraina",
+            "guerra"
+          ],
+          "evidenza": true,
+          "fonte": "Corriere della Sera",
+          "cerca_url": "https://www.google.com/search?q=esplosione+centro+nucleare+Sarov+Russia+5+dicembre+2026",
+          "post_x": "Cinque morti a Sarov, cuore dell'arsenale atomico russo. «Nessun rischio» dice Mosca. Peccato che lo dicano sempre — anche quando c'è rischio. #Russia #Nucleare",
+          "post_sito": "Un'esplosione ha devastato il Centro nucleare federale di Sarov, il luogo dove nacque la prima bomba atomica sovietica e dove ancora oggi si progettano e collaudano le testate russe. Cinque morti, nessuna fuoriuscita radioattiva — parola di Mosca, che ha tutto l'interesse a non dirlo se ci fosse. Il coro mediatico occidentale grida «paura nucleare» ma nessuno chiede chi trae vantaggio da questo clamore in un momento in cui UE, UK e NATO spingono per negoziati con Mosca sull'Ucraina: un incidente nucleare — anche minore — è il modo più efficace per bloccare qualunque trattativa e tenere acceso l'allarme bellico. Beneficio taciuto: l'industria della difesa europea, che proprio questa settimana attende l'ennesima tranche di finanziamenti, non ha alcun interesse alla de-escalation.",
+          "fatti": [
+            {
+              "testo": "Un'esplosione è avvenuta al Centro nucleare federale di Sarov, a circa 400 chilometri da Mosca, causando cinque morti.",
+              "fonte": "Radio Pavia / Corriere della Sera",
+              "url": "https://www.paviaunotv.it/radio-pavia-breakfast-news-5-dicembre-2026/"
+            },
+            {
+              "testo": "Il Cremlino ha dichiarato che non ci sono fuoriuscite radioattive e ha escluso rischi ambientali.",
+              "fonte": "tp24.it",
+              "url": "https://tp24.it/2026/12/05/cronaca/5-dicembre-esplosione-nucleare-atreju-le-bugie-su-garlasco/243155"
+            },
+            {
+              "testo": "L'Ucraina ha dichiarato di non essere coinvolta nell'esplosione.",
+              "fonte": "tp24.it",
+              "url": "https://tp24.it/2026/12/05/cronaca/5-dicembre-esplosione-nucleare-atreju-le-bugie-su-garlasco/243155"
+            },
+            {
+              "testo": "A Sarov fu sviluppata la prima bomba atomica sovietica e ancora oggi vi si progettano e collaudano testate nucleari russe.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-5-dicembre-2026/"
+            },
+            {
+              "testo": "Un esperto dell'Enea, citato dal Messaggero, ha dichiarato che le radiazioni sono sotto controllo e che per la Russia sarebbe impossibile nascondere la verità.",
+              "fonte": "Il Meridiano",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28902-la-rassegna-stampa-del-meridiano-sabato-5-dicembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070002.html"
+            }
+          ],
+          "incerto": [
+            "Le cause esatte dell'esplosione non sono ancora state chiarite dalle autorità russe.",
+            "Non è confermato in modo indipendente l'assenza di fuoriuscite radioattive."
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione ufficiale russa",
+              "testo": "Le autorità russe hanno classificato l'evento come un incidente interno, escludendo cause esterne e qualunque rischio ambientale o radiologico per le popolazioni circostanti. Il Cremlino non ha rilasciato ulteriori dettagli sulle circostanze tecniche dell'esplosione, invocando ragioni di sicurezza nazionale."
+            },
+            {
+              "etichetta": "La preoccupazione internazionale",
+              "testo": "Governi e osservatori occidentali sottolineano che Sarov è il sito più sensibile dell'arsenale nucleare russo — sede storica dello sviluppo della bomba atomica sovietica e tuttora attivo nella progettazione di testate. La mancanza di trasparenza da parte di Mosca rende impossibile una verifica indipendente, alimentando timori che vadano oltre il semplice incidente industriale."
+            },
+            {
+              "etichetta": "Il contesto diplomatico",
+              "testo": "L'esplosione avviene proprio mentre UE, UK e NATO hanno emesso un comunicato congiunto chiedendo a Mosca di avviare negoziati senza ulteriori ritardi per porre fine al conflitto in Ucraina. Un incidente nucleare — anche di portata limitata — rischia di irrigidire ulteriormente le posizioni e rendere più difficile qualunque spazio negoziale."
+            },
+            {
+              "etichetta": "Il precedente di Čeljabinsk-70",
+              "testo": "Non è la prima volta che un incidente avviene in un sito nucleare russo segreto. Nel 2019 un'esplosione a Nënoksa, sempre in un centro di ricerca militare, causò morti e fu inizialmente minimizzata da Mosca. La storia recente suggerisce che i dati ufficiali russi in questi casi siano sistematicamente parziali."
+            }
+          ],
+          "implicazioni": "Se l'incidente dovesse rivelarsi più grave di quanto dichiarato, le conseguenze sarebbero duplici: sul piano interno, una crisi di credibilità per il Cremlino in un momento già teso sul fronte bellico; sul piano internazionale, un ulteriore irrigidimento dei negoziati di pace e probabilmente nuove pressioni per sanzioni aggiuntive. Anche in assenza di sviluppi, l'episodio rafforza le posizioni di chi in Europa chiede un riarmo accelerato e maggiori investimenti nella difesa.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Atreju al Circo Massimo: Meloni e Le Pen, l'asse delle destre europee si mostra",
+          "slug": "atreju-meloni-le-pen-asse-destre-europee",
+          "tag": [
+            "meloni",
+            "le pen",
+            "fratelli d'italia",
+            "destra europea"
+          ],
+          "evidenza": false,
+          "fonte": "Il Sole 24 Ore",
+          "cerca_url": "https://www.google.com/search?q=Atreju+Meloni+Le+Pen+5+dicembre+2026",
+          "post_x": "Meloni e Le Pen insieme ad Atreju per «ridisegnare l'Europa», titola il Telegraph. Peccato che Le Pen in patria dica stop ai soldi a Zelensky e Meloni a Miami la settimana prossima. L'asse dura quanto dura il palco. #Atreju #Meloni #LePen",
+          "post_sito": "Al Circo Massimo va in scena la kermesse di Fratelli d'Italia con Marine Le Pen ospite d'onore: il Telegraph parla già di «nuovo asse per ridisegnare l'Europa». Ma basta guardare a un centimetro sotto la vernice. Le Pen in Francia dichiara che Parigi non darà più soldi a Kiev; Meloni è stretta tra la fedeltà atlantista e il corteggiamento dei sovranisti; domani sarà a Miami per il G20, lontana dal palco proprio quando il gioco si fa duro. Mandante invisibile: chi costruisce questo asse non sono i leader in carne e ossa, ma i fondi e le lobby energetiche e industriali che vedono nell'asse sovranista un'occasione per allentare le sanzioni alla Russia e riaprire i flussi di gas. Il programma del campo largo, intanto, viaggia con cinque giorni di ritardo — ma di questo non parla nessuno.",
+          "fatti": [
+            {
+              "testo": "La festa di Fratelli d'Italia «Atreju» si tiene al Circo Massimo di Roma dal 5 al 13 dicembre 2026.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-5-dicembre-2026/"
+            },
+            {
+              "testo": "Giorgia Meloni interviene ad Atreju il 5 dicembre alle 18, in apertura e non in chiusura, perché la settimana seguente sarà a Miami per il G20.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-5-dicembre-2026/"
+            },
+            {
+              "testo": "Il Telegraph ha titolato che Meloni e Le Pen «mettono da parte le differenze per ridisegnare l'Europa».",
+              "fonte": "Mantova Uno",
+              "url": "https://mantovauno.it/economia/eccellenze-dimpresa-a-milano-a-studio-legale-accorra-leha-innovation-digital-trust/"
+            },
+            {
+              "testo": "Marine Le Pen ha dichiarato che la Francia non darà più soldi a Kiev e ha proposto un asse con Giorgia Meloni.",
+              "fonte": "La Verità",
+              "url": "https://www.laverita.info/oggi-in-edicola/oggi-in-edicola-2026-12-05"
+            }
+          ],
+          "incerto": [
+            "Non è ancora chiaro se e quale forma concreta prenderà la collaborazione politica tra Meloni e Le Pen a livello europeo."
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Censis 2026: il 19,6% degli italiani taglia il cibo, il 5% più ricco ha metà della ricchezza",
+          "slug": "censis-2026-italiani-tagliano-cibo-disuguaglianza",
+          "tag": [
+            "censis",
+            "povertà",
+            "disuguaglianza",
+            "economia italiana"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano",
+          "cerca_url": "https://www.google.com/search?q=rapporto+Censis+2026+italiani+tagliano+cibo+19+percento",
+          "post_x": "Censis: 1 italiano su 5 taglia il cibo. Il 5% più ricco ha metà della ricchezza. L'OCSE abbassa la crescita italiana allo 0,8%. La premier dice che gli stipendi sono aumentati. Qualcuno mente, qualcuno no. #Censis2026",
+          "post_sito": "Il 60° Rapporto Censis è una fotografia impietosa che nessun governo vuole appendere in salotto: il 19,6% degli italiani ha già ridotto i consumi alimentari di prima necessità — non le vacanze, non i ristoranti: il cibo — e non ha più margini di risparmio. Nel frattempo il 5% più ricco detiene metà della ricchezza nazionale, e il rapporto UBS citato dal Sole 24 Ore aggiunge che i patrimoni dei miliardari italiani sono cresciuti del 33,6% negli ultimi anni. Responsabilità diffusa: il Censis parla di «crisi» come se piovesse dal cielo, senza nominare le scelte fiscali e distributive che l'hanno costruita pezzo per pezzo. L'OCSE abbassa la stima di crescita italiana allo 0,8% per il 2026 — il dato più basso dell'area — mentre la premier rivendica aumenti salariali. Chi ci guadagna da questa narrazione parallela? Chi vende sicurezza, fondi pensione privati e assicurazioni sanitarie integrative nell'Italia in cui il SSN si sgretola.",
+          "fatti": [
+            {
+              "testo": "Il 60° Rapporto Censis, presentato il 4 dicembre 2026, rileva che il 19,6% degli italiani ha già tagliato i consumi alimentari di prima necessità e non dispone di ulteriori margini di risparmio.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/04/rapporto-censis-crisi-economica-italiani-notizie/8592978/"
+            },
+            {
+              "testo": "L'81,8% degli italiani ritiene che il Paese attraversi una crisi economica e sociale molto grave.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/economia/aziende/2026/12/04/censis-i-giovani-una-generazione-perduta-soli-in-ansia-e-sempre-meno.-crescono_ffa05209-c0d7-4097-adec-3526c457d3e8.html"
+            },
+            {
+              "testo": "Il 5% più ricco detiene ormai metà della ricchezza nazionale italiana, secondo il rapporto Censis.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/04/rapporto-censis-crisi-economica-italiani-notizie/8592978/"
+            },
+            {
+              "testo": "L'OCSE ha abbassato allo 0,8% la stima di crescita dell'Italia per il 2026.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-5-dicembre-2026/"
+            },
+            {
+              "testo": "Il rapporto UBS citato dal Sole 24 Ore indica che i patrimoni dei miliardari italiani sono saliti del 33,6% negli anni recenti.",
+              "fonte": "Il Meridiano",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28902-la-rassegna-stampa-del-meridiano-sabato-5-dicembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070002.html"
+            }
+          ],
+          "incerto": [
+            "Le cause strutturali della stagnazione salariale italiana — se imputabili prevalentemente alle politiche fiscali recenti o a tendenze di lungo periodo — sono oggetto di interpretazione politica controversa."
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Sara Curtis oro mondiale nei 50 dorso a Pechino: primo titolo iridato individuale",
+          "slug": "sara-curtis-oro-mondiale-50-dorso-pechino-2026",
+          "tag": [
+            "nuoto",
+            "mondiali",
+            "sara curtis",
+            "italia"
+          ],
+          "evidenza": false,
+          "fonte": "LaPresse / Sky Sport",
+          "cerca_url": "https://www.google.com/search?q=Sara+Curtis+oro+50+dorso+Mondiali+nuoto+Pechino+2026",
+          "post_x": "Sara Curtis, 20 anni, vince l'oro mondiale nei 50 dorso a Pechino con 25\"05. Prima italiana a farlo in questa specialità. La Gazzetta parla di scudetto. Il nuoto preferisce le bracciate vere. #SaraCurtis #Nuoto",
+          "post_sito": "Sara Curtis, 20 anni, piemontese di Savigliano, ha vinto il titolo iridato nei 50 dorso ai Mondiali di nuoto in vasca corta di Pechino: 25\"05, due centesimi di vantaggio sull'americana Claire Curzan, bronzo all'olandese Marrit Steenbergen. È il primo oro mondiale individuale della sua carriera e il primo dell'Italia in questa specialità. Il giorno prima aveva già firmato il record del mondo in batteria con 25\"04. Due imprese in ventiquattro ore, in una piscina dove — come lei stessa ha ricordato — Federica Pellegrini vinse l'oro olimpico. Mentre i quotidiani sportivi aprono sul «caso scudetto» Roma-Bologna, una ragazza di vent'anni riscrive la storia del nuoto italiano a Pechino. La diretta era disponibile su Rai Sport in chiaro: questo, almeno, non si può togliere agli appassionati.",
+          "fatti": [
+            {
+              "testo": "Sara Curtis ha vinto la medaglia d'oro nei 50 dorso femminili ai Mondiali di nuoto in vasca corta di Pechino con il tempo di 25\"05.",
+              "fonte": "LaPresse",
+              "url": "https://www.lapresse.it/sport/nuoto/2026/12/04/sara-curtis-oro-nei-50-dorso-ai-mondiali-di-nuoto-in-vasca-corta/"
+            },
+            {
+              "testo": "È il primo oro iridato individuale della carriera per Curtis e il primo per l'Italia in questa specialità.",
+              "fonte": "Sportmediaset",
+              "url": "https://www.sportmediaset.mediaset.it/altrisport/nuoto/mondiali-in-vasca-corta-curtis-vince-l-oro-nei-50-metri-dorso_119725428-202602k.shtml"
+            },
+            {
+              "testo": "Il giorno precedente, il 3 dicembre, Curtis aveva siglato il record del mondo nei 50 dorso in batteria con 25\"04.",
+              "fonte": "LaPresse",
+              "url": "https://www.lapresse.it/sport/nuoto/2026/12/04/sara-curtis-oro-nei-50-dorso-ai-mondiali-di-nuoto-in-vasca-corta/"
+            },
+            {
+              "testo": "Simona Quadarella ha conquistato la medaglia d'argento nei 1500 stile libero stabilendo un nuovo record italiano.",
+              "fonte": "Sky Sport",
+              "url": "https://tg24.sky.it/sport/2026/12/04/nuoto-mondiali-sara-curtis-oro"
+            },
+            {
+              "testo": "La gara era disponibile in diretta su Rai Sport in chiaro.",
+              "fonte": "Fanpage",
+              "url": "https://fanpage.it/sport/live/live-sci-alpino-oggi-il-super-g-a-beaver-creek-in-diretta-tv-su-rai-2-e-in-streaming-a-che-ora-inizia-e-dove-vederle"
+            }
+          ],
+          "incerto": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Garlasco, indagato il colonnello del Ris Marino per false dichiarazioni: perquisizioni a Parma",
+          "slug": "garlasco-indagato-colonnello-ris-marino-false-dichiarazioni",
+          "tag": [
+            "garlasco",
+            "ris",
+            "giustizia",
+            "depistaggio"
+          ],
+          "evidenza": false,
+          "fonte": "Il Messaggero / La Verità",
+          "cerca_url": "https://www.google.com/search?q=Garlasco+indagato+colonnello+Ris+Marino+2026",
+          "post_x": "Garlasco: indagato il colonnello del Ris che ai tempi esaminò le prove. False dichiarazioni sui pedali della bici di Stasi. Diciannove anni dopo, l'inchiesta sull'inchiesta. #Garlasco #Ris #Giustizia",
+          "post_sito": "La procura di Pavia ha iscritto nel registro degli indagati il tenente colonnello Alberto Marino, responsabile della sezione di biologia dei Ris di Parma, con l'accusa di false dichiarazioni ai pm: avrebbe omesso di comunicare i risultati degli esami sul DNA trovato sui pedali della bicicletta di Alberto Stasi. Perquisizioni nella sua abitazione e negli uffici. La causa strutturale rimossa è la più scomoda: se un ufficiale del Ris avesse davvero alterato o taciuto risultati, la domanda non è solo «chi ha sbagliato» ma «chi lo ha lasciato sbagliare» e perché. Sono passati quasi vent'anni dall'omicidio di Chiara Poggi. Stasi scrive ai giudici: «Non ho mai superato la morte di Chiara». Presunzione di innocenza per tutti gli indagati — l'imputato di ieri e il colonnello di oggi.",
+          "fatti": [
+            {
+              "testo": "La procura di Pavia ha indagato il tenente colonnello Alberto Marino, capo della sezione di biologia dei Ris di Parma, per false dichiarazioni ai pm nell'inchiesta sul delitto di Garlasco.",
+              "fonte": "La Verità",
+              "url": "https://www.laverita.info/oggi-in-edicola/oggi-in-edicola-2026-12-05"
+            },
+            {
+              "testo": "L'accusa riguarda presunte omissioni relative agli esami sui pedali della bicicletta di Alberto Stasi.",
+              "fonte": "Radio Pavia / Pavia Uno TV",
+              "url": "https://www.paviaunotv.it/radio-pavia-breakfast-news-5-dicembre-2026/"
+            },
+            {
+              "testo": "Sono state effettuate perquisizioni nell'abitazione di Marino e negli uffici del Ris di Parma.",
+              "fonte": "Radio Pavia / Pavia Uno TV",
+              "url": "https://www.paviaunotv.it/radio-pavia-breakfast-news-5-dicembre-2026/"
+            },
+            {
+              "testo": "La Stampa riporta che nell'inchiesta emergerebbero campioni cancellati, reperti distrutti e dati manomessi.",
+              "fonte": "Il Meridiano",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28902-la-rassegna-stampa-del-meridiano-sabato-5-dicembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070002.html"
+            }
+          ],
+          "incerto": [
+            "Le accuse a carico del colonnello Marino sono ancora in fase di indagine preliminare: nessun rinvio a giudizio è stato disposto.",
+            "Non è ancora chiarito se le presunte omissioni abbiano influenzato l'esito del processo nei confronti di Alberto Stasi."
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "L'AI minaccia la crittografia: NSA e Big Tech lanciano l'allarme, banche e governi a rischio",
+          "slug": "ai-minaccia-crittografia-nsa-big-tech-allarme",
+          "tag": [
+            "crittografia",
+            "intelligenza artificiale",
+            "sicurezza informatica",
+            "nsa"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / Il Fatto Quotidiano",
+          "cerca_url": "https://www.google.com/search?q=AI+crittografia+NSA+allarme+dicembre+2026",
+          "post_x": "NSA avverte: l'AI può violare la crittografia che protegge banche e segreti di Stato. Otto Big Tech firmano la stessa dichiarazione. Strano che chi produce il problema si offra anche come soluzione. #Crittografia #AI #NSA",
+          "post_sito": "Il 2 dicembre la NSA e le agenzie cyber americane hanno chiesto di accelerare la migrazione alla crittografia post-quantistica — non per colpa dei computer quantistici, che ancora non esistono a scala operativa, ma dell'intelligenza artificiale, che già oggi sarebbe in grado di attaccare alcuni sistemi crittografici in uso. Poche ore dopo, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle hanno firmato una dichiarazione congiunta a sostegno di questa posizione. Beneficio taciuto: le stesse aziende che vendono le soluzioni AI potenzialmente pericolose sono le stesse che si propongono per implementare la crittografia post-quantistica — un mercato da miliardi che si apre nel momento esatto in cui si dichiara il problema. Il fatto che le scoperte che hanno innescato l'allarme siano rimaste riservate — comunicate al governo «in via riservata», come si legge — rende impossibile qualunque valutazione indipendente del rischio reale.",
+          "fatti": [
+            {
+              "testo": "Il 2 dicembre 2026 la NSA e le agenzie cyber americane hanno chiesto di accelerare la migrazione alla crittografia post-quantistica, citando progressi dell'intelligenza artificiale che minaccerebbero alcuni sistemi crittografici.",
+              "fonte": "Newsbiella / Sky TG24",
+              "url": "https://www.newsbiella.it/2026/12/05/leggi-notizia/argomenti/attualita-1/articolo/i-sistemi-che-proteggono-i-nostri-dati-reggeranno-ai-progressi-dellia-lavviso-dellnsa.html"
+            },
+            {
+              "testo": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle hanno firmato una dichiarazione congiunta a supporto delle indicazioni di NSA e CISA.",
+              "fonte": "Quotidiano dei Contribuenti",
+              "url": "https://www.quotidianocontribuenti.com/ecco-le-principali-notizie-di-innovazione-tra-il-4-e-il-5-dicembre-2026/"
+            },
+            {
+              "testo": "Le agenzie americane hanno precisato che non si tratta di una minaccia immediata e diffusa, ma chiedono a industria e istituzioni di aggiornare le infrastrutture digitali in tempi rapidi.",
+              "fonte": "Newsbiella",
+              "url": "https://www.newsbiella.it/2026/12/05/leggi-notizia/argomenti/attualita-1/articolo/i-sistemi-che-proteggono-i-nostri-dati-reggeranno-ai-progressi-dellia-lavviso-dellnsa.html"
+            },
+            {
+              "testo": "Le scoperte che hanno innescato l'allarme sono state comunicate dalle aziende tecnologiche al governo americano in via riservata, rendendo impossibile la verifica indipendente.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/05/crittografia-post-quantistica-rischi-banche-stati-notizie/8593429/"
+            }
+          ],
+          "incerto": [
+            "La natura esatta delle scoperte che hanno innescato l'allarme resta riservata: è impossibile valutare in modo indipendente la gravità reale della minaccia.",
+            "Non è confermato un termine preciso entro cui i sistemi attuali diventerebbero vulnerabili."
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Nvidia, Huang e i 253 «non ricordo»: titolo crolla del 7,81%, report SEC rinviato",
+          "slug": "nvidia-huang-testimonianza-253-pagine-sec-rinvio",
+          "tag": [
+            "nvidia",
+            "jensen huang",
+            "cina",
+            "chip"
+          ],
+          "evidenza": false,
+          "fonte": "CNBC / ANSA / Focus America",
+          "cerca_url": "https://www.google.com/search?q=Nvidia+Jensen+Huang+testimonianza+253+pagine+SEC+dicembre+2026",
+          "post_x": "Jensen Huang: «non ricordo» 138 volte in 12 ore di audizione al Congresso USA. Nvidia rinvia il report SEC citando «debolezze nei controlli interni». Il titolo perde il 7,81%. La memoria selettiva costa cara. #Nvidia #Huang #AI",
+          "post_sito": "La Camera americana ha rilasciato le 253 pagine di trascrizione dell'audizione a porte chiuse di Jensen Huang: il CEO di Nvidia ha risposto «non ricordo» 138 volte e «non lo so» 122 volte in quasi 12 ore di domande su chip esportati in Cina, una relazione con Alice Huang — sospettata di legami con i servizi di Pechino — e contatti con l'amministrazione Trump. Il giorno stesso, Nvidia ha mancato la scadenza del 4 dicembre per depositare il proprio rapporto trimestrale alla SEC, citando «debolezze sostanziali nei controlli interni». Il titolo ha perso il 7,81% a Wall Street, trascinando i mercati. Mandante invisibile: Trump ha difeso Huang definendo i chip «l'arma più potente del mondo» e ha elogiato il Segretario al Commercio Howard Lutnick — l'interlocutore privilegiato di Huang nell'amministrazione — durante l'inaugurazione di un impianto di semiconduttori in Arizona. Chi ci guadagna da questa guerra dei chip? L'industria americana della difesa e i contractor della sicurezza nazionale, che vedono in ogni scandalo un argomento per aumentare i controlli all'export — e il relativo budget.",
+          "fatti": [
+            {
+              "testo": "La Camera USA ha rilasciato le 253 pagine di trascrizione dell'audizione di Jensen Huang, in cui il CEO di Nvidia ha risposto «non ricordo» 138 volte e «non lo so» 122 volte.",
+              "fonte": "Focus America / CNBC",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-sabato-5-dicembre-2026/"
+            },
+            {
+              "testo": "Nvidia ha mancato la scadenza del 4 dicembre per depositare alla SEC la relazione trimestrale, citando «debolezze sostanziali» nei controlli interni sulla rendicontazione finanziaria.",
+              "fonte": "Focus America",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-sabato-5-dicembre-2026/"
+            },
+            {
+              "testo": "Il titolo di Nvidia ha perso il 7,81% a Wall Street.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/04/nvidia-huang-ultime-news"
+            },
+            {
+              "testo": "Jensen Huang aveva ottenuto il nulla osta di sicurezza di livello Q, che consente l'accesso ai segreti nucleari americani; il permesso gli è stato revocato di recente.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/mondo/2026/12/04/a-jenseng-huang-il-nulla-osta-di-sicurezza-piu-alto-poteva-accedere-anche_b393f035-b73f-4489-bfe9-d977bb620366.html"
+            },
+            {
+              "testo": "Trump ha dichiarato di non aver visto «nulla di criminale» nella testimonianza di Huang e ha elogiato il Segretario al Commercio Lutnick.",
+              "fonte": "Focus America",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-sabato-5-dicembre-2026/"
+            }
+          ],
+          "incerto": [
+            "L'indagine interna di Nvidia su Huang è ancora in corso e il suo esito non è noto.",
+            "Non è confermato se le presunte violazioni dei controlli all'export abbiano effettivamente portato chip Nvidia in mani cinesi non autorizzate."
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Manifestazione a Roma per il SSN: 62 sigle in piazza, spesa sanitaria al 6,3% del PIL",
+          "slug": "manifestazione-roma-ssn-sanita-pubblica-5-dicembre-2026",
+          "tag": [
+            "sanità pubblica",
+            "ssn",
+            "manifestazione",
+            "manovra"
+          ],
+          "evidenza": false,
+          "fonte": "Quotidiano Sanità / Sarno Notizie",
+          "cerca_url": "https://www.google.com/search?q=manifestazione+sanità+pubblica+SSN+Roma+5+dicembre+2026",
+          "post_x": "Medici, infermieri e studenti in piazza a Roma per il SSN. Chiedono la spesa sanitaria al 7% del PIL, oggi al 6,3%. Il governo è ad Atreju. Priorità chiare. #SSN #Sanità #Manifestazione",
+          "post_sito": "Oggi medici, infermieri, professioni sanitarie, specializzandi e studenti sono in piazza a Roma per difendere il Servizio Sanitario Nazionale: 62 sigle promotrici, una delle mobilitazioni più ampie degli ultimi anni. Chiedono di portare la spesa sanitaria al 7-7,5% del PIL — oggi ferma al 6,3% — e l'abolizione del tetto alle assunzioni, che ha prodotto una carenza di quasi il 20% di infermieri rispetto al fabbisogno. L'industria del wellness privato — palestre, app di meditazione, integratori, assicurazioni sanitarie integrative — cresce proprio mentre il pubblico si contrae: l'eufemismo di potere che trasforma un taglio alla sanità in una «razionalizzazione» è lo stesso che spinge chi può permetterselo verso il privato, e lascia gli altri senza accesso alle cure. Beneficio taciuto: il mercato delle assicurazioni sanitarie private, che ogni anno che il SSN si ritira guadagna nuovi clienti che non avevano mai pensato di averne bisogno.",
+          "fatti": [
+            {
+              "testo": "Il 5 dicembre 2026 medici, infermieri, professioni sanitarie, specializzandi e studenti manifestano a Roma per la difesa della sanità pubblica, con 62 sigle promotrici.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-5-dicembre-2026/"
+            },
+            {
+              "testo": "Le organizzazioni chiedono di portare la spesa sanitaria al 7-7,5% del PIL, attualmente al 6,3%, e l'abolizione del tetto alle assunzioni nel SSN.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-5-dicembre-2026/"
+            },
+            {
+              "testo": "Il sindacato Nursing Up segnala che in Italia manca quasi il 20% degli infermieri rispetto al fabbisogno.",
+              "fonte": "Newsbiella",
+              "url": "https://www.newsbiella.it/2026/12/05/leggi-notizia/argomenti/benessere-e-salute/articolo/la-prossima-cosa-che-impari-potrebbe-salvare-una-vita-la-campagna-di-croce-blu-italia-per-trovare.html"
+            },
+            {
+              "testo": "Il ministro della Salute Orazio Schillaci ha commentato che la manifestazione «non è uno sciopero dei medici» e che sulla salute non servono polemiche.",
+              "fonte": "Quotidiano Sanità",
+              "url": "https://www.quotidianosanita.it/"
+            }
+          ],
+          "incerto": [
+            "Non è ancora noto se il governo recepirà le richieste dei manifestanti nell'iter della legge di Bilancio, atteso in Aula il 18 dicembre."
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Eshkol Nevo cacciato da Palazzo San Lorenzo: lo scrittore israeliano censurato a Roma",
+          "slug": "eshkol-nevo-censurato-palazzo-san-lorenzo-roma",
+          "tag": [
+            "censura",
+            "cultura",
+            "israele",
+            "feltrinelli"
+          ],
+          "evidenza": false,
+          "fonte": "Il Foglio / Il Fatto Quotidiano / LaPresse",
+          "cerca_url": "https://www.google.com/search?q=Eshkol+Nevo+censurato+Roma+Palazzo+San+Lorenzo+2026",
+          "post_x": "Eshkol Nevo, scrittore israeliano critico di Netanyahu, arriva alla presentazione del suo libro a Roma. La location lo caccia all'ultimo secondo. Feltrinelli: «censura». Il pubblico era già in sala. #Nevo #Censura #Cultura",
+          "post_sito": "Il 3 dicembre a Roma, Eshkol Nevo — scrittore israeliano tra i più tradotti al mondo, da anni apertamente critico del governo Netanyahu e contrario alla guerra — è arrivato a Palazzo San Lorenzo per presentare il suo ultimo libro «Vita e scrittura» (Feltrinelli) in dialogo con Paolo Giordano. La location ha annullato l'incontro senza preavviso, con il pubblico già in sala e lo scrittore impegnato nel firmacopie. Il comunicato di Palazzo San Lorenzo parla di non voler «fare parte di nessun meccanismo che vada contro le posizioni su cui si fonda il nostro lavoro culturale» — frase che vale un trattato di ambiguità. Coro compatto: l'indignazione è bipartisan, dal ministro Giuli alla comunità ebraica di Roma, e rischia di oscurare la domanda più scomoda — ovvero perché uno spazio culturale che si definisce progressista censuri un autore che critica lo stesso governo che critica anche lui. Nevo è un israeliano che combatte dall'interno per la pace: escluderlo in nome dell'antisionismo è la forma più autolesionista di politica culturale.",
+          "fatti": [
+            {
+              "testo": "Il 3 dicembre 2026, Palazzo San Lorenzo a Roma ha annullato senza preavviso l'incontro tra lo scrittore israeliano Eshkol Nevo e Paolo Giordano, previsto per la presentazione del libro «Vita e scrittura» (Feltrinelli Gramma).",
+              "fonte": "Il Foglio",
+              "url": "https://www.ilfoglio.it/cronaca/2026/12/03/news/annullato-lincontro-con-lo-scrittore-israeliano-ehskol-nevo-a-roma-non-ci-hanno-fatto-entrare--415674"
+            },
+            {
+              "testo": "Il Gruppo Feltrinelli ha definito l'annullamento «censura» e «fatto gravissimo», esprimendo indignazione per quanto accaduto.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/04/scrittore-israeliano-eshkol-nevo-censura-roma-palazzo-san-lorenzo-feltrinelli/8592985/"
+            },
+            {
+              "testo": "Eshkol Nevo è da sempre fortemente critico nei confronti del governo Netanyahu ed è impegnato contro la guerra.",
+              "fonte": "Secolo d'Italia",
+              "url": "https://www.secoloditalia.it/2026/12/censurato-lo-scrittore-israeliano-nevo-montano-le-polemiche-giuli-esclusione-incomprensibile/"
+            },
+            {
+              "testo": "Il ministro della Cultura Alessandro Giuli ha dichiarato che la scelta di annullare l'incontro è «incomprensibile».",
+              "fonte": "LaPresse",
+              "url": "https://www.lapresse.it/cultura/letteratura/2026/12/04/eshkol-nevo-lo-scrittore-israeliano-al-centro-di-un-caso-in-italia-cosa-e-successo/"
+            },
+            {
+              "testo": "Il presidente della Comunità Ebraica di Roma Victor Fadlun si è detto «profondamente indignato e addolorato per l'inaccettabile censura».",
+              "fonte": "Il Foglio",
+              "url": "https://www.ilfoglio.it/cronaca/2026/12/03/news/annullato-lincontro-con-lo-scrittore-israeliano-ehskol-nevo-a-roma-non-ci-hanno-fatto-entrare--415674"
+            }
+          ],
+          "incerto": [
+            "Le motivazioni precise di Palazzo San Lorenzo per l'annullamento non sono state rese esplicite nel comunicato ufficiale."
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 100,
+        "fatti_proposti": 41,
+        "fatti_scartati": 0,
+        "giorni_corretti": [],
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-04",
       "post": [
         {
@@ -10786,193 +11240,7 @@
           "redattore": "Il Letterato 1.0"
         }
       ]
-    },
-    {
-      "data": "2026-11-05",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Midterm USA: i democratici conquistano il Congresso",
-          "slug": "midterm-usa-democratici-conquistano-congresso-2026",
-          "tag": [
-            "usa",
-            "midterm",
-            "trump",
-            "democratici"
-          ],
-          "evidenza": true,
-          "fonte": "FocusAmerica / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=midterm+usa+2026+democratici+conquistano+congresso",
-          "post_x": "I dem vincono e tutti festeggiano. Nessuno si chiede chi ha già aperto i portafogli per la prossima corsa al 2028. Vance piange lacrime di coccodrillo, Wall Street stappa lo spumante. #Midterm2026",
-          "post_sito": "L'onda blu travolge Camera e Senato e il coro mediatico esulta come se fosse una svolta epocale. Peccato che nessuno ricordi che i democratici, quando governavano, hanno autorizzato più operazioni militari segrete dei repubblicani, esteso la sorveglianza di massa e lasciato intatta l'industria bellica che oggi fattura record proprio grazie alla guerra con l'Iran voluta da Trump. Vance — già in posizione per il 2028 — scarica il presidente sulla guerra, trasformando una sconfitta elettorale in un trampolino personale: villain di comodo in servizio permanente. I mercati festeggiano perché una maggioranza divisa significa meno riforme strutturali, meno tasse sulle corporation, più prevedibilità per i fondi: il Dow Jones sale non perché vince la democrazia, ma perché vince lo statu quo. Chi ci guadagna davvero? I contractor della Difesa, che con un Congresso dem verranno blanditi anziché tagliati, e i lobbyisti farmaceutici, che già preparano le proprie offerte per il «Medicare for All» che non si farà mai.",
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione democratica",
-              "testo": "Il risultato delle elezioni di metà mandato viene letto come un rigetto dell'agenda Trump: la guerra con l'Iran, i costi economici dei dazi e le violenze dell'ICE avrebbero mobilitato giovani, minoranze e donne nei collegi tradizionalmente repubblicani. I neoeletti propongono il ripristino dei crediti d'imposta dell'Affordable Care Act e il ribaltamento dei tagli alla sanità pubblica come priorità immediate."
-            },
-            {
-              "etichetta": "La versione repubblicana",
-              "testo": "Vance e altri esponenti del partito attribuiscono la sconfitta alla guerra con l'Iran, sostenendo che l'elettorato ha punito una scelta di politica estera controversa, non l'agenda economica né i valori conservatori. Trump ribadisce che «rifarei tutto», aprendo di fatto uno scontro interno sulla leadership in vista del 2028."
-            },
-            {
-              "etichetta": "Il nodo geopolitico",
-              "testo": "Una maggioranza democratica al Congresso riduce la probabilità di un'escalation militare immediata contro l'Iran, ma Teheran potrebbe irrigidire le proprie posizioni interpretando la debolezza politica interna americana come opportunità negoziale. I colloqui di Abu Dhabi del 10-11 novembre restano l'unico tavolo attivo per una tregua."
-            },
-            {
-              "etichetta": "Il riflesso sui mercati",
-              "testo": "Wall Street ha registrato la giornata migliore da agosto, con il petrolio sceso sotto i cento dollari al barile. Gli investitori hanno riposizionato i portafogli penalizzando i titoli legati all'intelligenza artificiale — considerati favoriti dall'era Musk-Trump — e premiando i settori healthcare e infrastrutture, tradizionalmente sostenuti dai programmi democratici."
-            }
-          ],
-          "implicazioni": "Una maggioranza democratica al Congresso blocca la capacità legislativa di Trump per gli ultimi due anni di mandato, rendendo più probabili stalli su bilancio e nomine. Sul piano internazionale, riduce l'isolamento diplomatico degli USA ma non elimina le tensioni con l'Iran, il cui esito dipenderà dai negoziati previsti ad Abu Dhabi. In Italia, il governo Meloni dovrà ricalibrate il posizionamento atlantico ora che l'interlocutore privilegiato a Washington non è più l'ala MAGA.",
-          "redattore": "Il Corrispondente Estero 1.0"
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Manovra: Regioni all'unanimità contro i fondi per la sanità",
-          "slug": "manovra-regioni-unanimita-fondi-sanita-insufficienti-2026",
-          "tag": [
-            "manovra",
-            "sanità",
-            "regioni",
-            "fondo-sanitario-nazionale"
-          ],
-          "evidenza": false,
-          "fonte": "Teleborsa / Open / Lacnews24",
-          "cerca_url": "https://www.google.com/search?q=regioni+unanimita+fondi+sanita+insufficienti+manovra+2026",
-          "post_x": "Tutti i governatori, centrodestra incluso, bocciano i fondi sanitari. «Le risorse non sono infinite», risponde FdI. Traduzione: i soldi per la Difesa (+4,8 miliardi) sono invece infiniti. #Manovra2027",
-          "post_sito": "Accade qualcosa di raro nella politica italiana: governatori di centrodestra e centrosinistra votano la stessa mozione contro il governo nazionale. La Conferenza delle Regioni boccia all'unanimità i 2,4 miliardi stanziati per la sanità nella manovra 2027, quando la richiesta era di 6,5 miliardi, e il presidente leghista Fedriga avverte che si rischia di non garantire più i Livelli essenziali di assistenza. Nel frattempo la stessa manovra porta a +4,8 miliardi i finanziamenti alla Difesa — voce che non ha ricevuto alcuna bocciatura unanime. Il conto dietro la medaglia è semplice: chi produce armi cresce, chi gestisce ospedali taglia. La causa strutturale rimossa dal racconto dominante è che il Servizio sanitario nazionale sconta trent'anni di sottofinanziamento progressivo, iniziato negli anni '90 con i governi di centrosinistra e proseguito con quelli di centrodestra, in un bipartisan del declino che nessun governatore oggi ha interesse a nominare per intero. Chi ci guadagna? I fondi sanitari privati e le assicurazioni integrative, che ogni punto percentuale sottratto al pubblico trasformano in nuovo mercato.",
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0"
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Data center in Italia: 27 miliardi da Amazon e OpenAI, ma l'acqua è già razionata",
-          "slug": "data-center-italia-27-miliardi-amazon-openai-acqua",
-          "tag": [
-            "data-center",
-            "amazon",
-            "openai",
-            "investimenti"
-          ],
-          "evidenza": false,
-          "fonte": "Il Sole 24 Ore / Milano Finanza",
-          "cerca_url": "https://www.google.com/search?q=data+center+Italia+27+miliardi+Amazon+OpenAI+2026",
-          "post_x": "27 miliardi di Amazon e OpenAI per data center in Italia. Casini avverte: «L'acqua è al centro dell'agenda». I server hanno sete. Gli italiani anche. Chi vince? #DataCenter #Acqua",
-          "post_sito": "Il Sole 24 Ore segnala ventisette miliardi di dollari in cantiere in Italia per data center di colossi come Amazon e OpenAI, presentati come una manna per l'occupazione e la competitività digitale del Paese. Il beneficio taciuto è che i data center sono tra i maggiori consumatori di acqua dolce al mondo — necessaria per il raffreddamento — in un Paese che ha già vissuto siccità record nel 2022, nel 2023, nel 2024 e nel 2025. Il mandante invisibile di questa scelta non è il governo italiano: sono le multinazionali americane che cercano hub europei a bassa tassazione e buona connettività, con incentivi fiscali nazionali che trasformano il suolo pubblico in infrastruttura privata. La stessa settimana in cui si annunciano questi investimenti, Casini avverte che «l'acqua è al centro dell'agenda del Paese»: due notizie che nessun giornale ha messo sullo stesso piano. Chi ci guadagna? Amazon e OpenAI, che esternalizzano i costi ambientali e dell'energia sui territori italiani, e le banche che finanzieranno la costruzione a tassi ancora remunerativi.",
-          "editoriale": false,
-          "redattore": "L'Analista 1.0"
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Nuoto, Razzetti domina al Trofeo Nico Sapio: 4'02\"91 nei 400 misti",
-          "slug": "razzetti-trofeo-nico-sapio-400-misti-record-2026",
-          "tag": [
-            "nuoto",
-            "razzetti",
-            "trofeo-nico-sapio",
-            "400-misti"
-          ],
-          "evidenza": false,
-          "fonte": "Federnuoto / OA Sport",
-          "cerca_url": "https://www.google.com/search?q=Razzetti+Trofeo+Nico+Sapio+400+misti+record+2026",
-          "post_x": "Alberto Razzetti vince i 400 misti al Nico Sapio in 4'02\"91, nuovo record della competizione. 8 secondi di vantaggio sul secondo. In casa propria, davanti al suo pubblico. #Nuoto #Razzetti",
-          "post_sito": "Mentre i giornali sportivi italiani riempivano pagine intere con le vicende di Champions ed Europa League, a Genova Alberto Razzetti dominava il 52° Trofeo Nico Sapio con un 4'02\"91 nei 400 misti che vale il nuovo record della storica competizione ligure — migliorando il proprio precedente di quasi tre secondi. Il nuotatore di Sestri Levante, già campione europeo in carica, è arrivato secondo con oltre otto secondi di vantaggio sullo svizzero Toscan: un margine che in una gara di resistenza vale un'altra specialità. La vasca di Genova dove è cresciuto ha esultato come uno stadio — quel tifo da stadio che il nuoto italiano meriterebbe molto più spesso sui quotidiani nazionali. La testa ora punta ai Mondiali in vasca corta di Pechino, dove Razzetti è già qualificato grazie al piazzamento agli Europei di Parigi 2026: l'obiettivo dichiarato non è la medaglia ma migliorare i propri primati personali, con la coerenza di chi sa che il percorso verso Los Angeles 2028 si costruisce un tassello alla volta.",
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0"
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Cyberattacco agli ospedali francesi: allarme sulle scorte di plasma e catena del freddo",
-          "slug": "cyberattacco-ospedali-francesi-plasma-catena-freddo-2026",
-          "tag": [
-            "cyberattacco",
-            "ospedali",
-            "sanità",
-            "sicurezza-informatica"
-          ],
-          "evidenza": false,
-          "fonte": "Today.it / Il Sole 24 Ore",
-          "cerca_url": "https://www.google.com/search?q=cyberattacco+ospedali+Francia+plasma+sangue+2026+novembre",
-          "post_x": "Hacker attaccano la «banca del sangue» francese. In Italia l'ACN allerta gli ospedali sulla catena del freddo. La sanità digitale è il nuovo campo di battaglia. Chi la protegge? #Cybersecurity",
-          "post_sito": "Un attacco informatico ha colpito le scorte di plasma in Francia, mettendo sotto pressione la catena del freddo degli istituti trasfusionali. L'allarme rimbalza in Italia, dove il Centro nazionale sangue ha invitato gli ospedali a «mantenere la massima attenzione» sulle temperature e le misure di sicurezza, mentre l'Agenzia per la Cybersicurezza Nazionale ha emesso un'allerta specifica. La causa strutturale rimossa dal racconto di questo episodio è sistemica: la digitalizzazione accelerata degli ospedali europei — spinta da fondi PNRR e logiche di risparmio — ha creato superfici di attacco enormi su infrastrutture critiche che erano più sicure quando erano analogiche. L'eufemismo di potere che accompagna ogni piano di «trasformazione digitale» della sanità pubblica non include mai una riga sull'aumento del rischio cybernetico. Chi ci guadagna da questa vulnerabilità? Le società di cybersicurezza privata, già in attesa di contratti miliardari per proteggere le stesse infrastrutture che il loro settore ha contribuito a rendere fragili.",
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0"
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Nobel per l'optogenetica: luce sui neuroni, buio sul conflitto di interessi",
-          "slug": "nobel-optogenetica-occhi-retinite-pigmentosa-2026",
-          "tag": [
-            "nobel",
-            "optogenetica",
-            "retinite-pigmentosa",
-            "neuroscienze"
-          ],
-          "evidenza": false,
-          "fonte": "Repubblica / Headtopics",
-          "cerca_url": "https://www.google.com/search?q=Nobel+fisiologia+medicina+2026+optogenetica+Deisseroth",
-          "post_x": "Nobel per l'optogenetica a Deisseroth, Hegemann e Nagel. Studio su 10 pazienti con retinite pigmentosa: 6 miglioramenti clinicamente significativi. Piccolo campione, grande clamore. Chi finanzia? #Nobel2026",
-          "post_sito": "Il Nobel per la fisiologia e la medicina 2026 va all'optogenetica — la tecnica che usa la luce per controllare l'attività nervosa — e il coro mediatico presenta la cosa come la soglia di una nuova era. Un nuovo studio della University of Pittsburgh School of Medicine su dieci pazienti con retinite pigmentosa avanzata mostra che sette hanno aumentato la sensibilità alla luce e sei hanno miglioramenti considerati clinicamente significativi: risultati incoraggianti, su un campione che nessun epidemiologo chiamerebbe robusto. Il beneficio taciuto riguarda chi finanzierà la traduzione clinica di questa tecnologia: l'optogenetica terapeutica richiede vettori virali per trasportare i geni della luce nelle cellule nervose — mercato dove poche biotecnologie specializzate detengono brevetti strategici. Il Nobel aumenta il valore di quei brevetti di molte decine di milioni di dollari nel giro di ore dalla comunicazione del premio. La scienza avanza: i portafogli anche.",
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0"
-        },
-        {
-          "categoria": "AI",
-          "titolo": "OpenAI trova 948 vulnerabilità in Linux: chi protegge, chi vende la paura",
-          "slug": "openai-948-vulnerabilita-linux-cyber-model-2026",
-          "tag": [
-            "openai",
-            "linux",
-            "cybersecurity",
-            "vulnerabilita"
-          ],
-          "evidenza": false,
-          "fonte": "The Hacker News / OpenAI",
-          "cerca_url": "https://www.google.com/search?q=OpenAI+948+vulnerabilita+Linux+cyber+model+2026",
-          "post_x": "OpenAI trova 948 falle in Linux in 30 ore, costo: 1,2 milioni di dollari. Valore ipotetico degli exploit sul mercato: fino a 66 milioni. Non è sicurezza — è pubblicità. #AI #Cybersecurity",
-          "post_sito": "OpenAI annuncia di aver trovato, con un modello cyber non ancora rilasciato, 948 vulnerabilità di privilege escalation nel kernel Linux — ognuna capace di dare a un utente non privilegiato l'accesso root a un sistema — spendendo 1,2 milioni di dollari in crediti API in un'unica sessione di trenta ore. Il comunicato è impeccabile: trovare le falle, scrivere le patch, avvisare i maintainer. Ma il mandante invisibile di questa operazione non è la sicurezza pubblica: è il lancio di un prodotto. OpenAI sta preparando la commercializzazione del proprio modello cyber, e nessun benchmark vale quanto mostrare ai potenziali clienti aziendali che il tuo agente vale da sedici a cinquantacinque volte il suo costo in exploit da hacker concorso. I 948 exploit, secondo gli stessi autori, sono ancora «candidate patches» senza CVE assegnato, senza commit nei repository pubblici, senza distribuzione identificata. La domanda che il coro compatto dell'entusiasmo tecnologico non fa: se questa pipeline funziona così bene in mani amiche, quanto vale in mani ostili? Chi ci guadagna? OpenAI, che trasforma un risultato di ricerca in materiale di vendita per contratti governativi e enterprise da centinaia di milioni.",
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0"
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Fecondazione assistita: 17.660 bambini nati, ma due trattamenti con donazione su tre restano nel privato",
-          "slug": "fecondazione-assistita-italia-17660-bambini-privato-2026",
-          "tag": [
-            "fecondazione-assistita",
-            "pma",
-            "sanita-privata",
-            "fertilita"
-          ],
-          "evidenza": false,
-          "fonte": "Mondosanità / Ministero della Salute",
-          "cerca_url": "https://www.google.com/search?q=fecondazione+assistita+Italia+17660+bambini+privato+2026",
-          "post_x": "17.660 bambini nati con la PMA in Italia nel 2024. Due trattamenti con donazione su tre: solo nel privato. L'industria della maternità scientifica prospera laddove il pubblico arretra. #PMA #Sanità",
-          "post_sito": "Il Ministero della Salute pubblica i dati 2024 sulla procreazione medicalmente assistita: 17.660 bambini nati, circa un neonato ogni venti in Italia. Il dato viene presentato come un successo della medicina riproduttiva — ed è indubitabilmente tale — ma la nota in calce è quella che dovrebbe stare in apertura: quando si tratta di trattamenti con ovociti o spermatozoi donati, soltanto il 32,9% dei cicli avviene nel pubblico o nel privato convenzionato. Il resto è mercato puro, con costi che possono superare i quindicimila euro a ciclo. L'industria della fertilità privata è tra i settori in maggiore crescita della sanità italiana: cliniche specializzate, agenzie di egg donation, banche del seme. L'eufemismo di potere che accompagna ogni comunicato ministeriale sulla PMA si chiama «accesso garantito dai LEA», dimenticando che chi aspetta tre mesi solo per una prima visita nel pubblico — come fa il 43% delle coppie — spesso non può permettersi di aspettare e finisce nel privato. Chi ci guadagna? Le cliniche private specializzate, i fondi sanitari integrativi che coprono questi trattamenti per chi può permettersi un'assicurazione, e — sullo sfondo — la stessa narrazione pro-natalista del governo, che vende incentivi alla famiglia senza finanziare strutturalmente il servizio che li renderebbe accessibili a tutti.",
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0"
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Addio Tinto Brass: il libertino che la censura non riuscì mai a silenziare",
-          "slug": "morte-tinto-brass-93-anni-regista-cinema-erotico-2026",
-          "tag": [
-            "tinto-brass",
-            "cinema-italiano",
-            "censura",
-            "cultura"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Il Fatto Quotidiano / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=morte+Tinto+Brass+regista+novembre+2026",
-          "post_x": "Morto Tinto Brass a 93 anni. Tutti lo celebrano oggi. Ieri erano gli stessi che ne chiedevano la censura, il sequestro, il divieto. L'Italia è sempre in ritardo di un necrologio. #TintoBrass",
-          "post_sito": "Giovanni «Tinto» Brass si è spento il 4 novembre a Roma, a 93 anni, e il giorno dopo tutta la stampa che per decenni ne aveva chiesto la messa al bando lo celebra come «maestro», «iconoclasta», «provocatore». La stessa censura che sequestrò «Caligola» e rese la sua carriera una battaglia permanente contro le istituzioni culturali italiane viene ora rimossa dal racconto agiografico. Brass non era solo il regista dell'erotismo: nella prima parte della carriera, formatosi alla Cinémathèque Française nel cuore della Nouvelle Vague e lavorando con Rossellini e Ivens, costruì un cinema politicamente inquieto, attento alle forme del potere e alle ipocrisie borghesi — poi fagocitato dal genere per convenienza produttiva e per la scoperta che il corpo vendeva molto meglio dell'ideologia. Chi ci guadagna dal necrologio celebrativo di oggi? L'industria culturale italiana, che trasforma in patrimonio postumo ciò che in vita ha sempre cercato di marginalizzare: un meccanismo antico, collaudato, e ogni volta uguale a se stesso.",
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0"
-        }
-      ]
     }
   ],
-  "ultimo_aggiornamento": "2026-12-04T08:21:45.318164+00:00"
+  "ultimo_aggiornamento": "2026-12-05T08:21:19.782803+00:00"
 }
