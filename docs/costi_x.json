@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-05",
+      "slug": "atreju-meloni-le-pen-asse-destre-europee",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-05",
       "slug": "esplosione-centro-nucleare-sarov-russia-cinque-morti",
       "categoria": "Politica Internazionale",
       "evidenza": true,
