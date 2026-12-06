@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-06",
+      "slug": "israele-uccide-nafez-sabih-quinto-comandante-hamas",
+      "categoria": "Politica Internazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
       "data": "2026-12-05",
       "slug": "eshkol-nevo-censurato-palazzo-san-lorenzo-roma",
       "categoria": "Cultura",
