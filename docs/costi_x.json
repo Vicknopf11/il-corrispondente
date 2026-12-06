@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-06",
+      "slug": "cinema-italiano-natalizio-salute-campioni-fazio-netflix",
+      "categoria": "Cultura",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-06",
       "slug": "poverta-sanitaria-514-mila-italiani-rinuncia-cure",
       "categoria": "Wellness",
       "evidenza": false,
