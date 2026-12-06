@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-05",
+  "data": "2026-12-06",
   "tweet": [
     {
-      "testo": "Cinque morti a Sarov, cuore dell'arsenale atomico russo. «Nessun rischio» dice Mosca. Peccato che lo dicano sempre — anche quando c'è rischio. #Russia #Nucleare",
-      "url": "https://corrispondente.filoclastos.it/2026/12/05/esplosione-centro-nucleare-sarov-russia-cinque-morti/",
-      "slug": "esplosione-centro-nucleare-sarov-russia-cinque-morti",
+      "testo": "Quinto comandante delle Brigate al-Qassam eliminato da Israele. Conta: cinque «capi» in tre anni. Chi ci guadagna dall'infinita rotazione di bersagli? Forse chi produce le bombe. #Gaza",
+      "url": "https://corrispondente.filoclastos.it/2026/12/06/israele-uccide-nafez-sabih-quinto-comandante-hamas/",
+      "slug": "israele-uccide-nafez-sabih-quinto-comandante-hamas",
       "categoria": "Politica Internazionale",
-      "evidenza": true,
-      "pubblicato": true
-    },
-    {
-      "testo": "Meloni e Le Pen insieme ad Atreju per «ridisegnare l'Europa», titola il Telegraph. Peccato che Le Pen in patria dica stop ai soldi a Zelensky e Meloni a Miami la settimana prossima. L'asse dura quanto dura il palco. #Atreju #Meloni #LePen",
-      "url": "https://corrispondente.filoclastos.it/2026/12/05/atreju-meloni-le-pen-asse-destre-europee/",
-      "slug": "atreju-meloni-le-pen-asse-destre-europee",
-      "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Censis: 1 italiano su 5 taglia il cibo. Il 5% più ricco ha metà della ricchezza. L'OCSE abbassa la crescita italiana allo 0,8%. La premier dice che gli stipendi sono aumentati. Qualcuno mente, qualcuno no. #Censis2026",
-      "url": "https://corrispondente.filoclastos.it/2026/12/05/censis-2026-italiani-tagliano-cibo-disuguaglianza/",
-      "slug": "censis-2026-italiani-tagliano-cibo-disuguaglianza",
+      "testo": "Meloni dal palco di Atreju: 2,5 miliardi contro le bollette. Medici e infermieri in 15mila sfilano per la sanità. Distanza tra le due piazze: 4 km. Distanza politica: incolmabile. #Atreju #Sanità",
+      "url": "https://corrispondente.filoclastos.it/2026/12/06/meloni-atreju-bollette-campagna-elettorale/",
+      "slug": "meloni-atreju-bollette-campagna-elettorale",
+      "categoria": "Politica Nazionale",
+      "evidenza": true,
+      "pubblicato": false
+    },
+    {
+      "testo": "Tredicesime da record: 57,4 miliardi nelle tasche degli italiani. Spesa per regali: in calo. Chi ci guadagna? Banche (sui conti correnti) e fisco (sulle ritenute). Il paradosso natalizio italiano.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/06/tredicesime-record-574-miliardi-consumi-frenati/",
+      "slug": "tredicesime-record-574-miliardi-consumi-frenati",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Sara Curtis, 20 anni, vince l'oro mondiale nei 50 dorso a Pechino con 25\"05. Prima italiana a farlo in questa specialità. La Gazzetta parla di scudetto. Il nuoto preferisce le bracciate vere. #SaraCurtis #Nuoto",
-      "url": "https://corrispondente.filoclastos.it/2026/12/05/sara-curtis-oro-mondiale-50-dorso-pechino-2026/",
-      "slug": "sara-curtis-oro-mondiale-50-dorso-pechino-2026",
+      "testo": "Ultima giornata dei Mondiali di nuoto a Pechino. L'Italia ha 8 medaglie, punta alla numero 100 della storia. Sara Curtis già campionessa del mondo. In chiaro su Rai Sport. #nuoto #Pechino2026",
+      "url": "https://corrispondente.filoclastos.it/2026/12/06/mondiali-nuoto-vasca-corta-pechino-italia-100-medaglia/",
+      "slug": "mondiali-nuoto-vasca-corta-pechino-italia-100-medaglia",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Garlasco: indagato il colonnello del Ris che ai tempi esaminò le prove. False dichiarazioni sui pedali della bici di Stasi. Diciannove anni dopo, l'inchiesta sull'inchiesta. #Garlasco #Ris #Giustizia",
-      "url": "https://corrispondente.filoclastos.it/2026/12/05/garlasco-indagato-colonnello-ris-marino-false-dichiarazioni/",
-      "slug": "garlasco-indagato-colonnello-ris-marino-false-dichiarazioni",
+      "testo": "Garlasco: dopo il colonnello Marino, indagato anche il generale Garofano, ex comandante del Ris. Ipotesi: false dichiarazioni ai pm. Lui: «Sono sereno». Il caso non finisce mai. #Garlasco",
+      "url": "https://corrispondente.filoclastos.it/2026/12/06/garlasco-indagato-garofano-ex-comandante-ris-false-dichiarazioni/",
+      "slug": "garlasco-indagato-garofano-ex-comandante-ris-false-dichiarazioni",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "NSA avverte: l'AI può violare la crittografia che protegge banche e segreti di Stato. Otto Big Tech firmano la stessa dichiarazione. Strano che chi produce il problema si offra anche come soluzione. #Crittografia #AI #NSA",
-      "url": "https://corrispondente.filoclastos.it/2026/12/05/ai-minaccia-crittografia-nsa-big-tech-allarme/",
-      "slug": "ai-minaccia-crittografia-nsa-big-tech-allarme",
+      "testo": "Un virus da zecche senza vaccino si espande verso Vietnam, Thailandia e Singapore. I ricercatori ASTAR lo studiano ora, in un laboratorio aperto a ottobre. Era noto da anni. Chi aspettava? #Sftsv #OneHealth",
+      "url": "https://corrispondente.filoclastos.it/2026/12/06/virus-sftsv-zecche-singapore-asia-allarme-astar/",
+      "slug": "virus-sftsv-zecche-singapore-asia-allarme-astar",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Jensen Huang: «non ricordo» 138 volte in 12 ore di audizione al Congresso USA. Nvidia rinvia il report SEC citando «debolezze nei controlli interni». Il titolo perde il 7,81%. La memoria selettiva costa cara. #Nvidia #Huang #AI",
-      "url": "https://corrispondente.filoclastos.it/2026/12/05/nvidia-huang-testimonianza-253-pagine-sec-rinvio/",
-      "slug": "nvidia-huang-testimonianza-253-pagine-sec-rinvio",
+      "testo": "Dal 2 dic l'UE vieta i sistemi AI per deepfake sessuali non consensuali. Il 6 dic a Gragnano studenti sospesi per aver fatto esattamente quello con foto delle compagne. Legge e realtà: stessa velocità di sempre. #AIAct",
+      "url": "https://corrispondente.filoclastos.it/2026/12/06/ai-act-deepfake-vietati-ue-gragnano-studenti/",
+      "slug": "ai-act-deepfake-vietati-ue-gragnano-studenti",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Medici, infermieri e studenti in piazza a Roma per il SSN. Chiedono la spesa sanitaria al 7% del PIL, oggi al 6,3%. Il governo è ad Atreju. Priorità chiare. #SSN #Sanità #Manifestazione",
-      "url": "https://corrispondente.filoclastos.it/2026/12/05/manifestazione-roma-ssn-sanita-pubblica-5-dicembre-2026/",
-      "slug": "manifestazione-roma-ssn-sanita-pubblica-5-dicembre-2026",
+      "testo": "514.655 italiani in povertà sanitaria nel 2026, 117mila sono minori. Mentre il wellness da palestra fattura miliardi, oltre mezzo milione di persone non può permettersi i farmaci. #SanitàPubblica",
+      "url": "https://corrispondente.filoclastos.it/2026/12/06/poverta-sanitaria-514-mila-italiani-rinuncia-cure/",
+      "slug": "poverta-sanitaria-514-mila-italiani-rinuncia-cure",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Eshkol Nevo, scrittore israeliano critico di Netanyahu, arriva alla presentazione del suo libro a Roma. La location lo caccia all'ultimo secondo. Feltrinelli: «censura». Il pubblico era già in sala. #Nevo #Censura #Cultura",
-      "url": "https://corrispondente.filoclastos.it/2026/12/05/eshkol-nevo-censurato-palazzo-san-lorenzo-roma/",
-      "slug": "eshkol-nevo-censurato-palazzo-san-lorenzo-roma",
+      "testo": "Stasera da Fazio: Albanese e Raffaele per «Salute!» (sale il 25 dic), Gassmann per «Campioni» (Netflix dal 15 dic). Il cinema italiano natalizio si presenta in tv gratis per farsi vedere a pagamento. Il circolo è perfetto. #ChetempocheFa",
+      "url": "https://corrispondente.filoclastos.it/2026/12/06/cinema-italiano-natalizio-salute-campioni-fazio-netflix/",
+      "slug": "cinema-italiano-natalizio-salute-campioni-fazio-netflix",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }

@@ -1,6 +1,418 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-06",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Israele uccide il quinto comandante delle Brigate al-Qassam dall'ottobre 2023",
+          "slug": "israele-uccide-nafez-sabih-quinto-comandante-hamas",
+          "tag": [
+            "gaza",
+            "hamas",
+            "israele",
+            "medio-oriente"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Adnkronos",
+          "cerca_url": "https://www.google.com/search?q=Israele+uccide+Nafez+Sabih+comandante+Hamas+Gaza+6+dicembre+2026",
+          "post_x": "Quinto comandante delle Brigate al-Qassam eliminato da Israele. Conta: cinque «capi» in tre anni. Chi ci guadagna dall'infinita rotazione di bersagli? Forse chi produce le bombe. #Gaza",
+          "post_sito": "Nafez Sabih è il quinto comandante delle Brigate al-Qassam ad essere eliminato dall'esercito israeliano dall'ottobre 2023, e la notizia viene annunciata come una vittoria strategica. Ma cinque «capi» in tre anni disegnano un pattern che nessun titolo si premura di analizzare: o Hamas ha una riserva inesauribile di comandanti, o la decapitazione seriale serve ad altri scopi — mostrare attività, giustificare operazioni, tenere alta la pressione in un negoziato mai chiuso. Beneficio taciuto: l'industria della difesa israeliana — e i suoi fornitori occidentali, americani in testa — ha fatturato miliardi in questo conflitto, mentre il Segretario Generale dell'ONU Guterres torna a chiedere l'accesso degli aiuti umanitari a Gaza. Il coro mediatico celebra ogni eliminazione come una svolta; la domanda che nessuno fa è quante volte debba ripetersi prima che smetta di essere una svolta.",
+          "fatti": [
+            {
+              "testo": "Netanyahu e il ministro della Difesa Katz hanno annunciato in un comunicato congiunto l'uccisione di Nafez Sabih, capo delle Brigate al-Qassam, in un raid aereo su un appartamento della torre Al-Quds a Gaza City.",
+              "fonte": "Adnkronos / vivicentro.it",
+              "url": "https://vivicentro.it/ultime-notizie/gaza-israele-uccide-capo-dellala-militare-di-hamas-quinto-successore-di-sinwar/"
+            },
+            {
+              "testo": "Sabih è descritto nel comunicato israeliano come la quinta persona nominata a capo delle Brigate al-Qassam dopo l'eliminazione di Yahya Sinwar e dei suoi successori.",
+              "fonte": "Adnkronos / vivicentro.it",
+              "url": "https://vivicentro.it/ultime-notizie/gaza-israele-uccide-capo-dellala-militare-di-hamas-quinto-successore-di-sinwar/"
+            },
+            {
+              "testo": "Fonti vicine a Hamas hanno confermato all'AFP la morte di Sabih nel raid sulla torre Al-Quds.",
+              "fonte": "notiziegeopolitiche.net",
+              "url": "https://www.notiziegeopolitiche.net/gaza-un-raid-israeliano-uccide-nafez-sabih-capo-militare-di-hamas-nessun-leader-sara-immune/"
+            },
+            {
+              "testo": "Il Segretario Generale ONU Guterres ha chiesto a Israele di rimuovere gli ostacoli agli aiuti umanitari a Gaza.",
+              "fonte": "Euronews",
+              "url": "https://it.euronews.com/video/2026/12/06/le-notizie-del-giorno-06-dicembre-2026-mattino"
+            }
+          ],
+          "incerto": [
+            "Non è confermato se l'eliminazione di Sabih avrà effetti concreti sulla struttura operativa di Hamas o se si tratterà dell'ennesima sostituzione rapida della leadership militare."
+          ],
+          "editoriale": false,
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Meloni ad Atreju annuncia 2,5 miliardi contro il caro bollette e apre la campagna elettorale",
+          "slug": "meloni-atreju-bollette-campagna-elettorale",
+          "tag": [
+            "meloni",
+            "atreju",
+            "bollette",
+            "campagna-elettorale"
+          ],
+          "evidenza": true,
+          "fonte": "Il Messaggero / Il Sole 24 Ore / Sarno Notizie",
+          "cerca_url": "https://www.google.com/search?q=Meloni+Atreju+bollette+2+miliardi+campagna+elettorale+6+dicembre+2026",
+          "post_x": "Meloni dal palco di Atreju: 2,5 miliardi contro le bollette. Medici e infermieri in 15mila sfilano per la sanità. Distanza tra le due piazze: 4 km. Distanza politica: incolmabile. #Atreju #Sanità",
+          "post_sito": "Dal palco del Circo Massimo, Giorgia Meloni annuncia un intervento da 2,5 miliardi di euro contro il caro energia «nelle prossime settimane» e scandisce «io non mollo»: tutto il tono è da comizio pre-elettorale, in quello che la stampa unanime definisce «l'ultima Atreju prima delle Politiche». A pochi chilometri di distanza, 15mila tra medici, infermieri e operatori sanitari marciano da Piazza Vittorio ai Fori Imperiali denunciando che alla sanità pubblica mancano almeno 4 miliardi. Il meccanismo è di manuale: distrazione utile. L'annuncio sulle bollette — una misura annunciata, non ancora deliberata — assorbe l'attenzione mediatica mentre il corteo dei camici bianchi resta in seconda fila. Chi ci guadagna dalla frammentazione dell'attenzione pubblica? Chi non vuole che le due notizie vengano lette insieme: da un lato l'energia (con le utility che incassano comunque), dall'altro un Ssn già indebolito da anni di sottofinanziamento. Sul palco di Atreju è comparsa anche Marine Le Pen, ospite d'onore: l'asse sovranista si consolida in vista di elezioni che si avvicinano.",
+          "fatti": [
+            {
+              "testo": "La presidente del Consiglio Giorgia Meloni ha annunciato dal palco di Atreju un intervento da circa 2,5 miliardi di euro sul costo della bolletta elettrica, pronto «nelle prossime settimane».",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-6-dicembre-2026/"
+            },
+            {
+              "testo": "Circa 15mila tra medici, infermieri e operatori sanitari hanno sfilato da Piazza Vittorio ai Fori Imperiali con lo slogan «Difendiamo uniti la sanità pubblica», chiedendo un deciso cambio di passo nella manovra.",
+              "fonte": "Adnkronos / Quotidiano Nazionale",
+              "url": "https://www.quotidiano.net/politica/rabbia-e-politica-in-piazza-sanita-mancano-4-miliardi-j9gvvo50"
+            },
+            {
+              "testo": "La segretaria del PD Elly Schlein ha dichiarato che «i 2,4 miliardi previsti dalla manovra non bastano» e che l'opposizione sta difendendo la sanità anche con emendamenti.",
+              "fonte": "Corriere della Calabria",
+              "url": "https://www.corrieredellacalabria.it/2026/12/06/in-piazza-per-difendere-la-sanita-pubblica/"
+            },
+            {
+              "testo": "Il Sole 24 Ore riporta che Meloni ha promesso di portare l'Italia fuori dalla procedura europea per deficit eccessivo entro fine legislatura.",
+              "fonte": "Il Meridiano (rassegna Il Sole 24 Ore)",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28941-la-rassegna-stampa-del-meridiano-domenica-6-dicembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070002.html"
+            },
+            {
+              "testo": "Marine Le Pen era ospite del palco di Atreju nella giornata di domenica 6 dicembre.",
+              "fonte": "Il Meridiano / La Stampa (via rassegna)",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28941-la-rassegna-stampa-del-meridiano-domenica-6-dicembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070002.html"
+            }
+          ],
+          "incerto": [
+            "Il provvedimento da 2,5 miliardi sulle bollette non è stato ancora formalizzato in un decreto: i tempi e la copertura finanziaria effettiva non sono ancora confermati.",
+            "Non è chiara la data delle prossime elezioni politiche, che la stampa colloca genericamente «in primavera», senza un annuncio ufficiale."
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione del governo",
+              "testo": "La presidenza del Consiglio inquadra l'annuncio dei 2,5 miliardi come un intervento strutturale a favore delle famiglie nel contesto del caro energia, coerente con le politiche di sostegno adottate negli anni precedenti. Meloni ha citato i risultati del governo in termini di stabilità e ha promesso di portare l'Italia fuori dalla procedura europea per deficit eccessivo entro fine legislatura. L'intervento sulle bollette viene presentato come frutto di una gestione responsabile dei conti pubblici."
+            },
+            {
+              "etichetta": "Le ragioni del corteo sanitario",
+              "testo": "Oltre 60 organizzazioni tra sindacati, federazioni professionali e associazioni di pazienti hanno promosso la manifestazione chiedendo un finanziamento stabile e pluriennale per il Servizio Sanitario Nazionale, un piano straordinario di assunzioni, e il superamento delle misure temporanee. I manifestanti sottolineano che i 2,4 miliardi previsti dalla manovra per la sanità sono insufficienti rispetto al fabbisogno stimato, e che con gli eventuali 500 milioni aggiuntivi gli infermieri otterrebbero solo circa 20 euro lordi in più al mese."
+            },
+            {
+              "etichetta": "Il nodo dei conti pubblici",
+              "testo": "L'Italia si trova ancora in procedura europea per deficit eccessivo. Un nuovo intervento da 2,5 miliardi — se non accompagnato da coperture identificate — si aggiunge a una manovra già sotto pressione. Il viceministro al MEF Maurizio Leo ha ammesso che su alcuni punti della manovra «ci stiamo ragionando» ancora, in particolare sull'articolo relativo alla rateizzazione dei crediti del Superbonus."
+            },
+            {
+              "etichetta": "Il contesto pre-elettorale",
+              "testo": "La kermesse di Atreju è l'ultima prima delle elezioni politiche, il cui timing rimane incerto ma che la stampa colloca indicativamente nella primavera del 2027. L'annuncio di un beneficio diretto alle famiglie — come lo sconto in bolletta — ha storicamente un impatto favorevole sul consenso elettorale di breve periodo. La presenza di Marine Le Pen come ospite consolida l'asse sovranista europeo in vista di un appuntamento elettorale che riguarderà entrambi i Paesi."
+            }
+          ],
+          "implicazioni": "Se il provvedimento da 2,5 miliardi venisse formalizzato nelle prossime settimane, rappresenterebbe un onere aggiuntivo per la manovra in un contesto di procedura di deficit. Per la sanità pubblica, il corteo potrebbe accelerare una trattativa sugli emendamenti alla legge di bilancio, ma i margini di manovra fiscali appaiono ristretti. Sul piano politico, l'apertura esplicita della campagna elettorale da Atreju potrebbe accelerare il dibattito sulle alleanze, con il centrosinistra chiamato a rispondere sia sul terreno economico sia su quello della tutela dei servizi pubblici.",
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Tredicesime da record — 57,4 miliardi — ma consumi frenati da tasse e rincari",
+          "slug": "tredicesime-record-574-miliardi-consumi-frenati",
+          "tag": [
+            "tredicesime",
+            "consumi",
+            "natale",
+            "inflazione"
+          ],
+          "evidenza": false,
+          "fonte": "La Stampa / Il Sole 24 Ore",
+          "cerca_url": "https://www.google.com/search?q=tredicesime+record+57+miliardi+consumi+natale+2026",
+          "post_x": "Tredicesime da record: 57,4 miliardi nelle tasche degli italiani. Spesa per regali: in calo. Chi ci guadagna? Banche (sui conti correnti) e fisco (sulle ritenute). Il paradosso natalizio italiano.",
+          "post_sito": "La Stampa titola sulle tredicesime da record — 57,4 miliardi di euro — come se fosse una buona notizia. Il Sole 24 Ore aggiunge che dei 48,6 miliardi destinati ai consumi, solo 8,4 andranno in regali: il livello più alto di sempre in valore assoluto, ma in calo reale una volta depurato dall'inflazione. Il beneficio taciuto è doppio: il fisco incassa le ritenute alla fonte sulle tredicesime in automatico, senza nemmeno aspettare la dichiarazione dei redditi; le banche intascano la liquidità temporanea sui conti correnti. La crisi congiunturale di fine 2026, con la pressione energetica e i rincari alimentari ancora su livelli elevati, comprime la quota discrezionale della spesa. Il dato delle tredicesime «record» è quindi meno una storia di benessere e più una storia di inflazione nominale che gonfia i numeri: vale la vecchia regola — quando il titolo dice «record», chiediti sempre: in termini reali?",
+          "fatti": [
+            {
+              "testo": "La Stampa calcola in 57,4 miliardi di euro le tredicesime per le famiglie italiane nel 2026, definendolo il livello più alto di sempre, ma evidenzia che tasse e rincari frenano le spese per i regali di Natale.",
+              "fonte": "Il Meridiano (rassegna La Stampa)",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28941-la-rassegna-stampa-del-meridiano-domenica-6-dicembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070002.html"
+            },
+            {
+              "testo": "Il Sole 24 Ore riporta che dalle tredicesime arrivano 48,6 miliardi per i consumi — il livello più alto di sempre — con una spesa di 8,4 miliardi destinata ai regali, sebbene gli acquisti siano complessivamente in calo.",
+              "fonte": "Il Meridiano (rassegna Il Sole 24 Ore)",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28946-la-rassegna-stampa-del-meridiano-domenica-6-dicembre-economia-e-sport-083002.html"
+            },
+            {
+              "testo": "Federalberghi prevede 13,4 milioni di italiani in viaggio per il ponte dell'Immacolata, con un giro d'affari stimato di oltre 9,6 miliardi di euro.",
+              "fonte": "Quotidiano Nazionale",
+              "url": "https://www.quotidiano.net/economia/mercatini-di-natale-crisi-le-cause-il-ruolo-dell-expertise-e-quali-bancarelle-resistono-0f80eed4"
+            }
+          ],
+          "incerto": [
+            "I dati sui consumi effettivi di dicembre non sono ancora disponibili: le stime di Federalberghi e del Sole 24 Ore si basano su proiezioni e sondaggi pre-festivi."
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Mondiali di nuoto vasca corta: l'Italia va a caccia della centesima medaglia nella storia all'ultimo giorno di Pechino",
+          "slug": "mondiali-nuoto-vasca-corta-pechino-italia-100-medaglia",
+          "tag": [
+            "nuoto",
+            "mondiali",
+            "pechino",
+            "sara-curtis"
+          ],
+          "evidenza": false,
+          "fonte": "nuoto.com / Sky Sport / OA Sport",
+          "cerca_url": "https://www.google.com/search?q=mondiali+nuoto+vasca+corta+Pechino+2026+Italia+centesima+medaglia",
+          "post_x": "Ultima giornata dei Mondiali di nuoto a Pechino. L'Italia ha 8 medaglie, punta alla numero 100 della storia. Sara Curtis già campionessa del mondo. In chiaro su Rai Sport. #nuoto #Pechino2026",
+          "post_sito": "Oggi cala il sipario sui Campionati Mondiali di nuoto in vasca corta 2026 al Water Cube di Pechino: l'Italia si presenta all'ultima sessione con 8 medaglie (1 oro, 3 argenti, 4 bronzi) e punta alla centesima medaglia nella storia italiana in questa competizione. Sara Curtis — già campionessa del mondo nei 50 dorso — e Silvia Di Pietro sono le punte di diamante di una squadra che ha costruito il proprio successo con anni di investimenti nella formazione e nel settore tecnico. Il conto dietro la medaglia vale la pena ricordarlo: il primato di Curtis è il prodotto di una filiera tecnica che esiste grazie a strutture, allenatori e fondi pubblici che raramente appaiono nelle interviste post-gara. Le finali sono trasmesse in chiaro su Rai Sport HD e in streaming su Rai Play, oltre che su Eurosport — dati da verificare per eventuali variazioni di palinsesto.",
+          "fatti": [
+            {
+              "testo": "I Campionati Mondiali di nuoto in vasca corta 2026 si sono svolti dal 1 al 6 dicembre 2026 presso il Centro Acquatico Nazionale di Pechino, in Cina.",
+              "fonte": "Wikipedia",
+              "url": "https://it.wikipedia.org/wiki/Campionati_mondiali_di_nuoto_in_vasca_corta_2026"
+            },
+            {
+              "testo": "L'Italia si presenta all'ultima giornata con 8 medaglie (1 oro, 3 argenti e 4 bronzi), puntando alla centesima medaglia nella storia italiana ai Mondiali in vasca corta.",
+              "fonte": "nuoto.com",
+              "url": "https://www.nuoto.com/articolo/notizie/grandi-eventi/duemila_26/PECH_WC_26/pechino-day-6-pm-lultimo-turno-di-gare-la-startlst/"
+            },
+            {
+              "testo": "Sara Curtis ha conquistato l'oro nei 50 dorso; nell'ultima giornata sono in gara anche le staffette 4x100 mista femminile e maschile.",
+              "fonte": "nuoto.com",
+              "url": "https://www.nuoto.com/articolo/notizie/grandi-eventi/duemila_26/PECH_WC_26/pechino-day-6-pm-lultimo-turno-di-gare-la-startlst/"
+            },
+            {
+              "testo": "Le finali di oggi sono trasmesse su Rai Sport HD e Rai Play (gratuitamente), oltre che su Eurosport 1 HD, Discovery Plus, HBO Max e DAZN.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/a-che-ora-i-mondiali-di-nuoto-oggi-in-tv-orari-finali-6-dicembre-streaming-azzurri-in-gara/amp/"
+            }
+          ],
+          "incerto": [
+            "Il numero finale di medaglie dell'Italia ai Mondiali di Pechino 2026 dipende dai risultati delle finali in programma oggi 6 dicembre, non ancora disputate al momento della pubblicazione."
+          ],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Garlasco: indagato il generale Garofano, ex comandante del Ris, per false dichiarazioni ai pm",
+          "slug": "garlasco-indagato-garofano-ex-comandante-ris-false-dichiarazioni",
+          "tag": [
+            "garlasco",
+            "garofano",
+            "ris",
+            "chiara-poggi"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / TGCom24 / Sky TG24 / Il Fatto Quotidiano",
+          "cerca_url": "https://www.google.com/search?q=Garlasco+Garofano+indagato+Ris+false+dichiarazioni+pm+2026",
+          "post_x": "Garlasco: dopo il colonnello Marino, indagato anche il generale Garofano, ex comandante del Ris. Ipotesi: false dichiarazioni ai pm. Lui: «Sono sereno». Il caso non finisce mai. #Garlasco",
+          "post_sito": "Il caso Garlasco — l'omicidio di Chiara Poggi del 2007 per cui Alberto Stasi è stato condannato in via definitiva a 16 anni — continua ad allargare il cerchio degli indagati nel filone parallelo sulle presunte anomalie scientifiche. Dopo il colonnello Alberto Marino, è ora iscritto nel registro degli indagati anche il generale Luciano Garofano, ex comandante del Ris di Parma al tempo delle indagini originarie, con l'ipotesi di reato di false dichiarazioni ai pubblici ministeri in relazione all'audizione del 25 settembre 2026. I magistrati pavesi ritengono «anomali» i contatti intercorsi tra Garofano e Marino il 5 gennaio 2026. Il meccanismo che emerge è quello della causa strutturale rimossa: se le analisi sui pedali della bicicletta di Stasi — il cui esito poteva scagionarlo — non furono mai comunicate, è una questione che tocca il sistema di controllo interno delle forze dell'ordine, non solo singole responsabilità individuali. Presunzione di innocenza: Garofano non ha ricevuto notifica formale di garanzia, si dice sereno, e i suoi legali contestano persino le modalità con cui la notizia è trapelata.",
+          "fatti": [
+            {
+              "testo": "Il generale Luciano Garofano, ex comandante del Ris di Parma, è indagato dalla Procura di Pavia per false dichiarazioni rese ai pm, in relazione alle sommarie informazioni assunte il 25 settembre 2026.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/garlasco-indagato-anche-lex-comandante-dei-ris-luciano-garofano_a762b0fd-8d2b-498b-b7db-8ce50d0e674a.html"
+            },
+            {
+              "testo": "I pm di Pavia ritengono anomali i contatti registrati il 5 gennaio 2026 tra Garofano e il colonnello Marino, già indagato per false dichiarazioni nello stesso filone.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/05/delitto-garlasco-garofano-indagato-notizie/8593911/"
+            },
+            {
+              "testo": "Al centro delle accuse ci sono presunte omissioni sulle analisi scientifiche sui pedali della bicicletta di Alberto Stasi che portarono al suo fermo (non convalidato); gli elettroferogrammi con la presenza di DNA maschile non sarebbero stati comunicati alla Procura.",
+              "fonte": "Il Tempo",
+              "url": "https://www.iltempo.it/news/attualita/garlasco-il-lavoro-dei-ris-al-setaccio-i-verbali-di-garofano-e-quei-contatti-con-marino/"
+            },
+            {
+              "testo": "I legali di Garofano hanno precisato che nessuna informazione di garanzia gli è stata notificata formalmente, e che la notizia è emersa da un decreto di perquisizione eseguito nei confronti di altra persona.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/garlasco-anche-il-generale-garofano-e-indagato-dalla-procura-di-pavia_a762b0fd-8d2b-498b-b7db-8ce50d0e674a.html"
+            }
+          ],
+          "incerto": [
+            "Garofano non ha ricevuto notifica formale di garanzia: il suo status processuale esatto va verificato nei passi successivi dell'indagine.",
+            "Non è ancora noto se emergeranno ulteriori indagati nel filone parallelo sulle presunte anomalie del Ris."
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Allarme Singapore: il virus Sftsv trasmesso dalle zecche avanza verso il Sud-Est asiatico senza vaccino disponibile",
+          "slug": "virus-sftsv-zecche-singapore-asia-allarme-astar",
+          "tag": [
+            "virus",
+            "zecche",
+            "sftsv",
+            "singapore"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Channel NewsAsia",
+          "cerca_url": "https://www.google.com/search?q=virus+zecche+Sftsv+Singapore+allarme+2026",
+          "post_x": "Un virus da zecche senza vaccino si espande verso Vietnam, Thailandia e Singapore. I ricercatori ASTAR lo studiano ora, in un laboratorio aperto a ottobre. Era noto da anni. Chi aspettava? #Sftsv #OneHealth",
+          "post_sito": "Il virus Sftsv — sindrome da febbre grave con trombocitopenia, trasmesso da zecche infette o da contatto con fluidi corporei — si sta spostando verso il Sud-Est asiatico, raggiungendo Vietnam e Thailandia e minacciando Singapore, meta turistica internazionale. L'allarme viene dall'agenzia scientifica singaporiana ASTAR, che ha appena inaugurato in ottobre un laboratorio congiunto con l'università cinese di Zhejiang per studiare un patogeno che esiste in letteratura scientifica da oltre un decennio. Il beneficio taciuto è qui per difetto, non per eccesso: non esiste un vaccino approvato né cure consolidate, e il virus era già presente in Cina, Corea del Sud e Giappone da anni senza suscitare la stessa urgenza dei pathogen che colpiscono i mercati occidentali. Il coro mediatico internazionale raramente si mobilita finché un virus non attraversa confini che interessano i Paesi finanziatori della ricerca farmaceutica: la geografia del rischio e quella degli investimenti in vaccini coincidono raramente.",
+          "fatti": [
+            {
+              "testo": "Un virus trasmesso dalle zecche — l'Sftsv, agente della sindrome da febbre grave con trombocitopenia — si sta spostando verso sud nell'Asia orientale, raggiungendo Vietnam e Thailandia con il rischio di arrivare a Singapore.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/mondo/2026/12/06/allerta-a-singapore-per-virus-delle-zecche-in-espansione-in-asia_a52f1150-eafb-4e8e-8288-5f7bc1979b63.html"
+            },
+            {
+              "testo": "L'allarme viene dall'agenzia scientifica singaporiana ASTAR Infectious Diseases Labs (IDL), ripresa da Channel NewsAsia.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/topnews/2026/12/06/allerta-a-singapore-per-virus-delle-zecche-in-espansione-in-asia_c8aea369-30d4-4b8c-bd62-bfcb1675b78d.html"
+            },
+            {
+              "testo": "Per studiare l'Sftsv — privo di vaccini approvati e con cure limitate — l'ASTAR IDL ha avviato una ricerca congiunta nel laboratorio inaugurato in ottobre con il First Affiliated Hospital della Zhejiang University.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/mondo/2026/12/06/allerta-a-singapore-per-virus-delle-zecche-in-espansione-in-asia_a52f1150-eafb-4e8e-8288-5f7bc1979b63.html"
+            }
+          ],
+          "incerto": [
+            "Non è ancora noto se il virus abbia già raggiunto Singapore o se rimanga per ora una minaccia potenziale: i dati epidemiologici locali non sono stati pubblicati."
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "AI Act: dal 2 dicembre vietati in UE i deepfake sessuali non consensuali — ma a Gragnano accade già",
+          "slug": "ai-act-deepfake-vietati-ue-gragnano-studenti",
+          "tag": [
+            "ai-act",
+            "deepfake",
+            "minori",
+            "regolamentazione-ai"
+          ],
+          "evidenza": false,
+          "fonte": "Il Sole 24 Ore (infodata) / Agro24",
+          "cerca_url": "https://www.google.com/search?q=AI+Act+deepfake+sessuali+vietati+UE+2+dicembre+2026+Gragnano",
+          "post_x": "Dal 2 dic l'UE vieta i sistemi AI per deepfake sessuali non consensuali. Il 6 dic a Gragnano studenti sospesi per aver fatto esattamente quello con foto delle compagne. Legge e realtà: stessa velocità di sempre. #AIAct",
+          "post_sito": "Dal 2 dicembre 2026 l'AI Act europeo vieta commercializzare o usare sistemi di intelligenza artificiale per generare deepfake sessuali non consensuali o materiale di abuso su minori. La notizia normativa circola tra gli addetti ai lavori come una conquista. La stessa settimana, a Gragnano (Napoli), studenti minorenni vengono sospesi per aver fotografato di nascosto le compagne di classe e averne alterato le immagini con strumenti di AI, diffondendo il materiale su WhatsApp. La Procura per i minorenni di Napoli ha aperto un'inchiesta affidata alla Polizia Postale. L'eufemismo di potere vale anche qui, al contrario: la norma esiste, ma gli strumenti che la rendono possibile sono accessibili a chiunque abbia uno smartphone e una connessione, minorenni compresi. Il mandante invisibile dell'escalation non è il ragazzo di 15 anni che ha cliccato sul tasto «genera»: è un ecosistema di app che non verifica età né consenso, distribuite da piattaforme che non risponderanno di nulla finché le sanzioni previste dall'AI Act non entreranno in piena vigore.",
+          "fatti": [
+            {
+              "testo": "Dal 2 dicembre 2026, l'AI Act dell'Unione Europea vieta i sistemi di AI usati per creare deepfake sessuali non consensuali o materiale di abuso sessuale su minori.",
+              "fonte": "Il Sole 24 Ore (infodata)",
+              "url": "https://infodata.ilsole24ore.com/2026/12/06/ai-act-cosa-e-cambiato-dal-2-dicembre"
+            },
+            {
+              "testo": "A Gragnano, alcuni studenti minorenni avrebbero fotografato di nascosto compagne di classe, modificato le immagini con strumenti di AI e diffuso il materiale su chat WhatsApp: la scuola ha inflitto sospensioni.",
+              "fonte": "Agro24",
+              "url": "https://www.agro24.it/2026/12/06/gragnano-foto-delle-compagne-alterate-con-lintelligenza-artificiale-e-diffuse-su-whatsapp-studenti-sospesi/"
+            },
+            {
+              "testo": "La Procura per i minorenni di Napoli ha aperto un'inchiesta sul caso di Gragnano, affidata alla Polizia Postale.",
+              "fonte": "Agro24",
+              "url": "https://www.agro24.it/2026/12/06/gragnano-foto-delle-compagne-alterate-con-lintelligenza-artificiale-e-diffuse-su-whatsapp-studenti-sospesi/"
+            },
+            {
+              "testo": "L'AI Act prevede anche che i fornitori di sistemi generativi immessi sul mercato prima del 2 agosto 2026 debbano ora rendere riconoscibili i contenuti sintetici con una marcatura leggibile dalle macchine.",
+              "fonte": "Il Sole 24 Ore (infodata)",
+              "url": "https://infodata.ilsole24ore.com/2026/12/06/ai-act-cosa-e-cambiato-dal-2-dicembre"
+            }
+          ],
+          "incerto": [
+            "Non è ancora noto l'esito dell'inchiesta della Procura per i minorenni di Napoli sul caso di Gragnano."
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Mezzo milione di italiani in povertà sanitaria: rinunciano a farmaci e cure",
+          "slug": "poverta-sanitaria-514-mila-italiani-rinuncia-cure",
+          "tag": [
+            "sanita",
+            "poverta-sanitaria",
+            "farmaci",
+            "disuguaglianze"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Banco Farmaceutico",
+          "cerca_url": "https://www.google.com/search?q=povertà+sanitaria+italiani+rinuncia+farmaci+2026+banco+farmaceutico",
+          "post_x": "514.655 italiani in povertà sanitaria nel 2026, 117mila sono minori. Mentre il wellness da palestra fattura miliardi, oltre mezzo milione di persone non può permettersi i farmaci. #SanitàPubblica",
+          "post_sito": "Il Banco Farmaceutico stima che nel 2026 siano 514.655 gli italiani in povertà sanitaria — in aumento rispetto all'anno precedente — e che di questi 117.855 siano minori. Povertà sanitaria significa rinunciare a farmaci e cure per motivi economici: non è una scelta di stile di vita, è l'altra faccia del mercato wellness da miliardi che ogni domenica occupa le pagine dei magazine e i feed dei social. L'industria del benessere — integratori, app di meditazione, palestre premium, retreats e coaching — si rivolge per definizione a chi può permettersi di preoccuparsi della qualità della propria salute, non della sua esistenza. Il beneficio taciuto è di chi vende la cura di sé come aspirazione individuale in un Paese dove mezzo milione di persone non può comprare le medicine: spostare il discorso dalla sanità pubblica finanziata alla responsabilità personale del benessere fa comodo all'industria, e anche a chi taglia i fondi al SSN.",
+          "fatti": [
+            {
+              "testo": "Il Banco Farmaceutico stima che nel 2026 siano 514.655 gli italiani in povertà sanitaria, in aumento, costretti a rinunciare a farmaci e cure.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_saluteebenessere/"
+            },
+            {
+              "testo": "Dei 514.655 italiani in povertà sanitaria, 117.855 sono minori.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_saluteebenessere/"
+            }
+          ],
+          "incerto": [
+            "I dati del Banco Farmaceutico sono stime basate sulla propria attività di distribuzione: il numero reale di persone che rinunciano a cure potrebbe essere superiore."
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "«Salute!» e «Campioni»: il cinema italiano natalizio arriva via Fazio — e già si parla di Netflix",
+          "slug": "cinema-italiano-natalizio-salute-campioni-fazio-netflix",
+          "tag": [
+            "cinema",
+            "netflix",
+            "natale",
+            "che-tempo-che-fa"
+          ],
+          "evidenza": false,
+          "fonte": "Today.it / CronacaPop",
+          "cerca_url": "https://www.google.com/search?q=Che+Tempo+Che+Fa+Albanese+Raffaele+Gassmann+film+Salute+Campioni+6+dicembre+2026",
+          "post_x": "Stasera da Fazio: Albanese e Raffaele per «Salute!» (sale il 25 dic), Gassmann per «Campioni» (Netflix dal 15 dic). Il cinema italiano natalizio si presenta in tv gratis per farsi vedere a pagamento. Il circolo è perfetto. #ChetempocheFa",
+          "post_sito": "Questa sera «Che tempo che fa» su NOVE diventa il principale veicolo promozionale del cinema natalizio italiano: Antonio Albanese e Virginia Raffaele presentano «Salute!», commedia diretta da Riccardo Milani in uscita in sala il 25 dicembre; Alessandro Gassmann è in studio per «Campioni», diretto da Jacopo Bonvicini e disponibile su Netflix dal 15 dicembre. Due modelli distributivi diversi nello stesso salotto televisivo: uno punta sulla sala, l'altro scala direttamente verso la piattaforma. Il mandante invisibile è evidente — Netflix investe in produzione italiana e usa le tv generaliste come cassa di risonanza gratuita per abbonamenti a pagamento. La presenza di Maria De Filippi, già monopolio dell'intrattenimento Mediaset, da Fazio su NOVE è l'altra anomalia della serata: la padrona di Canale 5 ospite del principale concorrente. Sullo sfondo, la stagione della Scala aperta dal sovrintendente Ortombina: cultura con la C maiuscola che convive con il cinema pop di Natale nello stesso programma, perché Fazio è rimasto l'unico contenitore che riesce a tenerle insieme.",
+          "fatti": [
+            {
+              "testo": "Antonio Albanese e Virginia Raffaele sono ospiti di «Che tempo che fa» su NOVE per presentare «Salute!», nuova commedia diretta da Riccardo Milani, in uscita in sala il 25 dicembre.",
+              "fonte": "Today.it",
+              "url": "https://today.it/tv/news/che-tempo-che-fa-anticipazioni-ospiti-6-dicembre-2026.html"
+            },
+            {
+              "testo": "Alessandro Gassmann è ospite della stessa puntata per presentare «Campioni», commedia diretta da Jacopo Bonvicini, disponibile su Netflix dal 15 dicembre.",
+              "fonte": "Today.it",
+              "url": "https://today.it/tv/news/che-tempo-che-fa-anticipazioni-ospiti-6-dicembre-2026.html"
+            },
+            {
+              "testo": "Maria De Filippi è tra gli ospiti di punta della puntata di «Che tempo che fa» del 6 dicembre, in onda alle 19:30 su NOVE.",
+              "fonte": "Today.it",
+              "url": "https://today.it/tv/news/che-tempo-che-fa-anticipazioni-ospiti-6-dicembre-2026.html"
+            },
+            {
+              "testo": "La nuova stagione del Teatro alla Scala è uno dei temi della puntata grazie alla presenza del sovrintendente Fortunato Ortombina.",
+              "fonte": "Today.it",
+              "url": "https://today.it/tv/news/che-tempo-che-fa-anticipazioni-ospiti-6-dicembre-2026.html"
+            }
+          ],
+          "incerto": [],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 106,
+        "fatti_proposti": 33,
+        "fatti_scartati": 0,
+        "giorni_corretti": [],
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-05",
       "post": [
         {
@@ -11054,193 +11466,7 @@
           "redattore": "Il Letterato 1.0"
         }
       ]
-    },
-    {
-      "data": "2026-11-06",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Midterm USA: i democratici vincono, Wall Street crolla e Trump urla ai brogli",
-          "slug": "midterm-usa-democratici-vincono-wall-street-crolla-trump-brogli",
-          "tag": [
-            "usa",
-            "midterm",
-            "trump",
-            "wall-street"
-          ],
-          "evidenza": true,
-          "fonte": "focusamerica.it / Milano Finanza",
-          "cerca_url": "https://www.google.com/search?q=midterm+usa+2026+democratici+vincono+wall+street+crolla",
-          "post_x": "I democratici vincono le midterm, Wall Street brucia oltre 3.000 miliardi. Trump urla ai brogli. Chi ci guadagna? Chi vende l'allarme sull'AI per far crollare i tech. Come sempre.",
-          "post_sito": "A due anni dalla Casa Bianca, i repubblicani si scoprono mortali: i democratici conquistano Camera e Senato e Wall Street brucia oltre 3.000 miliardi di dollari in una seduta, con il Nasdaq giù di più del 5% — il peggior ribasso dal 2025. La narrativa ufficiale addossa tutto ai «timori di una stretta sull'AI», come se il Congresso fosse già pronto a spegnere i server di Nvidia. Ciò che i mercati non dicono: hedge fund e venditori allo scoperto hanno guadagnato cifre imbarazzanti proprio in questa seduta. Trump, intanto, ha già evocato il voto truccato — copione già visto — mentre dentro l'amministrazione si dà la caccia al capro espiatorio: Hegseth, Rubio, chiunque tranne chi ha costruito quattro anni di promesse non mantenute. Il villain di comodo è sempre disponibile, in America come altrove.",
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La lettura democratica",
-              "testo": "Per i democratici, il risultato delle midterm 2026 è la conferma che l'elettorato moderato e indipendente ha sanzionato due anni di politiche polarizzanti: dal tentativo di ridurre i diritti civili alle scelte di politica estera sull'Iran. La conquista di Camera e Senato apre la strada a una serie di blocchi legislativi e a indagini parlamentari sull'operato dell'amministrazione Trump."
-            },
-            {
-              "etichetta": "La lettura repubblicana",
-              "testo": "All'interno del mondo MAGA, la disfatta viene interpretata non come un fallimento delle politiche ma come un problema di comunicazione e di candidati deboli in alcuni Stati chiave. Diversi esponenti della destra radicale indicano in JD Vance il futuro del movimento, staccandosi apertamente dalla figura di Trump e posizionandosi in vista del 2028."
-            },
-            {
-              "etichetta": "Il nodo economico e tecnologico",
-              "testo": "Il crollo di Wall Street immediatamente successivo al voto solleva una questione di fondo: fino a che punto i mercati finanziari — e in particolare i grandi fondi tecnologici — erano posizionati su un'ipotesi di continuità repubblicana? Il Congresso a guida democratica potrebbe effettivamente avanzare proposte di regolazione dell'AI e dei data center, ma i tempi legislativi rendono improbabile un impatto immediato. La reazione borsistica appare sproporzionata rispetto alle misure concrete prospettabili nel breve termine."
-            },
-            {
-              "etichetta": "La convocazione di Jensen Huang",
-              "testo": "Nel mezzo del caos post-elettorale, tre presidenti di commissione repubblicana della Camera hanno convocato il CEO di Nvidia Jensen Huang per chiarire i suoi presunti rapporti con una donna d'affari accusata di spionaggio per conto della Cina. Nvidia ha respinto le accuse definendo quei contatti normali rapporti d'affari. La tempistica — a ridosso del voto — alimenta il dubbio che la convocazione serva anche a posizionare politicamente chi resta all'opposizione più che a fare chiarezza."
-            }
-          ],
-          "implicazioni": "Se i democratici useranno la maggioranza per avanzare proposte di regolazione dell'AI, i grandi gruppi tech — Nvidia, Microsoft, Google, Meta — potrebbero dover affrontare vincoli normativi che finora li hanno lasciati agire liberamente. Il nodo Iran rimane aperto: Trump mantiene il controllo della politica estera fino al 2028, e le decisioni su eventuali azioni militari non passano per il Congresso. Sul piano interno, la coabitazione tra un esecutivo repubblicano e un legislativo democratico renderà quasi impossibile l'approvazione di grandi riforme, con un probabile blocco reciproco che potrebbe avvantaggiare chi — in entrambi i campi — ha interesse a mostrare all'elettorato un avversario irremovibile.",
-          "redattore": "Il Corrispondente Estero 1.0"
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Governo impugna la legge veneta sul fine vita: la maggioranza si spacca",
-          "slug": "governo-impugna-legge-veneta-fine-vita-maggioranza-spacca",
-          "tag": [
-            "fine-vita",
-            "veneto",
-            "maggioranza",
-            "corte-costituzionale"
-          ],
-          "evidenza": false,
-          "fonte": "Today.it / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=governo+impugna+legge+veneta+fine+vita+2026",
-          "post_x": "Il governo impugna la legge sul fine vita del Veneto. Salvini non vota. Tajani chiede una legge nazionale. Zaia «rivendica». Tutti d'accordo nel non decidere niente, da vent'anni.",
-          "post_sito": "Il Consiglio dei ministri ha deciso di impugnare davanti alla Corte Costituzionale la legge approvata dal Veneto sul fine vita — una legge, è bene ricordarlo, votata da un parlamento regionale a guida centrodestra. Salvini non ha partecipato al voto, Tajani ha chiesto una legge nazionale «per evitare il proliferare di normative locali», Zaia ha detto di rispettare la decisione ma di rivendicare la scelta. Traduzione: tutti nella stessa coalizione, tutti in direzioni diverse. Il tema del fine vita è in Italia un eterno congelato politico: il Parlamento nazionale non è riuscito a legiferare in oltre vent'anni, lasciando ai tribunali e alle regioni di navigare a vista. Chi ci guadagna da questa impasse? Le strutture sanitarie private confessionali, che operano senza il vincolo normativo che una legge nazionale imporrebbe, e i partiti stessi, che usano il tema come strumento di mobilitazione elettorale senza mai dover rispondere di una scelta definitiva. La Corte Costituzionale, nel frattempo, è l'unica istituzione costretta a lavorare.",
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0"
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Decreto bollette rinviato per la seconda volta: tetto gas a 58,9 euro ancora in sospeso",
-          "slug": "decreto-bollette-rinviato-seconda-volta-tetto-gas",
-          "tag": [
-            "bollette",
-            "energia",
-            "decreto",
-            "famiglie"
-          ],
-          "evidenza": false,
-          "fonte": "Quotidiano Nazionale / BlogSicilia / Il Sole 24 Ore",
-          "cerca_url": "https://www.google.com/search?q=decreto+bollette+rinviato+novembre+2026+tetto+gas",
-          "post_x": "Decreto bollette rinviato per la seconda volta. Palazzo Chigi invoca «l'interlocuzione con l'UE». Traduzione: il tetto a 58,9 €/MWh non arriva. Gennaio 2027 si avvicina. Le bollette no.",
-          "post_sito": "Per la seconda volta in due settimane — il primo rinvio era del 28 ottobre — il decreto bollette bis non è passato al Consiglio dei ministri. Il governo punta a fissare un tetto al prezzo del gas a 58,9 euro per megawattora per dodici mesi, eventualmente prorogabili a diciotto, ma la Ragioneria generale dello Stato avrebbe sollevato dubbi sulle coperture finanziarie. Palazzo Chigi aveva spiegato il primo slittamento con «verifiche tecniche», escludendo problemi con Bruxelles: ora la stessa Bruxelles viene citata come motivo del secondo rinvio. Eufemismo di potere in servizio permanente effettivo. Chi ci guadagna dall'impasse? Le società energetiche — che operano con i prezzi di mercato fin quando non arriva il tetto — e i grandi consumatori industriali che hanno già coperto i propri acquisti con contratti futures a prezzi favorevoli. Il provvedimento dovrebbe tornare in Cdm lunedì 9 novembre, ma il primo gennaio 2027 — data di entrata in vigore ipotizzata — si avvicina a velocità costante.",
-          "editoriale": false,
-          "redattore": "L'Analista 1.0"
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Berrettini si ritira da Parigi-Bercy: ancora il braccio, ancora la maledizione",
-          "slug": "berrettini-ritiro-parigi-bercy-infortunio-braccio",
-          "tag": [
-            "tennis",
-            "berrettini",
-            "parigi-bercy",
-            "infortunio"
-          ],
-          "evidenza": false,
-          "fonte": "Sky Sport / sportivo24.it",
-          "cerca_url": "https://www.google.com/search?q=Berrettini+ritiro+Parigi+Bercy+2026+infortunio+braccio",
-          "post_x": "Berrettini si ritira da Parigi-Bercy per un problema al gomito, saltando il match con Alcaraz. «Farò tutti gli accertamenti». Lo dice ormai da anni. Il talento c'è. Il corpo non risponde.",
-          "post_sito": "Matteo Berrettini si è ritirato dal Masters 1000 di Parigi-Bercy alla vigilia degli ottavi contro Carlos Alcaraz, a causa di un dolore al gomito che si trascinava già da qualche giorno e che era emerso durante la vittoria su Ugo Humbert. Era riuscito a stringere i denti per superare il turno, ma lo sforzo ha aggravato la situazione. Alcaraz accede ai quarti senza giocare. Per Berrettini è l'ennesima interruzione di un percorso di ritorno ai vertici che non riesce mai a completarsi: il conto dietro la medaglia, in questo caso, non è economico ma fisico — anni di servizi-cannone e di tennis muscolare presentano un conto che i corpi pagano con gli interessi. Vale la pena chiedersi quanto incidano i protocolli di recupero e i carichi di lavoro sui corpi dei professionisti: il tennis moderno è diventato uno sport talmente fisico da consumare anche i più dotati prima del tempo. Intanto Lorenzo Musetti è stato eliminato da Van Assche al secondo turno.",
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0"
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Falsi allarmi bomba su 27 voli europei: caccia militari in azione, pista filorussa",
-          "slug": "falsi-allarmi-bomba-voli-europei-caccia-militari-pista-filorussa",
-          "tag": [
-            "allarmi-bomba",
-            "aerei",
-            "guerra-ibrida",
-            "malpensa"
-          ],
-          "evidenza": false,
-          "fonte": "Corriere della Sera / La Stampa / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=falsi+allarmi+bomba+voli+europei+6+novembre+2026",
-          "post_x": "27 voli paralizzati da falsi allarmi bomba via email. Firma: «Combattenti dello Stato Maschile». Caccia militari in volo. Pista filorussa. Curioso che accada il giorno dopo le midterm USA.",
-          "post_sito": "Almeno 27 voli europei — di cui sette in arrivo o partenza dall'Italia, con Malpensa e Fiumicino coinvolti — sono stati paralizzati da una serie di falsi allarmi bomba ricevuti via email, firmati da un gruppo che si autodefinisce «Combattenti dello Stato Maschile», nome riconducibile a un movimento ultranazionalista russo e misogino. Lo spazio aereo è stato chiuso in diversi punti, i voli hanno effettuato atterraggi di emergenza, e si sono alzati i caccia militari. Gli allarmi si sono rivelati falsi. Il ministro Tajani ha evocato la «guerra ibrida»; il ministro Crosetto ha parlato di «regia estera coordinata». La causa strutturale rimossa dal racconto dominante è che questa tipologia di attacco — a costo quasi zero per chi la esegue, a costo altissimo per chi la subisce in termini di disagi, risorse e immagine — funziona perché i sistemi di sicurezza aeroportuali non possono permettersi di ignorare nessuna segnalazione. La tempistica — il giorno dopo le midterm americane, con l'attenzione geopolitica tutta su Washington — merita almeno una nota a margine.",
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0"
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Sclerosi multipla: si vive più a lungo, ma i casi sono più che raddoppiati",
-          "slug": "sclerosi-multipla-si-vive-piu-a-lungo-casi-raddoppiati-lancet",
-          "tag": [
-            "sclerosi-multipla",
-            "ricerca",
-            "sanita",
-            "lombardia"
-          ],
-          "evidenza": false,
-          "fonte": "Quotidiano Sanità / The Lancet Regional Health – Europe",
-          "cerca_url": "https://www.google.com/search?q=sclerosi+multipla+studio+San+Raffaele+Lancet+2026+Lombardia",
-          "post_x": "Studio San Raffaele su 10 milioni di lombardi: la sclerosi multipla si vive più a lungo ma i casi sono più che raddoppiati. Buone notizie per la ricerca farmaceutica. Meno per il SSN.",
-          "post_sito": "Uno studio del San Raffaele di Milano pubblicato su «The Lancet Regional Health – Europe» ha analizzato vent'anni di dati di quasi dieci milioni di residenti in Lombardia: la sclerosi multipla si vive più a lungo, ma la prevalenza è più che raddoppiata, e l'incidenza — i nuovi casi ogni 100.000 abitanti — è cresciuta del 32,9%, con un aumento del 43,9% nella fascia 18-29 anni. I ricercatori hanno identificato 25.797 persone con sclerosi multipla incrociando ricoveri, prescrizioni e esenzioni. La notizia buona — si sopravvive più a lungo — è anche la notizia economicamente più interessante per l'industria farmaceutica: più pazienti cronici significa più anni di terapia, e le terapie per la sclerosi multipla sono tra le più costose del prontuario. Chi beneficia del progresso delle cure? I pazienti, certo. Ma anche i grandi gruppi farmaceutici che producono i farmaci biologici e i modificatori di malattia. La vera domanda che lo studio pone — e che il titolo celebrativo della stampa generalista tende a oscurare — è chi pagherà un Servizio sanitario attrezzato per una cronicità in rapida espansione.",
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0"
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Moonshot AI cinese compra chip Nvidia in Europa per aggirare le sanzioni USA",
-          "slug": "moonshot-ai-cinese-chip-nvidia-europa-sanzioni-usa",
-          "tag": [
-            "intelligenza-artificiale",
-            "nvidia",
-            "cina",
-            "chip"
-          ],
-          "evidenza": false,
-          "fonte": "Morning Tech / focusamerica.it",
-          "cerca_url": "https://www.google.com/search?q=Moonshot+AI+chip+Nvidia+Europa+sanzioni+USA+2026",
-          "post_x": "Moonshot AI cinese ha cercato di comprare chip Nvidia Blackwell in Europa per aggirare le sanzioni USA. Nvidia convocata dal Congresso per presunte spie cinesi. Tutto normale nell'ecosistema del libero mercato.",
-          "post_sito": "La società cinese Moonshot AI ha tentato di acquistare chip Nvidia Blackwell — vietati all'export verso la Cina — attraverso intermediari europei, secondo quanto riportato da fonti del settore. Nel frattempo, tre presidenti di commissione repubblicana della Camera degli Stati Uniti hanno convocato il CEO di Nvidia Jensen Huang per chiarire i suoi presunti rapporti con una donna d'affari accusata di spionaggio per conto di Pechino: Nvidia ha respinto le accuse definendo quei contatti normali rapporti d'affari. Il quadro che emerge è quello di una guerra dei chip che si combatte su tre fronti simultanei: le sanzioni USA, i tentativi di aggiramento attraverso mercati terzi, e la politica interna americana che usa la sicurezza nazionale come leva di pressione sulle aziende tecnologiche. L'Europa — dove i chip sarebbero stati acquistati — appare in questo scenario come un corridoio non sorvegliato, e la domanda su chi stesse guardando dall'altra parte merita una risposta che non è arrivata.",
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0"
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "«Potenzia il sistema immunitario»: l'industria del benessere e la truffa dei superfood",
-          "slug": "potenzia-sistema-immunitario-industria-benessere-superfood",
-          "tag": [
-            "wellness",
-            "superfood",
-            "marketing",
-            "immunita"
-          ],
-          "evidenza": false,
-          "fonte": "imgpress.it / Gazzetta del Mezzogiorno",
-          "cerca_url": "https://www.google.com/search?q=potenziare+sistema+immunitario+superfood+truffa+wellness+2026",
-          "post_x": "«Rafforza il sistema immunitario» è la frase più usata — e più priva di basi scientifiche — del marketing del benessere. Dai frullati verdi agli integratori di staminali: compri, ti senti meglio. Coincidenza?",
-          "post_sito": "Il «potenziamento del sistema immunitario» è diventato il mantra dell'industria wellness: creator di contenuti propongono ricette dalle poke bowl ai plumcake di zucca, le cliniche naturopatiche vendono «protocolli immunitari» e le piattaforme e-commerce offrono integratori da decine di euro al mese con la stessa promessa. Il problema, che gli immunologi ripetono da anni, è che il sistema immunitario non si «potenzia» con alimenti o integratori: è un sistema di equilibrio complesso, e l'idea stessa di «rafforzarlo» non ha un corrispettivo biologico preciso. Chi guadagna da questa narrazione è un'industria degli integratori alimentari che — secondo le stime di settore — vale miliardi a livello europeo, con margini elevatissimi su prodotti spesso equivalenti a cibo comune. Il bersaglio è sempre l'industria, mai chi ci cade: l'insicurezza sulla salute è una vulnerabilità reale che il marketing sa sfruttare con precisione chirurgica.",
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0"
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Bob Dylan da Papa Leone XIV: un rosario, un'autobiografia e molta diplomazia della pace",
-          "slug": "bob-dylan-papa-leone-xiv-vaticano-rosario-autobiografia",
-          "tag": [
-            "bob-dylan",
-            "papa-leone-xiv",
-            "vaticano",
-            "cultura"
-          ],
-          "evidenza": false,
-          "fonte": "Vatican News / Sky TG24 / Adnkronos",
-          "cerca_url": "https://www.google.com/search?q=Bob+Dylan+Papa+Leone+XIV+Vaticano+novembre+2026",
-          "post_x": "Bob Dylan riceve un rosario dal Papa. Il Papa riceve «Chronicles». Il Vaticano cita Dylan contro il riarmo nucleare. Dylan indossa una felpa col cappuccio. Due americani del Midwest che si capiscono a meraviglia.",
-          "post_sito": "Il 4 novembre, prima del concerto romano, Bob Dylan — 85 anni, Nobel per la Letteratura, in tour in Italia — è stato ricevuto da Papa Leone XIV nel Palazzo Apostolico: il Papa gli ha donato un rosario, Dylan ha ricambiato con una copia di «Chronicles – Volume 1». L'incontro non è casuale: in luglio Leone XIV aveva citato un verso di «Go Away You Bomb» — canzone del 1963 contro la minaccia atomica — nella prefazione di un libro vaticano sul disarmo. Due americani del Midwest, uno rock e uno religioso, uniti da un messaggio pacifista in un momento in cui gli eserciti europei riarmano e le spese militari italiane sfiorano i 40 miliardi per il 2027. Il coro compatto attorno all'immagine è inevitabile: l'incontro è già diventato icona globale. Ciò che vale la pena notare è la funzione diplomatica sottile di questo genere di gesti: il Vaticano costruisce capitale simbolico su figure culturali di consenso universale — da Giovanni Paolo II con Dylan a Cracovia nel 1997, a Leone XIV oggi — in un momento in cui la sua voce sul conflitto ucraino fatica ad essere ascoltata dai governi. La diplomazia della cultura fa quello che la diplomazia della politica non riesce a fare.",
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0"
-        }
-      ]
     }
   ],
-  "ultimo_aggiornamento": "2026-12-05T08:21:19.782803+00:00"
+  "ultimo_aggiornamento": "2026-12-06T08:21:16.696922+00:00"
 }
