@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-06",
+      "slug": "garlasco-indagato-garofano-ex-comandante-ris-false-dichiarazioni",
+      "categoria": "Cronaca",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-06",
       "slug": "mondiali-nuoto-vasca-corta-pechino-italia-100-medaglia",
       "categoria": "Sport",
       "evidenza": false,
