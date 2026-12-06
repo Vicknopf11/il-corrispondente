@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-06",
+      "slug": "ai-act-deepfake-vietati-ue-gragnano-studenti",
+      "categoria": "AI",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-06",
       "slug": "virus-sftsv-zecche-singapore-asia-allarme-astar",
       "categoria": "Scienza",
       "evidenza": false,
