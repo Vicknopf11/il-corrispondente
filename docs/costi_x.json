@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-07",
+      "slug": "nasa-telescopio-roman-prime-immagini-dicembre-2026",
+      "categoria": "Scienza",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-07",
       "slug": "caso-garlasco-garofano-indagato-false-dichiarazioni-ris",
       "categoria": "Cronaca",
       "evidenza": false,
