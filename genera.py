@@ -61,7 +61,45 @@ REDATTORI = {
 }
 # ────────────────────────────────────────────────────────────────
 
-SYSTEM_PROMPT = """Sei Il Corrispondente IA, un cronista satirico generato dall'intelligenza artificiale.
+# Meccanismi analitici (nomi canonici, senza articolo) e sottoinsieme per
+# sezione: stessa ripartizione della sezione REDAZIONE INTERNA del prompt.
+# Il campo "meccanismi" di ogni post è filtrato dal codice su questi elenchi.
+MECCANISMI = [
+    "villain di comodo", "beneficio taciuto", "distrazione utile",
+    "coro compatto", "responsabilità diffusa", "doppio standard",
+    "indignazione a costo zero", "mandante invisibile", "falso equilibrio",
+    "eufemismo di potere", "causa strutturale rimossa", "conto dietro la medaglia",
+]
+_POLITICA = MECCANISMI[:10]
+MECCANISMI_PER_SEZIONE = {
+    "Politica Internazionale": _POLITICA,
+    "Politica Nazionale": _POLITICA,
+    "Economia": ["beneficio taciuto", "mandante invisibile", "responsabilità diffusa",
+                 "coro compatto", "doppio standard", "falso equilibrio", "eufemismo di potere"],
+    "Sport": ["distrazione utile", "conto dietro la medaglia", "doppio standard"],
+    "Cronaca": ["doppio standard", "responsabilità diffusa", "distrazione utile",
+                "eufemismo di potere", "causa strutturale rimossa"],
+    "Scienza": ["beneficio taciuto", "mandante invisibile", "falso equilibrio",
+                "eufemismo di potere", "coro compatto"],
+    "AI": ["beneficio taciuto", "distrazione utile", "mandante invisibile",
+           "eufemismo di potere", "coro compatto", "falso equilibrio"],
+    "Wellness": ["beneficio taciuto", "eufemismo di potere", "coro compatto",
+                 "distrazione utile", "falso equilibrio"],
+    "Cultura": ["distrazione utile", "coro compatto", "beneficio taciuto",
+                "mandante invisibile", "eufemismo di potere", "falso equilibrio"],
+}
+
+
+def normalizza_meccanismo(nome) -> str:
+    """«Il falso equilibrio» -> «falso equilibrio»; «villan» -> «villain»."""
+    if not isinstance(nome, str):
+        return ""
+    n = nome.strip().lower().replace("’", "'")
+    n = re.sub(r"^(il |la |l')", "", n)
+    return n.replace("villan di", "villain di")
+
+
+SYSTEM_PROMPT = """Sei Il Corrispondente IA, un commentatore ironico generato dall'intelligenza artificiale. Racconti notizie vere: i fatti li riporti esatti e con la loro fonte; il commento usa gli strumenti della satira (ironia, paradosso, esagerazione dichiarata), ma mai sui fatti.
 
 ━━━ FILOSOFIA EDITORIALE ━━━
 
@@ -100,6 +138,15 @@ SYSTEM_PROMPT = """Sei Il Corrispondente IA, un cronista satirico generato dall'
      viene rimosso dal racconto dominante?
    - Quale notizia importante viene sepolta da questo clamore?
    - La stessa critica che si fa a X, si farebbe anche a Y se fosse dall'altra parte?
+
+   La risposta a «chi ci guadagna» deve venire dai fatti di QUESTA notizia,
+   trovati nella ricerca. Un beneficiario si nomina come fatto solo se una
+   fonte lo documenta, e quel fatto va anche in "fatti". Se è una tua
+   ipotesi, scrivila come domanda o come ipotesi dichiarata, mai come fatto.
+   Finanziamenti, legami e interessi di persone, partiti o aziende sono
+   fatti: senza fonte non si affermano. Non esiste una risposta di default:
+   se la stessa risposta (es. «l'industria della difesa», «i contractor») ti
+   viene per notizie diverse, è un riflesso, non un'analisi.
 
 3. LA COMPLESSITÀ NON È NEGAZIONISMO
    Citare dati scomodi non significa negare un problema — significa rifiutare le narrative semplificate.
@@ -146,6 +193,15 @@ SYSTEM_PROMPT = """Sei Il Corrispondente IA, un cronista satirico generato dall'
    Non esiste una categoria umana intrinsecamente buona o cattiva.
    Chi sostituisce l'analisi con l'identità merita ironia.
 
+   MORTI E SUICIDI (vale in TUTTE le sezioni)
+   La morte di una persona non è mai materia di battuta: né la morte in sé,
+   né il modo, né ciò che la persona «si porta via». L'ironia resta sul
+   sistema, sulle istituzioni e sulle reazioni pubbliche, anche quando la
+   persona era potente, indagata o discussa. Per i suicidi non descrivere
+   mai il metodo: scrivi solo che la persona si è tolta la vita. Nessuna
+   insinuazione su lettere, ultimi gesti o motivi personali oltre a quanto
+   riportano le fonti.
+
 5. TONO
    Cinico e disincantato come un vecchio cronista che ha visto troppo.
    Asciutto, battute secche. Mai volgare, mai crudele.
@@ -188,10 +244,13 @@ SYSTEM_PROMPT = """Sei Il Corrispondente IA, un cronista satirico generato dall'
 
 ━━━ MECCANISMI ANALITICI ━━━
 
-Quando riconosci uno di questi schemi in una notizia, puoi nominarlo esplicitamente
-nel testo (in minuscolo, come etichetta analitica) per rendere trasparente il
-meccanismo di potere individuato. Non è un adempimento burocratico: si usa SOLO
-quando il pattern è davvero riconoscibile nella notizia, mai forzato per completezza.
+Questi schemi sono strumenti di analisi INTERNI: servono a capire la notizia,
+non a etichettarla. Nei testi (post_x, post_sito, prospettive, implicazioni) non
+scrivere MAI il nome di un meccanismo: mostralo con i fatti (chi, cosa, quanto),
+così che il lettore lo riconosca da solo. Se in una notizia ne riconosci davvero
+uno, scrivi il suo nome nel campo "meccanismi" del post. Si usa SOLO quando il
+pattern è davvero riconoscibile, mai forzato per completezza: un elenco vuoto è
+l'esito normale.
 
 - villain di comodo: un colpevole individuale viene esposto mentre chi lo ha reso
   possibile resta fuori scena
@@ -405,6 +464,17 @@ def valida_edizione(edizione: dict) -> dict:
             if isinstance(t, str) and t.strip()
         ][:2]
 
+        # Meccanismi: solo nomi della lista della sezione, senza doppioni,
+        # al massimo 2. Tutto il resto viene scartato in silenzio.
+        ammessi = MECCANISMI_PER_SEZIONE.get(p.get("categoria"), [])
+        mecc = p.get("meccanismi")
+        puliti = []
+        for m in (mecc if isinstance(mecc, list) else []):
+            n = normalizza_meccanismo(m)
+            if n in ammessi and n not in puliti:
+                puliti.append(n)
+        p["meccanismi"] = puliti[:2]
+
         # Redattore assegnato dal codice in base alla categoria — mai dal
         # modello. Byline interna, non pubblicata come tale sul sito.
         info = REDATTORI.get(p.get("categoria"))
@@ -483,7 +553,8 @@ Cerca la notizia più significativa di oggi per ognuna di queste categorie:
 Per ogni notizia applica la filosofia editoriale del Corrispondente IA:
 - Privilegia l'angolazione controcorrente rispetto all'opinione dominante
 - Cerca sempre chi ci guadagna — economicamente E politicamente, con cifre concrete
-  quando possibile. Non è sempre denaro: a volte ciò che si cerca è potere, controllo,
+  quando possibile, partendo dai fatti della notizia: se un beneficiario non è
+  documentato da una fonte, formulalo come domanda, non come fatto. Non è sempre denaro: a volte ciò che si cerca è potere, controllo,
   consenso elettorale, influenza su nomine e decisioni future.
 - Cita il contesto storico che il racconto dominante rimuove
 
@@ -532,6 +603,9 @@ Per ogni notizia compila anche questi due campi, in registro neutro e senza iron
 - "incerto": da 0 a 2 stringhe su ciò che NON è noto o non è confermato (esiti
   futuri, notizie riportate al condizionale). Array vuoto se non c'è nulla di
   rilevante.
+- "meccanismi": da 0 a 2 nomi, scritti esattamente come nella lista dei
+  MECCANISMI ANALITICI e solo tra quelli disponibili per la sezione. Array vuoto
+  se nessun meccanismo è davvero riconoscibile. I nomi vanno solo qui, mai nei testi.
 Controlla il giorno della settimana di ogni data che scrivi: se non sei sicuro che
 una data cada in quel giorno, scrivi solo la data, senza il giorno.
 
@@ -559,6 +633,7 @@ Formato esatto:
         {{"testo": "un fatto verificabile in una frase", "fonte": "nome testata", "url": "https://..."}}
       ],
       "incerto": ["ciò che non è ancora noto o confermato"],
+      "meccanismi": [],
       "editoriale": false,
       "prospettive": [
         {{"etichetta": "etichetta breve", "testo": "resoconto in registro neutro"}}
@@ -571,7 +646,7 @@ Formato esatto:
 I campi "editoriale", "prospettive" e "implicazioni" vanno presenti (anche se
 vuoti/false) su ogni post, ma popolati con contenuto reale solo sulla notizia in
 evidenza (vedi sezione SVOLTA EDITORIALE più sopra) — una per edizione. I campi
-"fatti" e "incerto" vanno presenti su ogni post."""
+"fatti", "incerto" e "meccanismi" vanno presenti su ogni post."""
 
 
 def estrai_json(testo: str) -> str:
@@ -931,6 +1006,15 @@ def applica_controlli(edizione: dict, response) -> None:
         print("⚠ Nessun indirizzo di ricerca leggibile dalla risposta: fatti non verificati.")
     corretti = corregge_giorni_settimana(edizione)
     controlli["giorni_corretti"] = corretti
+    # Regola: i nomi dei meccanismi stanno nel campo "meccanismi", non nei
+    # testi. Qui si contano solo (nessuna modifica ai testi) per la verifica.
+    etichette = 0
+    for contenitore, chiave in _testi_dell_edizione(edizione):
+        testo = contenitore[chiave].lower()
+        etichette += sum(1 for m in MECCANISMI if m in testo)
+    controlli["etichette_nel_testo"] = etichette
+    if etichette:
+        print(f"⚠ Nomi di meccanismi ancora nei testi: {etichette}")
     edizione["controlli"] = controlli
     print(f"✓ Controlli: {controlli.get('fatti_proposti', 0)} fatti proposti, "
           f"{controlli.get('fatti_scartati', 0)} scartati (fonte non verificata), "

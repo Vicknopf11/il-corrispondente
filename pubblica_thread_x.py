@@ -12,6 +12,7 @@ import os
 import sys
 
 from pubblica_tweet import (
+    togli_menzioni,
     URL_PESO,
     SEPARATORE,
     CreditoEsauritoError,
@@ -41,7 +42,7 @@ def pubblica_tweet_singolo(testo: str, in_reply_to: str = None) -> str | None:
         os.environ["X_ACCESS_SECRET"],
     )
 
-    payload = {"text": testo}
+    payload = {"text": togli_menzioni(testo)}
     if in_reply_to:
         payload["reply"] = {"in_reply_to_tweet_id": in_reply_to}
 

@@ -104,15 +104,21 @@ def trova_ricorrenze() -> dict:
 
     for edizione in archivio.get("edizioni", []):
         for post in edizione.get("post", []):
-            testo = testo_completo(post)
             tags = [t for t in (post.get("tag", []) or []) if t not in TAG_TROPPO_GENERICI]
-            for m in MECCANISMI:
-                if re.search(re.escape(m), testo):
-                    for tag in tags:
-                        combinazioni[(m, tag)].append({
-                            "data": edizione.get("data"),
-                            "slug": post.get("slug"),
-                        })
+            # Da dicembre 2026 i meccanismi stanno nel campo "meccanismi" (già
+            # filtrato da genera.py) e non più nei testi; per i post più
+            # vecchi, che non hanno il campo, si cercano ancora nel testo.
+            if isinstance(post.get("meccanismi"), list):
+                trovati = [m for m in MECCANISMI if m in post["meccanismi"]]
+            else:
+                testo = testo_completo(post)
+                trovati = [m for m in MECCANISMI if re.search(re.escape(m), testo)]
+            for m in trovati:
+                for tag in tags:
+                    combinazioni[(m, tag)].append({
+                        "data": edizione.get("data"),
+                        "slug": post.get("slug"),
+                    })
 
     per_meccanismo = defaultdict(dict)
     for (m, tag), occ in combinazioni.items():

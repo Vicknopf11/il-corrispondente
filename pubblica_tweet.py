@@ -7,6 +7,7 @@ distribuendo nel tempo i post generati in un'unica edizione mattutina.
 """
 
 import json
+import re
 import os
 import sys
 
@@ -32,6 +33,20 @@ class CreditoEsauritoError(Exception):
 # dalla lunghezza reale, ai fini del conteggio dei 280 caratteri totali.
 URL_PESO = 23
 SEPARATORE = "\n\n"
+
+
+# Regola di X per gli account automatizzati: niente menzioni non richieste.
+# Una @ seguita da un nome utente, non preceduta da lettere o cifre (così gli
+# indirizzi email restano intatti), perde il simbolo: «@Palazzo_Chigi» diventa
+# «Palazzo_Chigi» e il post esce comunque.
+RE_MENZIONE = re.compile(r"(?<![A-Za-z0-9_])[@＠](?=[A-Za-z0-9_])")
+
+
+def togli_menzioni(testo: str) -> str:
+    pulito = RE_MENZIONE.sub("", testo)
+    if pulito != testo:
+        print("⚠ Menzione @ rimossa dal testo del post.")
+    return pulito
 
 
 def comporre_testo(testo: str, url: str = None) -> str:
@@ -97,7 +112,7 @@ def carica_media(percorso_immagine: str) -> str | None:
 def pubblica_su_x(testo: str, url: str = None, media_id: str = None) -> bool:
     import requests
 
-    testo_finale = comporre_testo(testo, url)
+    testo_finale = comporre_testo(togli_menzioni(testo), url)
 
     payload = {"text": testo_finale}
     if media_id:
