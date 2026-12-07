@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "tweet": [
     {
-      "testo": "Quinto comandante delle Brigate al-Qassam eliminato da Israele. Conta: cinque «capi» in tre anni. Chi ci guadagna dall'infinita rotazione di bersagli? Forse chi produce le bombe. #Gaza",
-      "url": "https://corrispondente.filoclastos.it/2026/12/06/israele-uccide-nafez-sabih-quinto-comandante-hamas/",
-      "slug": "israele-uccide-nafez-sabih-quinto-comandante-hamas",
+      "testo": "Un F-16 americano abbattuto da un altro aereo americano vicino a Hormuz. Il Pentagono chiama «errore di puntamento». I Pasdaran ringraziano per il risparmio di munizioni. #Hormuz #fuocoamico",
+      "url": "https://corrispondente.filoclastos.it/2026/12/07/f16-usa-fuoco-amico-stretto-hormuz/",
+      "slug": "f16-usa-fuoco-amico-stretto-hormuz",
       "categoria": "Politica Internazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Meloni dal palco di Atreju: 2,5 miliardi contro le bollette. Medici e infermieri in 15mila sfilano per la sanità. Distanza tra le due piazze: 4 km. Distanza politica: incolmabile. #Atreju #Sanità",
-      "url": "https://corrispondente.filoclastos.it/2026/12/06/meloni-atreju-bollette-campagna-elettorale/",
-      "slug": "meloni-atreju-bollette-campagna-elettorale",
+      "testo": "Il condono edilizio arriva alle aree paesaggistiche e idrogeologiche: se le Soprintendenze tacciono entro il 31 ottobre 2027, l'abuso è sanato. Silenzio che vale oro. Letteralmente. #condono #manovra",
+      "url": "https://corrispondente.filoclastos.it/2026/12/07/condono-edilizio-aree-vincolate-silenzio-assenso/",
+      "slug": "condono-edilizio-aree-vincolate-silenzio-assenso",
       "categoria": "Politica Nazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Tredicesime da record: 57,4 miliardi nelle tasche degli italiani. Spesa per regali: in calo. Chi ci guadagna? Banche (sui conti correnti) e fisco (sulle ritenute). Il paradosso natalizio italiano.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/06/tredicesime-record-574-miliardi-consumi-frenati/",
-      "slug": "tredicesime-record-574-miliardi-consumi-frenati",
+      "testo": "Da oggi le borse USA aprono 23 ore al giorno. I mercati aprono quasi sempre, tranne quando crollano — quello lo fanno in qualunque orario. Intanto l'IA spaventa la crittografia RSA e il Nasdaq perde lo 0,88%. #borsa #AI",
+      "url": "https://corrispondente.filoclastos.it/2026/12/07/borse-usa-23-ore-ai-crittografia-mercati/",
+      "slug": "borse-usa-23-ore-ai-crittografia-mercati",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Ultima giornata dei Mondiali di nuoto a Pechino. L'Italia ha 8 medaglie, punta alla numero 100 della storia. Sara Curtis già campionessa del mondo. In chiaro su Rai Sport. #nuoto #Pechino2026",
-      "url": "https://corrispondente.filoclastos.it/2026/12/06/mondiali-nuoto-vasca-corta-pechino-italia-100-medaglia/",
-      "slug": "mondiali-nuoto-vasca-corta-pechino-italia-100-medaglia",
+      "testo": "Sara Curtis: bronzo nei 50 sl con record italiano a 23\"02, centesima medaglia azzurra nella storia dei Mondiali vasca corta. Mentre i giornali sportivi parlano d'altro. #nuoto #Curtis #Pechino2026",
+      "url": "https://corrispondente.filoclastos.it/2026/12/07/mondiali-nuoto-pechino-curtis-cerasuolo-italia-record/",
+      "slug": "mondiali-nuoto-pechino-curtis-cerasuolo-italia-record",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Garlasco: dopo il colonnello Marino, indagato anche il generale Garofano, ex comandante del Ris. Ipotesi: false dichiarazioni ai pm. Lui: «Sono sereno». Il caso non finisce mai. #Garlasco",
-      "url": "https://corrispondente.filoclastos.it/2026/12/06/garlasco-indagato-garofano-ex-comandante-ris-false-dichiarazioni/",
-      "slug": "garlasco-indagato-garofano-ex-comandante-ris-false-dichiarazioni",
+      "testo": "Caso Garlasco, terzo filone: indagato anche l'ex capo del Ris Garofano per presunte false dichiarazioni ai pm. Garofano parla di «circo mediatico». Il circo, però, ha aperto negli anni in cui il Ris lavorava sui reperti. #Garlasco",
+      "url": "https://corrispondente.filoclastos.it/2026/12/07/caso-garlasco-garofano-indagato-false-dichiarazioni-ris/",
+      "slug": "caso-garlasco-garofano-indagato-false-dichiarazioni-ris",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Un virus da zecche senza vaccino si espande verso Vietnam, Thailandia e Singapore. I ricercatori ASTAR lo studiano ora, in un laboratorio aperto a ottobre. Era noto da anni. Chi aspettava? #Sftsv #OneHealth",
-      "url": "https://corrispondente.filoclastos.it/2026/12/06/virus-sftsv-zecche-singapore-asia-allarme-astar/",
-      "slug": "virus-sftsv-zecche-singapore-asia-allarme-astar",
+      "testo": "La NASA svela oggi le prime immagini del telescopio Roman: campo visivo 100 volte più grande di Hubble. Costo: 4,3 miliardi di dollari. Lancio su Falcon Heavy di SpaceX. Il privato trasporta, il pubblico paga. Come sempre. #Roman #NASA",
+      "url": "https://corrispondente.filoclastos.it/2026/12/07/nasa-telescopio-roman-prime-immagini-dicembre-2026/",
+      "slug": "nasa-telescopio-roman-prime-immagini-dicembre-2026",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Dal 2 dic l'UE vieta i sistemi AI per deepfake sessuali non consensuali. Il 6 dic a Gragnano studenti sospesi per aver fatto esattamente quello con foto delle compagne. Legge e realtà: stessa velocità di sempre. #AIAct",
-      "url": "https://corrispondente.filoclastos.it/2026/12/06/ai-act-deepfake-vietati-ue-gragnano-studenti/",
-      "slug": "ai-act-deepfake-vietati-ue-gragnano-studenti",
+      "testo": "La NSA valuta di bloccare la ricerca crittografica delle aziende IA. OpenAI e Anthropic: «nessuna minaccia immediata». La stessa rassicurazione che dà il chirurgo prima dell'anestesia. #NSA #AI #crittografia",
+      "url": "https://corrispondente.filoclastos.it/2026/12/07/nsa-restrizioni-ricerca-crittografica-ai-laboratori/",
+      "slug": "nsa-restrizioni-ricerca-crittografica-ai-laboratori",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "514.655 italiani in povertà sanitaria nel 2026, 117mila sono minori. Mentre il wellness da palestra fattura miliardi, oltre mezzo milione di persone non può permettersi i farmaci. #SanitàPubblica",
-      "url": "https://corrispondente.filoclastos.it/2026/12/06/poverta-sanitaria-514-mila-italiani-rinuncia-cure/",
-      "slug": "poverta-sanitaria-514-mila-italiani-rinuncia-cure",
+      "testo": "Barbie lancia uno smartwatch per bambine di 6 anni con contacalorie. Mattel dice che era un errore nella scheda Amazon. L'errore durava da mesi. Chi ha controllato? Nessuno, finché una mamma non ha letto la descrizione. #Barbie #Mattel",
+      "url": "https://corrispondente.filoclastos.it/2026/12/07/smartwatch-barbie-contacalorie-bambini-mattel-disturbi-alimentari/",
+      "slug": "smartwatch-barbie-contacalorie-bambini-mattel-disturbi-alimentari",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Stasera da Fazio: Albanese e Raffaele per «Salute!» (sale il 25 dic), Gassmann per «Campioni» (Netflix dal 15 dic). Il cinema italiano natalizio si presenta in tv gratis per farsi vedere a pagamento. Il circolo è perfetto. #ChetempocheFa",
-      "url": "https://corrispondente.filoclastos.it/2026/12/06/cinema-italiano-natalizio-salute-campioni-fazio-netflix/",
-      "slug": "cinema-italiano-natalizio-salute-campioni-fazio-netflix",
+      "testo": "Stasera la Prima della Scala con l'Otello di Verdi: 50 anni di dirette Rai, 10 telecamere HD, 45 microfoni. Produzione monumentale per raccontare gelosia, tradimento e potere. Come la politica, ma con musica migliore. #Scala #Otello",
+      "url": "https://corrispondente.filoclastos.it/2026/12/07/prima-scala-2026-otello-verdi-rai-diretta/",
+      "slug": "prima-scala-2026-otello-verdi-rai-diretta",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }

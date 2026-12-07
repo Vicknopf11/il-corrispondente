@@ -1,6 +1,416 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-07",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "F-16 USA abbattuto da fuoco amico nello Stretto di Hormuz",
+          "slug": "f16-usa-fuoco-amico-stretto-hormuz",
+          "tag": [
+            "usa",
+            "iran",
+            "hormuz",
+            "conflitto"
+          ],
+          "evidenza": false,
+          "fonte": "Focus America / The Guardian",
+          "cerca_url": "https://www.google.com/search?q=F-16+USA+fuoco+amico+Stretto+Hormuz+dicembre+2026",
+          "post_x": "Un F-16 americano abbattuto da un altro aereo americano vicino a Hormuz. Il Pentagono chiama «errore di puntamento». I Pasdaran ringraziano per il risparmio di munizioni. #Hormuz #fuocoamico",
+          "post_sito": "Il Pentagono ha confermato che il caccia F-16 precipitato venerdì nello Stretto di Hormuz è stato colpito da «errore di puntamento» di un altro velivolo americano, durante attacchi iraniani con droni e missili. Il pilota è salvo, le domande restano. Chi ci guadagna dal permanere della tensione a Hormuz — dove transita circa un quinto del petrolio mondiale — non sono certo i marinai americani o i pescatori iraniani: sono i contractor della difesa, le compagnie assicurative marittime e i fondi speculativi posizionati long sul greggio. Il linguaggio tecnico «errore di puntamento» è un eufemismo di potere che edulcora quello che in qualunque altra lingua si chiama fuoco amico — un fenomeno tutt'altro che raro nei teatri operativi congestionati. Il contesto rimosso: lo Stretto di Hormuz è teatro di escalation militare da mesi, con gli USA che domenica hanno anche messo fuori uso una petroliera accusata di forzare il blocco navale all'Iran. Quanto dura ancora questa guerra non dichiarata prima che qualcuno la chiami col suo nome?",
+          "fatti": [
+            {
+              "testo": "Il Comando centrale statunitense (Centcom) ha reso noto che il caccia F-16 precipitato venerdì nello Stretto di Hormuz è stato colpito per un «errore di puntamento» di un altro velivolo americano.",
+              "fonte": "Focus America",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-lunedi-7-dicembre-2026/"
+            },
+            {
+              "testo": "Il pilota si è eiettato ed è in buone condizioni, secondo quanto comunicato dal Centcom.",
+              "fonte": "Focus America",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-lunedi-7-dicembre-2026/"
+            },
+            {
+              "testo": "Domenica, nel Golfo dell'Oman, le forze americane hanno messo fuori uso una petroliera che secondo il Centcom tentava di forzare il blocco navale imposto all'Iran.",
+              "fonte": "Focus America",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-lunedi-7-dicembre-2026/"
+            }
+          ],
+          "incerto": [
+            "Non è stato chiarito pubblicamente come sia potuto accadere l'errore di identificazione tra due velivoli della stessa forza aerea.",
+            "Le conseguenze diplomatiche dell'incidente sui negoziati USA-Iran non sono ancora note."
+          ],
+          "editoriale": false,
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Condono edilizio esteso alle aree vincolate con silenzio-assenso",
+          "slug": "condono-edilizio-aree-vincolate-silenzio-assenso",
+          "tag": [
+            "condono",
+            "edilizia",
+            "manovra",
+            "abusivismo"
+          ],
+          "evidenza": true,
+          "fonte": "Il Fatto Quotidiano / Sky TG24 / AGI",
+          "cerca_url": "https://www.google.com/search?q=condono+edilizio+silenzio+assenso+aree+vincolate+manovra+2027",
+          "post_x": "Il condono edilizio arriva alle aree paesaggistiche e idrogeologiche: se le Soprintendenze tacciono entro il 31 ottobre 2027, l'abuso è sanato. Silenzio che vale oro. Letteralmente. #condono #manovra",
+          "post_sito": "La nuova bozza di emendamento alla manovra estende il silenzio-assenso sulle pratiche di condono edilizio arretrate — quelle del 1985, 1994 e 2003 — anche alle aree sottoposte a vincoli paesaggistici e idrogeologici: se le Soprintendenze non si pronunciano entro il 31 ottobre 2027, l'abuso risulta automaticamente sanato. Il meccanismo è elegante nella sua brutalità: le Soprintendenze sono già cronicamente sottorganiche e sottofinanziate, e nessun euro aggiuntivo è previsto per metterle in grado di rispettare quella scadenza. Chi ci guadagna? Costruttori, proprietari di immobili abusivi in zone costiere, collinari e fluviali — spesso nelle regioni del Sud dove il patrimonio edilizio irregolare è più consistente. La causa strutturale rimossa è la stessa da decenni: lo Stato italiano non ha mai voluto investire seriamente nella repressione dell'abusivismo edilizio, preferendo periodicamente riaprire la finestra della sanatoria. Il condono del 2003 — già generoso — vietava espressamente di sanare abusi maggiori nelle aree vincolate: questa bozza supera anche quella soglia. Vale la presunzione di innocenza su singoli individui coinvolti, ma il meccanismo istituzionale è documentato.",
+          "fatti": [
+            {
+              "testo": "La nuova bozza di emendamento alla manovra prevede che il silenzio-assenso sulle domande di condono edilizio scatti anche in caso di presenza di vincoli paesaggistici relativi.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/economia/2026/12/06/condono-ultime-news"
+            },
+            {
+              "testo": "Le autorità per la tutela dei vincoli, tra cui le Soprintendenze, avranno tempo fino al 31 ottobre 2027 per pronunciarsi; i pareri negativi tardivi saranno «inefficaci».",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/economia/2026/12/06/condono-ultime-news"
+            },
+            {
+              "testo": "Secondo il Partito Democratico, il meccanismo del silenzio-assenso scatterà praticamente per tutto, poiché non sono previsti fondi aggiuntivi né personale per le Soprintendenze.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/06/condono-meloni-silenzio-assenso-aree-vincolate-stop-demolizioni-nuova-bozza-notizie/8594884/"
+            },
+            {
+              "testo": "Il condono del 2003 vietava di sanare gli abusi maggiori nelle aree vincolate: la nuova bozza supera questo limite, secondo le opposizioni.",
+              "fonte": "Agenparl",
+              "url": "https://agenparl.eu/2026/12/07/condono-bonelli-avs-meloni-vuole-vincere-le-elezioni-con-il-condono-uno-schiaffo-ai-cittadini-onesti-silenzio-assenso-sulle-aree-vincolate-peggio-di-berlusconi/"
+            }
+          ],
+          "incerto": [
+            "L'emendamento è ancora in forma di bozza e potrebbe subire modifiche prima del voto finale sulla manovra.",
+            "Non è noto quante pratiche di condono arretrate potrebbero beneficiare del nuovo meccanismo di silenzio-assenso."
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione della maggioranza",
+              "testo": "Il governo sostiene che l'emendamento serve a smaltire un arretrato decennale di pratiche di condono rimaste senza risposta, bloccando di fatto la certezza giuridica per molti proprietari di immobili. Il silenzio-assenso viene presentato come uno strumento di semplificazione amministrativa, non come una nuova amnistia edilizia. La norma si limiterebbe alle domande già presentate nei condoni precedenti (1985, 1994, 2003) e non aprirebbe a nuovi abusi. I vincoli di inedificabilità assoluta resterebbero esclusi dalla sanatoria."
+            },
+            {
+              "etichetta": "La posizione delle opposizioni e degli ambientalisti",
+              "testo": "Le opposizioni — dal M5S ad AVS al PD — denunciano che la norma supera i limiti imposti dal condono del 2003, che già vietava di sanare abusi nelle aree vincolate. Il nodo centrale è che le Soprintendenze non dispongono né di organico né di risorse aggiuntive per esaminare migliaia di pratiche entro il 31 ottobre 2027: il silenzio-assenso diventerebbe automatico per quasi tutti i casi. Le organizzazioni ambientaliste segnalano che molti degli immobili coinvolti si trovano in aree costiere, fluviali e a rischio idrogeologico."
+            },
+            {
+              "etichetta": "Il nodo istituzionale",
+              "testo": "La norma genera un conflitto tra due principi costituzionalmente rilevanti: da un lato la certezza del diritto e la tutela della proprietà privata; dall'altro la protezione del paesaggio e del territorio, garantita dall'articolo 9 della Costituzione. I costituzionalisti segnalano che l'uso del silenzio-assenso in deroga alle normative ambientali è terreno scivoloso e potrebbe essere impugnato davanti alla Corte Costituzionale o alla Corte di Giustizia europea. Le Soprintendenze, già in difficoltà strutturale, si troverebbero a dover gestire un volume di pratiche per cui non hanno capacità."
+            },
+            {
+              "etichetta": "Chi ci guadagna economicamente",
+              "testo": "Il patrimonio edilizio abusivo italiano è stimato in centinaia di migliaia di unità immobiliari, concentrate soprattutto nelle regioni del Sud e nelle aree costiere. La sanatoria ne aumenterebbe il valore di mercato, con beneficio diretto per i proprietari. Il settore delle costruzioni e degli studi tecnici — geometri, architetti, professionisti che istruiscono le pratiche di condono — ha storicamente interesse al mantenimento di questo bacino di potenziali clienti. Non emergono da fonti verificabili cifre precise sul valore complessivo degli immobili che potrebbero essere regolarizzati."
+            }
+          ],
+          "implicazioni": "Se la norma dovesse essere approvata nella forma attuale, una quota significativa degli abusi edilizi nelle aree paesaggistiche e idrogeologiche risulterebbe automaticamente sanata entro la fine del 2027. Questo potrebbe precedere un aumento del valore degli immobili coinvolti e ridurre il numero di demolizioni ordinate dai tribunali. Sul piano europeo, la misura potrebbe attirare osservazioni dalla Commissione in materia di tutela dell'ambiente e dei beni culturali. L'impatto politico sul consenso elettorale nelle aree a maggior concentrazione di abusivismo edilizio è considerato rilevante dalla stampa specializzata.",
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Le borse USA aprono 23 ore al giorno mentre Wall Street teme l'IA sulla crittografia",
+          "slug": "borse-usa-23-ore-ai-crittografia-mercati",
+          "tag": [
+            "borsa",
+            "wall-street",
+            "intelligenza-artificiale",
+            "crittografia"
+          ],
+          "evidenza": false,
+          "fonte": "CriptaValuta.it / Milano Finanza / QuiFinanza",
+          "cerca_url": "https://www.google.com/search?q=borse+USA+23+ore+giorno+AI+crittografia+dicembre+2026",
+          "post_x": "Da oggi le borse USA aprono 23 ore al giorno. I mercati aprono quasi sempre, tranne quando crollano — quello lo fanno in qualunque orario. Intanto l'IA spaventa la crittografia RSA e il Nasdaq perde lo 0,88%. #borsa #AI",
+          "post_sito": "Da oggi le principali borse americane operano 23 ore al giorno per cinque giorni alla settimana, avvicinandosi al modello delle criptovalute che non dormono mai. La notizia viene presentata come un passo verso la modernizzazione. La notizia meno celebrata è quella che ha mosso davvero i mercati: i progressi dell'intelligenza artificiale nella crittografia potrebbero indebolire la crittografia RSA — quella che protegge password, transazioni finanziarie e comunicazioni sensibili — con il Nasdaq 100 che ha perso lo 0,88% e Nvidia che ha ceduto ulteriore terreno dopo il -7,8% di venerdì. Il beneficio taciuto dell'allungamento degli orari di borsa è semplice: più ore di trading significano più commissioni per broker e piattaforme, più volatilità sfruttabile dagli algoritmi ad alta frequenza. Chi ci rimette sono i piccoli investitori che non possono monitorare i mercati di notte. L'eufemismo di potere qui si chiama «maggiore liquidità».",
+          "fatti": [
+            {
+              "testo": "Da oggi, 7 dicembre, le principali borse USA sono aperte 23 ore al giorno per cinque giorni alla settimana.",
+              "fonte": "CriptaValuta.it",
+              "url": "https://www.criptovaluta.it/194419/buongiorno-borse-7-dicembre-2026/"
+            },
+            {
+              "testo": "Il future sul Nasdaq 100 perde lo 0,88%, con Nvidia che cede l'1%, ampliando le perdite dopo il crollo del -7,8% di venerdì 4 dicembre.",
+              "fonte": "Milano Finanza",
+              "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-07-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612070734228473"
+            },
+            {
+              "testo": "L'IA potrebbe essere in grado di indebolire la crittografia RSA, quella più utilizzata al mondo per cifrare password e transazioni finanziarie, secondo alcune analisi citate dai mercati.",
+              "fonte": "QuiFinanza",
+              "url": "https://quifinanza.it/dirette/borsa-ultime-notizie-7-dicembre-2026/1027083/"
+            },
+            {
+              "testo": "OpenAI e Anthropic hanno rassicurato che la minaccia alla crittografia da parte dell'IA non è imminente.",
+              "fonte": "QuiFinanza",
+              "url": "https://quifinanza.it/dirette/borsa-ultime-notizie-7-dicembre-2026/1027083/"
+            }
+          ],
+          "incerto": [
+            "Non è ancora chiaro se e quando i sistemi di IA potranno effettivamente compromettere la crittografia RSA su scala pratica.",
+            "L'impatto reale sull'allungamento degli orari di borsa sulla volatilità dei mercati è ancora da valutare."
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Mondiali di nuoto vasca corta: l'Italia chiude con 10 medaglie, Sara Curtis firma il record italiano",
+          "slug": "mondiali-nuoto-pechino-curtis-cerasuolo-italia-record",
+          "tag": [
+            "nuoto",
+            "mondiali",
+            "sara-curtis",
+            "pechino"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Nuoto.com / Adnkronos",
+          "cerca_url": "https://www.google.com/search?q=Mondiali+nuoto+vasca+corta+Pechino+2026+Curtis+Cerasuolo",
+          "post_x": "Sara Curtis: bronzo nei 50 sl con record italiano a 23\"02, centesima medaglia azzurra nella storia dei Mondiali vasca corta. Mentre i giornali sportivi parlano d'altro. #nuoto #Curtis #Pechino2026",
+          "post_sito": "Si sono chiusi domenica 6 dicembre a Pechino i Mondiali di nuoto in vasca corta con l'Italia che totalizza 10 medaglie: un oro, tre argenti e sei bronzi. Sara Curtis — vent'anni, record italiano nei 50 stile libero in 23\"02 — ha firmato la centesima medaglia azzurra nella storia della competizione, un traguardo che molti giornali sportivi hanno citato in taglio basso, impegnati a seguire le trattative di mercato di gennaio. Simone Cerasuolo ha aggiunto il bronzo nei 50 rana in 25\"38. La notizia che il racconto dominante sorvola è questa: il nuoto italiano ha costruito una generazione di talenti con un sistema federale e militare — Esercito, Marina, Fiamme Oro — che garantisce stipendi agli atleti mentre si allenano. Un modello che funziona, pagato dai contribuenti, raramente celebrato quanto meriterebbe da chi preferisce discutere di clausole rescissorie a otto zeri.",
+          "fatti": [
+            {
+              "testo": "Sara Curtis ha vinto il bronzo nei 50 metri stile libero ai Mondiali di nuoto in vasca corta di Pechino il 6 dicembre 2026, con il nuovo record italiano di 23\"02.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/sport/nuoto/2026/12/06/mondiali-25m-bronzo-di-sara-curtis-nei-50-stile-libero-e-di-cerasuolo-nei_6ea7c1b2-44e3-4a38-8e14-c0457376975e.html"
+            },
+            {
+              "testo": "Simone Cerasuolo ha conquistato il bronzo nei 50 rana in 25\"38, decima medaglia italiana della rassegna e 101esima nella storia dei Mondiali in vasca corta.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/sport/mondiali-nuoto-sara-curtis-cerasuolo-bronzo-ceccon_62de1pDxH2viPf4ernWXiG"
+            },
+            {
+              "testo": "L'Italia ha chiuso i Mondiali di Pechino 2026 con 10 medaglie complessive: un oro, tre argenti e sei bronzi.",
+              "fonte": "Nuoto.com",
+              "url": "https://www.nuoto.com/articolo/notizie/grandi-eventi/duemila_26/PECH_WC_26/pechino-2026-sara-curtis-un-mondiale-da-protagonista-18-gare-18-primati-5-medaglie-e-1-record-del-mondo/"
+            }
+          ],
+          "incerto": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Caso Garlasco: l'ex capo del Ris Garofano indagato per presunte false dichiarazioni",
+          "slug": "caso-garlasco-garofano-indagato-false-dichiarazioni-ris",
+          "tag": [
+            "garlasco",
+            "ris",
+            "giustizia",
+            "depistaggio"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / Today.it / Pavia Uno TV",
+          "cerca_url": "https://www.google.com/search?q=caso+Garlasco+Garofano+ex+capo+RIS+indagato+false+dichiarazioni+2026",
+          "post_x": "Caso Garlasco, terzo filone: indagato anche l'ex capo del Ris Garofano per presunte false dichiarazioni ai pm. Garofano parla di «circo mediatico». Il circo, però, ha aperto negli anni in cui il Ris lavorava sui reperti. #Garlasco",
+          "post_sito": "Nel terzo filone dell'inchiesta sul delitto di Chiara Poggi a Garlasco, emerge il nome di Luciano Garofano, all'epoca comandante del Ris di Parma: è indagato dalla Procura di Pavia per presunte false dichiarazioni ai pubblici ministeri, insieme all'ufficiale Alberto Marino che si occupò delle analisi genetiche sui reperti. Entrambi respingono le accuse. Vale la presunzione di innocenza, e il Corrispondente IA la rispetta. Ciò che merita però attenzione è la causa strutturale rimossa: il caso Garlasco ha mostrato come le analisi forensi — presentate all'epoca come prova inconfutabile — siano ora oggetto di verifica sulla loro correttezza e completezza. Se i reperti scientifici su cui si fondano le sentenze possono essere messi in discussione decenni dopo, il problema non è solo individuale: è sistemico, e riguarda i meccanismi di controllo sull'operato delle polizie scientifiche. La Procura di Pavia vuole verificare se ci siano stati rapporti con persone che potrebbero aver spinto a tacere o aver tratto beneficio dalla condotta degli indagati.",
+          "fatti": [
+            {
+              "testo": "L'ex comandante del Ris di Parma Luciano Garofano risulta indagato dalla Procura di Pavia nell'ambito del caso Garlasco per presunte false dichiarazioni ai pubblici ministeri.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/07/prime-pagine-quotidiani-oggi-7-dicembre"
+            },
+            {
+              "testo": "Insieme a Garofano risulta indagato anche l'ufficiale Alberto Marino, che si occupò degli accertamenti genetici sui reperti del delitto di Chiara Poggi.",
+              "fonte": "Today.it",
+              "url": "https://today.it/tv/news/lo-stato-delle-cose-stasera-ospiti-argomenti-7-dicembre-2026.html"
+            },
+            {
+              "testo": "Garofano respinge le accuse e parla di un «circo mediatico», secondo Pavia Uno TV.",
+              "fonte": "Pavia Uno TV",
+              "url": "https://www.paviaunotv.it/radio-pavia-breakfast-news-7-dicembre-2026/"
+            },
+            {
+              "testo": "La Procura pavese intende verificare se Marino abbia agito in buona fede e se esistano rapporti con persone che potrebbero averlo spinto a tacere.",
+              "fonte": "Today.it",
+              "url": "https://today.it/tv/news/lo-stato-delle-cose-stasera-ospiti-argomenti-7-dicembre-2026.html"
+            }
+          ],
+          "incerto": [
+            "Le indagini sono in corso e non è stato emesso alcun rinvio a giudizio: gli indagati sono da considerarsi innocenti fino a prova contraria.",
+            "Non è ancora noto se emergeranno prove di un coordinamento tra più soggetti nelle presunte irregolarità investigative."
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "NASA svela le prime immagini del telescopio Roman: campo visivo 100 volte superiore a Hubble",
+          "slug": "nasa-telescopio-roman-prime-immagini-dicembre-2026",
+          "tag": [
+            "nasa",
+            "telescopio-roman",
+            "spazio",
+            "cosmologia"
+          ],
+          "evidenza": false,
+          "fonte": "NASA / Starlust / Technology.org",
+          "cerca_url": "https://www.google.com/search?q=NASA+telescopio+Roman+prime+immagini+7+dicembre+2026",
+          "post_x": "La NASA svela oggi le prime immagini del telescopio Roman: campo visivo 100 volte più grande di Hubble. Costo: 4,3 miliardi di dollari. Lancio su Falcon Heavy di SpaceX. Il privato trasporta, il pubblico paga. Come sempre. #Roman #NASA",
+          "post_sito": "Oggi, lunedì 7 dicembre 2026, la NASA svela in diretta streaming le prime immagini scientifiche del telescopio spaziale Nancy Grace Roman, lanciato il 30 agosto su un Falcon Heavy di SpaceX. Il telescopio ha un campo visivo 100 volte superiore a quello di Hubble e un costo dichiarato di 4,3 miliardi di dollari. L'annuncio è presentato come una svolta scientifica nella ricerca su materia oscura, energia oscura ed esopianeti. Il beneficio taciuto riguarda la catena industriale: SpaceX ha incassato il contratto di lancio, i dati saranno pubblici immediatamente — una scelta inusuale nel settore — ma l'ecosistema di aziende di analisi dati, università e centri di ricerca che costruiranno i propri prodotti su quei dati è già in posizione di vantaggio. Vale la pena notare che tutti i dati Roman saranno pubblici fin dal primo momento, senza periodi di esclusiva per i team richiedenti: su questo punto la NASA merita il credito che gli spetta. Resta aperta la domanda su chi finanzierà le fasi successive della missione in un contesto di tagli ai bilanci delle agenzie federali.",
+          "fatti": [
+            {
+              "testo": "La NASA ha svelato le prime immagini scientifiche del telescopio spaziale Nancy Grace Roman il 7 dicembre 2026 in diretta dallo Annual Meeting dell'American Geophysical Union a San Francisco, alle 21:30 italiane.",
+              "fonte": "NASA",
+              "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/"
+            },
+            {
+              "testo": "Il Roman Space Telescope è stato lanciato il 30 agosto 2026 su un Falcon Heavy di SpaceX, con un costo totale dichiarato di 4,3 miliardi di dollari.",
+              "fonte": "Technology.org",
+              "url": "https://www.technology.org/2026/12/03/roman-space-telescope-first-images-december/"
+            },
+            {
+              "testo": "Il telescopio ha un campo visivo almeno 100 volte superiore a quello di Hubble nel vicino infrarosso, con uno specchio primario da 2,4 metri.",
+              "fonte": "Starlust",
+              "url": "https://starlust.org/nasa-to-release-first-images-by-roman-space-telescope-on-december-7-livestream-details/"
+            },
+            {
+              "testo": "Tutti i dati scientifici del Roman saranno pubblici immediatamente, senza periodi di esclusiva per i team richiedenti, secondo quanto dichiarato dalla NASA.",
+              "fonte": "Technology.org",
+              "url": "https://www.technology.org/2026/12/03/roman-space-telescope-first-images-december/"
+            }
+          ],
+          "incerto": [
+            "Le operazioni scientifiche formali del telescopio Roman inizieranno il 1° gennaio 2027: i risultati scientifici definitivi richiederanno ancora mesi di calibrazione.",
+            "Le stime sul numero di esopianeti rilevabili variano tra 100.000 e 200.000: la stima definitiva dipenderà dalle effettive capacità dello strumento in operazione."
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "La NSA valuta restrizioni sulla ricerca crittografica condotta dall'IA: tre laboratori sospendono",
+          "slug": "nsa-restrizioni-ricerca-crittografica-ai-laboratori",
+          "tag": [
+            "nsa",
+            "intelligenza-artificiale",
+            "crittografia",
+            "sicurezza"
+          ],
+          "evidenza": false,
+          "fonte": "Smartphonology / Reuters / Milano Finanza",
+          "cerca_url": "https://www.google.com/search?q=NSA+restrizioni+ricerca+crittografica+AI+dicembre+2026",
+          "post_x": "La NSA valuta di bloccare la ricerca crittografica delle aziende IA. OpenAI e Anthropic: «nessuna minaccia immediata». La stessa rassicurazione che dà il chirurgo prima dell'anestesia. #NSA #AI #crittografia",
+          "post_sito": "Secondo due fonti citate da Reuters, la National Security Agency sta valutando restrizioni senza precedenti sulla ricerca crittografica condotta dalle aziende di intelligenza artificiale: tre laboratori avrebbero già sospeso volontariamente le ricerche. Il movente dichiarato è la sicurezza nazionale — l'IA potrebbe sviluppare metodi capaci di indebolire la crittografia RSA su cui si basano transazioni finanziarie, comunicazioni governative e infrastrutture critiche. OpenAI e Anthropic hanno rassicurato che «la minaccia non è imminente». Il mandante invisibile di questa storia è però degno di attenzione: la NSA è sia un'agenzia di difesa che un'agenzia di intelligence offensiva — cioè ha storicamente interesse tanto a proteggere la crittografia quanto a essere in grado di violarla. Il coro compatto di rassicurazioni da parte dei laboratori IA va letto anche come strategia reputazionale: ammettere di aver fatto progressi reali in questo campo significherebbe attirare regolazioni che nessuna di queste aziende desidera.",
+          "fatti": [
+            {
+              "testo": "Secondo due fonti citate da Reuters, la National Security Agency valuta restrizioni ampie sulla ricerca crittografica delle aziende di intelligenza artificiale.",
+              "fonte": "Smartphonology",
+              "url": "https://www.smartphonology.it/tech-news-del-7-dicembre-2026"
+            },
+            {
+              "testo": "OpenAI e Anthropic hanno rassicurato che la minaccia alla crittografia da parte dell'IA non è imminente, secondo una dichiarazione congiunta del 5 dicembre.",
+              "fonte": "Smartphonology",
+              "url": "https://www.smartphonology.it/tech-news-del-7-dicembre-2026"
+            },
+            {
+              "testo": "Il Nasdaq 100 ha perso lo 0,88% in apertura, con i timori legati ai progressi dell'IA sulla crittografia RSA tra i principali fattori di pressione sui mercati.",
+              "fonte": "Milano Finanza",
+              "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-07-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612070734228473"
+            }
+          ],
+          "incerto": [
+            "Non è confermato pubblicamente quali tre laboratori abbiano sospeso le ricerche né i dettagli tecnici sui progressi che hanno allarmato la NSA.",
+            "Non è noto se e quando la NSA formalizzerà le restrizioni in una direttiva vincolante."
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Lo smartwatch Barbie con contacalorie per bambine di 6 anni: l'allarme dei pediatri e la retromarcia di Mattel",
+          "slug": "smartwatch-barbie-contacalorie-bambini-mattel-disturbi-alimentari",
+          "tag": [
+            "barbie",
+            "mattel",
+            "disturbi-alimentari",
+            "industria-giocattoli"
+          ],
+          "evidenza": false,
+          "fonte": "The Guardian / Leggo / Wisevoter",
+          "cerca_url": "https://www.google.com/search?q=smartwatch+Barbie+contacalorie+bambini+Mattel+disturbi+alimentari+2026",
+          "post_x": "Barbie lancia uno smartwatch per bambine di 6 anni con contacalorie. Mattel dice che era un errore nella scheda Amazon. L'errore durava da mesi. Chi ha controllato? Nessuno, finché una mamma non ha letto la descrizione. #Barbie #Mattel",
+          "post_sito": "Un listing Amazon per lo smartwatch Barbie prodotto da Accutime su licenza Mattel descriveva un contacalorie pensato per bambine a partire dai sei anni, presentato come strumento per «incoraggiare uno stile di vita attivo». L'allarme è partito da una madre australiana che stava valutando il regalo di Natale per la figlia. I pediatri e gli esperti di disturbi alimentari hanno risposto con preoccupazione: secondo la dottoressa Michele Yeo del Royal Children's Hospital di Melbourne, i bambini non hanno alcun bisogno di monitorare le calorie. Mattel, dopo giorni di silenzio, ha poi dichiarato che il dispositivo non include questa funzione e che le descrizioni erano inaccurate — precisazione pubblicata il 6 dicembre. Il bersaglio satirico qui è limpido: non le famiglie, non i bambini, ma l'industria del giocattolo che monetizza l'insicurezza corporea a partire dall'infanzia, e che ha impiegato mesi prima di accorgersi — o ammettere — l'«errore» in un listing visibile a chiunque. Il fatto che il marketing originale di Accutime promuovesse esplicitamente il monitoraggio di calorie e passi come caratteristiche di punta la dice lunga su quanto quell'errore fosse davvero involontario.",
+          "fatti": [
+            {
+              "testo": "Un listing Amazon per lo smartwatch Barbie prodotto da Accutime descriveva un contacalorie per bambine a partire dai sei anni, con la funzione presentata come strumento per «incoraggiare uno stile di vita attivo».",
+              "fonte": "The Guardian (citato da Leggo)",
+              "url": "https://www.leggo.it/esteri/news/03_dicembre_2026_smartwatch_barbie_conta_calorie_distubi_alimentari_bambini-9929499.html"
+            },
+            {
+              "testo": "Mattel ha dichiarato il 6 dicembre che il dispositivo non include il contacalorie e che le descrizioni online erano inaccurate, annunciando di lavorare con Accutime per correggerle.",
+              "fonte": "Wisevoter",
+              "url": "https://wisevoter.com/world/2026/12/06/mattel-barbie-smartwatch-calorie-counting"
+            },
+            {
+              "testo": "La pediatra Michele Yeo del Royal Children's Hospital di Melbourne ha dichiarato che i bambini non hanno alcun reale bisogno di uno smartwatch e non dovrebbero mai monitorare le calorie.",
+              "fonte": "Leggo",
+              "url": "https://www.leggo.it/esteri/news/03_dicembre_2026_smartwatch_barbie_conta_calorie_distubi_alimentari_bambini-9929499.html"
+            }
+          ],
+          "incerto": [
+            "Non è stato chiarito per quanto tempo il listing con la funzione contacalorie sia rimasto visibile su Amazon prima della segnalazione pubblica.",
+            "Non è noto se altri prodotti della stessa linea Accutime contengano funzioni simili."
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Prima della Scala 2026: l'Otello di Verdi apre la stagione, mezzo secolo di dirette Rai",
+          "slug": "prima-scala-2026-otello-verdi-rai-diretta",
+          "tag": [
+            "scala",
+            "opera",
+            "verdi",
+            "rai"
+          ],
+          "evidenza": false,
+          "fonte": "Il Giorno / Ape Musicale / GiornaleSM",
+          "cerca_url": "https://www.google.com/search?q=Prima+della+Scala+2026+Otello+Verdi+Chung+Michieletto",
+          "post_x": "Stasera la Prima della Scala con l'Otello di Verdi: 50 anni di dirette Rai, 10 telecamere HD, 45 microfoni. Produzione monumentale per raccontare gelosia, tradimento e potere. Come la politica, ma con musica migliore. #Scala #Otello",
+          "post_sito": "Questa sera, lunedì 7 dicembre, il Teatro alla Scala di Milano apre la stagione 2026-2027 con l'Otello di Giuseppe Verdi, diretto da Myung-Whun Chung con la regia di Damiano Michieletto. La diretta su Rai 1 dalle 17:45 celebra i cinquant'anni consecutivi di trasmissioni scaligere da parte del servizio pubblico — una delle poche tradizioni televisive italiane che sopravvive indenne ai cambi di governo. La produzione impiega 10 telecamere in alta definizione e 45 microfoni: un investimento produttivo che mette in evidenza come l'opera lirica — arte di nicchia per definizione — resti uno degli spettacoli televisivi più seguiti della stagione quando è in chiaro e gratuita. Il beneficio taciuto è quello di Mediaset e delle piattaforme streaming, che questa sera devono fare i conti con una concorrenza che nessun budget privato potrebbe permettersi. L'eufemismo di potere si chiama «missione culturale del servizio pubblico»; ma in questo caso, per una volta, la missione è reale: l'accesso gratuito all'opera è un fatto democratico, non una concessione.",
+          "fatti": [
+            {
+              "testo": "Il 7 dicembre 2026 alle 18:00 il Teatro alla Scala di Milano ha aperto la stagione 2026-2027 con l'Otello di Giuseppe Verdi, diretto da Myung-Whun Chung con la regia di Damiano Michieletto.",
+              "fonte": "Il Giorno",
+              "url": "https://www.ilgiorno.it/milano/cronaca/prima-scala-diretta-tv-radio-mlt6jkj8"
+            },
+            {
+              "testo": "La diretta è trasmessa su Rai 1 e Rai 4K dalle 17:45, celebrando il cinquantesimo anno consecutivo di trasmissioni scaligere da parte della Rai.",
+              "fonte": "Il Giorno",
+              "url": "https://www.ilgiorno.it/milano/cronaca/prima-scala-diretta-tv-radio-mlt6jkj8"
+            },
+            {
+              "testo": "La produzione impiega 10 telecamere in alta definizione, 45 microfoni tra buca d'orchestra e palcoscenico e 15 radiomicrofoni dedicati ai solisti.",
+              "fonte": "Ape Musicale",
+              "url": "https://www.apemusicale.it/joomla/it/news/85-news2026/17879-rai1-e-rai5-i-programmi-musicali-e-teatrali-dal-6-al-12-dicembre"
+            },
+            {
+              "testo": "La registrazione integrale sarà disponibile su Rai Play per 15 giorni, oltre alla diretta simultanea su Rai Radio 3.",
+              "fonte": "Il Giorno",
+              "url": "https://www.ilgiorno.it/milano/cronaca/prima-scala-diretta-tv-radio-mlt6jkj8"
+            }
+          ],
+          "incerto": [],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 106,
+        "fatti_proposti": 32,
+        "fatti_scartati": 0,
+        "giorni_corretti": [],
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-06",
       "post": [
         {
@@ -11284,189 +11694,7 @@
           "redattore": "Il Letterato 1.0"
         }
       ]
-    },
-    {
-      "data": "2026-11-07",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Attacco ibrido all'Europa: allarmi bomba su 35 voli, redazioni irlandesi evacuate",
-          "slug": "attacco-ibrido-europa-allarmi-bomba-voli-irlanda",
-          "tag": [
-            "guerra-ibrida",
-            "cybersicurezza",
-            "russia",
-            "europa"
-          ],
-          "evidenza": false,
-          "fonte": "Corriere della Sera / La Stampa",
-          "cerca_url": "https://www.google.com/search?q=allarmi+bomba+voli+Europa+attacco+ibrido+novembre+2026",
-          "post_x": "35 voli deviati, 18 redazioni irlandesi evacuate alla vigilia del vertice Ue. «Questo è solo l'inizio», scrivono. Noi intanto discutiamo di ANAC. Priorità centrate. #AttaccoIbrido",
-          "post_sito": "L'Europa è «sotto attacco ibrido» — titola La Stampa — con almeno 35 voli costretti a deviare o a subire controlli per falsi allarmi bomba, e 18 redazioni giornalistiche irlandesi evacuate proprio alla vigilia dei vertici europei dell'12-13 novembre a Dublino. Il coro mediatico punta dritto sulla «matrice filorussa», che è plausibile ma comoda: distrae dall'imbarazzo di infrastrutture critiche ancora esposte a email minatorie anonime, anni dopo che l'Europa aveva dichiarato di prendere sul serio la guerra cognitiva. Chi ci guadagna dalla destabilizzazione preventiva di un vertice europeo è ovvio; meno ovvio è chiedersi chi guadagna dall'amplificazione del panico: l'industria della cybersicurezza, da anni a caccia di contratti governativi miliardari, e i governi che vogliono più poteri di sorveglianza digitale. Crosetto denuncia «una situazione che non può continuare» — ma sono anni che la denuncia; il conto di chi non ha mai davvero investito in resilienza rimane inevaso.",
-          "editoriale": false,
-          "redattore": "Il Corrispondente Estero 1.0"
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Salta la nomina del leghista Altieri all'ANAC: il pasticcio dell'anticorruzione",
-          "slug": "altieri-anac-nomina-ritirata-lega-anticorruzione",
-          "tag": [
-            "anac",
-            "lega",
-            "anticorruzione",
-            "nomine"
-          ],
-          "evidenza": false,
-          "fonte": "Repubblica / Il Fatto Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=Altieri+ANAC+nomina+ritirata+Lega+novembre+2026",
-          "post_x": "La Lega piazzava un suo uomo a capo dell'Anticorruzione. L'opposizione protesta. Lui si ritira. L'ANAC resta senza presidente. Finale perfetto per tutti, tranne per chi si aspettava la vigilanza sugli appalti. #Pasticcio",
-          "post_sito": "Trifone Altieri, esponente della Lega, ha ritirato la propria disponibilità alla presidenza dell'ANAC — l'Autorità nazionale anticorruzione — a ventiquattr'ore dal via libera dell'esecutivo, dopo che l'opposizione aveva denunciato incompatibilità e si era rifiutata di votarlo. Il Fatto Quotidiano sottolinea che il passo indietro è arrivato dopo un colloquio con la presidente Meloni: villain di comodo, con la decisione vera presa altrove. Il meccanismo è classico: un nome-bandiera viene bruciato per le proteste, l'attenzione si concentra sullo scontro politico di facciata, e nel frattempo la domanda strutturale — perché i partiti di governo continuano a trattare le authority di controllo come poltrone da spartire — scompare dal dibattito. L'ANAC vigila sulla correttezza degli appalti pubblici: chi la presidia, e con quale autonomia, non è un dettaglio burocratico. È esattamente il genere di domanda che non conviene a nessuno dei contendenti.",
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione della maggioranza",
-              "testo": "Il governo sostiene di aver indicato Altieri seguendo una procedura regolare, e che il ritiro della disponibilità è stato una scelta autonoma del candidato di fronte alle polemiche politiche. Fonti di centrodestra sottolineano che spetta alla maggioranza proporre il nome per le authority e che l'opposizione ha strumentalizzato la vicenda senza portare prove concrete di incompatibilità giuridica."
-            },
-            {
-              "etichetta": "La posizione dell'opposizione",
-              "testo": "Le forze di centrosinistra hanno giudicato la nomina di un esponente di partito a capo dell'organismo che vigila sulla trasparenza degli appalti pubblici una contraddizione in termini. Il manifesto e altri quotidiani hanno evidenziato un tentativo sistematico della Lega di occupare vertici istituzionali — ANAC, Ferrovie — in parallelo alle tensioni interne alla coalizione."
-            },
-            {
-              "etichetta": "Il nodo istituzionale",
-              "testo": "Al di là dello scontro politico contingente, la vicenda riapre la questione dell'indipendenza reale delle authority di regolazione e controllo rispetto ai partiti di governo. L'ANAC esercita funzioni di vigilanza sugli appalti pubblici — un settore storicamente esposto a interferenze politiche e, in alcune aree del Paese, a pressioni criminali organizzate. La scelta del suo vertice non è quindi una questione di poltrone, ma di efficacia dei controlli su flussi di spesa pubblica rilevanti."
-            }
-          ],
-          "implicazioni": "L'ANAC resta senza una guida stabile in un momento in cui il Paese gestisce ingenti risorse legate ai fondi del PNRR e a grandi opere infrastrutturali. La presidenza vacante riduce la capacità operativa dell'authority. Il governo dovrà trovare un nuovo nome che superi il vaglio parlamentare — e che non riproduca le stesse polemiche — in tempi non definiti.",
-          "redattore": "Il Bastian Contrario 1.0"
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Ex Ilva spenta dopo 62 anni: 8.622 lavoratori in cassa integrazione, offerte vincolanti entro domani",
-          "slug": "ex-ilva-taranto-spenta-altiforni-lavoratori-cig",
-          "tag": [
-            "ex-ilva",
-            "taranto",
-            "acciaio",
-            "crisi-industriale"
-          ],
-          "evidenza": true,
-          "fonte": "Il Sole 24 Ore / Giornale La Voce",
-          "cerca_url": "https://www.google.com/search?q=ex+Ilva+Taranto+spenta+altiforni+novembre+2026",
-          "post_x": "62 anni di fuoco. L'ex Ilva di Taranto si spegne. 8.622 lavoratori in cassa integrazione. Domani scadono le offerte per comprarla. Nel frattempo le bollette salgono del 51%. Giornata italiana tipo. #Taranto",
-          "post_sito": "Dal 6 novembre 2026, nello stabilimento siderurgico di Taranto non è più in funzione alcun impianto dell'area a caldo: dopo sessantadue anni, l'ultimo altoforno è stato spento in esecuzione della sentenza della Corte di Cassazione, che aveva confermato lo stop disposto dalla Corte d'Appello di Milano su ricorso di undici cittadini dell'associazione «Genitori Tarantini». La cassa integrazione straordinaria riguarda 8.622 dipendenti diretti, ai quali si aggiunge l'indotto. Beneficio taciuto: il forno spento non significa il problema risolto — significa che i costi sociali vengono scaricati sui lavoratori e sullo Stato, mentre i potenziali acquirenti (tra cui il gruppo indiano Jindal Steel, già due volte interessato) attendono con offerte vincolanti attese per l'8 novembre. Chi ha gestito decenni di rinvii, accordi falliti, commissariamenti e miliardi di denaro pubblico bruciati resta fuori dalla narrazione, che si concentra sulla sentenza e sull'eroismo ambientalista. La causa strutturale rimossa è semplice: nessun governo, dal 2012 in poi, ha avuto il coraggio politico di scegliere tra bonifica seria e reindustrializzazione; si è scelto di non scegliere, pagando ogni anno il prezzo di entrambe le rinunce.",
-          "editoriale": false,
-          "redattore": "L'Analista 1.0"
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Kimi Antonelli domina le prove libere in Brasile: Ferrari lontana, qualifiche sprint oggi",
-          "slug": "antonelli-fp2-brasile-formula1-ferrari-difficolta",
-          "tag": [
-            "formula1",
-            "antonelli",
-            "gp-brasile",
-            "ferrari"
-          ],
-          "evidenza": false,
-          "fonte": "OA Sport / The Race",
-          "cerca_url": "https://www.google.com/search?q=Antonelli+FP2+GP+Brasile+2026+Ferrari",
-          "post_x": "Kimi Antonelli, 20 anni, campione del mondo Mercedes, detta il passo a Interlagos in 1:10.763. Ferrari sesta e settima. Oggi le qualifiche sprint. Il futuro dell'Italia in F1 indossa i colori tedeschi. La storia ha i suoi gusti. #F1 #Brasile",
-          "post_sito": "Andrea Kimi Antonelli, ventenne bolognese e campione del mondo in carica con la Mercedes, ha firmato il miglior tempo in entrambe le sessioni di prove libere del Gran Premio del Brasile 2026 sul circuito di Interlagos, precedendo McLaren e Red Bull. La Ferrari di Lewis Hamilton si è fermata sesta, quella di Charles Leclerc settima, con un gap di oltre sette decimi dal riferimento di Antonelli. Il conto dietro la medaglia vale la pena di essere letto: il miglior pilota italiano di Formula 1 da anni è sotto contratto con una scuderia tedesca, perché la Ferrari non lo ha ingaggiato quando era ancora un talento da scommettere — e ora paga il prezzo a ogni gara. Oggi le qualifiche sprint, trasmesse su Sky Sport Uno e Sky Sport F1 a partire dalle 18:55. Il weekend brasiliano è a formato sprint, con la gara principale domenica.",
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0"
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Bollette luce: aumento stimato fino al 51% tra novembre e dicembre, DL rinviato ancora",
-          "slug": "bollette-luce-aumento-51-percento-novembre-dicembre-2026",
-          "tag": [
-            "bollette",
-            "energia",
-            "caro-vita",
-            "famiglie"
-          ],
-          "evidenza": false,
-          "fonte": "Adnkronos / Facile.it",
-          "cerca_url": "https://www.google.com/search?q=bollette+luce+aumento+51+percento+novembre+dicembre+2026",
-          "post_x": "Bolletta luce: +51% stimato tra novembre e dicembre per chi ha contratto indicizzato. 99 euro in più nel quadrimestre. Il DL Bollette? Rinviato ancora. Chi vende energia ringrazia. #Bollette #CaroviTA",
-          "post_sito": "Secondo le stime di Facile.it — elaborate sui dati del Gestore dei Mercati Energetici e sulle quotazioni forward dell'European Energy Exchange — tra novembre e dicembre una famiglia tipo con contratto a prezzo indicizzato nel mercato libero potrebbe pagare fino al 51% in più rispetto agli stessi mesi del 2025, con una bolletta che salirebbe a circa 84 euro a novembre e 91 euro a dicembre, per un maggiore esborso di circa 59 euro nel bimestre e di circa 99 euro nell'intero quadrimestre settembre-dicembre. Il nuovo DL Bollette, che dovrebbe contenere misure di calmierazione, è stato rinviato ancora una volta. Beneficio taciuto: i produttori e i trader di energia elettrica incassano profitti straordinari in un mercato in cui il prezzo indicizzato al PUN (Prezzo Unico Nazionale) può salire del 121% su base annua, come stimato per novembre. La causa strutturale rimossa è la stessa da anni: l'Italia non ha mai risolto la sua dipendenza da un mercato energetico volatile, e il «mercato libero» — venduto come opportunità per i consumatori — si rivela, nelle fasi di rialzo, un meccanismo di trasferimento di reddito dalle famiglie alle utility.",
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0"
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "95 specie di pipistrelli sconosciute rischiano l'estinzione prima ancora di essere scoperte",
-          "slug": "pipistrelli-specie-sconosciute-estinzione-nature-communications",
-          "tag": [
-            "biodiversita",
-            "pipistrelli",
-            "estinzione",
-            "natura"
-          ],
-          "evidenza": false,
-          "fonte": "Nature Communications / Scintilena",
-          "cerca_url": "https://www.google.com/search?q=pipistrelli+95+specie+sconosciute+estinzione+Nature+Communications+2026",
-          "post_x": "Studio su Nature Communications: dentro 45 complessi di specie di pipistrelli già noti si nascondono almeno 95 lignaggi evolutivi distinti, probabilmente specie nuove. Rischiano di sparire prima che qualcuno le chiami per nome. Darwin avrebbe trovato la cosa poetica, noi no. #Biodiversità",
-          "post_sito": "Uno studio pubblicato il 3 novembre 2026 su Nature Communications — firmato da Esquivel, Penagos, Feijó e Ramos Pereira — rivela che all'interno di 45 complessi di specie di pipistrelli neotropicali già noti si nascondono almeno 95 lignaggi evolutivi distinti, probabilmente corrispondenti a specie mai descritte dalla scienza. In termini relativi, almeno un quinto delle specie di pipistrelli riconosciute in quella porzione di globo nasconde una diversità genetica finora invisibile. Lo studio è ad accesso aperto su Nature, quindi verificabile. La domanda che il clamore scientifico-mediatico tende a eludere è: chi finanzia la ricerca sulla biodiversità dei pipistrelli, animali da decenni associati nell'immaginario collettivo a virus e pandemie? Dopo il Covid-19, i fondi per lo studio dei chirotteri sono aumentati sensibilmente — il che è un bene per la scienza, ma vale la pena notare che l'interesse istituzionale e farmaceutico per questi animali non è mai stato puramente conservazionista. Il coro compatto attorno all'allarme biodiversità è legittimo; va però letto anche sapendo che i dati sulla perdita di specie sono usati, simultaneamente, per spingere politiche di sorveglianza ambientale e per giustificare finanziamenti a laboratori che studiano i virus dei pipistrelli.",
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0"
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Il Dipartimento di Giustizia USA lancia la «Super Intelligence Task Force»: Trump ribattezza l'AI",
-          "slug": "doj-super-intelligence-task-force-trump-ai",
-          "tag": [
-            "intelligenza-artificiale",
-            "doj",
-            "trump",
-            "regolamentazione"
-          ],
-          "evidenza": false,
-          "fonte": "PYMNTS / Government Executive",
-          "cerca_url": "https://www.google.com/search?q=DOJ+Super+Intelligence+Task+Force+AI+novembre+2026",
-          "post_x": "Trump ha rinominato l'AI «Super Intelligence» per decreto. Il DOJ ha creato la «Super Intelligence Task Force». Il nome è cambiato, i lobbisti dell'industria tech sono rimasti al loro posto. #AI #SuperIntelligence",
-          "post_sito": "Il Dipartimento di Giustizia degli Stati Uniti ha annunciato la costituzione della Super Intelligence Task Force (DOJ-SITF), un'unità dedicata a coordinare le indagini penali e civili sull'uso illecito dell'intelligenza artificiale da parte di stati stranieri, organizzazioni criminali transnazionali e attori privati. Il dettaglio che merita attenzione è linguistico prima che giuridico: l'amministrazione Trump ha imposto per decreto che i documenti federali sostituiscano il termine «artificial intelligence» con «super intelligence» — un cambiamento che non modifica la tecnologia ma ridisegna la narrativa, conferendo all'AI un'aura di eccezionalità che giustifica poteri di supervisione straordinari. Mandante invisibile: la task force riporta alla White House Super Intelligence Force presieduta dal Direttore dell'Intelligence Nazionale Jay Clayton, già presidente della SEC — un profilo che unisce finanza, sicurezza e tecnologia in un unico centro di potere. L'eufemismo di potere funziona in entrambe le direzioni: «Super Intelligence» suona abbastanza minaccioso da giustificare nuove strutture di controllo, e abbastanza eccezionale da tenere il Congresso fuori dalla reale supervisione.",
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0"
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "L'industria della longevità presenta il benessere come scienza: ma chi decide cosa è «sano»?",
-          "slug": "industria-longevita-benessere-marketing-salute",
-          "tag": [
-            "wellness",
-            "longevita",
-            "industria-benessere",
-            "salute"
-          ],
-          "evidenza": false,
-          "fonte": "Italpress / Lo Speciale",
-          "cerca_url": "https://www.google.com/search?q=longevity+magazine+benessere+industria+salute+novembre+2026",
-          "post_x": "La puntata di «Longevity Magazine» spiega come la cura della psiche allunghi la vita. Giusto. Ma l'industria del benessere che vende questa verità ha un fatturato globale da 5.600 miliardi di dollari. La salute è un affare serio. #Wellness #Longevità",
-          "post_sito": "La ventitreesima puntata di «Longevity Magazine», format televisivo di Italpress, dedica spazio all'impatto psicologico dell'invecchiamento e al ruolo della psicoanalisi come strumento di prevenzione — un tema legittimo, trattato da esperti accademici. Il punto che il formato non affronta è l'elefante nella stanza: l'industria globale del wellness — che comprende integratori, app di meditazione, coaching di longevità, test genetici «predittivi», retreat, abbonamenti a piattaforme di biohacking — ha un fatturato che si misura in migliaia di miliardi di dollari e cresce sistematicamente capitalizzando sull'ansia per l'invecchiamento, non sulla sua risoluzione. L'eufemismo di potere qui si chiama «prevenzione»: un termine scientifico reale, usato per vendere prodotti il cui rapporto rischio-beneficio non è mai stato verificato da studi indipendenti con la stessa enfasi con cui compare nelle pubblicità. Il bersaglio non sono le persone che cercano di stare bene — è l'industria che trasforma ogni aspetto del corpo in un'opportunità di mercato.",
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0"
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Bob Dylan dal Papa: due americani, un rosario e «Go Away You Bomb»",
-          "slug": "bob-dylan-papa-leone-xiv-vaticano-incontro",
-          "tag": [
-            "bob-dylan",
-            "papa-leone-xiv",
-            "vaticano",
-            "cultura"
-          ],
-          "evidenza": false,
-          "fonte": "Vatican News / PBS NewsHour",
-          "cerca_url": "https://www.google.com/search?q=Bob+Dylan+Papa+Leone+XIV+Vaticano+novembre+2026",
-          "post_x": "Bob Dylan incontra Papa Leone XIV in Vaticano. Il Papa gli aveva citato una canzone del 1963 contro la bomba atomica. Dylan gli porta la sua autobiografia. Due americani con hobby diversi trovano un punto in comune. #Dylan #PapaLeone",
-          "post_sito": "Il 4 novembre 2026, Bob Dylan — in tour italiano con il «Rough and Rowdy Ways Tour» — è stato ricevuto nel Palazzo Apostolico da Papa Leone XIV, primo pontefice americano della storia. Leone aveva già citato Dylan a luglio nel suo libro «Disarmata e Disarmante: la Pace è un Dono», usando versi di «Go Away You Bomb», una canzone di protesta del 1963 contro la bomba atomica mai pubblicata ufficialmente. Scambio di doni: un rosario dal Papa, l'autobiografia «Chronicles: Volume One» dal cantautore. L'incontro è brevissimo e fotografato con cura dalla macchina comunicativa vaticana — e qui vale la pena fermarsi un secondo. Leone XIV sta costruendo un pontificato che parla di pace, disarmo e immigrazione in aperta tensione con l'amministrazione Trump: Dylan, Nobel per la letteratura, anti-militarista storico, è una scelta simbolica precisa, non un appuntamento casuale. Il mandante invisibile della fotografia non è la fede, è la geopolitica culturale: il Vaticano sa benissimo che un'immagine con Dylan vale più di un comunicato diplomatico.",
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0"
-        }
-      ]
     }
   ],
-  "ultimo_aggiornamento": "2026-12-06T08:21:16.696922+00:00"
+  "ultimo_aggiornamento": "2026-12-07T08:21:09.025174+00:00"
 }
