@@ -1,28 +1,28 @@
 {
-  "generato": "2026-12-07T12:31:17.507609+00:00",
+  "generato": "2026-12-07T18:31:23.059756+00:00",
   "item": [
-    {
-      "sottocategoria": "Combattimento",
-      "tipo": "notizia",
-      "titolo": "F1: show di Verstappen ad Abu Dhabi chiude il 2026, terzo Antonelli",
-      "link": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/06/f1-verstappen-vince-a-abu-dhabi-nellultimo-gp-terzo-antonelli-_eb96c66a-47af-454d-8a51-bdd0b2e88f81.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-06"
-    },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Usa, Russia e tanta Italia",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/nuoto/mondiali-nuoto/2026/12/07-153117376/usa_russia_e_tanta_italia/",
-      "fonte": "Corriere dello Sport — Altri sport",
+      "titolo": "Provaci ancora, Leo! Alle Hawaii l’ultimo capitolo del mondiale Wsl. L'azzurro in corsa per il titolo...",
+      "link": "https://www.gazzetta.it/Sport-Vari/07-12-2026/provaci-ancora-leo-alle-hawaii-l-ultimo-capitolo-del-mondiale-wsl.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-07"
+    },
+    {
+      "sottocategoria": "Combattimento",
+      "tipo": "notizia",
+      "titolo": "Pugilato: World Boxing Cup 2027 dal 15 al 23 febbraio in Messico",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/07/pugilato-world-boxing-cup-2027-dal-15-al-23-febbraio-in-messico_7f27ec78-383f-475e-8627-87b2f97ac342.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-07"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Volley, tutto sulla Champions League al via: Perugia difende il titolo, l'esordio di Verona, il derby",
-      "link": "https://www.gazzetta.it/Volley/storie/07-12-2026/champions-league-perugia-difende-il-titolo-l-esordio-di-verona-e-il-derby/italia-ancora-regina.shtml",
-      "fonte": "Gazzetta — Volley",
+      "titolo": "Perché la bocca del rugbista Sam Riley si illumina? Spieghiamo il video virale",
+      "link": "https://video.gazzetta.it/rugby/video-paradenti-luminosi-rugby-ecco-cosa-sono-gli-instrumented-mouthguards/c0eb2cea-a483-4029-bdd8-38f1c3c32xlk",
+      "fonte": "Gazzetta — Rugby",
       "data_evento": "2026-12-07"
     },
     {
@@ -36,15 +36,15 @@
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Kyrgios ci ricasca: ubriaco, insulta Bouchard e si prende uno schiaffo. Cash: \"Preoccupante\"",
-      "link": "https://www.gazzetta.it/Tennis/ATP/07-12-2026/kyrgios-ubriaco-insulta-eugenie-bouchard-e-litiga-con-pat-cash.shtml",
-      "fonte": "Gazzetta — Tennis",
+      "titolo": "Next gen Atp Finals: Basile il primo a scendere in campo mercoledì",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/07/next-gen-atp-finals-basile-il-primo-a-scendere-in-campo-mercoledi_89c217b5-ee85-452b-9220-01ddb4bf8ea7.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-07"
     },
     {
       "sottocategoria": "Mente e nicchia",
       "tipo": "notizia",
-      "titolo": "LIVE Gukesh-Sindarov, Mondiale scacchi 2026 in DIRETTA: l’uzbeko per il colpo quasi definitivo, l’indiano per il recupero",
+      "titolo": "LIVE Gukesh-Sindarov, Mondiale scacchi 2026 in DIRETTA: posizione pari dopo la 40a, ma estremamente tesa!",
       "link": "https://www.oasport.it/2026/12/live-gukesh-sindarov-mondiale-scacchi-2026-in-diretta-luzbeko-per-il-colpo-quasi-definitivo-lindiano-per-il-recupero/",
       "fonte": "OA Sport — Scacchi",
       "data_evento": "2026-12-07"
@@ -52,8 +52,8 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Sci alpino, le favorite per la Coppa del Mondo di discesa: Sofia Goggia tornerà ad essere della partita?",
-      "link": "https://www.oasport.it/2026/12/sci-alpino-le-favorite-per-la-coppa-del-mondo-di-discesa-sofia-goggia-tornera-ad-essere-della-partita/",
+      "titolo": "Snowboard, Marilù Poluzzi e Ian Matteoli guidano il quartetto azzurro convocato per lo slopestyle di Breckenridge",
+      "link": "https://www.oasport.it/2026/12/snowboard-marilu-poluzzi-e-ian-matteoli-guidano-il-quartetto-azzurro-convocato-per-lo-slopestyle-di-breckenridge/",
       "fonte": "OA Sport — Sport invernali",
       "data_evento": "2026-12-07"
     },
