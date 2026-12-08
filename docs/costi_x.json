@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-08",
+      "slug": "le-pen-atreju-spacca-centrodestra-tajani-salvini",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-08",
       "slug": "trump-minaccia-stop-aiuti-ucraina-shutdown",
       "categoria": "Politica Internazionale",
       "evidenza": true,
