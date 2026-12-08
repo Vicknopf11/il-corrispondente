@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-08",
+      "slug": "musica-wellness-streaming-onde-pioggia-rumore-bianco",
+      "categoria": "Wellness",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-08",
       "slug": "nvidia-congresso-donazione-25-milioni-chip-cina-indagini",
       "categoria": "AI",
       "evidenza": false,
