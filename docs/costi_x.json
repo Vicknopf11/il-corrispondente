@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-08",
+      "slug": "trump-minaccia-stop-aiuti-ucraina-shutdown",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-07",
       "slug": "prima-scala-2026-otello-verdi-rai-diretta",
       "categoria": "Cultura",
