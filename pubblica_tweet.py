@@ -260,6 +260,10 @@ def main() -> None:
             json.dump(coda, f, ensure_ascii=False, indent=2)
         logga_costo_x(coda, prossimo, con_url=bool(url_da_usare))
         pubblica_su_telegram(prossimo["testo"], prossimo.get("url"))
+        from pubblica_bluesky import pubblica_su_bluesky
+        pubblica_su_bluesky(prossimo["testo"], prossimo.get("url"), coda.get("data"),
+                            prossimo.get("slug"),
+                            percorso_immagine_og(coda.get("data"), prossimo.get("slug")))
     else:
         sys.exit(1)
 
