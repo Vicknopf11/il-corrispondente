@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-08",
+      "slug": "mondiale-scacchi-2026-gukesh-sindarov-partita-12",
+      "categoria": "Sport",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-08",
       "slug": "stellantis-mirafiori-turno-unico-330-interinali",
       "categoria": "Economia",
       "evidenza": false,
