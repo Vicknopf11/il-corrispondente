@@ -1,6 +1,457 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-08",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Trump minaccia di tagliare gli aiuti all'Ucraina in caso di shutdown",
+          "slug": "trump-minaccia-stop-aiuti-ucraina-shutdown",
+          "tag": [
+            "ucraina",
+            "usa",
+            "shutdown",
+            "hegseth"
+          ],
+          "evidenza": true,
+          "fonte": "Wall Street Journal / Sky TG24",
+          "cerca_url": "https://www.google.com/search?q=Hegseth+stop+aiuti+Ucraina+shutdown+dicembre+2026",
+          "post_x": "Trump minaccia di fermare gli aiuti all'Ucraina se il Congresso non trova i soldi entro l'11 dicembre. Zelensky vola a Helsinki. Nel frattempo Putin non risponde al telefono. La pace si negozia così. 🕊️",
+          "post_sito": "A tre giorni dalla scadenza dell'11 dicembre per il rifinanziamento federale, Trump ha minacciato via social di sospendere gli aiuti a Kiev e ritirare le truppe Usa dalla Nato se il Congresso non eviterà lo shutdown — mentre il Wall Street Journal rivelava che il segretario alla Difesa Hegseth aveva già preparato il documento operativo. Zelensky, nel frattempo, vola a Helsinki per un vertice sulla sicurezza e Londra annuncia nuovi missili Storm Shadow a partire da gennaio. Il paradosso è che l'Ucraina come leva di politica interna americana non è una novità: il finanziamento bellico ha sempre viaggiato in tandem con i giochi di bilancio del Congresso. Vale la pena chiedersi chi trae vantaggio dall'incertezza prolungata: i contractor della difesa che vendono armi a prescindere dall'esito, e le banche che finanziano il debito di guerra di entrambe le parti. Putin che «non risponde al telefono», come ha dichiarato Rutte, completa il quadro: si combatte sul campo e si tratta nei mercati finanziari.",
+          "fatti": [
+            {
+              "testo": "Trump ha minacciato sui social di sospendere gli aiuti all'Ucraina e ritirare le truppe americane dalla Nato in caso di shutdown federale, con scadenza l'11 dicembre.",
+              "fonte": "FocusAmerica / Wall Street Journal",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-martedi-8-dicembre-2026/"
+            },
+            {
+              "testo": "Il Wall Street Journal scrive di una bozza di documento di Hegseth che prevede lo stop agli aiuti in Ucraina e il ritiro di migliaia di soldati Usa dall'Europa in caso di mancato accordo sul bilancio.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/08/guerra-ucraina-russia-ultime-notizie-diretta"
+            },
+            {
+              "testo": "Zelensky è in Finlandia per un vertice internazionale sulla sicurezza.",
+              "fonte": "Appia News",
+              "url": "https://appianews.it/le-prime-pagine-di-martedi-8-dicembre-2026/"
+            },
+            {
+              "testo": "Il Regno Unito fornirà all'Ucraina nuovi missili Storm Shadow a partire da gennaio.",
+              "fonte": "Appia News",
+              "url": "https://appianews.it/le-prime-pagine-di-martedi-8-dicembre-2026/"
+            },
+            {
+              "testo": "Il segretario generale della Nato Rutte ha dichiarato che Putin non risponde al telefono e non ci sono negoziati in corso.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/08/guerra-ucraina-russia-ultime-notizie-diretta"
+            }
+          ],
+          "incerto": [
+            "Non è confermato se il documento di Hegseth sia una bozza operativa definitiva o un esercizio di pianificazione interna.",
+            "Non è noto se il Congresso raggiungerà un accordo prima dell'11 dicembre per evitare lo shutdown."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "distrazione utile"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La posizione dell'amministrazione Trump",
+              "testo": "L'amministrazione americana utilizza la minaccia di taglio degli aiuti all'Ucraina come leva nella trattativa interna sul bilancio federale. La scadenza dell'11 dicembre costringe il Congresso a trovare un accordo sul rifinanziamento del governo, e la posta ucraina è presentata come una conseguenza automatica del mancato accordo, non come una scelta politica deliberata. Il segretario alla Difesa Hegseth avrebbe già predisposto i documenti operativi per lo scenario di shutdown."
+            },
+            {
+              "etichetta": "La posizione di Zelensky e dei suoi alleati europei",
+              "testo": "Zelensky è impegnato a consolidare il sostegno europeo mentre quello americano appare incerto. Il vertice sulla sicurezza in Finlandia e i nuovi impegni britannici sui missili Storm Shadow fanno parte di una strategia per diversificare i canali di approvvigionamento militare e ridurre la dipendenza dagli Usa. Londra ha ribadito che non riconoscerà mai l'annessione russa della Crimea, segnando una posizione più rigida rispetto a quella negoziale di Washington."
+            },
+            {
+              "etichetta": "Il nodo del negoziato con Mosca",
+              "testo": "Il Cremlino ha escluso nuovi colloqui con l'Ucraina entro la fine dell'anno. Il segretario generale della Nato Rutte ha confermato che Putin non risponde al telefono. Questa posizione di attesa russa può essere letta come un calcolo strategico: aspettare che l'incertezza americana indebolisca la posizione negoziale ucraina prima di sedersi a qualsiasi tavolo."
+            },
+            {
+              "etichetta": "Le implicazioni per l'Europa",
+              "testo": "Un'eventuale riduzione o interruzione degli aiuti americani sposterebbe sull'Europa — già sotto pressione fiscale — l'onere del sostegno militare a Kiev. I paesi Nato europei si troverebbero a dover decidere rapidamente se colmare il vuoto lasciato dagli Usa, in un contesto in cui le proprie capacità industriali di difesa sono ancora in fase di ricostruzione dopo decenni di sottoinvestimento."
+            }
+          ],
+          "implicazioni": "Se lo shutdown si verificasse e gli aiuti venissero sospesi anche solo temporaneamente, l'Ucraina si troverebbe a operare con riserve ridotte in un momento in cui la Russia mantiene pressione sul fronte orientale. L'Europa dovrebbe valutare con urgenza meccanismi alternativi di finanziamento militare, mentre la credibilità degli impegni Nato verrebbe messa alla prova. Un accordo di bilancio al Congresso prima dell'11 dicembre resta lo scenario più probabile, ma la sua stessa messa in discussione ha già prodotto effetti politici: ha mostrato che gli aiuti all'Ucraina sono negoziabili come qualsiasi altra voce di spesa.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Le Pen ad Atreju spacca il centrodestra: Tajani contro Salvini",
+          "slug": "le-pen-atreju-spacca-centrodestra-tajani-salvini",
+          "tag": [
+            "atreju",
+            "le-pen",
+            "tajani",
+            "salvini"
+          ],
+          "evidenza": false,
+          "fonte": "Il Post / Sky TG24",
+          "cerca_url": "https://www.google.com/search?q=Le+Pen+Atreju+Tajani+Salvini+centrodestra+dicembre+2026",
+          "post_x": "Marine Le Pen parla ad Atreju, festa di FdI, e il governo italiano implode. Tajani: «Rischio per l'Europa». Salvini: «Maggioranza diversa a Bruxelles». Meloni: silenzio. Il tutto nella stessa coalizione. 🍿",
+          "post_sito": "Marine Le Pen è intervenuta ad Atreju, la kermesse annuale di Fratelli d'Italia al Circo Massimo, raccogliendo applausi convinti dalla platea. Tajani ha risposto con rara nettezza — «se vince lei la tenuta dell'Europa è a rischio» — mentre Salvini ha rilanciato: «Una maggioranza diversa a Bruxelles è possibile». Meloni ha scelto di non replicare pubblicamente. La scena rivela la struttura profonda del centrodestra italiano: tre poli con tre referenti europei diversi, tenuti insieme dall'unica cosa che conta davvero, il potere di governo. La domanda che nessuno pone è perché Fratelli d'Italia abbia invitato Le Pen sulla stessa scena dove si discute di Europa, difesa e posizionamento atlantico: un segnale ai propri elettori, alla destra europea, o una mossa per logorare Tajani in vista di future redistribuzioni di peso nella coalizione? Dietro la lite sull'ospite c'è una guerra di posizionamento che nulla ha a che fare con i valori dichiarati.",
+          "fatti": [
+            {
+              "testo": "Marine Le Pen ha parlato ad Atreju, la manifestazione annuale di Fratelli d'Italia a Roma al Circo Massimo, ricevendo applausi.",
+              "fonte": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/08/le-prime-pagine-di-oggi-4757"
+            },
+            {
+              "testo": "Il ministro degli Esteri Tajani ha dichiarato che se Le Pen vince le presidenziali francesi «la tenuta dell'Europa è a rischio» e ha invitato il leader dei Popolari spagnoli Feijóo al consiglio nazionale di Forza Italia.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-8-dicembre-2026/"
+            },
+            {
+              "testo": "Salvini ha replicato a Tajani affermando che «una maggioranza diversa a Bruxelles è possibile».",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/08/prime-pagine-quotidiani-oggi-8-dicembre"
+            },
+            {
+              "testo": "Meloni ha scelto di non replicare pubblicamente alle dichiarazioni di Tajani.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-8-dicembre-2026/"
+            }
+          ],
+          "incerto": [
+            "Non è noto come evolverà il posizionamento di Meloni rispetto alla frattura interna sulla questione Le Pen."
+          ],
+          "meccanismi": [
+            "doppio standard"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Stellantis taglia Mirafiori: turno unico e 330 interinali a casa",
+          "slug": "stellantis-mirafiori-turno-unico-330-interinali",
+          "tag": [
+            "stellantis",
+            "mirafiori",
+            "automotive",
+            "lavoro"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano / Quattroruote",
+          "cerca_url": "https://www.google.com/search?q=Stellantis+Mirafiori+turno+unico+330+interinali+gennaio+2027",
+          "post_x": "Stellantis non rinnova 330 contratti interinali a Mirafiori e da gennaio 2027 passa a un turno solo. Tutti under 30. A Natale. La Fiat 500 ibrida non tira. Il futuro dell'auto italiano si chiama «cassa integrazione». ⚙️",
+          "post_sito": "Stellantis ha annunciato che da gennaio 2027 le carrozzerie di Mirafiori lavoreranno su un solo turno, con la conseguente mancata conferma di 330 contratti di lavoratori interinali, quasi tutti under 30, assunti a fine gennaio 2026. La motivazione ufficiale è la domanda debole per la Fiat 500 elettrica e ibrida e la carenza di componenti. Vale chiedersi però quale parte della filiera beneficia della flessibilità contrattuale che scarica sui più giovani l'intera variabilità del ciclo produttivo. Il Superbonus ha impegnato oltre 20 miliardi di crediti, il governo ha promesso 600 milioni in più per la sanità, Giorgetti avverte che pagheremo 14 miliardi di interessi in più sul debito — e Mirafiori, simbolo dell'industria italiana del Novecento, entra nel 2027 come «una media azienda», come ha definito la situazione Fim-Cisl.",
+          "fatti": [
+            {
+              "testo": "Stellantis ha comunicato ai sindacati che da gennaio 2027 la produzione delle carrozzerie di Mirafiori sarà organizzata su un solo turno di lavoro.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/07/stellantis-mirafiori-turno-interinali-notizie/8595240/"
+            },
+            {
+              "testo": "Non saranno rinnovati i contratti di 330 lavoratori interinali under 30 assunti a fine gennaio 2026, i cui contratti scadono entro fine dicembre.",
+              "fonte": "Quattroruote",
+              "url": "https://www.quattroruote.it/news/industria-finanza/2026/12/07/stellantis_mirafiori.html"
+            },
+            {
+              "testo": "La Fiom di Torino ha denunciato il taglio come una pessima notizia prima di Natale e ha promosso un presidio di protesta davanti alla Porta 2 di Mirafiori.",
+              "fonte": "ClubAlfa",
+              "url": "https://www.clubalfa.it/612195-stellantis-mirafiori-torna-a-un-solo-turno-330-contratti-interinali-senza-rinnovo"
+            },
+            {
+              "testo": "Stellantis cita domanda debole e carenza di componenti come ragioni della riorganizzazione; i sindacati sostengono che la causa reale è l'insufficienza dei volumi della Fiat 500.",
+              "fonte": "Agenzia Nova",
+              "url": "https://www.agenzianova.com/news/stellantis-a-mirafiori-330-interinali-non-confermati-e-a-gennaio-2027-si-parte-con-un-solo-turno/"
+            }
+          ],
+          "incerto": [
+            "Non è noto se Stellantis assegnerà a Mirafiori un nuovo modello produttivo nel 2027, condizione posta dai sindacati per garantire la continuità occupazionale."
+          ],
+          "meccanismi": [
+            "responsabilità diffusa",
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Mondiale scacchi 2026: Gukesh accorcia su Sindarov, oggi la partita 12 a Ginevra",
+          "slug": "mondiale-scacchi-2026-gukesh-sindarov-partita-12",
+          "tag": [
+            "scacchi",
+            "mondiale",
+            "gukesh",
+            "sindarov"
+          ],
+          "evidenza": false,
+          "fonte": "OA Sport / ChessBase",
+          "cerca_url": "https://www.google.com/search?q=Mondiale+scacchi+2026+Gukesh+Sindarov+partita+12+dicembre",
+          "post_x": "Il Mondiale di scacchi 2026 è vivo: Gukesh ha battuto Sindarov nell'11ª partita portandosi a 5-6. Oggi alle 15 la 12ª a Ginevra. Nessuna TV. Streaming gratuito su YouTube FIDE e Chess.com. 👑",
+          "post_sito": "La dodicesima partita del Campionato del Mondo di scacchi 2026 — Salesforce FIDE World Championship, disputato a Ginevra — si gioca oggi alle 15:00 italiane tra il campione in carica Gukesh Dommaraju (India) e lo sfidante Javokhir Sindarov (Uzbekistan). Dopo undici partite il punteggio è 6-5 a favore di Sindarov, ma Gukesh ha vinto l'undicesima con il Nero ribaltando un match che sembrava già avviato verso la chiusura. Vale la pena ricordare che Sindarov, nato l'8 dicembre 2005 — compie oggi 21 anni — era dato per favorito all'inizio grazie al suo rating FIDE di 2782. La partita è seguita in streaming gratuito sui canali YouTube ufficiali FIDE e Chess.com: uno sport che non ha bisogno di pacchetti a pagamento per regalare tensione autentica.",
+          "fatti": [
+            {
+              "testo": "Il match si disputa dal 24 novembre al 12 dicembre 2026 a Ginevra, Fondation Martin Bodmer, e prevede fino a 14 partite a cadenza classica.",
+              "fonte": "Scacchierando",
+              "url": "https://www.scacchierando.it/mondiale-2026/mondiale-2026-la-diretta/"
+            },
+            {
+              "testo": "Gukesh Dommaraju ha vinto la partita 11, la prima vittoria del campione nel match, portando il punteggio a 6-5 in favore di Sindarov.",
+              "fonte": "ChessBase India",
+              "url": "https://chessbase.in/news/world-championship-2026-game-11-report"
+            },
+            {
+              "testo": "La dodicesima partita è in programma oggi alle 15:00 italiane, con Gukesh che gioca con i pezzi bianchi; la diretta è disponibile in streaming gratuito su YouTube FIDE e Chess.com.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/gukesh-sindarov-oggi-8-dicembre-mondiale-scacchi-2026-orario-tv-programma-streaming/"
+            }
+          ],
+          "incerto": [
+            "L'esito della partita 12 e quindi la prosecuzione del match fino alla partita 14 non sono noti al momento della pubblicazione."
+          ],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Marigliano, 61enne ucciso durante una rapina: killer in fuga",
+          "slug": "marigliano-61enne-ucciso-rapina-killer-fuga",
+          "tag": [
+            "cronaca",
+            "napoli",
+            "omicidio",
+            "sicurezza"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano / Quotidiano Nazionale",
+          "cerca_url": "https://www.google.com/search?q=Marigliano+61enne+ucciso+rapina+dicembre+2026",
+          "post_x": "A Marigliano (NA) un uomo di 61 anni reagisce a una rapina e viene ucciso con due colpi di pistola. Il rapinatore fugge con la sua auto, ritrovata bruciata. L'assassino è ancora in fuga. 📰",
+          "post_sito": "Andrea Salvatore Menna, 61 anni, collaboratore scolastico di Palma Campania, è stato ucciso il 7 dicembre pomeriggio a Marigliano, in aperta campagna lungo la strada del Lagnuolo, quando ha reagito a un tentativo di rapina da parte di un uomo con il volto coperto. Il rapinatore ha esploso due colpi di pistola, si è dato alla fuga con l'auto della vittima — ritrovata in serata incendiata — e al momento non è stato identificato. Indagano i Carabinieri della stazione di Marigliano e il Nucleo investigativo di Castello di Cisterna, che hanno ascoltato come testimone la donna che si trovava in macchina con la vittima. La zona è in aperta campagna alla periferia del paese, vicino all'autostrada: i carabinieri non escludono la presenza di un complice. Il caso riaccende le discussioni sulla sicurezza nell'area vesuviana, dove la presenza capillare di criminalità organizzata definisce da decenni il contesto in cui episodi di questo tipo si sviluppano — senza che questo debba essere usato come spiegazione automatica di ogni singolo fatto, prima che le indagini facciano chiarezza.",
+          "fatti": [
+            {
+              "testo": "Andrea Salvatore Menna, 61 anni, originario di Carbonara di Nola, è stato ucciso il 7 dicembre 2026 intorno alle 15:45 in strada del Lagnuolo a Marigliano, in provincia di Napoli.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/07/omicidio-marigliano-rapina-sparatoria-notizie/8595637/"
+            },
+            {
+              "testo": "La vittima era a bordo della propria auto con una donna quando un individuo a volto coperto ha tentato di rapinarli; dopo la reazione dell'uomo, il rapinatore gli ha sparato due volte al petto uccidendolo sul colpo.",
+              "fonte": "Agro24",
+              "url": "https://www.agro24.it/2026/12/08/marigliano-rapina-finisce-nel-sangue-ucciso-a-colpi-di-pistola-un-61enne-di-carbonara-di-nola/"
+            },
+            {
+              "testo": "Il rapinatore è fuggito con l'auto della vittima, una Fiat Grande Punto, ritrovata in serata bruciata in via Sentino a Marigliano.",
+              "fonte": "Affaritaliani",
+              "url": "https://affaritaliani.it/cronache/marigliano-rapina-finisce-in-tragedia-il-ladro-spara-due-colpi-al-petto-a-un-61enne-e-lo-uccide-ora-il-killer-e-in-fuga.html"
+            },
+            {
+              "testo": "Le indagini sono affidate ai Carabinieri della stazione di Marigliano e al Nucleo investigativo di Castello di Cisterna; la donna testimone è stata ascoltata dagli inquirenti.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/07/omicidio-marigliano-rapina-sparatoria-notizie/8595637/"
+            }
+          ],
+          "incerto": [
+            "Il responsabile è ancora in fuga e non è stato identificato al momento della pubblicazione.",
+            "Non è ancora chiarito se il rapinatore abbia agito da solo o con un complice."
+          ],
+          "meccanismi": [
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Riprendono le ricerche del volo MH370 nell'Oceano Indiano",
+          "slug": "ricerche-mh370-ocean-infinity-oceano-indiano-2026",
+          "tag": [
+            "mh370",
+            "ocean-infinity",
+            "aviazione",
+            "oceano-indiano"
+          ],
+          "evidenza": false,
+          "fonte": "gCaptain / Aviation A2Z",
+          "cerca_url": "https://www.google.com/search?q=MH370+Ocean+Infinity+ricerche+riprendono+dicembre+2026",
+          "post_x": "Ocean Infinity ha ripreso le ricerche del volo MH370 nell'Oceano Indiano meridionale: 15.000 km² da scandagliare entro giugno 2027. Accordo «no find, no fee»: 70 milioni di dollari solo se trovano i resti. Dodici anni dopo. ✈️",
+          "post_sito": "Le ricerche del volo Malaysia Airlines MH370, scomparso l'8 marzo 2014 con 239 persone a bordo, sono riprese il 6 dicembre 2026 nell'Oceano Indiano meridionale, con la nave Armada 86-05 della società statunitense Ocean Infinity che ha lasciato Singapore il 22 novembre. L'accordo con il governo malese, stipulato nel marzo 2025, prevede un compenso di 70 milioni di dollari soltanto in caso di ritrovamento dei resti — un incentivo finanziario che vale la pena tenere a mente quando si valutano le dichiarazioni di stima delle probabilità di successo. L'area da coprire è di circa 15.000 chilometri quadrati nella zona meridionale dell'oceano: una porzione identificata attraverso una nuova analisi di dati satellitari, detriti recuperati e correnti marine. Ocean Infinity ha già cercato senza successo nel 2018 e nella fase 2025-2026; a marzo 2026 aveva annunciato ufficialmente la conclusione di quella fase, prima di riprendere le operazioni. La storia di MH370 è anche quella di cosa succede quando i dati esistono ma non parlano la stessa lingua: sistemi di tracciamento frammentati, giurisdizioni multiple, e una scatola nera che dopo dodici anni potrebbe non trasmettere più nulla.",
+          "fatti": [
+            {
+              "testo": "Le ricerche di MH370 sono riprese il 6 dicembre 2026 nell'Oceano Indiano meridionale, guidate da Ocean Infinity con la nave Armada 86-05 partita da Singapore il 22 novembre.",
+              "fonte": "gCaptain",
+              "url": "https://gcaptain.com/ocean-infinity-resumes-search-for-missing-malaysia-airlines-flight-mh370/"
+            },
+            {
+              "testo": "L'accordo tra il governo malese e Ocean Infinity prevede un compenso di 70 milioni di dollari solo in caso di ritrovamento dei resti, con scadenza al 30 giugno 2027.",
+              "fonte": "Aviation A2Z",
+              "url": "https://aviationa2z.com/index.php/2026/12/07/malaysia-airlines-mh370-search-resumes-in-indian-ocean/"
+            },
+            {
+              "testo": "L'area di ricerca copre circa 15.000 chilometri quadrati identificati attraverso nuove analisi di dati satellitari, detriti e correnti oceaniche.",
+              "fonte": "The Open Press",
+              "url": "https://theopenpress.in/article/mh370-search-resumes-ocean-infinity-new-tech-southern-indian-ocean"
+            },
+            {
+              "testo": "A marzo 2026 Ocean Infinity aveva annunciato la conclusione dell'ultima fase di ricerca senza aver trovato i resti del Boeing 777.",
+              "fonte": "Ocean Infinity",
+              "url": "https://oceaninfinity.com/news/conclusion-of-the-search-for-malaysian-airlines-flight-mh370/"
+            }
+          ],
+          "incerto": [
+            "Non è noto se questa nuova campagna di ricerca porterà al ritrovamento dei resti dell'aereo."
+          ],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Nvidia nel mirino del Congresso: donazione da 25 milioni, chip alla Cina e indagini in arrivo",
+          "slug": "nvidia-congresso-donazione-25-milioni-chip-cina-indagini",
+          "tag": [
+            "nvidia",
+            "intelligenza-artificiale",
+            "usa-cina",
+            "jensen-huang"
+          ],
+          "evidenza": false,
+          "fonte": "AGI / Internazionale / Notiziegeopolitiche",
+          "cerca_url": "https://www.google.com/search?q=Nvidia+Jensen+Huang+Congresso+donazione+25+milioni+Casa+Bianca+chip+Cina",
+          "post_x": "Nvidia ha donato 25 milioni alla sala da ballo di Trump. Poco dopo ha ottenuto il via libera a vendere chip H200 alla Cina. Huang dice che non lo sapeva. I democratici aprono un'indagine. La governance dell'AI si chiama così. 🎰",
+          "post_sito": "Il consulente legale di Nvidia Tim Teter ha lasciato il Congresso con più domande aperte di quante ne avesse chiuse: secondo fonti democratiche citate da Reuters e AGI, Jensen Huang avrebbe confermato al Congresso che la donazione di 25 milioni di dollari versata da Nvidia per la sala da ballo della Casa Bianca di Trump è stata sollecitata direttamente dall'amministrazione — e sarebbe avvenuta poco prima che la stessa amministrazione autorizzasse la vendita alla Cina dei chip avanzati H200. Il vicepresidente Vance aveva telefonato al board di Nvidia per ottenere il reintegro di Huang dopo le dimissioni di novembre. La Casa Bianca non ha risposto. I democratici, che a gennaio assumeranno il controllo di entrambe le camere, hanno già annunciato indagini approfondite. Il quadro che emerge non è una storia di spionaggio — il sospetto sui legami di Alice Huang con l'intelligence cinese non è ancora provato — ma una storia di potere economico e politico che si intrecciano attorno alla tecnologia più contesa del decennio: i semiconduttori avanzati per l'addestramento dei modelli AI.",
+          "fatti": [
+            {
+              "testo": "Nvidia ha versato 25 milioni di dollari per il progetto della nuova sala da ballo della Casa Bianca di Trump; Huang ha confermato al Congresso che la donazione è stata sollecitata dall'amministrazione.",
+              "fonte": "La Voce d'Italia",
+              "url": "https://lavoceditalia.com/2026/12/02/847153/usa-cina-12-ore-audizione-huang-lasciano-piu-dubbi-che-risposte/"
+            },
+            {
+              "testo": "La donazione di Nvidia da 25 milioni di dollari sarebbe avvenuta poco prima che l'amministrazione Trump autorizzasse la vendita dei chip avanzati H200 di Nvidia alla Cina.",
+              "fonte": "Internazionale / Reuters",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/nvidia-s-huang-says-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative"
+            },
+            {
+              "testo": "Il vicepresidente Vance aveva telefonato al consiglio di amministrazione di Nvidia per convincerlo a reintegrare Huang dopo le sue dimissioni del 12 novembre 2026.",
+              "fonte": "Investing.com",
+              "url": "https://it.investing.com/news/stock-market-news/la-testimonianza-di-huang-segna-linizio-di-unindagine-approfondita-su-nvidia-3671706"
+            },
+            {
+              "testo": "Il senatore democratico Blumenthal ha annunciato un'indagine per verificare se l'amministrazione abbia concesso a Nvidia politiche di esportazione favorevoli in cambio della donazione.",
+              "fonte": "FocusAmerica",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-martedi-8-dicembre-2026/"
+            }
+          ],
+          "incerto": [
+            "I presunti legami di Alice Huang con l'intelligence cinese non sono stati provati; la Cina ha respinto le accuse.",
+            "Non è confermato se l'autorizzazione alla vendita degli H200 alla Cina sia stata influenzata dalla donazione di Nvidia."
+          ],
+          "meccanismi": [
+            "mandante invisibile",
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "La musica wellness conquista lo streaming: onde, pioggia e rumore bianco come «prescrizione»",
+          "slug": "musica-wellness-streaming-onde-pioggia-rumore-bianco",
+          "tag": [
+            "wellness",
+            "streaming",
+            "musica",
+            "benessere"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA",
+          "cerca_url": "https://www.google.com/search?q=musica+wellness+streaming+pioggia+onde+rumore+bianco+2026",
+          "post_x": "Suoni di pioggia, onde del mare e rumore bianco sono tra i contenuti più ascoltati sulle piattaforme streaming. Il Global Wellness Institute: «un business molto più grande di quanto si pensi». Il benessere non è gratis, ma fa finta di esserlo. 🌊",
+          "post_sito": "Il Global Wellness Institute californiano documenta la crescita esplosiva della «wellness music»: playlist di suoni ambientali — pioggia, onde, rumori bianchi, persino il rumore della lavatrice — che figurano tra i contenuti più ascoltati su Apple Music e sulle principali piattaforme di streaming. Il fenomeno non è innocuo: dietro ogni playlist «Sleep Sounds» c'è un ecosistema industriale che monetizza il disagio e l'insonnia di chi cerca un rifugio sonoro. Il cantautore Jon Batiste, con il Mount Sinai di New York, ha proposto un modello di «musica sociale come prescrizione» per chi soffre di depressione. L'idea che la musica possa fare bene è antica quanto l'umanità; l'idea che vadano venduti pacchetti di suoni anonimi al posto della musica stessa è invece un'invenzione recente e molto redditizia. Chi ci guadagna? Le piattaforme, che riducono i costi di licensing su contenuti prodotti in automatico o quasi, e l'industria del benessere, che vale oltre due miliardi di euro solo in Romagna secondo il Wellness Valley Report 2026.",
+          "fatti": [
+            {
+              "testo": "Secondo il Global Wellness Institute (GWI), il fenomeno delle playlist ambientali — pioggia, onde, rumori bianchi — rappresenta «un business molto più grande di quanto si pensi» ed è tra i contenuti più ascoltati sulle piattaforme di streaming.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_lifestyle/notizie/beauty_fitness/2026/12/06/pioggia-onde-e-rumore-bianco-la-musica-wellness-conquista-lo-streaming_8bd06d22-aa7a-4bdb-9b1d-be3b69215ce3.html"
+            },
+            {
+              "testo": "Il cantautore Jon Batiste e il Louis Armstrong Center for Music and Medicine del Mount Sinai hanno sviluppato un modello di «musica sociale come prescrizione» per il mantenimento del benessere.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_lifestyle/notizie/beauty_fitness/2026/12/06/pioggia-onde-e-rumore-bianco-la-musica-wellness-conquista-lo-streaming_8bd06d22-aa7a-4bdb-9b1d-be3b69215ce3.html"
+            },
+            {
+              "testo": "Il Wellness Valley Report 2026, elaborato dall'Osservatorio Wellness dell'Emilia-Romagna, stima che il settore wellness in Romagna valga oltre due miliardi di euro, con una crescita dell'86% dal 2011 al 2024.",
+              "fonte": "ANSA / Il Sole 24 Ore",
+              "url": "https://www.ansa.it/ansacom/notizie/emiliaromagna/2026/11/26/in-romagna-il-settore-wellness-e-cresciuto-dell86-vale-oltre-2-miliardi_59beb550-3de8-48fd-8324-b522734f2300.html"
+            }
+          ],
+          "incerto": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Prima della Scala, l'Otello fischiato e Liliana Segre contestata in piazza",
+          "slug": "prima-scala-otello-liliana-segre-contestata",
+          "tag": [
+            "scala",
+            "opera",
+            "liliana-segre",
+            "pro-palestina"
+          ],
+          "evidenza": false,
+          "fonte": "Il Giorno / Il Fatto Quotidiano / Adnkronos",
+          "cerca_url": "https://www.google.com/search?q=Prima+Scala+2026+Otello+Liliana+Segre+contestata+pro+Palestina",
+          "post_x": "Prima della Scala: 10 minuti di applausi all'Otello, fischi al regista Michieletto. Fuori, 200 manifestanti pro-Palestina contestano Liliana Segre. Dentro, il pubblico degli abiti da sera. Due Italie che non si parlano da un palco di velluto. 🎭",
+          "post_sito": "Il Teatro alla Scala ha inaugurato la stagione 2026-2027 con l'Otello di Giuseppe Verdi diretto dal maestro Myung-Whun Chung con la regia di Damiano Michieletto: dieci minuti di applausi finali, ma fischi per il regista e il tenore protagonista Brian Jadge. All'esterno circa 200 manifestanti — sindacati di base, centri sociali, collettivi studenteschi e attivisti pro-Palestina — hanno contestato la senatrice a vita Liliana Segre, testimone della Shoah, presente nel palco centrale al posto del presidente Mattarella impegnato in un viaggio ufficiale. Un attivista ha pronunciato una frase che ha scatenato reazioni bipartisan. Il nodo politico è duplice: la Prima della Scala è uno degli eventi più mediatizzati dell'anno italiano, e la sua scena — chi siede in palco reale, chi fischia fuori — è da decenni uno specchio delle tensioni del paese. La contestazione a Segre ha eclissato ogni discussione sull'opera stessa e ha offerto a varie parti politiche l'occasione per una indignazione a basso costo: chi difende la senatrice, chi usa l'episodio per il ddl antisemitismo, chi accusa il movimento pro-Palestina. Il risultato è che nessuno parla di Verdi.",
+          "fatti": [
+            {
+              "testo": "Il Teatro alla Scala ha inaugurato la stagione 2026-2027 il 7 dicembre con l'Otello di Giuseppe Verdi, con la direzione del maestro Myung-Whun Chung e la regia di Damiano Michieletto; i saluti finali hanno ricevuto circa 10 minuti di applausi ma anche fischi per il regista e il tenore Brian Jadge.",
+              "fonte": "Il Giorno",
+              "url": "https://www.ilgiorno.it/milano/cronaca/prima-scala-otello-teatro-diretta-ospiti-proteste-lgrw7bf4"
+            },
+            {
+              "testo": "All'esterno del teatro circa 200 manifestanti tra sindacati di base, centri sociali, collettivi studenteschi e attivisti pro-Palestina hanno contestato la presenza della senatrice a vita Liliana Segre nel palco reale.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/cronaca/prima-scala-otello-proteste-sindacati-piazza_2sks8iggFCdAGkVC5oGDdb"
+            },
+            {
+              "testo": "Un attivista pro-Palestina ha dichiarato in piazza che al posto di Segre «ci metterei un palestinese»; la senatrice ha ricevuto un lungo applauso all'interno del teatro.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/07/contestazione-segre-prima-scala-polemiche-notizie/8595922/"
+            },
+            {
+              "testo": "Il deputato di FdI Federico Mollicone ha dichiarato che la contestazione dimostra la necessità del ddl antisemitismo.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/07/contestazione-segre-prima-scala-polemiche-notizie/8595922/"
+            }
+          ],
+          "incerto": [],
+          "meccanismi": [
+            "distrazione utile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 138,
+        "fatti_proposti": 35,
+        "fatti_scartati": 0,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-07",
       "post": [
         {
@@ -11508,193 +11959,7 @@
           "redattore": "Il Letterato 1.0"
         }
       ]
-    },
-    {
-      "data": "2026-11-08",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Midterm USA: i Democratici riprendono il Congresso, Trump risponde con le indagini",
-          "slug": "midterm-usa-democratici-congresso-trump-indagini",
-          "tag": [
-            "usa",
-            "midterm",
-            "trump",
-            "democratici"
-          ],
-          "evidenza": false,
-          "fonte": "focusamerica.it",
-          "cerca_url": "https://www.google.com/search?q=midterm+USA+2026+democratici+conquistano+Congresso+Trump+indagini",
-          "post_x": "I Dem prendono Camera e Senato, Trump chiede al DoJ di indagarli. La democrazia americana: il perdente processa chi ha vinto. Nuovo. #Midterm2026",
-          "post_sito": "I Democratici conquistano Camera e Senato nelle elezioni di midterm americane, e Donald Trump risponde chiedendo al Dipartimento di Giustizia di aprire indagini sugli avversari, definendo «estorsione al massimo livello» qualsiasi tentativo di controllo parlamentare sull'esecutivo. Il coro mediatico celebra la «vittoria della democrazia», ma tace su una domanda strutturale: in un sistema in cui il presidente uscente usa la magistratura federale come arma elettorale contro l'opposizione, cosa resta della separazione dei poteri? Chi ci guadagna concretamente dal caos permanente sono i fondi speculativi che vivono di volatilità, le industrie della difesa che prosperano nell'incertezza geopolitica e — sul piano interno — entrambi i partiti, che raccolgono donazioni record proprio quando lo scontro è più aspro. Il contesto rimosso è che questa dinamica di criminalizzazione del rivale non è un'invenzione di Trump: risale almeno all'era Clinton, è stata amplificata da Obama con le intercettazioni ai giornalisti e perfezionata come metodo da entrambi gli schieramenti. La novità è solo la mancanza di qualsiasi pudore nel dirlo ad alta voce.",
-          "editoriale": false,
-          "redattore": "Il Corrispondente Estero 1.0"
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Hacker filorussi nel dark web: i dati di Tajani, Lo Voi e della Galleria del Brennero",
-          "slug": "hacker-filorussi-dark-web-tajani-brennero",
-          "tag": [
-            "cyberattacchi",
-            "guerra-ibrida",
-            "tajani",
-            "russia"
-          ],
-          "evidenza": true,
-          "fonte": "Corriere della Sera / La Stampa",
-          "cerca_url": "https://www.google.com/search?q=hacker+filorussi+dark+web+Tajani+Brennero+novembre+2026",
-          "post_x": "Tajani nel dark web, dati del Brennero violati. «Guerra ibrida», tuonano tutti. Curioso che colpisca proprio chi chiedeva più fondi per la difesa. Chi ci guadagna? #GuerraIbrida",
-          "post_sito": "I dati personali del ministro Tajani, del procuratore Lo Voi e delle infrastrutture della Galleria di Base del Brennero finiscono nel dark web in un'operazione attribuita al gruppo filorusso NoName057(16). Tajani chiede di portare il dossier al G7, Meloni esprime «grande preoccupazione» e il Corriere apre con «Hacker, taglia sugli italiani». Il coro è compatto: c'è un aggressore, siamo le vittime. Quello che il racconto dominante non dice è che la narrativa della «guerra ibrida» fa comodo a chi ha interesse ad aumentare i budget per la cybersicurezza — un comparto in fortissima espansione, con contractor privati che orbitano intorno ai ministeri della Difesa di tutta Europa. Il beneficio taciuto è anche politico: un attacco esterno cementa la coesione interna, e permette di seppellire sotto l'allarme sicurezza notizie meno comode, come la partita ancora aperta sulla presidenza dell'Anac. Tutto ciò non significa che l'attacco non sia reale — significa chiedersi anche chi lo usa, e come.",
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione del governo",
-              "testo": "Il ministro Tajani ha denunciato la pubblicazione dei propri dati personali nel dark web, attribuita al gruppo filorusso NoName057(16), che dal 26 ottobre avrebbe pubblicato informazioni su diciotto persone considerate ostili alla Federazione Russa. L'attacco ha colpito anche le infrastrutture della società della Galleria di Base del Brennero. Tajani ha chiesto che il dossier venga portato al prossimo G7 e ha ricevuto la solidarietà della premier Meloni. L'intelligence europea sta approfondendo i possibili collegamenti con gruppi vicini all'area russa, ma le indagini non hanno ancora stabilito se dietro i diversi episodi esista un'unica regia."
-            },
-            {
-              "etichetta": "Il quadro geopolitico",
-              "testo": "La pressione informatica sull'Europa si inserisce in un contesto più ampio di guerra ibrida documentata almeno dal 2022, che comprende attacchi alle infrastrutture critiche, campagne di disinformazione e azioni di destabilizzazione. L'Italia è esposta in quanto membro NATO e fornitore di sostegno all'Ucraina. Il fatto che nel mirino siano finiti sia esponenti politici sia infrastrutture strategiche come il Brennero — arteria fondamentale per i commerci europei — indica un'azione coordinata su più livelli, non episodi isolati."
-            },
-            {
-              "etichetta": "Il nodo della cybersicurezza pubblica",
-              "testo": "L'incidente riapre il dibattito sulle vulnerabilità delle infrastrutture digitali italiane e sulla capacità dell'Agenzia per la Cybersicurezza Nazionale di garantire protezione adeguata. I sindacati e alcuni esperti del settore segnalano da tempo carenze strutturali nei protocolli di sicurezza delle pubbliche amministrazioni. La risposta istituzionale — portare il dossier al G7 — è una mossa diplomatica di lungo periodo che non risponde all'urgenza di proteggere dati già compromessi."
-            },
-            {
-              "etichetta": "Chi trae vantaggio dall'allarme",
-              "testo": "Ogni grande campagna di attacchi informatici produce un effetto secondario documentato: l'accelerazione degli investimenti in cybersicurezza da parte dei governi colpiti. Il settore privato della sicurezza informatica — dai grandi contractor della difesa alle società di threat intelligence — beneficia strutturalmente dell'escalation nella percezione del rischio. Questo non significa che l'allarme sia strumentale, ma che la risposta pubblica tende a privilegiare soluzioni costose e visibili rispetto a interventi strutturali sulla formazione e sui protocolli interni alle amministrazioni."
-            }
-          ],
-          "implicazioni": "Se le indagini confermassero una regia unitaria dietro gli attacchi, l'Italia potrebbe invocare l'articolo 5 del Trattato NATO per gli attacchi cibernetici, aprendo uno scenario diplomatico inedito. Sul piano interno, l'episodio potrebbe accelerare l'iter del disegno di legge sulla cybersicurezza attualmente in discussione al Parlamento e rafforzare le richieste di aumento del budget dell'Agenzia per la Cybersicurezza Nazionale. Per i singoli cittadini colpiti dalla pubblicazione dei dati, restano aperte le questioni sulla responsabilità degli enti che detenevano quelle informazioni.",
-          "redattore": "Il Bastian Contrario 1.0"
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Fine dello sconto sul gasolio: da oggi 4,9 centesimi in più al litro senza proroga",
-          "slug": "fine-sconto-accise-gasolio-8-novembre-2026",
-          "tag": [
-            "carburanti",
-            "accise",
-            "gasolio",
-            "manovra"
-          ],
-          "evidenza": false,
-          "fonte": "Il Sole 24 Ore / Open",
-          "cerca_url": "https://www.google.com/search?q=stop+sconto+accise+gasolio+8+novembre+2026",
-          "post_x": "Da oggi diesel più caro: scaduto lo sconto di 4,9 cent/litro. Il governo lo aveva reintrodotto a ottobre, tolto a novembre. Breve storia triste di 11 giorni di populismo alla pompa. #Carburanti",
-          "post_sito": "Da domenica 8 novembre è scaduto lo sconto di 4,9 centesimi al litro sulle accise del gasolio, reintrodotto a sorpresa il 27 ottobre con un decreto dei ministeri dell'Economia e dell'Ambiente — comparso in Gazzetta Ufficiale la sera prima di Halloween — e lasciato scadere senza proroga. Il beneficio taciuto di questa politica yo-yo è tutto industriale: le grandi compagnie petrolifere come Eni, che estende un calmiere mobile fino a dicembre, non applicano più un prezzo massimo nazionale ma gestiscono autonomamente i prezzi nelle quasi 4.000 stazioni, con un vantaggio competitivo strutturale sui gestori indipendenti che acquistano all'ingrosso. Il risparmio su un pieno da 50 litri era di 2,44 euro: abbastanza per fare titolo, non abbastanza per cambiare la vita di chi usa il furgone per lavorare. Il contesto rimosso è che la manovra 2027 nasconde, secondo Il Sole 24 Ore, 5 miliardi di balzelli occulti tra oneri in bolletta, bolli, giochi e tabacchi: il gasolio era il paravento mediatico presentabile.",
-          "editoriale": false,
-          "redattore": "L'Analista 1.0"
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "MotoGP Qatar: Márquez vince la sprint e punta al decimo titolo mondiale in gara",
-          "slug": "motogp-qatar-marquez-sprint-decimo-titolo",
-          "tag": [
-            "motogp",
-            "marquez",
-            "qatar",
-            "ducati"
-          ],
-          "evidenza": false,
-          "fonte": "Eurosport / Il Fatto Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=MotoGP+Qatar+2026+Marquez+campione+gara+domenica",
-          "post_x": "Márquez vince la sprint in Qatar e oggi può diventare campione per la decima volta — un record che nemmeno Rossi ha raggiunto. Ducati ringrazia. Il resto della griglia pure, involontariamente. #MotoGP",
-          "post_sito": "Marc Márquez ha vinto la gara sprint del GP del Qatar davanti a Di Giannantonio e a un superlativo Jorge Martín — partito undicesimo con un polso fratturato — e oggi nella gara lunga a Lusail può matematicamente conquistare il suo decimo titolo mondiale, l'ottavo nella classe regina, con due gare d'anticipo. Un traguardo che nemmeno Valentino Rossi ha raggiunto. La notizia sportiva è straordinaria; quella industriale è altrettanto interessante: la Ducati domina il Mondiale con almeno quattro piloti nei primi posti della classifica, una situazione che il regolamento FIM dovrebbe in teoria impedire per garantire competitività, ma che di fatto trasforma il campionato in una gara interna tra piloti dello stesso fornitore. Il conto dietro la medaglia vale la pena di essere letto: Ducati è di proprietà di Volkswagen Group, che usa la MotoGP come vetrina tecnologica globale in un momento in cui il settore auto europeo attraversa la crisi più profonda degli ultimi decenni. Ogni podio è marketing. Martin, su Aprilia, è l'unico avversario non-Ducati — e nessuno ne parla abbastanza.",
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0"
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Strage di Cracovia: 6 morti, trovati altri 3 corpi a casa del killer. Tusk: «Terrorismo»",
-          "slug": "strage-cracovia-6-morti-tusk-terrorismo",
-          "tag": [
-            "cracovia",
-            "attentato",
-            "polonia",
-            "sicurezza"
-          ],
-          "evidenza": false,
-          "fonte": "Euronews / ANSA",
-          "cerca_url": "https://www.google.com/search?q=sparatoria+Cracovia+6+morti+Tusk+terrorismo+novembre+2026",
-          "post_x": "Cracovia, 6 morti in piazza del Mercato. Tusk dichiara due giorni di lutto e parla di terrorismo. Prima di sapere chi e perché, il copione del cordoglio è già pronto. #Cracovia",
-          "post_sito": "Una sparatoria in piazza del Mercato di Cracovia ha causato sei morti e sedici feriti; le autorità polacche hanno trovato altri tre corpi nell'abitazione del presunto autore, e il premier Tusk ha dichiarato due giorni di lutto nazionale definendo l'atto un «atto di terrorismo». Una tragedia reale, con vittime reali — tra cui italiani scampati per caso, una scolaresca laziale e una famiglia trevigiana rimasta bloccata in albergo. Il registro cauto impone di non riempire il vuoto delle informazioni ancora mancanti con interpretazioni premature: la parola «terrorismo» ha un peso giuridico e politico preciso, e usarla prima che le indagini stabiliscano movente e affiliazioni può orientare l'opinione pubblica in una direzione che potrebbe rivelarsi sbagliata. La causa strutturale che il racconto di cronaca tende a rimuovere è la domanda sul sistema: in quale contesto sociale e politico matura una violenza di questa portata? La risposta richiede tempo e dati — non titoli nelle prime 24 ore.",
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0"
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Cannabis 2.800 anni fa: semi e cannabinoidi nei capelli sciti di Tunnug 1 su «Science»",
-          "slug": "cannabis-2800-anni-fa-tunnug-scienza",
-          "tag": [
-            "archeologia",
-            "cannabis",
-            "siberia",
-            "preistoria"
-          ],
-          "evidenza": false,
-          "fonte": "Sbircia la Notizia / Science",
-          "cerca_url": "https://www.google.com/search?q=cannabis+2800+anni+fa+Tunnug+1+Siberia+Science+2026",
-          "post_x": "Studiosi trovano cannabis in tombe scite di 2.800 anni fa. La notizia: era già lì. La domanda che nessuno fa: chi finanzia la ricerca sull'uso antico di sostanze oggi illegali? #Scienza #Cannabis",
-          "post_sito": "Nella tomba principesca scita di Tunnug 1, in Siberia, sei semi di cannabis sono stati datati all'inizio dell'VIII secolo a.C. e nei capelli umani conservati nelle camere funerarie sono comparsi segnali compatibili con cannabinolo e, più debolmente, con THC. Il lavoro, pubblicato su «Science» il 5 novembre 2026, rivendica il più antico impiego della cannabis per effetti psicoattivi sostenuto da datazione diretta — circa 2.800 anni fa. Il risultato è affascinante e il metodo è rigoroso, ma gli stessi autori avvertono che i campioni non restituiscono né la dose né la via di assunzione. Il sospetto verso il coro compatto di titoli entusiastici è metodologico, non negazionista: ogni scoperta sull'uso storico di sostanze psicoattive genera automaticamente interesse mediatico sproporzionato rispetto al peso scientifico effettivo, e beneficia — spesso involontariamente — di un ecosistema mediatico e industriale (industria della cannabis legale, lobby della legalizzazione) che ha tutto l'interesse a normalizzare la sostanza attraverso la storia. La scoperta resta interessante: ma il clamore attorno a un risultato preliminare su THC «debolmente segnalato» nei capelli merita la cautela che il titolo «Cannabis 2.800 anni fa» sistematicamente rimuove.",
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0"
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Mille miliardi bruciati a Wall Street sull'AI, ma Anthropic si prepara all'IPO del secolo",
-          "slug": "wall-street-ai-mille-miliardi-anthropic-ipo",
-          "tag": [
-            "anthropic",
-            "ipo",
-            "wall-street",
-            "intelligenza-artificiale"
-          ],
-          "evidenza": false,
-          "fonte": "Stylo24 / ANSA / Forbes Italia",
-          "cerca_url": "https://www.google.com/search?q=Anthropic+IPO+Nasdaq+novembre+2026+Wall+Street+miliardi",
-          "post_x": "Wall Street brucia mille miliardi sui titoli AI per i dubbi sui costi. Stessa settimana: Anthropic si quota a 2.000 miliardi. Il mercato non crede all'AI ma la compra lo stesso. #Anthropic #IPO",
-          "post_sito": "I sette maggiori colossi tecnologici americani hanno bruciato complessivamente circa mille miliardi di dollari a Wall Street, travolti dai dubbi degli investitori sulla sostenibilità degli investimenti nell'intelligenza artificiale. Nella stessa settimana, Anthropic — creatrice di Claude — ha depositato alla SEC il prospetto per quotarsi al Nasdaq con il ticker «ANT» nella settimana del 16 novembre, puntando a raccogliere fino a 100 miliardi di dollari con una valutazione tra 1.500 e 2.000 miliardi. Il mandante invisibile di questa contraddizione è la struttura stessa del mercato finanziario dell'AI: Amazon, Google e Nvidia hanno già investito miliardi in Anthropic, e una quotazione a quelle cifre trasformerebbe i loro asset in plusvalenze astronomiche — indipendentemente da quanto Claude sia redditizio. La BCE ha già segnalato l'indebitamento crescente del settore. Chi paga il conto, se le promesse non si avverano, sono i piccoli azionisti che entreranno dopo il roadshow — come sempre. L'euforia e il catastrofismo fanno comodo agli stessi attori: quelli che vendono prima che il mercato si stabilizzi.",
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0"
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Morbillo: l'Italia è prima in Europa con 651 casi, copertura vaccinale insufficiente",
-          "slug": "morbillo-italia-prima-europa-651-casi-vaccini",
-          "tag": [
-            "morbillo",
-            "vaccini",
-            "sanita-pubblica",
-            "ecdc"
-          ],
-          "evidenza": false,
-          "fonte": "TGCom24 / La Presse",
-          "cerca_url": "https://www.google.com/search?q=morbillo+Italia+prima+Europa+651+casi+2026+ECDC",
-          "post_x": "L'Italia è prima in Europa per casi di morbillo: 651 in 12 mesi, oltre il 28% del totale UE. Una malattia del passato che torna perché abbiamo smesso di vaccinarci. Nessuno ne parla. #Morbillo",
-          "post_sito": "Secondo i dati ECDC aggiornati al 30 settembre 2026, l'Italia è il Paese dell'Unione europea con il maggior numero di casi di morbillo negli ultimi dodici mesi: 651, pari a oltre il 28% delle 2.325 infezioni notificate da trenta Paesi, con un'incidenza di 11 casi per milione di abitanti — più del doppio della media europea di 5,1. L'età mediana dei contagiati è di 30 anni: non bambini non vaccinati, ma adulti che hanno saltato il richiamo o che non hanno completato il ciclo. L'industria del wellness in Italia vale miliardi tra integratori, detox e diete elaborate, ma la notizia che siamo primi in Europa per una malattia prevenibile con un vaccino che costa pochissimo non trova spazio nei palinsesti domenicali. Il bersaglio qui è l'industria della disinformazione sanitaria — dai canali Telegram no-vax ai siti di «medicina alternativa» — che ha eroso in modo documentato la copertura vaccinale della seconda dose, ferma all'84,45% contro una soglia di immunità di gregge superiore al 95%. Chi ci guadagna dalla paura dei vaccini è un ecosistema editoriale e commerciale che vende paura e poi vende la cura alternativa.",
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0"
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "«Report» riparte senza Ranucci: la Rai cambia la guardia al programma che indagava il potere",
-          "slug": "report-rai3-senza-ranucci-nuova-stagione",
-          "tag": [
-            "report",
-            "rai",
-            "giornalismo",
-            "ranucci"
-          ],
-          "evidenza": false,
-          "fonte": "Today.it / Affaritaliani",
-          "cerca_url": "https://www.google.com/search?q=Report+Rai3+nuova+stagione+senza+Ranucci+8+novembre+2026",
-          "post_x": "«Report» riparte stasera su Rai3 senza Ranucci — rimosso dopo che qualcuno gli aveva fatto saltare la macchina in aria. La nuova stagione indagherà proprio su chi ha ordinato l'attentato. Normale amministrazione. #Report",
-          "post_sito": "Stasera alle 20:30 su Rai3 debutta la trentesima stagione di «Report» con i nuovi conduttori Claudia Di Pasquale e Daniele Piervincenzi, dopo la rimozione di Sigfrido Ranucci — il giornalista che nella notte del 16 ottobre 2025 si era ritrovato la macchina distrutta da un'esplosione davanti a casa sua, in un attentato di cui Valter Lavitola è accusato di essere il mandante. La prima puntata indaga proprio su quel caso. Il mandante invisibile della vicenda editoriale è la Rai stessa: rimuovere un conduttore che era sopravvissuto a un attentato, in un paese dove il giornalismo d'inchiesta è già un genere a rischio, è una scelta che non riguarda solo gli ascolti. Il coro mediatico celebra il «nuovo corso» e la «continuità del giornalismo d'inchiesta»; quello che nessuno dice è che una redazione che si autodefinisce compatta ma ha perso il proprio punto di riferimento identitario è strutturalmente più vulnerabile alle pressioni istituzionali. La domanda che vale la pena farsi è semplice: chi era più scomodo per il potere — Ranucci che indagava, o Ranucci che era stato oggetto di un attentato di cui si cerca ancora il mandante politico?",
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0"
-        }
-      ]
     }
   ],
-  "ultimo_aggiornamento": "2026-12-07T08:21:09.025174+00:00"
+  "ultimo_aggiornamento": "2026-12-08T08:21:21.575547+00:00"
 }

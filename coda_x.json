@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-07",
+  "data": "2026-12-08",
   "tweet": [
     {
-      "testo": "Un F-16 americano abbattuto da un altro aereo americano vicino a Hormuz. Il Pentagono chiama «errore di puntamento». I Pasdaran ringraziano per il risparmio di munizioni. #Hormuz #fuocoamico",
-      "url": "https://corrispondente.filoclastos.it/2026/12/07/f16-usa-fuoco-amico-stretto-hormuz/",
-      "slug": "f16-usa-fuoco-amico-stretto-hormuz",
+      "testo": "Trump minaccia di fermare gli aiuti all'Ucraina se il Congresso non trova i soldi entro l'11 dicembre. Zelensky vola a Helsinki. Nel frattempo Putin non risponde al telefono. La pace si negozia così. 🕊️",
+      "url": "https://corrispondente.filoclastos.it/2026/12/08/trump-minaccia-stop-aiuti-ucraina-shutdown/",
+      "slug": "trump-minaccia-stop-aiuti-ucraina-shutdown",
       "categoria": "Politica Internazionale",
-      "evidenza": false,
-      "pubblicato": true
-    },
-    {
-      "testo": "Il condono edilizio arriva alle aree paesaggistiche e idrogeologiche: se le Soprintendenze tacciono entro il 31 ottobre 2027, l'abuso è sanato. Silenzio che vale oro. Letteralmente. #condono #manovra",
-      "url": "https://corrispondente.filoclastos.it/2026/12/07/condono-edilizio-aree-vincolate-silenzio-assenso/",
-      "slug": "condono-edilizio-aree-vincolate-silenzio-assenso",
-      "categoria": "Politica Nazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Da oggi le borse USA aprono 23 ore al giorno. I mercati aprono quasi sempre, tranne quando crollano — quello lo fanno in qualunque orario. Intanto l'IA spaventa la crittografia RSA e il Nasdaq perde lo 0,88%. #borsa #AI",
-      "url": "https://corrispondente.filoclastos.it/2026/12/07/borse-usa-23-ore-ai-crittografia-mercati/",
-      "slug": "borse-usa-23-ore-ai-crittografia-mercati",
+      "testo": "Marine Le Pen parla ad Atreju, festa di FdI, e il governo italiano implode. Tajani: «Rischio per l'Europa». Salvini: «Maggioranza diversa a Bruxelles». Meloni: silenzio. Il tutto nella stessa coalizione. 🍿",
+      "url": "https://corrispondente.filoclastos.it/2026/12/08/le-pen-atreju-spacca-centrodestra-tajani-salvini/",
+      "slug": "le-pen-atreju-spacca-centrodestra-tajani-salvini",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "pubblicato": false
+    },
+    {
+      "testo": "Stellantis non rinnova 330 contratti interinali a Mirafiori e da gennaio 2027 passa a un turno solo. Tutti under 30. A Natale. La Fiat 500 ibrida non tira. Il futuro dell'auto italiano si chiama «cassa integrazione». ⚙️",
+      "url": "https://corrispondente.filoclastos.it/2026/12/08/stellantis-mirafiori-turno-unico-330-interinali/",
+      "slug": "stellantis-mirafiori-turno-unico-330-interinali",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Sara Curtis: bronzo nei 50 sl con record italiano a 23\"02, centesima medaglia azzurra nella storia dei Mondiali vasca corta. Mentre i giornali sportivi parlano d'altro. #nuoto #Curtis #Pechino2026",
-      "url": "https://corrispondente.filoclastos.it/2026/12/07/mondiali-nuoto-pechino-curtis-cerasuolo-italia-record/",
-      "slug": "mondiali-nuoto-pechino-curtis-cerasuolo-italia-record",
+      "testo": "Il Mondiale di scacchi 2026 è vivo: Gukesh ha battuto Sindarov nell'11ª partita portandosi a 5-6. Oggi alle 15 la 12ª a Ginevra. Nessuna TV. Streaming gratuito su YouTube FIDE e Chess.com. 👑",
+      "url": "https://corrispondente.filoclastos.it/2026/12/08/mondiale-scacchi-2026-gukesh-sindarov-partita-12/",
+      "slug": "mondiale-scacchi-2026-gukesh-sindarov-partita-12",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Caso Garlasco, terzo filone: indagato anche l'ex capo del Ris Garofano per presunte false dichiarazioni ai pm. Garofano parla di «circo mediatico». Il circo, però, ha aperto negli anni in cui il Ris lavorava sui reperti. #Garlasco",
-      "url": "https://corrispondente.filoclastos.it/2026/12/07/caso-garlasco-garofano-indagato-false-dichiarazioni-ris/",
-      "slug": "caso-garlasco-garofano-indagato-false-dichiarazioni-ris",
+      "testo": "A Marigliano (NA) un uomo di 61 anni reagisce a una rapina e viene ucciso con due colpi di pistola. Il rapinatore fugge con la sua auto, ritrovata bruciata. L'assassino è ancora in fuga. 📰",
+      "url": "https://corrispondente.filoclastos.it/2026/12/08/marigliano-61enne-ucciso-rapina-killer-fuga/",
+      "slug": "marigliano-61enne-ucciso-rapina-killer-fuga",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "La NASA svela oggi le prime immagini del telescopio Roman: campo visivo 100 volte più grande di Hubble. Costo: 4,3 miliardi di dollari. Lancio su Falcon Heavy di SpaceX. Il privato trasporta, il pubblico paga. Come sempre. #Roman #NASA",
-      "url": "https://corrispondente.filoclastos.it/2026/12/07/nasa-telescopio-roman-prime-immagini-dicembre-2026/",
-      "slug": "nasa-telescopio-roman-prime-immagini-dicembre-2026",
+      "testo": "Ocean Infinity ha ripreso le ricerche del volo MH370 nell'Oceano Indiano meridionale: 15.000 km² da scandagliare entro giugno 2027. Accordo «no find, no fee»: 70 milioni di dollari solo se trovano i resti. Dodici anni dopo. ✈️",
+      "url": "https://corrispondente.filoclastos.it/2026/12/08/ricerche-mh370-ocean-infinity-oceano-indiano-2026/",
+      "slug": "ricerche-mh370-ocean-infinity-oceano-indiano-2026",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "La NSA valuta di bloccare la ricerca crittografica delle aziende IA. OpenAI e Anthropic: «nessuna minaccia immediata». La stessa rassicurazione che dà il chirurgo prima dell'anestesia. #NSA #AI #crittografia",
-      "url": "https://corrispondente.filoclastos.it/2026/12/07/nsa-restrizioni-ricerca-crittografica-ai-laboratori/",
-      "slug": "nsa-restrizioni-ricerca-crittografica-ai-laboratori",
+      "testo": "Nvidia ha donato 25 milioni alla sala da ballo di Trump. Poco dopo ha ottenuto il via libera a vendere chip H200 alla Cina. Huang dice che non lo sapeva. I democratici aprono un'indagine. La governance dell'AI si chiama così. 🎰",
+      "url": "https://corrispondente.filoclastos.it/2026/12/08/nvidia-congresso-donazione-25-milioni-chip-cina-indagini/",
+      "slug": "nvidia-congresso-donazione-25-milioni-chip-cina-indagini",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Barbie lancia uno smartwatch per bambine di 6 anni con contacalorie. Mattel dice che era un errore nella scheda Amazon. L'errore durava da mesi. Chi ha controllato? Nessuno, finché una mamma non ha letto la descrizione. #Barbie #Mattel",
-      "url": "https://corrispondente.filoclastos.it/2026/12/07/smartwatch-barbie-contacalorie-bambini-mattel-disturbi-alimentari/",
-      "slug": "smartwatch-barbie-contacalorie-bambini-mattel-disturbi-alimentari",
+      "testo": "Suoni di pioggia, onde del mare e rumore bianco sono tra i contenuti più ascoltati sulle piattaforme streaming. Il Global Wellness Institute: «un business molto più grande di quanto si pensi». Il benessere non è gratis, ma fa finta di esserlo. 🌊",
+      "url": "https://corrispondente.filoclastos.it/2026/12/08/musica-wellness-streaming-onde-pioggia-rumore-bianco/",
+      "slug": "musica-wellness-streaming-onde-pioggia-rumore-bianco",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Stasera la Prima della Scala con l'Otello di Verdi: 50 anni di dirette Rai, 10 telecamere HD, 45 microfoni. Produzione monumentale per raccontare gelosia, tradimento e potere. Come la politica, ma con musica migliore. #Scala #Otello",
-      "url": "https://corrispondente.filoclastos.it/2026/12/07/prima-scala-2026-otello-verdi-rai-diretta/",
-      "slug": "prima-scala-2026-otello-verdi-rai-diretta",
+      "testo": "Prima della Scala: 10 minuti di applausi all'Otello, fischi al regista Michieletto. Fuori, 200 manifestanti pro-Palestina contestano Liliana Segre. Dentro, il pubblico degli abiti da sera. Due Italie che non si parlano da un palco di velluto. 🎭",
+      "url": "https://corrispondente.filoclastos.it/2026/12/08/prima-scala-otello-liliana-segre-contestata/",
+      "slug": "prima-scala-otello-liliana-segre-contestata",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }
