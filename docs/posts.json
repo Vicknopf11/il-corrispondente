@@ -1,6 +1,457 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-09",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "AfD conquista la Sassonia-Anhalt: primo governatore di estrema destra in Germania dal dopoguerra",
+          "slug": "afd-siegmund-governatore-sassonia-anhalt-dopoguerra",
+          "tag": [
+            "germania",
+            "afd",
+            "estrema-destra",
+            "sassonia-anhalt"
+          ],
+          "evidenza": true,
+          "fonte": "ANSA / Il Fatto Quotidiano / LaPresse",
+          "cerca_url": "https://www.google.com/search?q=Siegmund+AfD+governatore+Sassonia-Anhalt+2026",
+          "post_x": "Primo governatore di estrema destra in Germania dal nazismo. Almeno 5 parlamentari di altri partiti hanno votato Siegmund in segreto. Il cordone sanitario non reggeva: era fatto di carta. #AfD #Germania",
+          "post_sito": "Ulrich Siegmund, 36 anni, AfD, è il primo ministro-presidente di estrema destra a guidare un Land tedesco dal dopoguerra — eletto con 44 voti su 83 seggi, cioè con almeno cinque voti di deputati di altri partiti che hanno scelto l'anonimato del voto segreto per farlo. Il famoso «cordone sanitario» — il patto tra i partiti democratici tedeschi di non collaborare mai con l'AfD — si è dissolto in silenzio, non sotto i riflettori ma nell'ombra di una cabina elettorale. Vale la pena ricordare che la sezione dell'AfD in Sassonia-Anhalt era già stata classificata dai servizi segreti interni tedeschi come organizzazione di estrema destra contraria all'ordine democratico. Il coro dell'indignazione è arrivato puntuale da Berlino, da Bruxelles, dai titoli dei giornali italiani — ma chi ha votato per Siegmund fuori dalle file dell'AfD lo ha fatto senza firma, e continuerà a farlo. L'indignazione pubblica e il voto segreto sono due facce della stessa ipocrisia: un paese che si dice «vigile», come ha dichiarato Merz, mentre alcuni dei suoi deputati aprono la porta di notte.",
+          "fatti": [
+            {
+              "testo": "Ulrich Siegmund, candidato di AfD, è stato eletto ministro-presidente della Sassonia-Anhalt l'8 dicembre 2026 al secondo scrutinio con 44 voti su 83, superando la maggioranza assoluta richiesta di 42.",
+              "fonte": "LaPresse",
+              "url": "https://www.lapresse.it/esteri/2026/12/08/siegmund-afd-eletto-in-sassonia-anhalt-e-primo-governatore-di-estrema-destra-in-germania-dal-dopoguerra/"
+            },
+            {
+              "testo": "AfD poteva contare solo su 39 seggi nel Landtag: almeno cinque deputati di altri gruppi parlamentari hanno quindi votato per Siegmund in forma segreta.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/08/afd-sassonia-anhalt-siegmund-voto-notizie/8596029/"
+            },
+            {
+              "testo": "La sezione AfD della Sassonia-Anhalt era stata classificata nel 2023 dall'Ufficio federale per la protezione della Costituzione come gruppo estremista di destra contrario all'ordine democratico.",
+              "fonte": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/08/afd-voto-sassonia-anhalt-ulrich-siegmund/"
+            },
+            {
+              "testo": "Il presidente federale Frank-Walter Steinmeier ha richiamato Siegmund al rispetto della Costituzione dello Stato e della Legge fondamentale della Repubblica Federale.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/08/afd-siegmund-votazione-sassonia-anhalt"
+            },
+            {
+              "testo": "Il programma di Siegmund include classi separate per figli di migranti e portatori di disabilità, taglio del canone radiotelevisivo e dei sussidi statali alle Chiese.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/svolta-in-germania-eletto-il-primo-governatore-dellultradestra-dal-nazismo-_6dfb68cd-5fb2-4b2f-b87e-51e1f3cb0864.html"
+            }
+          ],
+          "incerto": [
+            "Non è possibile stabilire da quali partiti provengano i cinque o più deputati che hanno votato Siegmund oltre ai seggi AfD, trattandosi di voto segreto.",
+            "Non è ancora chiaro se il cordone sanitario reggerà nei Länder dove si voterà nelle prossime settimane, come Berlin e Meclemburgo-Pomerania."
+          ],
+          "meccanismi": [
+            "indignazione a costo zero",
+            "doppio standard"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La rottura del «Brandmauer»",
+              "testo": "L'elezione di Siegmund mette in discussione una delle convenzioni più consolidate della Repubblica Federale: il cosiddetto cordone sanitario, cioè il rifiuto dei principali partiti di collaborare politicamente con l'AfD e di consentirle l'accesso agli esecutivi. Il fatto che almeno cinque voti siano venuti da altri gruppi parlamentari — in forma anonima — indica che la norma informale non regge più sotto la pressione dei risultati elettorali. AfD aveva ottenuto il 43,8% dei voti alle elezioni regionali del 6 settembre 2026, emergendo come il primo partito del Land."
+            },
+            {
+              "etichetta": "Il segnale verso Berlino",
+              "testo": "La leader di AfD Alice Weidel ha definito l'elezione «una giornata storica per tutta la Repubblica», e i festeggiamenti si sono estesi fino al Parlamento europeo. Il cancelliere federale Merz ha dichiarato che «la democrazia è forte» e che il governo federale sarà «vigile», ma non ha strumenti diretti per limitare l'azione di un governo regionale legittimamente eletto. L'elezione di Sassonia-Anhalt potrebbe condizionare le dinamiche elettorali nei due Länder — Berlino e Meclemburgo-Pomerania — chiamati al voto nelle settimane successive."
+            },
+            {
+              "etichetta": "Le divisioni nel centrodestra italiano",
+              "testo": "La notizia ha prodotto una spaccatura visibile all'interno della maggioranza di governo italiana: la Lega ha esultato per la vittoria di Siegmund, Forza Italia ha preso le distanze. Secondo La Stampa, la vicenda ha anche complicato la posizione italiana sulla rielezione di Roberta Metsola alla presidenza del Parlamento europeo, in un momento in cui le forze di maggioranza faticano a trovare una linea comune sulla politica tedesca e sulla collocazione europea dell'AfD."
+            },
+            {
+              "etichetta": "Il profilo del nuovo governatore",
+              "testo": "Trentasei anni, originario di Tangermünde, Siegmund ha vinto le elezioni regionali con un programma che include classi separate per figli di migranti e portatori di disabilità, taglio dei sussidi pubblici alle chiese e un marcato revisionismo culturale. Ha promesso «una svolta politica radicale». Il presidente federale Steinmeier gli ha formalmente ricordato l'obbligo di rispettare la Costituzione statale e la Legge fondamentale della Repubblica."
+            }
+          ],
+          "implicazioni": "Se il meccanismo del voto segreto a favore di AfD si ripetesse in altri Länder, il cordone sanitario potrebbe dissolversi anche formalmente, aprendo scenari di coalizione o appoggio esterno che finora la politica tedesca aveva escluso. A livello europeo, una AfD stabilmente al governo in uno o più Länder rafforza il gruppo dei Patrioti e dei conservatori nazionalisti nell'arena comunitaria, con effetti possibili sulle votazioni del Parlamento europeo e sulle nomine istituzionali. In Germania, un governatore AfD della Sassonia-Anhalt avrà un seggio nel Bundesrat, la camera degli Stati.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Condono edilizio con autocertificazione: se il Comune tace 30 giorni, il privato si certifica da solo",
+          "slug": "condono-edilizio-autocertificazione-silenzio-assenso-manovra-2027",
+          "tag": [
+            "condono",
+            "manovra",
+            "abusi-edilizi",
+            "maggioranza"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / Quotidiano Nazionale",
+          "cerca_url": "https://www.google.com/search?q=condono+edilizio+2027+autocertificazione+silenzio+assenso+manovra",
+          "post_x": "Se il Comune non risponde in 30 giorni al condono, il cittadino si autocertifica da solo. Stima Mit: 4 milioni di domande pendenti. Il tutto anche in aree sismiche e idrogeologiche. L'Italia si condona da sola. #manovra2027",
+          "post_sito": "Nell'ultima bozza del Ministero delle Infrastrutture, emersa l'8 dicembre, il meccanismo del condono edilizio raggiunge la sua forma più elegante: se il Comune non risponde entro 30 giorni alla richiesta di sanatoria, il cittadino può autocertificare da solo l'avvenuta regolarizzazione. Si parla di sbloccare le pratiche ancora pendenti dei tre condoni del 1985, 1994 e 2003 — secondo le opposizioni potrebbero essere oltre 4 milioni. Il testo, secondo alcune letture, consentirebbe il silenzio-assenso anche in aree sismiche e con vincolo idrogeologico, cioè proprio dove un abuso edilizio non regolarizzato pone i rischi maggiori per la sicurezza. Chi ci guadagna? La risposta, almeno in parte, è documentata: chi possiede immobili con pratiche di condono in sospeso da decenni vedrà sbloccata la commerciabilità del proprio patrimonio. Chi costruisce in zone a rischio e non ha mai visto respinta la propria domanda potrebbe giovarsi di una sanatoria automatica. Il tutto mentre il governo contemporaneamente ritarda il taglio delle bollette «dopo la legge di bilancio». Le priorità parlano da sole.",
+          "fatti": [
+            {
+              "testo": "L'ultima bozza del Ministero delle Infrastrutture prevede che, se il Comune non risponde entro 30 giorni alla richiesta di sanatoria, il cittadino possa autocertificare l'avvenuta regolarizzazione dell'immobile.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/economia/2026/12/09/manovra-2027-condono-autocertificazione"
+            },
+            {
+              "testo": "La proposta punta a sbloccare le pratiche ancora pendenti dei condoni edilizi del 1985, del 1994 e del 2003, con l'emendamento di governo atteso entro il 10 dicembre in commissione Bilancio.",
+              "fonte": "Idealista",
+              "url": "https://www.idealista.it/news/immobiliare/costruzioni/2026/12/07/531122-condono-edilizio-2027-cosa-prevede-l-emendamento-alla-manovra"
+            },
+            {
+              "testo": "Secondo le stime del Mit, il costo medio per presentare un'istanza di condono edilizio sarebbe di 2.022 euro.",
+              "fonte": "QuiFinanza",
+              "url": "https://quifinanza.it/economia/manovra-2027-emendamento-condono-edilizio/1026703/"
+            },
+            {
+              "testo": "Il sottosegretario Fazzolari ha annunciato che il taglio delle bollette da 2,5 miliardi anticipato da Meloni arriverà «dopo la legge di bilancio».",
+              "fonte": "Today.it",
+              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-9-dicembre-2026.html"
+            }
+          ],
+          "incerto": [
+            "Il testo definitivo dell'emendamento governativo non è stato ancora depositato: era atteso entro il 10 dicembre.",
+            "Non è confermato se il silenzio-assenso si applichi anche alle aree con vincolo paesaggistico e idrogeologico nella versione finale del testo."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Fed alza i tassi per la seconda volta nel 2026: Warsh sfida Trump sull'inflazione",
+          "slug": "fed-rialzo-tassi-dicembre-2026-warsh-trump",
+          "tag": [
+            "fed",
+            "tassi",
+            "inflazione",
+            "trump"
+          ],
+          "evidenza": false,
+          "fonte": "Forbes Italia / Il Giornale / Euronews",
+          "cerca_url": "https://www.google.com/search?q=Fed+rialzo+tassi+9+dicembre+2026+Warsh",
+          "post_x": "La Fed di Warsh alza i tassi per la seconda volta nel 2026 a dispetto di Trump, che aveva chiesto un taglio «gigantesco». Inflazione al 3,8%, tassi attesi al 4-4,25%. Il banchiere nominato da Trump lo sfida. #Fed #tassi",
+          "post_sito": "Oggi alle 20 ora italiana la Federal Reserve di Kevin Warsh — nominato da Trump — annuncerà quasi certamente un rialzo dei tassi di 25 punti base, portandoli nella forchetta 4,00%-4,25%. È il secondo rialzo del 2026, il primo fu a settembre. Trump ha scritto personalmente ai governatori della Fed per chiedere un taglio «gigantesco», e la sua assistente ha inviato email agli stessi funzionari: gesto senza precedenti nella storia della banca centrale americana. Il paradosso ha la sua eleganza: Warsh, creatura di Trump, lo ignora. Il motivo è scolpito nei dati: l'inflazione americana si attesta al 3,8% annuo — quasi il doppio del target del 2% — mentre il Pil cresce al 4,3% annualizzato nel terzo trimestre. La domanda che i mercati realmente attendono non è però il rialzo di oggi, già prezzato al 95%: è cosa dirà il «dot plot» per il 2027, ovvero quanti altri rialzi arriveranno. Chi ci guadagna da tassi alti? I creditori, le banche che raccolgono a costo zero e prestano a tassi crescenti, i fondi monetari. Chi ci perde? Chi ha un mutuo variabile — negli Usa oltre il 7% — e le piccole imprese che si finanziano a breve.",
+          "fatti": [
+            {
+              "testo": "Il consensus di mercato indica un rialzo di 25 punti base nella riunione Fed del 9 dicembre 2026, con tassi attesi al 4,00%-4,25% dal precedente 3,75%-4,00%.",
+              "fonte": "CiclieAscTrading",
+              "url": "https://www.ciclieasctrading.it/dati-macro-di-oggi-9-dicembre-2026-fed-atteso-rialzo-dei-tassi-e-nuove-proiezioni-economiche/"
+            },
+            {
+              "testo": "Trump ha contattato personalmente i membri del Consiglio dei governatori della Fed per sollecitare un taglio dei tassi; anche la sua assistente Natalie Harp ha inviato email ai funzionari della banca centrale.",
+              "fonte": "FocusAmerica",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-mercoledi-9-dicembre-2026/"
+            },
+            {
+              "testo": "L'inflazione Usa è cresciuta a un ritmo quasi doppio rispetto al target del 2% della Fed, con il PCE annuo al 3,8%.",
+              "fonte": "Forbes Italia",
+              "url": "https://forbes.it/2026/12/09/fed-inflazione-tassi-2026-trump-previsioni-warsh-2027"
+            },
+            {
+              "testo": "Il Pil americano è cresciuto al ritmo annualizzato del 4,3% nel terzo trimestre 2026, ben al di sopra del trimestre precedente.",
+              "fonte": "Forbes Italia",
+              "url": "https://forbes.it/2026/12/09/fed-inflazione-tassi-2026-trump-previsioni-warsh-2027"
+            }
+          ],
+          "incerto": [
+            "La decisione definitiva della Fed verrà annunciata alle 20:00 italiane del 9 dicembre: il rialzo è atteso ma non ancora ufficiale.",
+            "Non è noto quanti ulteriori rialzi la Fed preveda per il 2027: il dot plot aggiornato sarà pubblicato insieme alla decisione."
+          ],
+          "meccanismi": [
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Perugia campione in carica debutta in Champions League di volley contro Dinamo Bucarest",
+          "slug": "perugia-dinamo-bucarest-champions-league-volley-2026",
+          "tag": [
+            "volley",
+            "champions-league",
+            "perugia",
+            "pallavolo"
+          ],
+          "evidenza": false,
+          "fonte": "OA Sport / Corriere dello Sport / Tuttosport",
+          "cerca_url": "https://www.google.com/search?q=Perugia+Dinamo+Bucarest+Champions+League+volley+9+dicembre+2026",
+          "post_x": "Stasera Perugia — campione d'Europa in carica per il secondo anno consecutivo — debutta in Champions League di volley contro la Dinamo Bucarest. Poca TV in chiaro, ma lo spettacolo c'è. #volley #ChampionsLeague #Perugia",
+          "post_sito": "Questa sera alle 20:30, al PalaBarton Energy di Perugia, la Sir Sicoma Monini Perugia inizia la caccia al terzo titolo europeo consecutivo nella CEV Champions League maschile di pallavolo. L'avversario della prima giornata del Girone B è la Dinamo Bucarest, campione di Romania: nelle file rumene gioca Maarten Van Garderen, olandese che ha trascorso oltre un decennio in Italia. Perugia si presenta come squadra dominante — vincitrice delle ultime due edizioni, con la più recente conquistata a Torino nel maggio 2026 — in un torneo dove anche Verona, Trento e Civitanova portano la bandiera italiana. La partita sarà visibile su Sky Sport Arena, NOW, Sky Go e DAZN, tutte piattaforme a pagamento. Vale la pena chiedersi: una squadra italiana bicampione d'Europa di uno sport che forma generazioni di atleti in tutto il paese non meriterebbe un piccolo spiraglio in chiaro ogni tanto? La risposta di mercato è no. La risposta degli appassionati è un'altra cosa.",
+          "fatti": [
+            {
+              "testo": "La Sir Sicoma Monini Perugia, campione in carica, debutta nella CEV Champions League maschile il 9 dicembre 2026 alle 20:30 al PalaBarton Energy contro la Dinamo Bucarest nel Girone B.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/perugia-dinamo-bucarest-oggi-champions-league-volley-orario-tv-programma-streaming/amp/"
+            },
+            {
+              "testo": "Perugia si presenta ai nastri di partenza con il titolo di campione in carica conquistato lo scorso maggio a Torino — si tratterebbe del terzo titolo europeo consecutivo in caso di successo.",
+              "fonte": "Corriere dello Sport",
+              "url": "https://www.corrieredellosport.it/news/volley/coppe-volley/2026/12/08-153147274/champions_league_perugia_attende_in_casa_la_dinamo_bucuresti"
+            },
+            {
+              "testo": "La partita Perugia-Dinamo Bucarest è trasmessa su Sky Sport Arena (canale 204), NOW, Sky Go e DAZN, tutte piattaforme a pagamento; nessuna copertura in chiaro è annunciata.",
+              "fonte": "CronacaPop",
+              "url": "https://cpop.it/notizie/dove-vedere-perugia-dinamo-bucarest-oggi-9-dicembre-orario-tv-e-streaming-della-champions-di-volley"
+            }
+          ],
+          "incerto": [
+            "Il risultato della partita di stasera non è ancora noto al momento della pubblicazione."
+          ],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Caso Garlasco: il tenente colonnello del Ris Alberto Marino rimosso e trasferito",
+          "slug": "garlasco-marino-ris-rimosso-trasferito-indagato",
+          "tag": [
+            "garlasco",
+            "ris-carabinieri",
+            "indagini",
+            "chiara-poggi"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / LaPresse / Sky TG24",
+          "cerca_url": "https://www.google.com/search?q=Garlasco+Marino+RIS+rimosso+trasferito+2026",
+          "post_x": "Il tenente colonnello del Ris Alberto Marino — indagato per false dichiarazioni al pm nel caso Garlasco — rimosso dall'incarico e trasferito alla logistica in Emilia-Romagna. Un caso che dura da 19 anni e ancora produce indagini sugli investigatori. #Garlasco",
+          "post_sito": "Il tenente colonnello dei Carabinieri Alberto Marino, già responsabile del laboratorio di Biologia del Ris di Parma, è stato rimosso dal suo incarico e trasferito all'ufficio logistico del Comando Legione Emilia-Romagna — un incarico senza funzioni di comando. La decisione è stata adottata d'ufficio dal Comando Generale dell'Arma per incompatibilità, pochi giorni dopo che Marino era stato iscritto nel registro degli indagati dalla Procura di Pavia per false dichiarazioni rese al pm nell'ambito delle presunte irregolarità nelle indagini sul delitto di Chiara Poggi, uccisa a Garlasco il 13 agosto 2007. Secondo gli atti, Marino avrebbe omesso di comunicare dati relativi alle analisi genetiche del settembre 2007. Anche l'allora generale Luciano Garofano, che dirigeva il Ris di Parma durante le indagini del 2007, risulta indagato per lo stesso reato. Il caso Garlasco è una storia italiana: quasi vent'anni di processo, revisione, nuove indagini, e ora indagini sugli investigatori. La domanda strutturale — su come si formano e si consolidano le prove scientifiche in un'inchiesta penale — resta senza risposta definitiva.",
+          "fatti": [
+            {
+              "testo": "Il tenente colonnello dei Carabinieri Alberto Marino è stato rimosso dal Ris di Parma e trasferito all'ufficio logistico del Comando Legione Emilia-Romagna, con provvedimento d'ufficio del Comando Generale dell'Arma.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/garlasco-rimosso-dal-ris-il-tenente-colonnello-marino_cf1c75f5-2f7d-4df7-9343-ed730d492ace.html"
+            },
+            {
+              "testo": "Marino è indagato dalla Procura di Pavia per false dichiarazioni rese al pm nell'ambito delle presunte irregolarità nelle indagini condotte dal Ris sull'omicidio di Chiara Poggi, uccisa a Garlasco il 13 agosto 2007.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/08/caso-garlasco-marino-ris-rimosso-notizie/8596306/"
+            },
+            {
+              "testo": "Anche l'ex comandante del Ris di Parma, generale Luciano Garofano, risulta indagato per false informazioni rese al pm; i contatti tra Marino e Garofano del 5 gennaio 2026 sono agli atti.",
+              "fonte": "Il Quotidiano del Sud",
+              "url": "https://www.quotidianodelsud.it/2026/12/08/garlasco-tenente-colonnello-marino-rimosso-dal-ris-trasferito-ad-altro-incarico"
+            },
+            {
+              "testo": "Secondo quanto riportato, Marino non ha ancora assunto il nuovo incarico logistico al momento della notizia.",
+              "fonte": "ANSA Emilia-Romagna",
+              "url": "https://www.ansa.it/emiliaromagna/notizie/2026/12/08/garlasco-rimosso-dal-ris-il-tenente-colonnello-marino_9b4729f0-1855-4f9d-b332-7574c3aa6e90.html"
+            }
+          ],
+          "incerto": [
+            "Non sono ancora noti gli esiti delle perquisizioni nell'abitazione di Marino e negli uffici del Ris di Parma.",
+            "Marino è indagato ma non è stato ancora rinviato a giudizio: vige la presunzione di innocenza."
+          ],
+          "meccanismi": [
+            "responsabilità diffusa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Le prime sette immagini del telescopio Roman: l'universo come non lo avevamo mai visto",
+          "slug": "telescopio-roman-nasa-prime-immagini-universo",
+          "tag": [
+            "nasa",
+            "telescopio-roman",
+            "astronomia",
+            "spazio"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Il Post / INAF",
+          "cerca_url": "https://www.google.com/search?q=telescopio+Roman+NASA+prime+immagini+dicembre+2026",
+          "post_x": "Il telescopio Roman della Nasa ha diffuso le prime 7 immagini dell'universo: risoluzione di Hubble su un campo visivo 100 volte più ampio. Costato oltre 4 miliardi di dollari. L'universo è bello, il budget anche. #Roman #NASA #astronomia",
+          "post_sito": "La Nasa ha diffuso le prime sette immagini del telescopio spaziale Nancy Grace Roman, lanciato il 30 agosto 2026: centro della Via Lattea, Nebulosa della Carena, Nebulosa di Orione, ammasso di galassie Abell 3128, galassia Fornax A a 65 milioni di anni luce, Grande Nube di Magellano. L'immagine più definita — quella della Nebulosa della Carena — contiene oltre 10 miliardi di pixel. Roman riesce ad ottenere la stessa risoluzione di Hubble su un campo di vista cento volte più ampio: ciò che altri telescopi avrebbero impiegato settimane a costruire, Roman lo fa in ore. Il costo dello strumento supera i 4 miliardi di dollari, sviluppato in oltre un decennio. La missione scientifica ufficiale partirà il 1° gennaio 2027: queste immagini sono tecnicamente una calibrazione dello strumento — eppure sono già tra le più dettagliate mai prodotte dall'umanità. Vale la pena chiedersi: chi finanzia cosa, e perché ora? Il telescopio prende il nome di Nancy Grace Roman, prima donna a ricoprire un ruolo dirigenziale alla Nasa negli anni Sessanta — un omaggio postumo che non le costò nulla mentre era in vita.",
+          "fatti": [
+            {
+              "testo": "La Nasa ha diffuso le prime sette immagini del telescopio spaziale Nancy Grace Roman il 7 dicembre 2026, presentandole al congresso dell'American Geophysical Union a San Francisco.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/08/un-universo-mai-visto-nelle-prime-immagini-del-telescopio-roman_ad29b2f0-1be2-4919-b3de-23cd74cb8927.html"
+            },
+            {
+              "testo": "Il telescopio Roman è in grado di raggiungere una risoluzione analoga a quella di Hubble su un campo di vista cento volte più ampio; la missione scientifica ufficiale inizierà il 1° gennaio 2027.",
+              "fonte": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/08/prime-immagini-spazio-roman-space-telescope-nasa/"
+            },
+            {
+              "testo": "Il telescopio è stato lanciato nello spazio il 30 agosto 2026 ed è stato sviluppato nell'arco di oltre un decennio, con un costo superiore ai 4 miliardi di dollari.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/scienze/2026/12/08/nasa-telescopio-roman-immagini-foto"
+            },
+            {
+              "testo": "L'immagine più definita, quella della Nebulosa della Carena, contiene più di 10 miliardi di pixel.",
+              "fonte": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/08/prime-immagini-spazio-roman-space-telescope-nasa/"
+            }
+          ],
+          "incerto": [
+            "Le immagini attuali sono tecnicamente una calibrazione dello strumento: i dati scientifici sistematici arriveranno solo dall'inizio della missione ufficiale nel gennaio 2027."
+          ],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "La CIA condivide informazioni top secret sull'AI cinese con OpenAI, Google, Anthropic e Meta",
+          "slug": "cia-top-secret-ai-cinese-openai-google-anthropic",
+          "tag": [
+            "cia",
+            "intelligenza-artificiale",
+            "cina",
+            "sicurezza-nazionale"
+          ],
+          "evidenza": false,
+          "fonte": "Washington Post / Euronews / Bloomberg",
+          "cerca_url": "https://www.google.com/search?q=CIA+top+secret+AI+Cina+OpenAI+Google+dicembre+2026",
+          "post_x": "La CIA ha creato un'unità interna per condividere segreti classificati sull'AI cinese con OpenAI, Google, Anthropic, Meta e xAI. Sicurezza nazionale o sussidio pubblico mascherato all'industria tech? #CIA #AI #Cina",
+          "post_sito": "Secondo quanto rivelato dal Washington Post e confermato da un funzionario in carica e due ex funzionari, la CIA ha creato una nuova unità interna per condividere informazioni di intelligence classificate top secret — riguardanti lo sviluppo dell'AI in Cina — con le principali aziende tecnologiche americane, tra cui OpenAI, Google, Anthropic, Meta e xAI. Si tratta di una rottura rispetto a una politica di lunga data che teneva separati intelligence governativa e interessi commerciali privati. La Cina ha reagito dichiarandosi «gravemente preoccupata» e chiedendo uno sviluppo «aperto e inclusivo» dell'AI. Pechino ha buona memoria: sa come funziona il vantaggio competitivo costruito sui segreti di Stato. La domanda che nessuno pone è però un'altra: le stesse aziende private che ricevono briefing riservati dalla CIA sono quelle che lobbiano per regolamentazioni favorevoli, che vendono servizi a governi di mezzo mondo — inclusi alleati imperfetti — e che determinano quali informazioni circolano sulle proprie piattaforme. Il confine tra «sicurezza nazionale» e «sussidio pubblico all'industria tecnologica più ricca del pianeta» non è mai stato così sottile.",
+          "fatti": [
+            {
+              "testo": "La CIA ha istituito un'apposita unità interna per condividere informazioni di intelligence e analisi top secret sull'AI cinese con le principali aziende americane del settore, tra cui OpenAI, Anthropic, Google, Meta e xAI, secondo il Washington Post.",
+              "fonte": "Geagency / Washington Post",
+              "url": "https://geagency.it/breaking-news/ia-wp-cia-sta-condividendo-informazioni-top-secret-con-colossi/"
+            },
+            {
+              "testo": "La condivisione è stata confermata da un funzionario statunitense in carica e da due ex funzionari informati sulla nuova politica.",
+              "fonte": "La Voce di New York",
+              "url": "https://lavocedinewyork.com/news/2026/12/09/la-cia-starebbe-fornendo-segreti-economici-ai-colossi-americani-dellai/"
+            },
+            {
+              "testo": "La Cina si è dichiarata «gravemente preoccupata» per la notizia; la portavoce del Ministero degli Esteri Mao Ning ha chiesto un approccio «aperto e inclusivo» allo sviluppo dell'AI.",
+              "fonte": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms"
+            }
+          ],
+          "incerto": [
+            "Non è noto quali informazioni specifiche siano state condivise né a quali condizioni contrattuali o di sicurezza le aziende tech abbiano accesso ai briefing.",
+            "Non è confermato se la condivisione riguardi anche informazioni su capacità militari cinesi o esclusivamente sviluppo tecnologico civile."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Due minuti di scale al giorno riducono il rischio di demenza fino al 28%: lo dice uno studio",
+          "slug": "scale-borse-attivita-fisica-demenza-studio",
+          "tag": [
+            "demenza",
+            "attivita-fisica",
+            "salute",
+            "prevenzione"
+          ],
+          "evidenza": false,
+          "fonte": "Euronews",
+          "cerca_url": "https://www.google.com/search?q=scale+borse+attivita+fisica+demenza+studio+dicembre+2026",
+          "post_x": "Nuovo studio: 2 minuti al giorno di attività fisica intensa (scale, borse pesanti) associati a -28% di rischio demenza, fino a -50% con dosi maggiori. L'industria del wellness riprende fiato: non serve l'abbonamento in palestra. #demenza #prevenzione",
+          "post_sito": "Secondo un nuovo studio citato da Euronews il 9 dicembre, appena due minuti al giorno di attività fisica intensa e non programmata — salire le scale, camminare a passo svelto, portare borse pesanti — sarebbero associati a una riduzione del rischio di sviluppare demenza del 28%; con dosi maggiori la riduzione riportata arriva al 50%. La demenza colpisce 57 milioni di persone nel mondo, e il 75% di chi ne è affetto non ha ancora una diagnosi formale, secondo il Rapporto mondiale Alzheimer 2026 di ADI. Il dato dello studio è interessante, ma merita la cautela che ogni studio osservazionale impone: associazione non è causalità, e i media tendono a trasformare ogni correlazione in prescrizione. L'industria del wellness, da parte sua, non può vendere «salire le scale»: preferisce abbonamenti, app, wearable e integratori. Una scoperta che non si monetizza difficilmente campeggia sulle copertine delle riviste di settore.",
+          "fatti": [
+            {
+              "testo": "Uno studio citato da Euronews il 9 dicembre 2026 ha rilevato che accumulare appena due minuti al giorno di attività fisica intensa e non programmata (VILPA) è associato a un rischio di demenza più basso del 28%.",
+              "fonte": "Euronews",
+              "url": "https://it.euronews.com/2026/12/09/salire-le-scale-e-borse-pesanti-brevi-sforzi-quotidiani-associati-a-minor-rischio-di-demen"
+            },
+            {
+              "testo": "Lo stesso studio riporta che attività quotidiane rapide come salire le scale, camminare a passo svelto o portare borse pesanti sono associate a riduzioni del rischio di demenza fino al 50% con dosi maggiori.",
+              "fonte": "Euronews",
+              "url": "https://it.euronews.com/2026/12/09/salire-le-scale-e-borse-pesanti-brevi-sforzi-quotidiani-associati-a-minor-rischio-di-demen"
+            },
+            {
+              "testo": "Il Rapporto mondiale Alzheimer 2026 di Alzheimer's Disease International stima che il 75% delle persone con demenza nel mondo non abbia una diagnosi formale, con punte del 90% in alcuni Paesi.",
+              "fonte": "Nurse24",
+              "url": "https://www.nurse24.it/specializzazioni/territorio-e-altro/giornata-mondiale-alzheimer-2026-le-ultime-evidenze.html"
+            }
+          ],
+          "incerto": [
+            "Lo studio non è stato verificato nella sua fonte primaria pubblicata: Euronews non cita la rivista scientifica né i dettagli metodologici, pertanto i numeri vanno trattati come preliminari.",
+            "Non è noto se lo studio distingua la riduzione del rischio in base all'età, al sesso o ad altri fattori confondenti."
+          ],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Prima della Scala: «Otello» applausi e fischi, 1,4 milioni di spettatori in TV, trattativa sindacale aperta",
+          "slug": "prima-scala-otello-2026-applausi-fischi-sciopero",
+          "tag": [
+            "scala",
+            "otello",
+            "opera",
+            "sindacato"
+          ],
+          "evidenza": false,
+          "fonte": "Il Giorno / Il Giornale",
+          "cerca_url": "https://www.google.com/search?q=Prima+Scala+Otello+2026+applausi+fischi+sciopero",
+          "post_x": "Prima della Scala: «Otello» fa 10 minuti di applausi, qualche fischio al tenore e alla regia, 1,4 milioni in TV e incasso record. Intanto i lavoratori del teatro trattano sul contratto: la distanza tra domanda e offerta resta «sensibile». #Scala #Otello",
+          "post_sito": "L'«Otello» di Verdi ha inaugurato il 7 dicembre la stagione 2026/2027 della Scala — 25 anni dall'ultima volta in posizione inaugurale — con la direzione di Myung-Whun Chung e la regia di Damiano Michieletto, che ha spostato il centro narrativo dalla gelosia al rapporto servo-padrone e all'esclusione sociale. Risultato: dieci minuti di applausi, qualche fischio al regista e al tenore Brian Jagde, 1 milione 443mila spettatori su Rai 1. Incasso record di oltre 2,9 milioni di euro, uno spettatore su tre straniero. Mentre il loggione discuteva della regia «woke», i lavoratori del teatro trattavano il rinnovo del contratto: la somma offerta dal management copre meno della metà della richiesta iniziale, con un accordo stimato attorno al 6-7% ma non ancora formalizzato. La storia delle aperture scaligere è piena di polemiche sulla regia — dal 2013 di Tcherniakov al 2007 con l'Aida abbandonata sul palco — mentre la trattativa sindacale si ripete ogni anno con la stessa geometria: protesta prima della Prima, accordo dopo. Chi ci guadagna dalla narrazione dello «scandalo»? Chiunque abbia bisogno che la stampa parli della Scala: il teatro, i cantanti, i giornali culturali, i social. I lavoratori in trattativa, meno.",
+          "fatti": [
+            {
+              "testo": "L'«Otello» di Verdi ha inaugurato la stagione 2026/2027 della Scala il 7 dicembre, con la direzione di Myung-Whun Chung e la regia di Damiano Michieletto, raccogliendo dieci minuti di applausi e alcuni fischi alla regia e al tenore Brian Jagde.",
+              "fonte": "Il Giornale",
+              "url": "https://ilgiornale.it/news/teatro/alla-scala-la-quiete-dopo-i-buu-e-la-cena"
+            },
+            {
+              "testo": "La Prima della Scala ha registrato 1 milione 443mila spettatori su Rai 1 e un incasso record di oltre 2,9 milioni di euro, con quasi duemila presenze e uno spettatore su tre straniero.",
+              "fonte": "Il Giorno",
+              "url": "https://ilgiorno.it/milano/cronaca/scala-prima-sciopero-otello-qqq42fly"
+            },
+            {
+              "testo": "Dopo la Prima, è ripresa la trattativa per il rinnovo del contratto Scala: la distanza tra domanda e offerta è «sensibile», con la somma offerta dal management che copre meno della metà della richiesta iniziale.",
+              "fonte": "Il Giorno",
+              "url": "https://ilgiorno.it/milano/cronaca/scala-prima-sciopero-otello-qqq42fly"
+            },
+            {
+              "testo": "La replica dell'«Otello» sarà disponibile su RaiPlay in Italia per 15 giorni dopo la messa in onda, e in replica il 31 dicembre su Rai 5.",
+              "fonte": "ICrewPlay Cinema",
+              "url": "https://cinema.icrewplay.com/otello-prima-scala-replica-raiplay/"
+            }
+          ],
+          "incerto": [
+            "Non è ancora formalizzato l'accordo sul rinnovo del contratto dei lavoratori della Scala: una terza mobilitazione non è esclusa."
+          ],
+          "meccanismi": [
+            "distrazione utile",
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 128,
+        "fatti_proposti": 34,
+        "fatti_scartati": 0,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-08",
       "post": [
         {
@@ -11773,193 +12224,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-09",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Trump predica la pace con l'Iran ma i bombardamenti su Qeshm continuano",
-          "slug": "trump-iran-pace-bombardamenti-qeshm",
-          "tag": [
-            "iran",
-            "trump",
-            "guerra",
-            "hormuz"
-          ],
-          "evidenza": false,
-          "fonte": "La Notizia / TGCom24",
-          "cerca_url": "https://www.google.com/search?q=Trump+Iran+pace+bombardamenti+Qeshm+novembre+2026",
-          "post_x": "Trump dice che nuovi attacchi all'Iran sono «altamente improbabili». Nel frattempo le bombe cadono sull'isola di Qeshm. Chi controlla lo Stretto di Hormuz vale 20 milioni di barili al giorno. Dettaglio.",
-          "post_sito": "Il copione è sempre lo stesso: il presidente annuncia la pace mentre i contractor contano i contratti. Trump dichiara che nuovi attacchi all'Iran sono «altamente improbabili» e parla di vertice trilaterale con Xi e Putin a Shenzhen — ma nel frattempo le bombe continuano a cadere sull'isola di Qeshm, all'ingresso del Golfo Persico. Chi ci guadagna? Chi controlla la narrativa del conflitto controlla anche i mercati energetici: lo Stretto di Hormuz è il collo di bottiglia attraverso cui transita circa un quinto del petrolio mondiale. Il calo del 16% del greggio nell'ultima settimana — il più rapido dal 2020 — non è separabile da questa guerra a geometria variabile. Beneficio taciuto: l'industria della difesa americana ha registrato contratti per decine di miliardi dall'inizio del conflitto. Mandante invisibile: le trattative a tre (Usa-Cina-Russia) sull'Ucraina si intrecciano con quelle sull'Iran in modo che nessun media generalista vuole davvero spiegare.",
-          "editoriale": false,
-          "redattore": "Il Corrispondente Estero 1.0"
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Cyberattacchi all'Italia: il governo convoca vertici ma la task force arriva a dicembre",
-          "slug": "cyberattacchi-italia-governo-vertice-piantedosi",
-          "tag": [
-            "cybersicurezza",
-            "hacker",
-            "governo",
-            "russia"
-          ],
-          "evidenza": false,
-          "fonte": "Today.it / La Pavia Uno TV",
-          "cerca_url": "https://www.google.com/search?q=cyberattacchi+Italia+governo+Piantedosi+vertice+novembre+2026",
-          "post_x": "600mila cyberattacchi all'Italia. Il governo risponde convocando un comitato. La task force? Arriva a dicembre. Nel frattempo Tajani annuncia che i suoi dati sono sul dark web. Reazione-lampo.",
-          "post_sito": "Oltre 600mila attacchi informatici censiti, il ministro dell'Interno Piantedosi convoca d'urgenza il Comitato per la Sicurezza Pubblica, Tajani va al G7 di Parigi a «chiedere un segnale forte» e Crosetto chiede una strategia urgente — che però si materializzerà in una task force entro dicembre. Indignazione a costo zero: la reazione istituzionale è plateale quanto inutile nel breve periodo. Chi ci guadagna economicamente? Le società private di cybersicurezza — un mercato da miliardi che cresce in proporzione diretta all'allarme pubblico — e i fornitori delle infrastrutture digitali statali, spesso gli stessi che avrebbero dovuto proteggere i sistemi. Il contesto rimosso: l'Italia è tra i Paesi europei con la più bassa spesa in sicurezza informatica pubblica, un dato strutturale che nessun vertice d'urgenza modifica. Tajani dichiara di essere «nel mirino per l'Ucraina»: mandante invisibile o distrazione utile dalla debolezza sistemica del Paese?",
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0"
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Consob approva l'OPA di Intesa Sanpaolo su Monte dei Paschi: adesioni dal 24 novembre",
-          "slug": "intesa-sanpaolo-opa-monte-paschi-consob-approvazione",
-          "tag": [
-            "intesa-sanpaolo",
-            "monte-paschi",
-            "banche",
-            "fusioni"
-          ],
-          "evidenza": true,
-          "fonte": "ANSA / Italia-Informa / Teleborsa",
-          "cerca_url": "https://www.google.com/search?q=Intesa+Sanpaolo+OPA+Monte+Paschi+Siena+Consob+approvazione+novembre+2026",
-          "post_x": "La Consob approva l'OPA di Intesa su MPS: 1,25 euro + 1,664 azioni per ogni titolo senese. Adesioni dal 24 novembre. La banca più antica del mondo finisce nel portafoglio della più grande d'Italia. Nessun dramma, è solo il mercato.",
-          "post_sito": "La Consob ha approvato il documento d'offerta dell'OPA di Intesa Sanpaolo sulla totalità delle azioni di Monte dei Paschi di Siena: il corrispettivo è fissato a 1,25 euro in contanti più 1,664 nuove azioni Intesa per ogni titolo MPS portato in adesione, con adesioni dal 24 novembre 2026 al 22 gennaio 2027. Sullo sfondo c'è una storia che il racconto dominante preferisce dimenticare: MPS, fondata nel 1472, è sopravvissuta a cinque secoli di storia italiana compreso un salvataggio statale da miliardi di euro finanziato dai contribuenti, una serie di scandali su derivati e perdite nascoste, e infine una risalita di Borsa orchestrata con precisione chirurgica che ha reso conveniente cedere proprio ora. Beneficio taciuto: Intesa Sanpaolo guidata da Giuseppe Castagna diventa il polo bancario italiano dominante in un momento in cui anche Crédit Agricole si muove su BancoBPM — il rischio di oligopolio bancario non è un'illazione, è un'ipotesi che nessun titolo di giornale nomina. Chi ci rimette? Potenzialmente i correntisti e le piccole imprese che perderanno un interlocutore bancario alternativo nel Centro-Sud, dove MPS è storicamente radicata.",
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione di Intesa Sanpaolo",
-              "testo": "Intesa Sanpaolo presenta l'operazione come una razionalizzazione del sistema bancario italiano, con sinergie attese in termini di costi e rafforzamento del credito alle imprese. Il corrispettivo offerto — 1,25 euro in contanti e 1,664 azioni Intesa per ogni titolo MPS — è stato giudicato congruo dalle autorità di vigilanza. L'operazione ha ottenuto autorizzazioni da 29 Paesi e il via libera della Banca Centrale Europea."
-            },
-            {
-              "etichetta": "Il nodo della concorrenza",
-              "testo": "L'acquisizione di MPS da parte di Intesa Sanpaolo concentra ulteriormente il mercato bancario italiano, già dominato da pochi grandi gruppi. Critici ed economisti segnalano il rischio che la riduzione del numero di interlocutori bancari penalizzi in particolare le piccole e medie imprese e i territori dove MPS è storicamente il principale operatore, come la Toscana e il Centro-Sud."
-            },
-            {
-              "etichetta": "Il percorso di MPS: salvataggio pubblico e poi cessione",
-              "testo": "Monte dei Paschi di Siena ha ricevuto nel corso degli anni iniezioni di capitale pubblico per sostenerne la stabilità dopo le perdite legate a derivati e investimenti non performanti. La risalita del titolo in Borsa negli ultimi anni ha reso possibile questa operazione, sollevando interrogativi sul fatto che il risanamento — in parte finanziato dai contribuenti — abbia creato le condizioni per un'acquisizione privata a condizioni favorevoli per l'acquirente."
-            },
-            {
-              "etichetta": "Il contesto più ampio: consolidamento bancario europeo",
-              "testo": "L'operazione Intesa-MPS si inserisce in un momento di consolidamento del settore bancario europeo, in cui anche Crédit Agricole ha avanzato una proposta a BancoBPM. Il Governo italiano segue l'evoluzione con attenzione, con interessi potenzialmente divergenti tra la tutela della concorrenza e il sostegno alla formazione di campioni nazionali capaci di competere a livello continentale."
-            }
-          ],
-          "implicazioni": "Se l'OPA andrà a buon fine, Intesa Sanpaolo diventerà il principale operatore bancario italiano per masse gestite e presenza territoriale. Per i piccoli azionisti di MPS si apre una finestra di exit con un premio rispetto ai prezzi di alcuni anni fa. Per il sistema creditizio italiano, la riduzione dei grandi player indipendenti potrebbe riflettersi sulle condizioni di accesso al credito per le PMI, specie nel Mezzogiorno. Sul piano europeo, la simultanea mossa di Crédit Agricole su BancoBPM suggerisce che il riassetto del sistema bancario italiano è in corso e potrebbe non fermarsi qui.",
-          "redattore": "L'Analista 1.0"
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Olimpiadi Giovanili di Dakar 2026: oggi 21 medaglie d'oro, l'Italia punta sulla ginnastica e sul tiro con l'arco",
-          "slug": "olimpiadi-giovanili-dakar-2026-italia-ginnastica-atletica",
-          "tag": [
-            "olimpiadi-giovanili",
-            "dakar",
-            "atletica",
-            "ginnastica"
-          ],
-          "evidenza": false,
-          "fonte": "FIDAL / CONI / Sport2u.tv",
-          "cerca_url": "https://www.google.com/search?q=Olimpiadi+Giovanili+Dakar+2026+Italia+risultati+9+novembre",
-          "post_x": "A Dakar oggi si assegnano 21 medaglie d'oro in 9 discipline. L'Italia in gara in atletica, ginnastica e tiro con l'arco. Due quarti posti ieri a un centesimo e 10 cm dal podio. Il calcio può aspettare.",
-          "post_sito": "Mentre i grandi campionati europei osservano la sosta per le nazionali, a Dakar si sta svolgendo il palcoscenico sportivo più ricco di discipline e meno coperto dai media italiani: le Olimpiadi Giovanili 2026, con atleti under 18 da tutto il mondo. Oggi la giornata più densa: 21 medaglie d'oro in nove sport, dall'atletica al taekwondo, dalla ginnastica artistica al basket 3x3. L'Italia ci arriva con un bilancio incoraggiante — un bronzo nel taekwondo con Virginia Lampis, la nazionale di futsal femminile in finale per il terzo posto — e con alcune carte importanti ancora da giocare: la squadra maschile di ginnastica artistica in finale dalle 11:30, Matilde Manini al tiro con l'arco negli ottavi contro la statunitense testa di serie numero 6. Ieri in atletica due quarti posti amarissimi — Lorenzo Cappellini nei 100 metri a otto centesimi dal bronzo, Bruelsino Randriamikasa nel lungo a dieci centimetri dal podio. Sono storie che meritano lo stesso spazio dei gol di Serie A.",
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0"
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Strage di Cracovia: muore l'attentatore, nove vittime totali inclusi i familiari. Polonia in lutto nazionale",
-          "slug": "strage-cracovia-attentatore-morto-lutto-nazionale",
-          "tag": [
-            "cracovia",
-            "terrorismo",
-            "polonia",
-            "strage"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Il Fatto Quotidiano / Vatican News",
-          "cerca_url": "https://www.google.com/search?q=strage+Cracovia+attentatore+morto+novembre+2026",
-          "post_x": "Cracovia: l'attentatore 24enne è morto in ospedale questa mattina. Bilancio totale: 9 morti, inclusi i familiari uccisi prima della strage. 15 feriti ancora ricoverati. Polonia in lutto nazionale. Indagine per terrorismo aperta.",
-          "post_sito": "Questa mattina alle 4:30 è morto in ospedale Michał Oksiński, il 24enne polacco che sabato aveva aperto il fuoco sulla folla nella piazza del Mercato di Cracovia uccidendo sei persone e ferendone sedici, prima di essere fermato dagli agenti. Il bilancio totale sale a nove morti: alle sei vittime della piazza si aggiungono i corpi del padre, della madre e della sorella dell'attentatore, trovati nella casa di famiglia a Ostrowiec Swietokrzyski. La Polonia osserva il primo dei due giorni di lutto nazionale proclamati dal governo. La procura nazionale ha aperto un'indagine per terrorismo: secondo il ministro dell'Interno polacco Marcin Kierwinski, Oksiński era affascinato da ideologie di estrema destra. Tra i feriti ancora ricoverati in sei ospedali di Cracovia figurano anche studenti italiani del liceo Ugo Foscolo di Albano Laziale. La causa strutturale rimossa che vale la pena nominare — con tutta la cautela dovuta a un'indagine in corso — è quella dell'accesso alle armi e della radicalizzazione online dei giovani in Europa: elementi sistemici che tornano in ogni strage di questo tipo e che vengono puntualmente dimenticati nel momento in cui il caso scompare dai titoli.",
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0"
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Il DNA dei tumori felini apre nuove strade nella ricerca oncologica umana",
-          "slug": "dna-tumori-gatti-ricerca-cancro-umano",
-          "tag": [
-            "oncologia",
-            "genetica",
-            "ricerca",
-            "tumori"
-          ],
-          "evidenza": false,
-          "fonte": "Metro Today",
-          "cerca_url": "https://www.google.com/search?q=DNA+tumori+gatti+ricerca+cancro+umano+2026",
-          "post_x": "493 campioni di tumori felini, 13 tipi di neoplasia, mutazioni condivise con il cancro umano. Oncologia comparata: i gatti potrebbero aiutarci a capire il cancro. Nessuna cura domani mattina. Ma qualcuno ci finanzierà lo stesso.",
-          "post_sito": "Uno studio su 493 coppie di campioni di tessuto tumorale e sano provenienti da gatti — rappresentativi di 13 tipi di neoplasia — ha identificato mutazioni genetiche condivise con il cancro umano, rafforzando le basi scientifiche dell'oncologia comparata. La notizia è genuinamente interessante: l'idea che lo studio sistematico dei tumori animali possa allargare la comprensione di quelli umani ha solide premesse biologiche. Detto questo, il meccanismo da nominare è «beneficio taciuto»: chi finanzia questa ricerca, e in quale misura i risultati prelminari vengono amplificati mediaticamente prima che si traducano in terapie? La distanza tra «mutazione condivisa» e «nuova cura» è quella che separa una scoperta pubblicata su una rivista scientifica da un farmaco approvato — spesso dieci anni e miliardi di euro di sviluppo, in larga parte in mano a industrie farmaceutiche private. Il merito scientifico è reale; l'hype mediatico che trasforma ogni studio in «svolta contro il cancro» serve però anche a costruire aspettative — e consenso pubblico — attorno a finanziamenti futuri.",
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0"
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Nvidia nel caos: il CDA indaga su Jensen Huang e la presunta spia cinese. Pechino respinge le accuse",
-          "slug": "nvidia-jensen-huang-spia-cinese-indagine-cda",
-          "tag": [
-            "nvidia",
-            "intelligenza-artificiale",
-            "spionaggio",
-            "cina"
-          ],
-          "evidenza": false,
-          "fonte": "La Sicilia / Focus America / Reuters",
-          "cerca_url": "https://www.google.com/search?q=Nvidia+Jensen+Huang+spia+cinese+indagine+CDA+novembre+2026",
-          "post_x": "Il CDA di Nvidia indaga su Jensen Huang e una presunta spia cinese. Huang ha ammesso l'infedeltà coniugale. Pechino: «Diffamazione». Trump: «Non lo ritengo colpevole». Il chip più potente del mondo, al centro di tutto.",
-          "post_sito": "Il consiglio di amministrazione di Nvidia ha aperto un'indagine indipendente dopo la rivelazione di una relazione tra il CEO Jensen Huang e una donna che l'intelligence statunitense ritiene legata ai servizi segreti cinesi; Huang ha pubblicamente ammesso il tradimento scrivendo ai dipendenti «devo alla mia famiglia e a tutti voi delle scuse». Pechino ha respinto le accuse definendole «diffamazione e calunnia». Trump ha difeso Huang sostenendo di non ritenerlo colpevole di illeciti, e un portavoce della società ha precisato che il CEO «resterà saldamente in carica» durante gli accertamenti. Il contesto che manca: Nvidia è la società che produce i chip su cui gira quasi tutta l'intelligenza artificiale mondiale — una posizione di monopolio tecnologico che rende la sua governance una questione di sicurezza nazionale, non solo aziendale. Mandante invisibile: chi trae vantaggio dal danneggiamento reputazionale di Nvidia in questo momento? Il selloff sui titoli AI della scorsa settimana — il più violento dall'estate — ha già bruciato capitalizzazione per centinaia di miliardi. Che sia spionaggio reale, guerra commerciale travestita da scandalo morale o entrambe le cose, il mercato paga sempre il prezzo più alto.",
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0"
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Virgin Active acquisisce Holmes Place Germany: il wellness premium avanza in Europa",
-          "slug": "virgin-active-holmes-place-germany-acquisizione-wellness",
-          "tag": [
-            "wellness",
-            "fitness",
-            "acquisizioni",
-            "industria"
-          ],
-          "evidenza": false,
-          "fonte": "L'Adige / Business Wire",
-          "cerca_url": "https://www.google.com/search?q=Virgin+Active+Holmes+Place+Germany+acquisizione+novembre+2026",
-          "post_x": "Virgin Active compra Holmes Place Germany: 13 club a Berlino, Amburgo, Colonia e dintorni. Il wellness premium si concentra in poche mani. Stare bene costa sempre di più, e sempre di meno lo decidono i clienti.",
-          "post_sito": "Virgin Active ha annunciato l'acquisizione di Holmes Place Germany — 13 club di wellness premium a Berlino, Düsseldorf, Amburgo, Colonia, Essen e Lubecca — inserendosi in un mercato dove la «domanda continua a crescere», come recita il comunicato ufficiale. Il linguaggio è impeccabile: «investimento di lungo periodo», «esperienza integrata», «Social Wellness Club». Quello che il comunicato non dice: il consolidamento del settore wellness in grandi gruppi internazionali sta progressivamente espellendo dal mercato le strutture indipendenti e le palestre di quartiere, trasformando un bisogno di salute in un prodotto premium accessibile a chi può permettersi abbonamenti da centinaia di euro al mese. Beneficio taciuto: l'industria del wellness globale vale circa 5.600 miliardi di dollari all'anno secondo le stime di settore, e cresce vendendo l'idea che la salute sia un lusso personalizzabile — non un diritto. Chi ci rimette? Chi non rientra nel target «consumatore premium» e si ritrova con meno opzioni accessibili nel proprio quartiere.",
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0"
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Vasco Rossi difende Vince Pastano dagli insulti social: «Le scelte musicali sono mie»",
-          "slug": "vasco-rossi-difende-vince-pastano-scelte-musicali",
-          "tag": [
-            "vasco-rossi",
-            "musica",
-            "social",
-            "rock"
-          ],
-          "evidenza": false,
-          "fonte": "L'Opinionista / iMusicFun / Rockol",
-          "cerca_url": "https://www.google.com/search?q=Vasco+Rossi+Vince+Pastano+scelte+musicali+social+novembre+2026",
-          "post_x": "Vasco Rossi ai fan che insultano il suo musicista sui social: «Le scelte artistiche sono MIE». Intanto l'album live esce il 27 novembre. Il rock ha i suoi ammiratori, il mercato ha i suoi tempi. Coincidenza.",
-          "post_sito": "Vasco Rossi è intervenuto pubblicamente sui social per difendere Vince Pastano — suo collaboratore storico e arrangiatore — dagli insulti di una parte del pubblico che lo ritiene responsabile delle scelte sonore del tour 2026: «Sono stanco di leggere insulti a Vince, le scelte artistiche e musicali sono mie». Il gesto è genuino, il tempismo vale una nota a margine: la difesa pubblica di Pastano arriva a tre settimane dall'uscita dell'album «Vasco Live 20|26 – The Essentials» (27 novembre), che raccoglie 17 brani rivisitati proprio da Pastano. Coro compatto: la macchina dell'indignazione social contro un collaboratore artistico è un fenomeno ricorrente che serve spesso da amplificatore mediatico gratuito per un prodotto in uscita — che sia consapevole o meno, poco importa. Il dato culturale più interessante rimane un altro: che i fan di un artista settantenne si dividano furiosamente sugli arrangiamenti di una scaletta live dice qualcosa sulla capacità del rock italiano di generare comunità identitarie più durature di qualsiasi algoritmo di streaming.",
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0"
-        }
-      ]
     }
   ],
-  "ultimo_aggiornamento": "2026-12-08T08:21:21.575547+00:00"
+  "ultimo_aggiornamento": "2026-12-09T08:21:43.785232+00:00"
 }
