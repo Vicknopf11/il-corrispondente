@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-09",
+      "slug": "afd-siegmund-governatore-sassonia-anhalt-dopoguerra",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-08",
       "slug": "prima-scala-otello-liliana-segre-contestata",
       "categoria": "Cultura",
