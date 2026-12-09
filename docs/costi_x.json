@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-09",
+      "slug": "fed-rialzo-tassi-dicembre-2026-warsh-trump",
+      "categoria": "Economia",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-09",
       "slug": "condono-edilizio-autocertificazione-silenzio-assenso-manovra-2027",
       "categoria": "Politica Nazionale",
       "evidenza": false,
