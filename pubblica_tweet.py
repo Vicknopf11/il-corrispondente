@@ -264,6 +264,9 @@ def main() -> None:
         pubblica_su_bluesky(prossimo["testo"], prossimo.get("url"), coda.get("data"),
                             prossimo.get("slug"),
                             percorso_immagine_og(coda.get("data"), prossimo.get("slug")))
+        from pubblica_mastodon import pubblica_su_mastodon
+        pubblica_su_mastodon(prossimo["testo"], prossimo.get("url"),
+                             coda.get("data"), prossimo.get("slug"))
     else:
         sys.exit(1)
 

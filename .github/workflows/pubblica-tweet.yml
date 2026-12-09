@@ -41,6 +41,8 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          MASTODON_SERVER: ${{ secrets.MASTODON_SERVER }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
         run: python pubblica_tweet.py
 
       - name: Commit coda aggiornata

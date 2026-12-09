@@ -462,6 +462,7 @@ def pagina(edizioni: list, i: int, temi: list, costi: dict, rassegna: list, prim
 <meta name="description" content="{esc(DESCRIZIONE)}">{robots}
 <link rel="canonical" href="{url_pagina}">
 <link rel="alternate" type="application/rss+xml" title="Il Corrispondente IA" href="{SITO}/feed.xml">
+<link rel="me" href="https://mastodon.social/@corrispondente_ia">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{url_pagina}">
 <meta property="og:title" content="{esc(titolo)}">
