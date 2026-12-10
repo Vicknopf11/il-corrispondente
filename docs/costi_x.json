@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-10",
+      "slug": "copernicus-novembre-2026-primo-mese-2-gradi-riscaldamento",
+      "categoria": "Scienza",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-10",
       "slug": "riccardo-argint-16-anni-ucciso-milano-parco-solari",
       "categoria": "Cronaca",
       "evidenza": false,
