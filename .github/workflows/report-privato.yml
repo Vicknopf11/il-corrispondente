@@ -1,7 +1,7 @@
 name: Report privato mensile
 
 # Riepilogo degli ultimi 30 giorni conclusi (produzione, costi, X, iscritti
-# Telegram) mandato in PRIVATO su Telegram, nella stessa chat dell'avviso di
+# e follower su X, Telegram, Bluesky e Mastodon) mandato in PRIVATO su Telegram, nella stessa chat dell'avviso di
 # errore. Non scrive nel repo e non pubblica niente. Costo: solo la lettura
 # da X, al massimo circa $1,35 per lancio.
 
@@ -42,5 +42,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_OWNER_CHAT_ID: ${{ secrets.TELEGRAM_OWNER_CHAT_ID }}
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          MASTODON_SERVER: ${{ secrets.MASTODON_SERVER }}
           INVIA: ${{ github.event.inputs.invia || 'si' }}
         run: python report_privato.py

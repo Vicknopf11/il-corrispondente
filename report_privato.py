@@ -22,6 +22,7 @@ Variabili d'ambiente:
   X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET   (blocco X)
   TELEGRAM_BOT_TOKEN, TELEGRAM_OWNER_CHAT_ID                 (invio)
   TELEGRAM_CHAT_ID                                           (iscritti al canale)
+  BLUESKY_HANDLE, MASTODON_SERVER                            (follower, API pubbliche)
   INVIA = "no" per provare senza mandare il messaggio (solo Summary e log)
 """
 import json
@@ -195,22 +196,82 @@ def blocco_x(primo: date, ultimo: date) -> list:
     return out
 
 
-# ── 4. Telegram ──────────────────────────────────────────────────────────────
+# ── 4. Iscritti su tutti i canali ───────────────────────────────────────────
 
-def blocco_telegram() -> list:
+# Punto di partenza del mese di crescita (10/12/2026), per il confronto.
+# Telegram: valore reale, cioè senza i 2 amministratori (Ferruccio e il bot).
+PARTENZA = {"data": "10/12/2026", "X": 1564, "Telegram": 0, "Bluesky": 1, "Mastodon": 0}
+AMMINISTRATORI_TELEGRAM = 2
+MASTODON_UTENTE = "corrispondente_ia"
+
+
+def _x_follower() -> int:
+    import requests
+    import report_x_settimanale as rx
+
+    r = requests.get("https://api.x.com/2/users/me", params={"user.fields": "public_metrics"},
+                     auth=rx._oauth(), timeout=15)
+    if r.status_code != 200:
+        raise RuntimeError(f"users/me: {r.status_code} — {r.text[:200]}")
+    return r.json()["data"]["public_metrics"]["followers_count"]
+
+
+def _telegram_iscritti() -> int:
     import requests
 
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     canale = os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not canale:
-        return ["TELEGRAM", "Non configurato: salto."]
+        raise RuntimeError("non configurato")
     r = requests.get(f"https://api.telegram.org/bot{token}/getChatMemberCount",
                      params={"chat_id": canale}, timeout=10)
     corpo = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
     if r.status_code != 200 or not corpo.get("ok"):
-        raise RuntimeError(f"getChatMemberCount: {r.status_code} — {r.text[:200]}")
-    # Il conteggio include gli amministratori (te e il bot).
-    return ["TELEGRAM", f"Iscritti al canale oggi: {corpo['result']} (amministratori inclusi)"]
+        raise RuntimeError(f"getChatMemberCount: {r.status_code}")
+    # Il conteggio di Telegram include gli amministratori: qui si tolgono.
+    return max(corpo["result"] - AMMINISTRATORI_TELEGRAM, 0)
+
+
+def _bluesky_follower() -> int:
+    import requests
+
+    handle = os.environ.get("BLUESKY_HANDLE")
+    if not handle:
+        raise RuntimeError("non configurato")
+    r = requests.get("https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile",
+                     params={"actor": handle}, timeout=10)
+    if r.status_code != 200:
+        raise RuntimeError(f"getProfile: {r.status_code}")
+    return r.json()["followersCount"]
+
+
+def _mastodon_follower() -> int:
+    import requests
+
+    server = (os.environ.get("MASTODON_SERVER") or "").rstrip("/")
+    if not server:
+        raise RuntimeError("non configurato")
+    r = requests.get(f"{server}/api/v1/accounts/lookup",
+                     params={"acct": MASTODON_UTENTE}, timeout=10)
+    if r.status_code != 200:
+        raise RuntimeError(f"accounts/lookup: {r.status_code}")
+    return r.json()["followers_count"]
+
+
+def blocco_iscritti() -> list:
+    """Una riga per canale, con la differenza dal punto di partenza. Se un
+    canale non risponde, al suo posto un avviso: gli altri escono comunque."""
+    out = ["ISCRITTI E FOLLOWER (oggi)"]
+    for nome, funzione in [("X", _x_follower), ("Telegram", _telegram_iscritti),
+                           ("Bluesky", _bluesky_follower), ("Mastodon", _mastodon_follower)]:
+        try:
+            n = funzione()
+            diff = n - PARTENZA[nome]
+            nota = " reali, amministratori esclusi" if nome == "Telegram" else ""
+            out.append(f"{nome}: {n}{nota} ({diff:+d} dal {PARTENZA['data']})")
+        except Exception as e:
+            out.append(f"{nome}: ⚠ non disponibile ({type(e).__name__}: {str(e)[:80]})")
+    return out
 
 
 # ── Messaggio ────────────────────────────────────────────────────────────────
@@ -231,7 +292,7 @@ def componi(oggi: date = None) -> str:
         prova("PRODUZIONE", blocco_produzione, primo, ultimo),
         prova("COSTI", blocco_costi, primo, ultimo),
         prova("X", blocco_x, primo, ultimo),
-        prova("TELEGRAM", blocco_telegram),
+        prova("ISCRITTI", blocco_iscritti),
         ["Le visualizzazioni degli ultimi giorni possono ancora crescere. "
          "Il confronto con il mese prima è nel messaggio precedente."],
     ]
