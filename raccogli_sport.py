@@ -23,6 +23,7 @@ silenzio dalla funzione di fetch, senza bloccare la pipeline.
 
 import html
 import json
+import time
 import os
 import re
 import urllib.error
@@ -33,6 +34,7 @@ from email.utils import parsedate_to_datetime
 
 RASSEGNA_FILE = "docs/rassegna_sport.json"
 COPERTURA_FILE = "docs/copertura_sport.json"
+PAUSA_TRA_FEED_SEC = 0.5
 N_ITEM_FINALI = 8  # tetto massimo al giorno (era 5 fino al 23/11/2026)
 MAX_PER_TESTATA = 3  # al massimo 3 voci dalla stessa testata (Gazzetta, OA Sport, ...):
                      # con 3 testate principali, a 2 non si arriverebbe mai a 8
@@ -68,6 +70,13 @@ SOTTOCATEGORIE_KEYWORD = {
     "Racchette e precisione": ["tennis", "atp", "wta", "slam", "padel", "badminton",
                                 "squash", "tennistavolo", "golf", "tiro a segno",
                                 "tiro con l'arco"],
+    # Aggiunte il 10/12/2026 insieme ai nuovi feed OA Sport. Vengono prima di
+    # "Invernali" perché «pattinaggio a rotelle» non finisca tra gli sport sul ghiaccio.
+    "Ginnastica": ["ginnastica", "ginnasta", "ginnaste", "trampolino elastico",
+                   "corpo libero", "parallele asimmetriche", "volteggio"],
+    "Altri olimpici": ["arrampicata", "boulder", "pentathlon", "sollevamento pesi",
+                       "pesistica", "skateboard", "breaking", "pattinaggio a rotelle",
+                       "pattinaggio artistico a rotelle"],
     "Invernali": ["sci", "sciatore", "sciatrice", "sciatori", "sciatrici", "pattinaggio", "hockey ghiaccio", "curling", "biathlon",
                   "snowboard", "bob", "slittino"],
     "Mente e nicchia": ["scacchi", "dama", "bridge", "bocce", "biliardo"],
@@ -146,13 +155,51 @@ FONTI_RSS = [
     ("OA Sport — Scacchi", "https://www.oasport.it/category/scacchi/feed/", "Mente e nicchia"),
     ("OA Sport — Tiro a volo", "https://www.oasport.it/category/tiro-a-volo/feed/", "Racchette e precisione"),
     ("OA Sport — Sport invernali", "https://www.oasport.it/category/sport-invernali/feed/", "Invernali"),
+    # ── Aggiunte il 10/12/2026: gli altri sport minori di OA Sport, percorsi presi
+    # dal menu del sito il 10/12/2026 (Ginnastica, Hockey prato e Pentathlon
+    # verificati validi lo stesso giorno). Un feed che non risponde viene saltato.
+    ("OA Sport — Ginnastica", "https://www.oasport.it/category/ginnastica-e-cultura-fisica/feed/", "Ginnastica"),
+    ("OA Sport — Arrampicata", "https://www.oasport.it/category/arrampicata-sportiva/feed/", "Altri olimpici"),
+    ("OA Sport — Pentathlon", "https://www.oasport.it/category/all-sports/pentathlon/feed/", "Altri olimpici"),
+    ("OA Sport — Sollevamento pesi", "https://www.oasport.it/category/sollevamento-pesi/feed/", "Altri olimpici"),
+    ("OA Sport — Pattinaggio a rotelle", "https://www.oasport.it/category/pattinaggio-artistico-a-rotelle/feed/", "Altri olimpici"),
+    ("OA Sport — Equitazione", "https://www.oasport.it/category/equitazione/feed/", "Equitazione e ippica"),
+    ("OA Sport — Canoa", "https://www.oasport.it/category/remi/canoa/feed/", "Acqua"),
+    ("OA Sport — Vela", "https://www.oasport.it/category/vela/feed/", "Acqua"),
+    ("OA Sport — Surf", "https://www.oasport.it/category/surf/feed/", "Acqua"),
+    ("OA Sport — Karate", "https://www.oasport.it/category/combattimento/karate/feed/", "Combattimento"),
+    ("OA Sport — Taekwondo", "https://www.oasport.it/category/combattimento/taekwondo/feed/", "Combattimento"),
+    ("OA Sport — Lotta", "https://www.oasport.it/category/combattimento/lotta/feed/", "Combattimento"),
+    ("OA Sport — Boxe", "https://www.oasport.it/category/combattimento/boxe/feed/", "Combattimento"),
+    ("OA Sport — Rugby", "https://www.oasport.it/category/squadre/rugby-squadre/feed/", "Squadra"),
+    ("OA Sport — Pallavolo", "https://www.oasport.it/category/squadre/pallavolo/feed/", "Squadra"),
+    ("OA Sport — Beach volley", "https://www.oasport.it/category/squadre/beach-volley/feed/", "Squadra"),
+    ("OA Sport — Hockey prato", "https://www.oasport.it/category/squadre/hockey-prato/feed/", "Squadra"),
+    ("OA Sport — Hockey pista", "https://www.oasport.it/category/squadre/hockey-pista/feed/", "Squadra"),
+    ("OA Sport — Baseball", "https://www.oasport.it/category/squadre/baseball-squadre/feed/", "Squadra"),
+    ("OA Sport — Softball", "https://www.oasport.it/category/squadre/softball/feed/", "Squadra"),
+    ("OA Sport — Calcio a 5", "https://www.oasport.it/category/squadre/calcio-a-5/feed/", "Squadra"),
+    ("OA Sport — Football americano", "https://www.oasport.it/category/squadre/football-americano/feed/", "Squadra"),
+    ("OA Sport — Badminton", "https://www.oasport.it/category/tennis/badminton/feed/", "Racchette e precisione"),
+    ("OA Sport — Tennistavolo", "https://www.oasport.it/category/tennis/tennistavolo/feed/", "Racchette e precisione"),
+    ("OA Sport — Squash", "https://www.oasport.it/category/squash/feed/", "Racchette e precisione"),
+    ("OA Sport — Tiro a segno", "https://www.oasport.it/category/precisione/tiro-a-segno/feed/", "Racchette e precisione"),
+    ("OA Sport — Tiro con l'arco", "https://www.oasport.it/category/precisione/arco/feed/", "Racchette e precisione"),
+    ("OA Sport — Golf", "https://www.oasport.it/category/golf/feed/", "Racchette e precisione"),
+    ("OA Sport — Triathlon", "https://www.oasport.it/category/all-sports/triathlon/feed/", "Atletica"),
+    ("OA Sport — Ciclismo su pista", "https://www.oasport.it/category/ciclismo/pista/feed/", "Atletica"),
+    ("OA Sport — Mountain bike", "https://www.oasport.it/category/ciclismo/mountain-bike/feed/", "Atletica"),
+    ("OA Sport — Ciclocross", "https://www.oasport.it/category/ciclismo/ciclocross/feed/", "Atletica"),
+    ("OA Sport — Curling", "https://www.oasport.it/category/ghiaccio/curling-ghiaccio/feed/", "Invernali"),
+    ("OA Sport — Pattinaggio artistico", "https://www.oasport.it/category/ghiaccio/pattinaggio-artistico-ghiaccio/feed/", "Invernali"),
+    ("OA Sport — Paralimpiadi", "https://www.oasport.it/category/paralimpiadi/feed/", None),
 ]
 
 # Nomi fonte per cui, oltre alla sottocategoria, aggiungiamo il flag
 # "paralimpico": true — priorità trasversale dichiarata su prompt.html,
 # utile per un futuro contatore di copertura dedicato indipendente dalla
 # rotazione per sottocategoria.
-FONTI_PARALIMPICHE = {"Gazzetta — Paralimpici"}
+FONTI_PARALIMPICHE = {"Gazzetta — Paralimpici", "OA Sport — Paralimpiadi"}
 
 
 def _fetch_url(url: str, timeout: int = TIMEOUT_SECONDI) -> bytes:
@@ -188,6 +235,10 @@ CDS_DISCIPLINE = {
     "scherma": "Combattimento", "taekwondo": "Combattimento",
     "tennis": "Racchette e precisione", "padel": "Racchette e precisione",
     "golf": "Racchette e precisione",
+    "ginnastica": "Ginnastica", "arrampicata": "Altri olimpici",
+    "canoa": "Acqua", "karate": "Combattimento", "lotta": "Combattimento",
+    "triathlon": "Atletica", "badminton": "Racchette e precisione",
+    "tennistavolo": "Racchette e precisione",
     "running": None,
 }
 
@@ -383,6 +434,9 @@ def main():
 
     candidati = []
     for nome_fonte, url, sottocategoria_fissa in FONTI_RSS:
+        # Con oltre 40 feed dallo stesso sito, una piccola pausa tra le
+        # richieste: rispetto per il server e meno rischio di blocchi.
+        time.sleep(PAUSA_TRA_FEED_SEC)
         voci = estrai_da_rss(nome_fonte, url, sottocategoria_fissa)
         print(f"  {nome_fonte}: {len(voci)} voci classificate")
         candidati.extend(voci)
