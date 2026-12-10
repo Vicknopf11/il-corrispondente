@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-10",
+      "slug": "fed-alza-tassi-sfida-trump-4-percento",
+      "categoria": "Economia",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-10",
       "slug": "condono-edilizio-spaccatura-maggioranza-fdi-lega-giuli",
       "categoria": "Politica Nazionale",
       "evidenza": false,
