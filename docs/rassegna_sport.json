@@ -1,21 +1,29 @@
 {
-  "generato": "2026-12-10T12:31:15.650206+00:00",
+  "generato": "2026-12-10T18:32:53.983157+00:00",
   "item": [
     {
-      "sottocategoria": "Acqua",
+      "sottocategoria": "Altri olimpici",
       "tipo": "notizia",
-      "titolo": "Curtis, ori e record in vasca: è suo l'exploit dell'anno",
-      "link": "https://www.gazzetta.it/sportsawards/09-12-2026/record-in-vasca-oro-ai-mondiali-curtis-exploit-dell-anno-ai-gazzetta-sports-awards.shtml",
-      "fonte": "Gazzetta — Nuoto e Pallanuoto",
-      "data_evento": "2026-12-09"
+      "titolo": "Sollevamento pesi, parte con il piede giusto il percorso olimpico di Massidda: misura discreta a Doha",
+      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-parte-con-il-piede-giusto-il-percorso-olimpico-di-massidda-misura-discreta-a-doha/",
+      "fonte": "OA Sport — Sollevamento pesi",
+      "data_evento": "2026-12-08"
     },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Fury contro Joshua sul ring di Cardiff: data, orario e dove vedere la sfida in tv e in streaming",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/pugilato/2026/12/09-153174034/fury_contro_joshua_sul_ring_di_cardiff_data_orario_e_dove_vedere_la_sfida_in_tv_e_in_streaming/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-09"
+      "titolo": "Tyson Fury contro Anthony Joshua: dinosauri o ancora due grandi pugili?",
+      "link": "https://www.gazzetta.it/Sport-Vari/10-12-2026/fury-joshua-analisi-tecnica-economica-mondiale-massimi.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-10"
+    },
+    {
+      "sottocategoria": "Acqua",
+      "tipo": "notizia",
+      "titolo": "Coppa America: torna Ben Ainslie! Sarà timoniere di Gb1: \"Sarà la mia ultima Coppa, voglio vincerla\"",
+      "link": "https://www.gazzetta.it/vela/10-12-2026/america-s-cup-torna-ben-ainslie-sara-timoniere-di-gb1-dopo-il-divorzio-nel-2024.shtml",
+      "fonte": "Gazzetta — Vela e Nautica",
+      "data_evento": "2026-12-10"
     },
     {
       "sottocategoria": "Squadra",
@@ -28,23 +36,23 @@
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Rivoluzione 2027: piloti, moto e gerarchie. La nuova era vista dai protagonisti",
-      "link": "https://www.gazzetta.it/Moto/moto-GP/storie/10-12-2026/novita-motogp-come-cambia-nel-2027-piloti-moto-e-gerarchie/la-nuova-era-motogp.shtml",
-      "fonte": "Gazzetta — Ciclismo",
+      "titolo": "Freddo pungente e ostacoli artificiali: come sarà il percorso degli Europei di cross, Battocletti per il tris",
+      "link": "https://www.oasport.it/2026/12/freddo-pungente-e-ostacoli-artificiali-come-sara-il-percorso-degli-europei-di-cross-battocletti-per-il-tris/",
+      "fonte": "OA Sport — Atletica",
       "data_evento": "2026-12-10"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Tiro a volo: Jessica Rossi eletta come Miglior Atleta Donna del 2026",
-      "link": "https://www.oasport.it/2026/12/tiro-a-volo-jessica-rossi-eletta-come-miglior-atleta-donna-del-2026/",
-      "fonte": "OA Sport — Tiro a volo",
+      "titolo": "Tennis: Next Gen Finals, altra sconfitta per Basile",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/10/tennis-next-gen-finals-altra-sconfitta-per-basile_684c3792-623f-4806-b8d1-b85bf921a4d0.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-10"
     },
     {
       "sottocategoria": "Mente e nicchia",
       "tipo": "notizia",
-      "titolo": "LIVE Gukesh-Sindarov, Mondiale scacchi 2026 in DIRETTA: l’uzbeko può chiudere i conti",
+      "titolo": "LIVE Gukesh-Sindarov, Mondiale scacchi 2026 in DIRETTA: finale con le Donne coinvolte, attesa una sfibrante e lunga battaglia",
       "link": "https://www.oasport.it/2026/12/live-gukesh-sindarov-mondiale-scacchi-2026-in-diretta-luzbeko-puo-chiudere-i-conti/",
       "fonte": "OA Sport — Scacchi",
       "data_evento": "2026-12-10"
@@ -52,18 +60,10 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Ghiaccio: pattinaggio velocità, 14 azzurri in Coppa del Mondo a Stavanger",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/10/ghiaccio-pattinaggio-velocita-14-azzurri-in-coppa-del-mondo-a-stavanger_7b3835f3-9466-4023-bf5f-6b6d1f4dc7dc.html",
+      "titolo": "Biathlon: altro podio per Vittozzi, 2/a nella sprint a Le Grand Bornand",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/10/biathlon-altro-podio-per-vittozzi-2a-nella-sprint-a-le-grand-bornand_929bc901-fa7a-424f-9106-e36970f7dc87.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-10"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Pisa, Maurizio Acquaviva apre il gas e fa il vuoto: suo il 57° Criterium",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/07-153106917/pisa_maurizio_acquaviva_apre_il_gas_e_fa_il_vuoto_suo_il_57_criterium/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-07"
     }
   ]
 }
