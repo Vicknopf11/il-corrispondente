@@ -1,0 +1,56 @@
+name: Bollettino delle Smentite (bozza)
+
+# Prepara una BOZZA del Bollettino delle Smentite e la manda in privato su
+# Telegram (stessa chat del report). Non scrive nel repo e non pubblica niente:
+# il JSON completo resta scaricabile come artifact della run. Costo: una
+# chiamata al modello con ricerca web, da misurare al primo lancio.
+
+on:
+  workflow_dispatch:
+    inputs:
+      da:
+        description: "Annunci pubblicati dal (AAAA-MM-GG)"
+        required: true
+        default: "2026-07-01"
+      a:
+        description: "fino al (AAAA-MM-GG)"
+        required: true
+        default: "2026-10-31"
+      invia:
+        description: "Mandare la bozza su Telegram? (no = solo Summary)"
+        required: false
+        default: "si"
+
+permissions:
+  contents: read
+
+jobs:
+  bozza:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installa dipendenze
+        run: pip install anthropic requests
+
+      - name: Genera la bozza
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_CHAT_ID: ${{ secrets.TELEGRAM_OWNER_CHAT_ID }}
+          INVIA: ${{ github.event.inputs.invia }}
+        run: python bollettino.py --da "${{ github.event.inputs.da }}" --a "${{ github.event.inputs.a }}"
+
+      - name: Salva il JSON della bozza
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bollettino-bozza
+          path: bollettino_bozza.json
+          if-no-files-found: ignore
