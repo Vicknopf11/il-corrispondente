@@ -44,7 +44,8 @@ def fonte_articolo(data: str, slug: str) -> str:
     return ""
 
 
-def componi_testo(testo: str, url: str = None, fonte: str = "") -> str:
+def componi_testo(testo: str, url: str = None, fonte: str = "",
+                  hashtag: list = None) -> str:
     from pubblica_tweet import togli_menzioni
 
     testo = togli_menzioni(testo).strip()
@@ -52,8 +53,17 @@ def componi_testo(testo: str, url: str = None, fonte: str = "") -> str:
     budget = MAX_CARATTERI - len(SEPARATORE) - len(riga_finale)
     if url:
         budget -= PESO_LINK + 1
+    # Gli hashtag stanno su una riga propria, solo se c'è posto: il testo,
+    # la fonte e la dichiarazione IA hanno sempre la precedenza.
+    hashtag = list(hashtag or [])
+    while hashtag and len(testo) + len(SEPARATORE) + len(" ".join(hashtag)) > budget:
+        hashtag.pop()
+    if hashtag:
+        budget -= len(SEPARATORE) + len(" ".join(hashtag))
     if len(testo) > budget:
         testo = testo[:budget - 1].rstrip() + "…"
+    if hashtag:
+        testo = f"{testo}{SEPARATORE}{' '.join(hashtag)}"
     coda = f"{riga_finale}\n{url}" if url else riga_finale
     return f"{testo}{SEPARATORE}{coda}"
 
@@ -74,7 +84,9 @@ def pubblica_su_mastodon(testo: str, url: str = None, data: str = None,
 
     import requests
 
-    testo_post = componi_testo(testo, url, fonte_articolo(data, slug))
+    from hashtag import hashtag_per_post
+    testo_post = componi_testo(testo, url, fonte_articolo(data, slug),
+                               hashtag_per_post(testo, data, slug))
     intestazioni = {"Authorization": f"Bearer {token}"}
     if data and slug:
         intestazioni["Idempotency-Key"] = f"{data}-{slug}"

@@ -29,8 +29,10 @@ MAX_IMMAGINE = 950_000     # Bluesky rifiuta immagini oltre ~976 KB
 RE_HASHTAG = re.compile(r"(?<![\w#])#(\w+)", re.UNICODE)
 
 
-def prepara_testo(testo: str) -> str:
-    """Toglie le menzioni (stessa regola di X) e rispetta i 300 caratteri."""
+def prepara_testo(testo: str, hashtag: list = None) -> str:
+    """Toglie le menzioni (stessa regola di X), aggiunge gli hashtag se c'è
+    posto e rispetta i 300 caratteri. Il testo ha la precedenza: gli hashtag
+    che non ci stanno vengono tolti, il testo non viene mai tagliato per loro."""
     from pubblica_tweet import togli_menzioni
 
     testo = togli_menzioni(testo).strip()
@@ -38,7 +40,10 @@ def prepara_testo(testo: str) -> str:
     # qui, rientra anche nel conteggio di Bluesky.
     if len(testo) > MAX_GRAFEMI:
         testo = testo[:MAX_GRAFEMI - 1].rstrip() + "…"
-    return testo
+    hashtag = list(hashtag or [])
+    while hashtag and len(testo) + 2 + len(" ".join(hashtag)) > MAX_GRAFEMI:
+        hashtag.pop()
+    return f"{testo}\n\n{' '.join(hashtag)}" if hashtag else testo
 
 
 def facet_hashtag(testo: str) -> list:
@@ -97,7 +102,8 @@ def pubblica_su_bluesky(testo: str, url: str = None, data: str = None,
         sessione = r.json()
         intestazioni = {"Authorization": f"Bearer {sessione['accessJwt']}"}
 
-        testo_post = prepara_testo(testo)
+        from hashtag import hashtag_per_post
+        testo_post = prepara_testo(testo, hashtag_per_post(testo, data, slug))
         record = {
             "$type": "app.bsky.feed.post",
             "text": testo_post,
