@@ -1,6 +1,433 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-10",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "AfD conquista la Sassonia-Anhalt: Weidel attacca Italia e Francia",
+          "slug": "afd-sassonia-anhalt-weidel-attacca-italia-francia",
+          "tag": [
+            "afd",
+            "germania",
+            "unione-europea",
+            "estrema-destra"
+          ],
+          "evidenza": true,
+          "fonte": "Repubblica / Open / ANSA",
+          "cerca_url": "https://www.google.com/search?q=AfD+Weidel+soldi+Italia+Francia+Sassonia-Anhalt+dicembre+2026",
+          "post_x": "AfD governa la Sassonia-Anhalt e Weidel promette: «Taglieremo i fondi all'Ue, non pagheremo i debiti di Italia e Francia». Prima regione AfD dal 1945. Noi tremiamo. Loro ringraziano.",
+          "post_sito": "Il giorno dopo l'elezione di Ulrich Siegmund a ministro-presidente della Sassonia-Anhalt — prima vittoria AfD alle regionali dal 1945 — Alice Weidel si presenta in conferenza stampa e spara a zero sull'Europa: «La Commissione Ue e tutti i burocrati disturbano soltanto. Noi taglieremo i fondi e non finanzieremo i debiti degli altri Stati. Sappiamo chi ne trae vantaggio più di tutti: Francia e Italia». Peccato che lo spread italiano sia a 99 punti, trenta sotto Parigi, e il deficit in calo: i numeri raccontano un'altra storia rispetto al racconto di Weidel, che però sa benissimo che la narrativa vale più dei fondamentali. La vera domanda che nessuno pone: perché i partiti tradizionali europei, che per trent'anni hanno gestito l'allargamento, la deindustrializzazione e le riforme di austerità, si stupiscono ancora quando l'elettorato va altrove? Chi ci guadagna dal panico italiano per le parole di Weidel? Chi vende titoli di Stato italiani allo scoperto in questo momento lo sa meglio di chiunque altro.",
+          "fatti": [
+            {
+              "testo": "Ulrich Siegmund dell'AfD è stato eletto ministro-presidente della Sassonia-Anhalt con 44 voti su 83 seggi, prima guida regionale AfD dalla caduta del nazismo.",
+              "fonte": "Facemagazine / ANSA",
+              "url": "https://www.facemagazine.it/le-parole-della-leader-di-afd-basta-soldi-a-italia-e-francia/"
+            },
+            {
+              "testo": "Alice Weidel, co-presidente AfD, ha dichiarato il 9 dicembre 2026 a Berlino che il partito taglierà i fondi alla Commissione europea e non finanzierà i debiti degli altri Stati, indicando Francia e Italia come principali beneficiarie.",
+              "fonte": "Open Online",
+              "url": "https://www.open.online/2026/12/10/afd-ue-francia-italia-soldi-melonizzazione/"
+            },
+            {
+              "testo": "Lo spread italiano si attestava a 99 punti, circa trenta punti al di sotto di quello francese, secondo dati di mercato citati da Il Politicoweb.",
+              "fonte": "Il Politicoweb",
+              "url": "https://www.ilpoliticoweb.it/weidel-fondi-ue-debito-italia/"
+            },
+            {
+              "testo": "Weidel ha negato una possibile «melonizzazione» del partito e ha promesso che «nei prossimi cinque anni potremo dimostrare cosa significa tradurre la politica dell'AfD nella realtà».",
+              "fonte": "Repubblica / Agenzia Giornalistica Opinione",
+              "url": "https://www.agenziagiornalisticaopinione.it/rassegnastampa/la-repubblica-rassegna-stampa-in-edicola-oggi-10-12-2026-afd-mai-piu-soldi-allitalia-la-leader-weidel-taglieremo-i-fondi-a-bruxelles-e-non-finanzieremo-il-debito-di-roma-e/"
+            }
+          ],
+          "incerto": [
+            "Se e quando l'AfD potrà effettivamente incidere sui meccanismi di finanziamento dell'Ue, che richiedono maggioranze al Bundestag e negoziati europei.",
+            "L'eventuale impatto delle dichiarazioni di Weidel sullo spread italiano nei giorni successivi."
+          ],
+          "meccanismi": [
+            "villain di comodo",
+            "distrazione utile"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La svolta politica tedesca",
+              "testo": "L'elezione di Ulrich Siegmund in Sassonia-Anhalt rappresenta un fatto inedito nella storia della Repubblica Federale Tedesca: è la prima volta dal dopoguerra che un partito di estrema destra guida un Land. Alice Weidel ha colto l'occasione per rilanciare la proposta di ridurre i contributi tedeschi all'Ue e rifiutare qualsiasi meccanismo di condivisione del debito. Le dichiarazioni, sul piano tecnico-istituzionale, non hanno effetti immediati: l'AfD non è al governo federale e le decisioni sui fondi europei richiedono consenso a Berlino e negoziati a Bruxelles."
+            },
+            {
+              "etichetta": "La posizione italiana",
+              "testo": "Il governo Meloni non ha replicato ufficialmente alle dichiarazioni di Weidel. Fonti dei mercati finanziari segnalano che lo spread BTP-Bund si è mantenuto su livelli contenuti, circa 99 punti, con il deficit italiano in calo rispetto agli anni precedenti. La narrativa di Roma come «Paese che attinge ai soldi tedeschi» è contestata dai dati: l'Italia è contributore netto al bilancio Ue in alcune voci e beneficiaria in altre, in particolare nei fondi strutturali, ma la posizione finanziaria netta è più articolata di quanto lasci intendere il discorso di Weidel."
+            },
+            {
+              "etichetta": "Il contesto storico europeo",
+              "testo": "L'ascesa dell'AfD nei Länder dell'Est tedesco si inserisce in un trend di lunga data legato alle disparità economiche tra Est e Ovest della Germania mai pienamente ricomposte dopo la riunificazione del 1990. I partiti tradizionali — CDU, SPD, Verdi — hanno perso consenso in quest'area in modo strutturale. La retorica anti-europea dell'AfD raccoglie un disagio reale, anche se le soluzioni proposte dal partito sono contestate dalla maggior parte degli economisti europei."
+            },
+            {
+              "etichetta": "Le reazioni europee",
+              "testo": "Il Partito Popolare Europeo ha sospeso il partito di Vučić per i legami con Putin, segnalando una fase di ridefinizione delle alleanze nell'area destra del Parlamento europeo. Le cancellerie di Parigi e Roma hanno evitato reazioni ufficiali alle parole di Weidel, mentre osservatori istituzionali europei ricordano che le dichiarazioni di un'opposizione regionale, per quanto rumorose, non modificano i Trattati."
+            }
+          ],
+          "implicazioni": "Se l'AfD dovesse ottenere risultati analoghi alle prossime elezioni regionali e consolidare la propria presenza nel Bundestag, le trattative sul bilancio Ue pluriennale post-2027 potrebbero diventare più complesse. Nel breve periodo, le dichiarazioni di Weidel alimentano la pressione sui negoziati che si concluderanno al Consiglio europeo del 17 e 18 dicembre, dove l'Italia dovrà difendere la propria posizione sul bilancio comunitario.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Condono edilizio: la maggioranza si spacca tra FdI, Lega e il no di Giuli",
+          "slug": "condono-edilizio-spaccatura-maggioranza-fdi-lega-giuli",
+          "tag": [
+            "condono",
+            "manovra",
+            "maggioranza",
+            "governo-meloni"
+          ],
+          "evidenza": false,
+          "fonte": "Corriere della Sera / Quotidiano Nazionale / La Notizia",
+          "cerca_url": "https://www.google.com/search?q=condono+edilizio+divisioni+maggioranza+FdI+Lega+Giuli+dicembre+2026",
+          "post_x": "Condono edilizio: Salvini lo vuole, FdI lo vuole ancora di più, Giuli dice no. Il governo che governa con il silenzio-assenso litiga sul silenzio-assenso. Coerenza poetica.",
+          "post_sito": "Sul condono edilizio la maggioranza ha raggiunto l'unico accordo certo: non trovare un accordo. Fratelli d'Italia ritiene troppo timida la proposta della Lega, che introduce il meccanismo del silenzio-assenso ma lascia in piedi i vincoli paesaggistici e idrogeologici post-2003. FdI vorrebbe rendere ininfluenti quei vincoli per sbloccare oltre quattro milioni di pratiche ferme da vent'anni e incassare un gettito potenziale di 8,63 miliardi. Il ministro della Cultura Alessandro Giuli si oppone al silenzio-assenso stesso. Chi ci guadagna? Certamente i proprietari degli immobili abusivi che attendono da decenni di regolarizzare e vendere, e i costruttori delle aree meridionali dove si concentra la maggioranza delle pratiche pendenti. Chi paga? Il paesaggio — che nessuno in questo dibattito sembra considerare un interlocutore — e i Comuni chiamati a gestire una valanga di pratiche senza risorse aggiuntive. Va ricordato che ogni condono edilizio italiano, dal 1985 al 2003, ha generato un'ondata di nuove costruzioni abusive nella certezza del prossimo condono: la storia si ripete, e nessuno la cita.",
+          "fatti": [
+            {
+              "testo": "Fratelli d'Italia ha respinto la bozza del ministero delle Infrastrutture di Salvini, giudicata troppo prudente perché introduce solo il silenzio-assenso lasciando in piedi i vincoli paesaggistici e idrogeologici successivi al 2003.",
+              "fonte": "Quotidiano Nazionale",
+              "url": "https://www.quotidiano.net/politica/manovra-condono-171892b4"
+            },
+            {
+              "testo": "Nei Comuni italiani sono ferme oltre quattro milioni di domande ereditate dai condoni del 1985, 1994 e 2003; l'operazione punta a un gettito potenziale di 8,63 miliardi di euro, da dividere tra Stato ed enti locali.",
+              "fonte": "Quotidiano Nazionale",
+              "url": "https://www.quotidiano.net/politica/manovra-condono-171892b4"
+            },
+            {
+              "testo": "Il ministro della Cultura Alessandro Giuli ha manifestato contrarietà al meccanismo del silenzio-assenso, generando ulteriori tensioni nella maggioranza.",
+              "fonte": "Torresette.news",
+              "url": "https://www.torresette.news/24-news/2026/12/10/rassegna-stampa-giovedi-10-dicembre-scontro-sul-condono-inter-ko-in-champions"
+            }
+          ],
+          "incerto": [
+            "Se e quando la maggioranza raggiungerà un accordo testo sul condono da inserire nella legge di Bilancio, con scadenza commissione fissata al 16 dicembre.",
+            "Se il testo definitivo includerà o escluderà i vincoli paesaggistici successivi al 2003."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "La Fed alza i tassi sfidando Trump: quarto punto al 4%-4,25%",
+          "slug": "fed-alza-tassi-sfida-trump-4-percento",
+          "tag": [
+            "federal-reserve",
+            "tassi-interesse",
+            "trump",
+            "inflazione"
+          ],
+          "evidenza": false,
+          "fonte": "Il Sole 24 Ore / Focus America / DIRE",
+          "cerca_url": "https://www.google.com/search?q=Fed+alza+tassi+4+percento+Trump+dicembre+2026",
+          "post_x": "La Fed alza i tassi ignorando Trump. Trump accusa la Fed di voler «uccidere l'economia». La Fed ignora Trump. Stallo colossale tra l'uomo che vuole i tassi bassi e la banca centrale che li alza. Almeno uno dei due ha letto Friedman.",
+          "post_sito": "La Federal Reserve guidata da Kevin Warsh ha alzato all'unanimità i tassi di un quarto di punto, portandoli al 4%-4,25%, e le proiezioni indicano altri due rialzi nel 2027. Trump ha risposto accusando la Fed di voler «uccidere la più grande economia di sempre». La scena è quasi teatrale: il presidente che ha nominato Warsh alla guida della banca centrale si ritrova a combatterlo. Chi guadagna da tassi più alti? Le banche, che vedono salire i margini di interesse, e i grandi detentori di Treasury a breve scadenza — cioè i fondi monetari che gestiscono il risparmio della classe media americana. Chi perde? I debitori a tasso variabile, i costruttori, le aziende con alto leverage. L'inflazione americana a novembre si attesta intorno al 3,7% annuo secondo le proiezioni di mercato: la Fed ha buone ragioni per non cedere. Ma l'America è anche un Paese dove il 60% dei mutui è a tasso fisso e il mercato del lavoro regge: chi ha ragione, Warsh o Trump, lo dirà il 2027.",
+          "fatti": [
+            {
+              "testo": "La Federal Reserve guidata da Kevin Warsh ha alzato all'unanimità i tassi di interesse di 25 punti base, portandoli in una forchetta tra il 4% e il 4,25%.",
+              "fonte": "Focus America / New York Times",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-giovedi-10-dicembre-2026/"
+            },
+            {
+              "testo": "Le nuove proiezioni della Fed indicano che quasi tutti i vertici della banca centrale prevedono almeno altri due rialzi nel 2027.",
+              "fonte": "Focus America",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-giovedi-10-dicembre-2026/"
+            },
+            {
+              "testo": "Trump ha accusato la Fed di voler «uccidere la più grande economia di sempre» dopo la decisione di rialzo.",
+              "fonte": "DIRE.it",
+              "url": "https://dire.it/10-12-2026/1298147-le-prime-pagine-di-giovedi-10-dicembre-2026"
+            }
+          ],
+          "incerto": [
+            "Se la Fed procederà effettivamente a due rialzi nel 2027 o correggerà la rotta in base ai dati sull'inflazione di novembre e dicembre 2026.",
+            "Se il Congresso americano approverà il finanziamento ponte evitando lo shutdown, già a rischio secondo le fonti."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Next Gen ATP Finals a Reggio Calabria: l'Italia resta a secco",
+          "slug": "next-gen-atp-finals-reggio-calabria-italia-secco",
+          "tag": [
+            "tennis",
+            "next-gen-atp",
+            "reggio-calabria",
+            "giovani"
+          ],
+          "evidenza": false,
+          "fonte": "Sportpress24",
+          "cerca_url": "https://www.google.com/search?q=Next+Gen+ATP+Finals+Reggio+Calabria+10+dicembre+2026",
+          "post_x": "Next Gen ATP Finals a Reggio Calabria: si ferma anche Cinà, Blanch rimonta e vola. L'Italia ospita il torneo dei migliori under-21 del mondo e resta a secco. La casa è tua, l'ospite vince. Tradizione rispettata.",
+          "post_sito": "Le Next Gen ATP Finals 2026 si svolgono a Reggio Calabria — una scelta che vale da sola un commento sull'attenzione al Sud — ma Matteo Cinà, il più atteso degli italiani, si ferma: lo spagnolo Blanch rimonta e conquista il match. L'Italia resta a secco nel torneo che riunisce i migliori tennisti under-21 del mondo. La competizione è trasmessa in diretta su SuperTennis HD, in chiaro, e in streaming su supertennis.tv: il tennis giovanile non è dietro un paywall, che è già una notizia. La vera domanda è sistemica: il tennis italiano produce talenti in quantità mai vista da decenni, ma i risultati nel torneo riservato ai giovani ricordano che il gap tecnico tra produzione di promesse e maturazione competitiva è ancora reale. Ospitare l'evento nel profondo Sud non è solo logistica: è anche un segnale che qualcosa, lentamente, si muove nella distribuzione geografica dello sport italiano.",
+          "fatti": [
+            {
+              "testo": "Nella seconda giornata della fase a gironi delle Next Gen ATP Finals 2026 a Reggio Calabria, Matteo Cinà è stato eliminato da Blanch, che ha rimontato e si è qualificato.",
+              "fonte": "Sportpress24",
+              "url": "https://www.sportpress24.com/2026/12/10/le-prime-pagine-di-sportpress24-giovedi-10-dicembre-2026/"
+            },
+            {
+              "testo": "Le Next Gen ATP Finals 2026 sono trasmesse in diretta su SuperTennis HD e in streaming su supertennis.tv, in chiaro, oltre che su SuperTennis+.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/sport-in-tv-oggi-giovedi-10-dicembre-orari-e-programma-completo-come-vedere-gli-eventi-in-streaming-2/amp/"
+            }
+          ],
+          "incerto": [
+            "L'esito del torneo e i possibili recuperi degli italiani nelle giornate successive."
+          ],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Riccardo Argint, 16 anni, ucciso a coltellate al parco Solari di Milano",
+          "slug": "riccardo-argint-16-anni-ucciso-milano-parco-solari",
+          "tag": [
+            "omicidio",
+            "milano",
+            "adolescenti",
+            "cronaca-nera"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / TGCom24 / Il Fatto Quotidiano",
+          "cerca_url": "https://www.google.com/search?q=Riccardo+Argint+16+anni+ucciso+Milano+via+Dezza+dicembre+2026",
+          "post_x": "Riccardo Argint, 16 anni, ucciso a coltellate nel parco Solari di Milano. Assassino ignoto. La politica già litiga su chi ha colpa del degrado. I carabinieri indagano ancora. L'ordine è sempre questo.",
+          "post_sito": "Riccardo Argint, 16 anni, è stato ucciso con una coltellata al cuore nella tarda serata dell'8 dicembre nel parchetto di via Dezza a Milano, vicino al parco Solari. Trovato da alcuni coetanei, è morto all'ospedale Fatebenefratelli. La Procura di Milano ha aperto un fascicolo per omicidio a carico di ignoti. Sulle prime pagine di oggi il caso è diventato immediatamente un vettore per lo scontro politico sulla sicurezza urbana — reazione comprensibile ma che oscura le domande strutturali: perché in una zona centrale e residenziale di Milano, a due passi dalla fermata della M4, una banda di giovani può agire indisturbata da mesi, come denuncia una vicina di casa? Chi presidia questi spazi, e con quali risorse? I fatti accertati restano pochi e le indagini sono aperte: la presunzione di innocenza impone cautela su qualsiasi ipotesi di movente, che gli inquirenti stessi definiscono ancora non chiara.",
+          "fatti": [
+            {
+              "testo": "Riccardo Argint, sedicenne italiano, è stato ucciso a coltellate nel parco di via Giuseppe Dezza a Milano nella tarda serata dell'8 dicembre 2026 ed è morto all'ospedale Fatebenefratelli.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/cronaca/2026/12/09/16enne-ucciso-a-coltellate-nel-parco-a-milano_3e3f35f0-6a81-4840-a70c-7f3474570e2f.html"
+            },
+            {
+              "testo": "La Procura di Milano, con la pm Luisa Baima Bollone e il procuratore Marcello Viola, ha aperto un fascicolo per omicidio a carico di ignoti.",
+              "fonte": "TGCom24",
+              "url": "https://www.tgcom24.mediaset.it/cronaca/milano-16enne-riccardo-argint-ucciso-coltellate-centro_119919564-202602k.shtml"
+            },
+            {
+              "testo": "Nel parchetto è stato trovato un bilancino di precisione; in casa del giovane è stato rinvenuto un etto di hashish e contanti per oltre mille euro, ma gli inquirenti non escludono né confermano il collegamento con l'omicidio.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/09/accoltellamento-16enne-milano-via-dezza-notizie/8596771/"
+            },
+            {
+              "testo": "Una vicina di casa ha denunciato ai cronisti la presenza di una banda di giovani che agirebbe indisturbata nella zona del parco Solari.",
+              "fonte": "MilanoToday",
+              "url": "https://www.milanotoday.it/cronaca/omicidio/vicina-riccardo-argint-banda-solari.html"
+            }
+          ],
+          "incerto": [
+            "L'identità dell'assassino o degli assassini: le indagini sono a carico di ignoti.",
+            "Il movente del delitto: gli inquirenti non hanno ancora escluso né confermato alcuna ipotesi."
+          ],
+          "meccanismi": [
+            "responsabilità diffusa",
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Copernicus: novembre 2026 è il primo mese a superare i 2 gradi di riscaldamento globale",
+          "slug": "copernicus-novembre-2026-primo-mese-2-gradi-riscaldamento",
+          "tag": [
+            "clima",
+            "copernicus",
+            "riscaldamento-globale",
+            "record-temperatura"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / AGI / Il Sole 24 Ore",
+          "cerca_url": "https://www.google.com/search?q=Copernicus+novembre+2026+2+gradi+record+temperatura",
+          "post_x": "Copernicus certifica: novembre 2026 è il primo mese della storia a superare +2°C rispetto ai livelli preindustriali. Notizia epocale. Trend preoccupante. I vertici climatici si riuniscono, le emissioni crescono. Perfetta sincronia.",
+          "post_sito": "Il Copernicus Climate Change Service ha pubblicato oggi i dati definitivi: novembre 2026 è stato il primo mese nella storia documentata a registrare una temperatura media globale superiore di 2,05°C rispetto ai livelli preindustriali (1850-1900), è stato il novembre più caldo di sempre ed è il quarto mese consecutivo a superare la soglia di 1,5°C indicata dagli Accordi di Parigi. Il picco giornaliero più alto, il 28 novembre, ha toccato +2,3°C. Il 2026 rischia di diventare il secondo anno più caldo mai registrato dopo il 2024. La notizia è seria e certificata da fonte scientifica indipendente. Ciò che merita invece uno sguardo critico è il modo in cui questo dato sarà utilizzato: il clamore mediatico intorno ai record climatici tende a concentrarsi sull'emozione del momento senza tradursi in analisi delle politiche concrete, dei finanziamenti alle fossili ancora in corso — anche nei Paesi che firmano gli accordi — e degli interessi industriali che rallentano la transizione energetica. Il record è reale. La risposta politica è, al momento, inadeguata rispetto alla scala del problema.",
+          "fatti": [
+            {
+              "testo": "Novembre 2026 è stato il primo mese che ha superato i 2 gradi centigradi di aumento della temperatura media globale rispetto ai livelli preindustriali, con 2,05 gradi sopra la media di novembre 1850-1900.",
+              "fonte": "ANSA / Copernicus Climate Change Service",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/copernicus-novembre-il-primo-mese-che-ha-superato-i-2-gradi-di-aumento-della-temperatura_19ee69e0-49b9-4604-b7bf-ab1c5179ff07.html"
+            },
+            {
+              "testo": "Novembre 2026 è stato il quarto mese consecutivo a superare l'aumento di 1,5 gradi indicato dall'accordo di Parigi come soglia critica.",
+              "fonte": "Il Sole 24 Ore",
+              "url": "https://www.ilsole24ore.com/art/l-allarme-copernicus-novembre-e-primo-mese-che-ha-superato-2-gradi-aumento-temperatura-AJFgCUhC"
+            },
+            {
+              "testo": "Il 28 novembre 2026 è stato registrato il picco giornaliero di +2,3°C rispetto ai livelli preindustriali, all'interno di una sequenza di 12 giorni consecutivi sopra i 2°C dal 19 al 30 novembre.",
+              "fonte": "AGI",
+              "url": "https://www.agi.it/economia/news/2026-12-10/clima-novembre-copernicus-record-caldo-40367752/"
+            },
+            {
+              "testo": "Copernicus ha annunciato che il 2026 è il secondo anno più caldo mai registrato sulla base dei dati sulle temperature globali raccolti nei primi undici mesi.",
+              "fonte": "AGI",
+              "url": "https://www.agi.it/economia/news/2026-12-10/clima-novembre-copernicus-record-caldo-40367752/"
+            }
+          ],
+          "incerto": [
+            "Se il 2026 supererà definitivamente il 2024 come anno più caldo mai registrato, dato che manca ancora il dato di dicembre."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "coro compatto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Giappone: piano per 350.000 robot con AI entro il 2030, obiettivo 30% del mercato globale",
+          "slug": "giappone-piano-350mila-robot-ai-2030",
+          "tag": [
+            "giappone",
+            "robotica",
+            "intelligenza-artificiale",
+            "automazione"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA",
+          "cerca_url": "https://www.google.com/search?q=Giappone+350000+robot+AI+2030+piano+strategico",
+          "post_x": "Il Giappone vuole 350.000 robot con AI entro il 2030 e il 30% del mercato globale della robotica. 11,4 miliardi di euro di obiettivo vendite. Chi costruirà i robot per sostituire i lavoratori? Altri robot. Circolo virtuoso.",
+          "post_sito": "Il governo giapponese guidato dalla premier Sanae Takaichi ha presentato un piano d'azione per introdurre 350.000 robot controllati dall'intelligenza artificiale entro il 2030, con l'obiettivo di conquistare circa il 30% del mercato globale della robotica e raggiungere vendite superiori ai 2.000 miliardi di yen, pari a circa 11,4 miliardi di euro. Il piano individua 55 prodotti in 17 settori strategici e prevede anche lo sviluppo di un mercato interno delle tecnologie a duplice uso — civile e militare — stimato in circa 9.000 miliardi di yen entro il 2031. Questo ultimo dettaglio merita attenzione: il piano per la «robotica del benessere» nasconde un investimento massiccio nella robotica militare, che nelle comunicazioni ufficiali resta in second piano. La domanda che l'hype tecnologico oscura: cosa succede ai lavoratori dei settori che questi 350.000 robot sostituiranno? Il Giappone ha un tasso di disoccupazione molto basso e una crisi demografica seria — il che rende il piano internamente coerente — ma esportare questo modello di automazione ad economie con mercati del lavoro diversi è tutt'altra questione.",
+          "fatti": [
+            {
+              "testo": "Il governo giapponese guidato dalla premier Sanae Takaichi intende introdurre 350.000 robot controllati dall'intelligenza artificiale entro il 2030 e conquistare circa il 30% del mercato globale della robotica.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/topnews/2026/12/10/giappone-piano-per-350.000-robot-con-ai-entro-il-2030_16db2a2f-0360-4557-8a6b-8e76d31cc003.html"
+            },
+            {
+              "testo": "Il piano punta a un obiettivo di vendite superiore ai 2.000 miliardi di yen, pari a circa 11,4 miliardi di euro, e individua 55 prodotti e tecnologie in 17 settori strategici.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/topnews/2026/12/10/giappone-piano-per-350.000-robot-con-ai-entro-il-2030_16db2a2f-0360-4557-8a6b-8e76d31cc003.html"
+            },
+            {
+              "testo": "Il piano prevede lo sviluppo di un mercato interno delle tecnologie a duplice uso, civile e militare, stimato in circa 9.000 miliardi di yen entro il 2031.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/topnews/2026/12/10/giappone-piano-per-350.000-robot-con-ai-entro-il-2030_16db2a2f-0360-4557-8a6b-8e76d31cc003.html"
+            }
+          ],
+          "incerto": [
+            "Se il piano giapponese raggiungerà gli obiettivi di quota di mercato globale in un contesto in cui anche Cina, Corea del Sud e Germania investono massicciamente nella robotica industriale."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Wellness Valley Report 2026: il benessere in Romagna vale 2 miliardi, crescita dell'86% in 13 anni",
+          "slug": "wellness-valley-report-2026-romagna-2-miliardi",
+          "tag": [
+            "wellness",
+            "romagna",
+            "technogym",
+            "economia-benessere"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Il Piccolo / Il Resto del Carlino",
+          "cerca_url": "https://www.google.com/search?q=Wellness+Valley+Report+2026+Romagna+2+miliardi",
+          "post_x": "Il settore wellness in Romagna vale 2 miliardi e cresce dell'86% in 13 anni. L'industria del «star bene» produce più di molte industrie tradizionali. Il benessere è diventato un'economia. Il paradosso è servito.",
+          "post_sito": "Il Wellness Valley Report 2026, elaborato dall'Osservatorio regionale dell'Emilia-Romagna e presentato nella sede Technogym di Cesena — che non è un dettaglio neutro, visto che Technogym è il principale player privato dell'ecosistema — certifica che il settore del benessere in Romagna vale oltre 2 miliardi di euro, con una crescita dell'86% tra il 2011 e il 2024. In Romagna il 57% degli adulti è fisicamente attivo contro il 50% della media nazionale, e i sedentari sono il 15% contro il 26% italiano. I dati sono reali e positivi. Ma vale la pena chiedersi: chi costruisce la narrazione del «primo distretto del benessere al mondo», chi la finanzia e chi ne beneficia economicamente? La Wellness Foundation — presieduta da Nerio Alessandri, fondatore di Technogym — è il motore dell'iniziativa. L'obiettivo dichiarato è «fare dell'Italia il primo produttore di benessere al mondo»: un'ambizione industriale legittima, ma che vale la pena leggere anche come strategia di branding territoriale a beneficio di un ecosistema imprenditoriale preciso. Stare bene fa bene. Vendere il «star bene» fa ancora meglio.",
+          "fatti": [
+            {
+              "testo": "Il settore del benessere in Romagna vale oltre 2 miliardi di euro e tra il 2011 e il 2024 è cresciuto dell'86%, secondo il Wellness Valley Report 2026 elaborato dall'Osservatorio Wellness dell'Emilia-Romagna.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/ansacom/notizie/emiliaromagna/2026/11/26/in-romagna-il-settore-wellness-e-cresciuto-dell86-vale-oltre-2-miliardi_59beb550-3de8-48fd-8324-b522734f2300.html"
+            },
+            {
+              "testo": "In Romagna il 57% degli adulti risulta fisicamente attivo, contro il 50% della media nazionale, mentre i sedentari sono il 15% contro il 26% nazionale.",
+              "fonte": "ANSA / Cesena Today",
+              "url": "https://www.cesenatoday.it/economia/wellness-valley-report-2026-romagna-salute-economia.html"
+            },
+            {
+              "testo": "La Wellness Valley è stata fondata nel 2003 da Nerio Alessandri, patron di Technogym, e mette in rete oltre 450 operatori territoriali in Romagna.",
+              "fonte": "Il Resto del Carlino",
+              "url": "https://www.ilrestodelcarlino.it/cesena/cronaca/economia-e-salute-dei-cittadini-dbe02b23"
+            }
+          ],
+          "incerto": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "coro compatto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Roberto Bolle nella Walk of Fame: primo danzatore italiano a Hollywood",
+          "slug": "roberto-bolle-walk-of-fame-primo-danzatore-italiano",
+          "tag": [
+            "roberto-bolle",
+            "walk-of-fame",
+            "danza",
+            "italia-cultura"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / TGCom24 / Il Giorno",
+          "cerca_url": "https://www.google.com/search?q=Roberto+Bolle+Walk+of+Fame+Hollywood+2026",
+          "post_x": "Roberto Bolle sarà il primo danzatore italiano nella Hollywood Walk of Fame, Classe 2027. Il marciapiede più famoso del mondo accoglie la danza classica. Hollywood scopre il balletto. Con qualche decennio di ritardo, ma ci siamo.",
+          "post_sito": "Roberto Bolle, 51 anni, étoile della Scala di Milano, è stato inserito dalla Camera di Commercio di Los Angeles tra i 32 premiati della Hollywood Walk of Fame Classe 2027 nella categoria «Live Theatre/Live Performance», diventando il primo danzatore italiano a ricevere questo riconoscimento e portando a 19 il numero degli artisti italiani celebrati sul marciapiede di Hollywood Boulevard. La notizia è stata annunciata a luglio 2026 e torna oggi sui giornali italiani mentre Bolle parla dell'evento nel contesto di Atreju, la kermesse di Fratelli d'Italia. Vale la pena notare la geografia culturale implicita: un riconoscimento californiano vale, nel racconto mediatico italiano, quanto una carriera intera alla Scala. Chi guadagna dalla stelle sul marciapiede? La Hollywood Chamber of Commerce, che amministra la Walk of Fame, gestisce un meccanismo di licensing e merchandising intorno alle stelle stesse — e i candidati o i loro sponsor contribuiscono ai costi amministrativi del processo. La danza classica resta uno dei settori culturali meno sovvenzionati rispetto alla musica pop e al cinema: la stella di Bolle è un riconoscimento dovuto, ma arriva da un sistema commerciale, non da una politica culturale.",
+          "fatti": [
+            {
+              "testo": "Roberto Bolle è stato inserito dalla Camera di Commercio di Los Angeles tra i 32 premiati della Hollywood Walk of Fame Classe 2027 nella categoria «Live Theatre/Live Performance».",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/07/24/roberto-bolle-stella-su-walk-of-fame-e-un-sogno-che-diventa-realta_3a187077-2b25-4d6c-8cb8-576b00ea71d1.html"
+            },
+            {
+              "testo": "Bolle diventa il primo danzatore italiano a ricevere una stella sulla Walk of Fame, portando a 19 il numero degli artisti italiani celebrati su Hollywood Boulevard.",
+              "fonte": "TGCom24",
+              "url": "https://www.tgcom24.mediaset.it/spettacolo/roberto-bolle-stella-walk-of-fame_114766179-202602k.shtml"
+            },
+            {
+              "testo": "Bolle ha danzato alla cerimonia di chiusura delle Olimpiadi Invernali 2026 di Verona e ha un accordo di partnership con Giorgio Armani.",
+              "fonte": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Roberto_Bolle"
+            }
+          ],
+          "incerto": [
+            "La data esatta della cerimonia di inaugurazione della stella sulla Walk of Fame non è ancora stata resa pubblica."
+          ],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 125,
+        "fatti_proposti": 29,
+        "fatti_scartati": 0,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-09",
       "post": [
         {
@@ -11824,407 +12251,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-10",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Pace in Ucraina: l'Europa a Abu Dhabi ma fuori dalla stanza",
-          "slug": "negoziati-ucraina-russia-abu-dhabi-europa-esclusa",
-          "tag": [
-            "ucraina",
-            "russia",
-            "negoziati",
-            "geopolitica"
-          ],
-          "evidenza": true,
-          "fonte": "Il Post",
-          "cerca_url": "https://www.google.com/search?q=negoziati+Abu+Dhabi+Ucraina+Russia+Europa+10+novembre+2026",
-          "post_x": "Russia, Ucraina e USA al tavolo di Abu Dhabi. L'Europa è «presente». Ma non al tavolo. Chi decide il futuro dell'Europa? Non l'Europa. #UcrainaRussia",
-          "post_sito": "Ad Abu Dhabi riprendono oggi i negoziati sul conflitto in Ucraina — i primi dopo oltre nove mesi di pausa — con Russia, Ucraina e Stati Uniti seduti al tavolo e l'Europa formalmente presente ma esclusa dalla stanza che conta. Il Cremlino è stato lapidario: formato «esclusivamente trilaterale». I negoziatori americani Witkoff e Kushner parlano di ridisegnare «l'architettura di sicurezza» dell'intero continente, senza che i governi europei abbiano voce in capitolo. La domanda che nessuno pone abbastanza forte è: chi ci guadagna da una pace negoziata a tre che definisce il futuro dell'Europa? Gli Emirati Arabi Uniti — che ospitano i colloqui — emergono come potenza diplomatica, e i contractor della difesa americana restano alla finestra con i contratti già firmati. L'Europa, intanto, siede nei corridoi e aspetta che qualcuno le riferisca cosa è stato deciso a suo nome.",
-          "fatti": [
-            {
-              "testo": "Russia, Ucraina e Stati Uniti si sono incontrati ad Abu Dhabi il 10 e 11 novembre per i primi negoziati ufficiali dopo una pausa di oltre nove mesi.",
-              "fonte": "Il Post",
-              "url": "https://www.ilpost.it/2026/11/10/negoziati-ucraina-abu-dhabi"
-            },
-            {
-              "testo": "Il portavoce del Cremlino Peskov ha dichiarato che i negoziati restano «esclusivamente trilaterali» tra Russia, Ucraina e USA, escludendo l'UE dal tavolo formale.",
-              "fonte": "NotiziGeopolitiche",
-              "url": "https://www.notiziegeopolitiche.net/ucraina-mosca-esclude-leuropa-dai-negoziati-di-abu-dhabi-peskov-formato-esclusivamente-trilaterale/"
-            },
-            {
-              "testo": "La Commissione europea e il Consiglio UE hanno inviato un team congiunto guidato da Bjoern Seibert e Anna-Maria Boura per consultazioni separate a margine.",
-              "fonte": "Euronews",
-              "url": "https://www.euronews.com/2026/11/09/eu-to-send-joint-team-to-ukraine-russia-peace-talks-in-abu-dhabi"
-            },
-            {
-              "testo": "I negoziatori americani Witkoff e Kushner hanno dichiarato che ad Abu Dhabi sarà definita una nuova «architettura di sicurezza» per l'Europa, generando preoccupazione tra i leader europei.",
-              "fonte": "Il Post",
-              "url": "https://www.ilpost.it/2026/11/10/negoziati-ucraina-abu-dhabi"
-            }
-          ],
-          "incerto": [
-            "Non è ancora chiaro se l'UE potrà mai sedersi formalmente al tavolo negoziale principale.",
-            "Non sono noti i contenuti concreti delle proposte americane sulla nuova architettura di sicurezza europea."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La posizione di Kiev",
-              "testo": "L'Ucraina insiste affinché gli alleati europei abbiano un ruolo formale nelle trattative, considerando che senza la loro partecipazione qualsiasi accordo rischierebbe di non reggere sul piano delle garanzie di sicurezza. Il presidente Zelensky ha parlato con la presidente della Commissione von der Leyen prima dell'apertura dei colloqui. Kiev teme che Washington accetti condizioni territoriali sfavorevoli pur di chiudere il dossier Ucraina prima delle prossime scadenze politiche americane."
-            },
-            {
-              "etichetta": "La posizione di Mosca",
-              "testo": "Il Cremlino ha chiarito sin dall'inizio che il negoziato deve restare trilaterale. La Russia si è sempre opposta a un coinvolgimento formale dell'UE, che considera parte attiva nel conflitto per il sostegno militare ed economico fornito all'Ucraina. L'invio di una delegazione di livello più elevato rispetto ai round precedenti è stato letto da alcuni osservatori come un segnale di disponibilità negoziale, anche se le posizioni sul Donetsk e sulle garanzie di sicurezza restano distanti."
-            },
-            {
-              "etichetta": "Il nodo europeo",
-              "testo": "L'Europa si trova in una posizione contraddittoria: ha finanziato e armato l'Ucraina, ha imposto sanzioni alla Russia, ma viene esclusa dalla stanza in cui si negozia il futuro del continente. I leader del formato E3 (Francia, Germania, Regno Unito) più l'Italia sono fisicamente presenti ad Abu Dhabi, ma in un ruolo consultivo e non deliberativo. La questione non è soltanto diplomatica: stabilisce chi potrà effettivamente influire sulle condizioni di pace e sul futuro equilibrio di sicurezza in Europa."
-            },
-            {
-              "etichetta": "Il ruolo degli Emirati Arabi",
-              "testo": "Abu Dhabi ospita i colloqui per la seconda volta nel 2026, consolidando il proprio ruolo di hub diplomatico neutrale. Gli Emirati Arabi non hanno aderito alle sanzioni occidentali contro la Russia e mantengono canali aperti con Mosca, caratteristica che li rende mediatori graditi al Cremlino. Questo posizionamento rafforza la loro influenza regionale e globale indipendentemente dall'esito delle trattative."
-            }
-          ],
-          "implicazioni": "Se i colloqui di Abu Dhabi producessero un accordo di principio senza la partecipazione formale europea, l'UE si troverebbe a dover ratificare o contestare impegni presi da altri sul proprio territorio di sicurezza. Il precedente potrebbe indebolire strutturalmente il peso diplomatico europeo nei negoziati futuri. Sul piano pratico, le garanzie di sicurezza per l'Ucraina — ovvero chi e come le garantisce — resteranno il nodo irrisolto più delicato, con implicazioni dirette per eventuali dispiegamenti di osservatori o forze europee.",
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Il giallo della firma di Giorgetti sugli aiuti a Kiev spacca il governo",
-          "slug": "giorgetti-non-firma-aiuti-ucraina-governo-spaccatura",
-          "tag": [
-            "governo",
-            "ucraina",
-            "aiuti-militari",
-            "lega"
-          ],
-          "evidenza": false,
-          "fonte": "Today.it",
-          "cerca_url": "https://www.google.com/search?q=Giorgetti+firma+aiuti+Ucraina+Crosetto+Copasir+10+novembre+2026",
-          "post_x": "Crosetto porta al Copasir il 13° pacchetto di armi per Kiev. Giorgetti dice di non aver firmato nulla. Tajani dice il contrario. La coalizione di governo: un capolavoro di coordinamento. #governoMeloni",
-          "post_sito": "Il tredicesimo pacchetto di aiuti militari all'Ucraina — che include armi per la difesa antiaerea — viene presentato oggi al Copasir dal ministro Crosetto, ma aleggia un giallo: il ministro dell'Economia Giorgetti sostiene di non aver firmato nulla, mentre Tajani afferma il contrario. La Lega di Salvini ha già fatto sapere la propria contrarietà all'invio di armi, rendendo la frattura nella maggioranza evidente. Chi ci guadagna da questa confusione procedurale? Principalmente Salvini, che può segnalare al proprio elettorato la distanza dalla linea bellicista senza far cadere il governo. Il mandante invisibile di questa sceneggiata è il posizionamento leghista in vista delle prossime elezioni: Meloni, stretta tra atlantismo e coalizione, è costretta a fare da arbitro in una lite che indebolisce la sua immagine di governo compatto e affidabile per gli alleati occidentali.",
-          "fatti": [
-            {
-              "testo": "Il ministro della Difesa Crosetto ha presentato il tredicesimo pacchetto di aiuti militari all'Ucraina al Copasir il 10 novembre 2026.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-10-novembre-2026.html"
-            },
-            {
-              "testo": "Tajani ha dichiarato di aver firmato il pacchetto insieme a Crosetto e Giorgetti, ma Giorgetti ha smentito di aver firmato qualsiasi documento.",
-              "fonte": "tp24",
-              "url": "https://www.tp24.it/2026/11/10/cronaca/10-novembre-decreto-bollette-bis-aiuti-a-kiev-il-g7-e-gli-hacker/241957"
-            },
-            {
-              "testo": "Il pacchetto include non solo aiuti civili come generatori, ma anche armi per la difesa antiaerea.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-10-novembre-2026.html"
-            }
-          ],
-          "incerto": [
-            "Non è confermato se Giorgetti abbia effettivamente firmato o meno il documento, dato il contrasto tra le dichiarazioni dei ministri.",
-            "Non è noto l'esito della presentazione al Copasir né eventuali conseguenze politiche interne alla maggioranza."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Crédit Agricole offre la fusione a Banco BPM: il terzo polo bancario diventa francese",
-          "slug": "credit-agricole-fusione-banco-bpm-terzo-polo-bancario",
-          "tag": [
-            "banche",
-            "finanza",
-            "credit-agricole",
-            "banco-bpm"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA",
-          "cerca_url": "https://www.google.com/search?q=Credit+Agricole+fusione+Banco+BPM+novembre+2026",
-          "post_x": "Crédit Agricole offre le «nozze» a Banco BPM: premio del 20% e 1 miliardo agli azionisti. La stampa festeggia il «terzo polo bancario italiano». Italiano. Con i francesi al 45%. #risikobancario",
-          "post_sito": "Lunedì 9 novembre Crédit Agricole ha presentato a Banco BPM una proposta di fusione «amichevole» con le proprie attività italiane, puntando a creare il terzo gruppo bancario del Paese con 6,5 milioni di clienti e oltre 2.300 filiali. Il premio del 20% agli azionisti e il dividendo straordinario da 1 miliardo di euro rendono l'offerta difficile da rifiutare. Beneficio taciuto: i francesi salirebbero dall'attuale 29,6% a circa il 45% del capitale del nuovo gruppo, senza dover lanciare un'OPA obbligatoria — meccanismo chiamato, con eufemismo di potere, «whitewash». Due anni fa UniCredit tentò la stessa mossa su BPM e fu bloccata dal governo italiano tramite il golden power. Ci si chiede se stavolta Palazzo Chigi userà lo stesso strumento o se il contesto politico — e le amicizie transalpine — rende l'operazione più digeribile. Il sistema bancario italiano, nel frattempo, si internazionalizza non per vocazione strategica, ma per incapacità di costruire campioni nazionali capaci di resistere alla pressione esterna.",
-          "fatti": [
-            {
-              "testo": "Crédit Agricole ha proposto il 9 novembre 2026 a Banco BPM di avviare trattative per una fusione con le proprie attività italiane, con un premio del 20% agli azionisti e un dividendo straordinario da 1 miliardo di euro.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/economia/2026/11/09/credit-agricole-propone-le-nozze-a-bpm-ai-soci-1-miliardo-e-premio-del-20_1f4370d5-8277-4bc4-9aea-4cb9ca81d368.html"
-            },
-            {
-              "testo": "Il progetto punta a creare il terzo gruppo bancario in Italia con 6,5 milioni di clienti; Crédit Agricole salirebbe dall'attuale 29,6% a circa il 45% del capitale.",
-              "fonte": "QuiFinanza",
-              "url": "https://quifinanza.it/economia/finanza/credit-agricole-fusione-banco-bpm/1023468/"
-            },
-            {
-              "testo": "Il titolo Banco BPM ha chiuso la seduta del 9 novembre con un rialzo del 10,7% a Piazza Affari dopo l'annuncio della proposta.",
-              "fonte": "Milano Finanza",
-              "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-10-novembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202611100740004009"
-            },
-            {
-              "testo": "Il Consiglio di amministrazione di Banco BPM ha convocato una prima riunione informativa sull'offerta per il 12 novembre 2026.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/economia/2026/11/09/credit-agricole-propone-a-banco-bpm-avvio-trattative-per-fusione_1f4370d5-8277-4bc4-9aea-4cb9ca81d368.html"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto se il governo italiano utilizzerà la disciplina del golden power per bloccare o condizionare l'operazione.",
-            "L'approvazione richiede il voto di almeno due terzi del capitale presente nell'assemblea straordinaria di Banco BPM."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Errani e Paolini alle WTA Finals: oggi il secondo match a Indian Wells",
-          "slug": "errani-paolini-wta-finals-indian-wells-2026",
-          "tag": [
-            "tennis",
-            "wta-finals",
-            "paolini",
-            "errani"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA",
-          "cerca_url": "https://www.google.com/search?q=Errani+Paolini+WTA+Finals+Indian+Wells+10+novembre+2026",
-          "post_x": "Errani e Paolini oggi in campo alle WTA Finals di Indian Wells contro Bucsa/Melichar-Martinez. Dopo il debutto in rimonta su Siniakova/Townsend (4-6, 6-1, 10-8): il doppio italiano che nessuno vuole davvero raccontare. #tennis",
-          "post_sito": "Sara Errani e Jasmine Paolini scendono oggi in campo alle WTA Finals di Indian Wells per il loro secondo match del round robin, contro la coppia Bucsa e Melichar-Martinez, dopo la vittoria all'esordio contro le teste di serie numero 2 Siniakova e Townsend per 4-6, 6-1, 10-8. Le due azzurre si sono qualificate alla terza WTA Finals della loro carriera vincendo all'ultimo torneo utile di Tokyo. Vale la pena ricordarlo: Errani e Paolini sono tra le poche coppie italiane capaci di reggere stabilmente al vertice mondiale del doppio femminile. Eppure le WTA Finals si seguono su Tennis Channel o in streaming a pagamento, mentre la copertura televisiva gratuita in Italia resta marginale. Il doppio, sport tecnico e spettacolare, continua a vivere nell'ombra del singolare — anche quando porta due italiane in finale mondiale.",
-          "fatti": [
-            {
-              "testo": "Sara Errani e Jasmine Paolini hanno vinto il match d'esordio alle WTA Finals 2026 di Indian Wells contro Katerina Siniakova e Taylor Townsend per 4-6, 6-1, 10-8.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/11/09/wta-finals-esordio-vincente-per-errani-paolini_b396cf79-4115-4e8c-9583-1837fd1569f5.html"
-            },
-            {
-              "testo": "Le WTA Finals 2026 si svolgono all'Indian Wells Tennis Garden dal 8 al 15 novembre, con un montepremi complessivo di 10 milioni di dollari.",
-              "fonte": "Wikipedia (2026 WTA Finals)",
-              "url": "https://en.wikipedia.org/wiki/2026_WTA_Finals"
-            },
-            {
-              "testo": "Oggi, martedì 10 novembre, Errani e Paolini affronteranno la coppia Bucsa/Melichar-Martinez nel secondo match del girone.",
-              "fonte": "Sky Sport",
-              "url": "https://sport.sky.it/tennis/2026/11/09/errani-paolini-siniakova-townsend-wta-finals-risultato"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto l'esito del match odierno contro Bucsa/Melichar-Martinez."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Mafie al Nord: la commissione antimafia svela il cartello tra ndrangheta, camorra e Cosa Nostra",
-          "slug": "mafie-nord-italia-cartello-antimafia-relazione-2026",
-          "tag": [
-            "mafie",
-            "ndrangheta",
-            "nord-italia",
-            "antimafia"
-          ],
-          "evidenza": false,
-          "fonte": "La Stampa",
-          "cerca_url": "https://www.google.com/search?q=mafie+cartello+Nord+Italia+relazione+antimafia+novembre+2026",
-          "post_x": "La commissione antimafia certifica: ndrangheta, camorra e Cosa Nostra collaborano al Nord su droga e appalti. La notizia? Non è una notizia. Lo sappiamo da decenni. La novità è che ora è ufficiale. #mafie #Nord",
-          "post_sito": "La relazione della Commissione parlamentare antimafia, approvata il 3 novembre e rimbalzata sulle prime pagine di oggi, descrive quella che definisce una «federazione criminale» al Nord: ndrangheta, camorra e Cosa Nostra che collaborano su narcotraffico e appalti, con la partecipazione di gruppi albanesi, in sette regioni settentrionali. La relazione di 111 pagine non è una rivelazione per chi segue le aule di giustizia — il processo Aemilia, il più grande mai celebrato contro le mafie al Nord, ne aveva già tracciato i contorni. La causa strutturale rimossa dal racconto dominante è che queste mafie sono radicate nell'economia legale del Nord da almeno trent'anni, con la complicità — documentata — di imprenditori, professionisti e, in alcuni casi, amministratori locali. Il procuratore di Torino Bombardieri avverte: se si arretra sulle intercettazioni, i boss sfuggono. Guardacaso, ogni tanto qualcuno in Parlamento propone di limitarle. Chi ci guadagna dal fatto che le mafie restino invisibili nell'economia del Nord? Chi può continuare a fare affari con loro.",
-          "fatti": [
-            {
-              "testo": "La Commissione parlamentare antimafia presieduta da Chiara Colosimo ha approvato il 3 novembre una relazione di 111 pagine sulla ndrangheta nelle sette regioni del Nord Italia.",
-              "fonte": "Leggo",
-              "url": "https://www.leggo.it/schede/03_novembre_2026_ndrangheta_nord_relazione_antimafia_cosa_dice_oggi-9866581.html"
-            },
-            {
-              "testo": "Secondo la relazione, ndrangheta, camorra e Cosa Nostra collaborano al Nord su narcotraffico e appalti in un cartello multidimensionale, con rapporti anche con la mafia albanese.",
-              "fonte": "La Stampa (via Agenzia Giornalistica Opinione)",
-              "url": "https://www.agenziagiornalisticaopinione.it/opinionmix/la-stampa-rassegna-stampa-in-edicola-oggi-10-11-2026-mafie-lallarme-sul-cartello-per-spartirsi-il-nord-italia-cosi-ndrangheta-camorra-e-cosa-nostra-collaborano-su-traffico/"
-            },
-            {
-              "testo": "Il procuratore nazionale antimafia Melillo ha sottolineato che le indagini rivelano sempre più spesso forme di integrazione operativa tra diverse matrici mafiose.",
-              "fonte": "Reggio Today",
-              "url": "https://www.reggiotoday.it/cronaca/ndrangheta-nord-relazione-commissione-parlamentare-antimafia.html"
-            }
-          ],
-          "incerto": [
-            "La relazione parlamentare descrive collaborazioni ipotizzate dalle indagini in corso: i gradi di accertamento giudiziario variano caso per caso e non costituiscono sentenza definitiva."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Cannabis terapeutica: il fallimento di Bedrocan lascia i pazienti italiani senza forniture",
-          "slug": "cannabis-terapeutica-bedrocan-fallimento-forniture-italia",
-          "tag": [
-            "cannabis-terapeutica",
-            "salute",
-            "farmaci",
-            "bedrocan"
-          ],
-          "evidenza": false,
-          "fonte": "Il Post",
-          "cerca_url": "https://www.google.com/search?q=cannabis+terapeutica+Bedrocan+fallimento+Italia+2026",
-          "post_x": "Bedrocan, principale fornitore olandese di cannabis terapeutica per l'Italia, è fallita. La produzione nazionale? 125 kg per il 2026. I pazienti? Come sempre, ultimi. #salute #cannabisterapeutica",
-          "post_sito": "Il fallimento della società olandese Bedrocan — principale esportatrice di cannabis terapeutica verso l'Italia — riporta alla luce una fragilità strutturale del sistema sanitario italiano: il Paese riconosce legalmente il diritto alla cannabis medica dal 2006, ma dopo vent'anni la produzione nazionale dello Stabilimento Chimico Farmaceutico Militare di Firenze si ferma a soli 125 chilogrammi previsti per il 2026, secondo le associazioni Luca Coscioni, Meglio Legale e Forum Droghe. Secondo dati del ministero della Salute, dei 1.695 chili distribuiti nelle farmacie italiane, poco più di 200 provenivano dall'Italia: il resto era importato. Beneficio taciuto: chi ci guadagna dalla dipendenza dall'importazione? Non i pazienti, che pagano tra i 15 e i 20 euro al grammo quando la terapia non è rimborsata. Chi perde di più è chi non ha voce: i malati cronici che già faticano a trovare il farmaco in farmacia e che rischiano interruzioni forzate della cura. La causa strutturale rimossa è che nessun governo ha mai avuto interesse politico sufficiente a costruire una filiera nazionale, perché la cannabis terapeutica vive nell'ombra dello stigma ideologico.",
-          "fatti": [
-            {
-              "testo": "La società olandese Bedrocan, principale fornitrice di cannabis terapeutica per l'Italia, è entrata in crisi e non è in grado di garantire le forniture previste.",
-              "fonte": "Il Post",
-              "url": "https://www.ilpost.it/2026/10/26/cannabis-medica-fallimento-bedrocan-italia"
-            },
-            {
-              "testo": "La produzione italiana dello Stabilimento Chimico Farmaceutico Militare di Firenze per il 2026 è prevista a soli 125 chilogrammi, in calo rispetto ai 147,3 kg del 2024.",
-              "fonte": "CESDA",
-              "url": "https://www.cesda.net/2026/11/02/la-fragilita-della-filiera-della-cannabis-terapeutica/"
-            },
-            {
-              "testo": "Secondo dati del ministero della Salute, dei 1.695 chili di cannabis terapeutica distribuita nelle farmacie italiane, solo poco più di 200 provenivano dall'Italia.",
-              "fonte": "Il Post",
-              "url": "https://www.ilpost.it/2026/10/26/cannabis-medica-fallimento-bedrocan-italia"
-            },
-            {
-              "testo": "Le associazioni Luca Coscioni, Meglio Legale e Forum Droghe hanno chiesto al governo un tavolo urgente per verificare le scorte disponibili e le previsioni per il 2027.",
-              "fonte": "FarmaciaNews",
-              "url": "https://www.farmacianews.it/cannabis-terapeutica-forniture-a-rischio-e-le-associazioni-pazienti-scrivono-al-governo/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto in quale misura la crisi di Bedrocan impatterà concretamente sulle scorte disponibili nelle farmacie italiane nei prossimi mesi.",
-            "Non è confermato se il governo risponderà alla richiesta di un tavolo urgente e con quali tempi."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Jensen Huang e la presunta spia cinese: lo scandalo che fa tremare Nvidia e i mercati",
-          "slug": "nvidia-jensen-huang-spia-cinese-fbi-indagine",
-          "tag": [
-            "nvidia",
-            "intelligenza-artificiale",
-            "cina",
-            "spionaggio"
-          ],
-          "evidenza": false,
-          "fonte": "Il Post",
-          "cerca_url": "https://www.google.com/search?q=Jensen+Huang+Nvidia+spia+cinese+FBI+indagine+10+novembre+2026",
-          "post_x": "Il CEO di Nvidia ha avuto una relazione con una presunta spia cinese. Il CDA apre un'indagine. L'FBI indaga. Il titolo crolla del 4,3%. L'uomo che controlla i chip dell'AI mondiale: sorvegliato male. #Nvidia #AI",
-          "post_sito": "Il consiglio di amministrazione di Nvidia ha aperto un'indagine indipendente sul CEO Jensen Huang dopo che questi ha ammesso una relazione extraconiugale con una donna identificata dai servizi americani come potenziale agente cinese. Trump ha confermato che anche l'FBI sta valutando il caso, e le azioni Nvidia hanno perso il 4,27% lunedì, bruciando circa 193 miliardi di dollari di capitalizzazione. Chi ci guadagna? Almeno tre categorie: i concorrenti di Nvidia nel settore chip — AMD, Intel, e i produttori cinesi che Washington voleva bloccare con le restrizioni all'export; i fondi ribassisti che scommettevano sul calo; e, non da ultimo, le fazioni politiche americane che da mesi chiedono un giro di vite sui trasferimenti tecnologici verso Pechino. Vale la pena ricordare che Revolut — la banca digitale con 80 milioni di clienti — ha già abbandonato i prodotti di Anthropic e OpenAI a favore di modelli open source cinesi, con costi calati del 90%. Il conto dietro alla medaglia dell'egemonia americana nell'AI si misura anche in vulnerabilità umane al vertice.",
-          "fatti": [
-            {
-              "testo": "Il presidente Trump ha dichiarato che l'FBI sta indagando sulla relazione tra Jensen Huang e una donna sospettata di essere un'agente cinese.",
-              "fonte": "Il Post",
-              "url": "https://www.ilpost.it/2026/11/10/nvidia-indagini-jensen-huang/"
-            },
-            {
-              "testo": "Le azioni Nvidia hanno perso il 4,27% lunedì 9 novembre, chiudendo a 178,67 dollari, con una riduzione di capitalizzazione di circa 193 miliardi di dollari.",
-              "fonte": "Smartphonology",
-              "url": "https://www.smartphonology.it/tech-news-del-10-novembre-2026"
-            },
-            {
-              "testo": "Il consiglio di amministrazione di Nvidia ha annunciato l'apertura di un'indagine indipendente per verificare se il rapporto tra Huang e la donna avesse compromesso gli interessi aziendali o la sicurezza nazionale.",
-              "fonte": "Il Post",
-              "url": "https://www.ilpost.it/2026/11/10/nvidia-indagini-jensen-huang/"
-            },
-            {
-              "testo": "Revolut ha deciso di abbandonare i software di Anthropic e OpenAI per i suoi duemila ingegneri, adottando modelli aperti cinesi con costi scesi del 90%.",
-              "fonte": "SienaPost",
-              "url": "https://sienapost.it/rubriche/lo-sguardo-della-mente/bolla-intelligenza-artificiale"
-            }
-          ],
-          "incerto": [
-            "Il CDA di Nvidia sostiene di non avere elementi per ritenere compromessi i segreti aziendali o la sicurezza nazionale, ma l'indagine dell'FBI è in corso.",
-            "Non è ancora nota la natura e la profondità della relazione tra Huang e la donna, né se abbia comportato trasferimenti di informazioni riservate."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Cannabis terapeutica introvabile in farmacia: il benessere che lo Stato non riesce a garantire",
-          "slug": "cannabis-terapeutica-carenza-farmacie-pazienti-italia",
-          "tag": [
-            "cannabis-terapeutica",
-            "wellness",
-            "pazienti",
-            "sanita"
-          ],
-          "evidenza": false,
-          "fonte": "Il Post",
-          "cerca_url": "https://www.google.com/search?q=cannabis+terapeutica+carenza+farmacie+pazienti+2026",
-          "post_x": "Cannabis terapeutica introvabile nelle farmacie italiane. Il fornitore olandese è fallito. La produzione nazionale: 125 kg. L'industria del wellness vende barrette proteiche a 4 euro. I malati cronici, invece, cercano la loro terapia da soli. #salute",
-          "post_sito": "Mentre il mercato del benessere vende integratori, app di meditazione e abbonamenti per la «longevità», decine di migliaia di pazienti italiani che usano cannabis terapeutica per patologie croniche — dolore neuropatico, sclerosi multipla, epilessia refrattaria — si trovano a telefonare farmacia dopo farmacia senza trovare il prodotto. Il fallimento di Bedrocan ha squarciato il velo su un sistema che riconosce un diritto sulla carta e lo nega nei fatti. Chi ci guadagna dall'assenza di una filiera produttiva nazionale? Le aziende farmaceutiche internazionali che dominano il mercato dell'importazione, e indirettamente chi trae profitto dallo stigma ideologico che ha impedito per anni di aprire la coltivazione a operatori privati italiani. L'industria del wellness prospera sull'insicurezza di chi sta bene. Il sistema sanitario, invece, lascia indietro chi non sta bene: il bersaglio satirico è sempre l'industria e le sue omissioni, mai il paziente.",
-          "fatti": [
-            {
-              "testo": "Il costo della cannabis terapeutica non rimborsata in Italia va dai 15 ai 20 euro al grammo, con spese mensili che possono raggiungere diverse centinaia di euro per paziente.",
-              "fonte": "Bongae",
-              "url": "https://bongae.com/cannabis-medica-in-italia-carenze-costi-e-diritto-alla-continuita-terapeutica/"
-            },
-            {
-              "testo": "Secondo dati ISS, tra il 2019 e il 2024 sono state registrate circa 100.000 prescrizioni di cannabis terapeutica in Italia.",
-              "fonte": "Newsweed",
-              "url": "https://www.newsweed.it/litalia-deve-affrontare-una-carenza-di-cannabis-terapeutica-dopo-il-fallimento-del-suo-principale-fornitore/"
-            },
-            {
-              "testo": "La crisi di Bedrocan, principale fornitrice olandese, rischia di aggravare la già esistente carenza periodica di cannabis terapeutica nelle farmacie italiane.",
-              "fonte": "CESDA",
-              "url": "https://www.cesda.net/2026/11/02/la-fragilita-della-filiera-della-cannabis-terapeutica/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto l'impatto concreto del fallimento di Bedrocan sulle scorte nelle farmacie italiane nel breve periodo."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Alle Gallerie d'Italia apre la mostra su Piersanti Mattarella: il potere che ricorda il potere",
-          "slug": "mostra-piersanti-mattarella-gallerie-italia-intesa-sanpaolo",
-          "tag": [
-            "cultura",
-            "mafia",
-            "mattarella",
-            "intesa-sanpaolo"
-          ],
-          "evidenza": false,
-          "fonte": "Torino Oggi",
-          "cerca_url": "https://www.google.com/search?q=mostra+Piersanti+Mattarella+Gallerie+Italia+Torino+novembre+2026",
-          "post_x": "Intesa Sanpaolo apre una mostra su Piersanti Mattarella, il presidente della Regione Siciliana ucciso dalla mafia nel 1980. Il potere finanzia la memoria del potere onesto. Benvenuti nell'Italia del 2026. #cultura #memoria",
-          "post_sito": "Dal 10 novembre al 6 gennaio 2027, le Gallerie d'Italia di Torino — lo spazio culturale di Intesa Sanpaolo — ospitano «Il sogno spezzato. L'orizzonte politico e familiare di Piersanti Mattarella», mostra dedicata al presidente della Regione Siciliana ucciso dalla mafia il 6 gennaio 1980, fratello dell'attuale Capo dello Stato. La scelta è culturalmente rilevante e storicamente doverosa: Piersanti Mattarella fu eliminato perché cercava di spezzare la connessione tra DC siciliana e Cosa Nostra nella gestione degli appalti. Il mandante invisibile di ogni commemorazione ufficiale è però sempre lo stesso: chi promuove la memoria selettiva di un martire dello Stato tende a costruire una narrazione in cui lo Stato era dalla parte giusta e la mafia era l'unico nemico. La storia è più complicata: le indagini sulla sua morte hanno attraversato quarant'anni di depistaggi, e il contesto di connivenza politico-mafiosa in Sicilia era sistemico, non eccezionale. Ricordare Piersanti Mattarella è giusto. Farlo senza nominare i grigi che lo circondavano è metà della storia.",
-          "fatti": [
-            {
-              "testo": "Le Gallerie d'Italia di Torino di Intesa Sanpaolo ospitano dal 10 novembre 2026 al 6 gennaio 2027 il progetto digitale «Il sogno spezzato. L'orizzonte politico e familiare di Piersanti Mattarella».",
-              "fonte": "Torino Oggi",
-              "url": "https://torinoggi.it/2026/11/09/leggi-notizia/argomenti/cultura-e-spettacoli-7/articolo/alle-gallerie-ditalia-dal-10-novembre-2026-al-6-gennaio-2027-il-sogno-spezzato-lorizzonte-politi.html"
-            },
-            {
-              "testo": "La mostra è promossa da Fondazione Sicilia in collaborazione con Intesa Sanpaolo ed è dedicata a Piersanti Mattarella, ucciso il 6 gennaio 1980 mentre ricopriva la carica di Presidente della Regione Siciliana.",
-              "fonte": "Torino Oggi",
-              "url": "https://torinoggi.it/2026/11/09/leggi-notizia/argomenti/cultura-e-spettacoli-7/articolo/alle-gallerie-ditalia-dal-10-novembre-2026-al-6-gennaio-2027-il-sogno-spezzato-lorizzonte-politi.html"
-            }
-          ],
-          "incerto": [],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 116,
-        "fatti_proposti": 30,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-09T08:21:43.785232+00:00"
+  "ultimo_aggiornamento": "2026-12-10T08:21:17.075108+00:00"
 }
