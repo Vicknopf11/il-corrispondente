@@ -1,20 +1,12 @@
 {
-  "generato": "2026-12-11T12:32:46.877571+00:00",
+  "generato": "2026-12-11T18:33:20.592570+00:00",
   "item": [
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Sollevamento pesi, parte con il piede giusto il percorso olimpico di Massidda: misura discreta a Doha",
-      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-parte-con-il-piede-giusto-il-percorso-olimpico-di-massidda-misura-discreta-a-doha/",
-      "fonte": "OA Sport — Sollevamento pesi",
-      "data_evento": "2026-12-08"
-    },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Scherma: nove fiorettiste staccano il pass per il tabellone principale a Shanghai",
-      "link": "https://www.oasport.it/2026/12/scherma-nove-fiorettiste-staccano-il-pass-per-il-tabellone-principale-a-shanghai/",
-      "fonte": "OA Sport — Scherma",
+      "titolo": "Trump riforma il pugilato Usa con il 'Mohammed Ali act', ma sul ring è polemica",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/11/trump-riforma-il-pugilato-usa-con-il-mohammed-ali-act-ma-sul-ring_556efd48-b112-424a-9987-f4e0ccb7904d.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-11"
     },
     {
@@ -28,26 +20,26 @@
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Zaire, il figlio di Dwyane Wade, leggenda di Miami, è accusato di tentato omicidio",
-      "link": "https://www.gazzetta.it/Nba/11-12-2026/zaire-wade-il-figlio-di-dwyane-wade-accusato-di-tentato-omicidio.shtml",
+      "titolo": "Nba Cup, tra spirito competitivo e premi da record: perché Tatum e Wemby vogliono vincerla",
+      "link": "https://www.gazzetta.it/Nba/11-12-2026/nba-cup-quanto-guadagnano-i-vincitori-premi-e-motivazioni-di-tatum-e-wembanyama.shtml",
       "fonte": "Gazzetta — Basket",
       "data_evento": "2026-12-11"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Valentino, Marquez, Agostini. Ora anche papà Graziano li invita tutti a cena: \"Magari un giorno...\"",
-      "link": "https://www.gazzetta.it/Moto/moto-GP/11-12-2026/valentino-rossi-l-invito-di-papa-graziano-a-cena-con-marquez-e-agostini.shtml",
+      "titolo": "Fmi, Moto d'Oro alla carriera per Valentino Rossi. A Rimini serata di gala con i campioni delle due ruote",
+      "link": "https://www.gazzetta.it/Motori/11-12-2026/valentino-rossi-premio-moto-d-oro-fmi-alla-carriera-a-rimini-anche-bulega-ed-ezpeleta.shtml",
       "fonte": "Gazzetta — Ciclismo",
       "data_evento": "2026-12-11"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Tennis: Next Gen Finals, Basile e Cinà ancora sconfitti",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/10/tennis-next-gen-finals-altra-sconfitta-per-basile_684c3792-623f-4806-b8d1-b85bf921a4d0.html",
+      "titolo": "Tennis: Next Gen Finals, Sakamoto batte Kouame ed è il terzo semifinalista",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/11/tennis-next-gen-finals-sakamoto-batte-kouame-ed-e-il-terzo-semifinalista_1c7fd09e-feb7-46ea-9e03-5c0f8114b2a4.html",
       "fonte": "ANSA Sport",
-      "data_evento": "2026-12-10"
+      "data_evento": "2026-12-11"
     },
     {
       "sottocategoria": "Mente e nicchia",
@@ -60,10 +52,18 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Biathlon: altro podio per Vittozzi, 2/a nella sprint a Le Grand Bornand",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/10/biathlon-altro-podio-per-vittozzi-2a-nella-sprint-a-le-grand-bornand_929bc901-fa7a-424f-9106-e36970f7dc87.html",
+      "titolo": "Biathlon: a Samuelsson la sprint di Le Grand Bornand, Giacomel nono",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/11/biathlon-a-samuelsson-la-sprint-di-le-grand-bornand-giacomel-nono_ae90d7a9-973d-4c78-bbf3-2554bb075935.html",
       "fonte": "ANSA Sport",
-      "data_evento": "2026-12-10"
+      "data_evento": "2026-12-11"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Dario Vargiu, primo squillo in India: a Mumbai vince in sella a Lord Murphy",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/11-153222136/dario_vargiu_primo_squillo_in_india_a_mumbai_vince_in_sella_a_lord_murphy/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-11"
     }
   ]
 }
