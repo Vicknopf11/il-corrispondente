@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-11",
+      "slug": "time-persona-anno-2026-dario-amodei-anthropic",
+      "categoria": "AI",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-11",
       "slug": "telescopio-roman-nasa-prime-immagini-via-lattea",
       "categoria": "Scienza",
       "evidenza": false,
