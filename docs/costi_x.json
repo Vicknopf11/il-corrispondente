@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-11",
+      "slug": "omicidio-riccardo-argint-milano-confessa-david-gatti",
+      "categoria": "Cronaca",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-11",
       "slug": "italia-under-17-finale-mondiale-qatar-spagna",
       "categoria": "Sport",
       "evidenza": false,
