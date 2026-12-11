@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-11",
+      "slug": "eisenkot-premier-finisce-era-netanyahu",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-10",
       "slug": "wellness-valley-report-2026-romagna-2-miliardi",
       "categoria": "Wellness",
