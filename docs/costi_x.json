@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-11",
+      "slug": "wall-street-crollo-fed-tassi-ai-borse-11-dicembre-2026",
+      "categoria": "Economia",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-11",
       "slug": "meloni-senato-scarpinato-m5s-bagarre-antimafia",
       "categoria": "Politica Nazionale",
       "evidenza": false,
