@@ -1,6 +1,469 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-11",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Eisenkot premier, finisce l'era Netanyahu",
+          "slug": "eisenkot-premier-finisce-era-netanyahu",
+          "tag": [
+            "israele",
+            "netanyahu",
+            "eisenkot",
+            "knesset"
+          ],
+          "evidenza": true,
+          "fonte": "ANSA / Il Fatto Quotidiano / Sky TG24",
+          "cerca_url": "https://www.google.com/search?q=Eisenkot+nuovo+premier+Israele+Knesset+fiducia+11+dicembre+2026",
+          "post_x": "Israele cambia premier dopo quasi vent'anni di Netanyahu. Eisenkot ottiene la fiducia con 58 voti su 120, governo di minoranza sostenuto anche dai partiti arabi. Netanyahu promette già di tornare. La storia, puntuale, si ripete. #Israele",
+          "post_sito": "La Knesset ha votato la fiducia al governo di Gadi Eisenkot con 58 voti favorevoli e 50 contrari, chiudendo quasi vent'anni di dominio di Benjamin Netanyahu. Governo di minoranza — 54 seggi su 120 — reso possibile dal voto del partito arabo Ra'am e dall'appoggio esterno di una parte degli ultraortodossi dell'Utj, una coalizione che già sulla carta evoca fragilità. Il coro dei media occidentali festeggia la «svolta» come una liberazione, ma nessuno si chiede a quale prezzo politico Eisenkot abbia comprato il voto degli ultraortodossi — la deroga al servizio militare per i giovani haredim, che aveva già fatto dimettere un suo vice — né se la politica di Gaza cambierà davvero o cambierà solo il volto che la incarna. Netanyahu resta in Parlamento, con una campagna di opposizione già annunciata, e ha già promesso di tornare al governo. Domanda legittima: chi ci guadagna dal fatto che l'attenzione mondiale sia tutta su chi siede a Gerusalemme, mentre le cause strutturali del conflitto — occupazione, blocco di Gaza, ingerenze regionali di Iran e Arabia Saudita — restano fuori dall'inquadratura?",
+          "fatti": [
+            {
+              "testo": "La Knesset ha approvato la fiducia al governo di Gadi Eisenkot con 58 voti favorevoli, 50 contrari e 12 tra astensioni e assenze.",
+              "fonte": "AGI",
+              "url": "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/"
+            },
+            {
+              "testo": "Eisenkot è il quindicesimo premier d'Israele e guida il trentottesimo governo dello Stato ebraico.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/svolta-in-israele-nasce-il-fragile-governo-di-eisenkot_1c837db4-252a-4c07-9319-defd4a7518ec.html"
+            },
+            {
+              "testo": "Il partito arabo Ra'am ha votato a favore della fiducia, mentre la Lista Comune ha fatto mancare la maggior parte dei suoi eletti al voto.",
+              "fonte": "AGI",
+              "url": "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/"
+            },
+            {
+              "testo": "Netanyahu ha accusato Eisenkot di dipendere dai «sostenitori del terrorismo» e ha promesso di tornare a guidare il governo.",
+              "fonte": "Il Sole 24 Ore",
+              "url": "https://en.ilsole24ore.com/art/war-latest-news-israel-today-vote-of-confidence-new-government-eisenkot-AJp4YahC"
+            },
+            {
+              "testo": "Trump ha parlato con Eisenkot dopo il giuramento e si è congratulato, dichiarando ad Axios di averlo già invitato a Washington.",
+              "fonte": "FocusAmerica",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-venerdi-11-dicembre-2026/"
+            }
+          ],
+          "incerto": [
+            "Non è chiaro se la deroga al servizio militare per gli haredim, concessa da Eisenkot per ottenere i voti dell'Utj, sarà confermata o ritirata sotto pressione interna.",
+            "La tenuta della coalizione di minoranza nel tempo resta da verificare: Eisenkot non dispone della maggioranza assoluta di 61 seggi."
+          ],
+          "meccanismi": [
+            "villain di comodo",
+            "beneficio taciuto"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La svolta istituzionale",
+              "testo": "Per la prima volta dopo quasi vent'anni, Israele ha un premier che non si chiama Netanyahu. Eisenkot, ex capo di Stato Maggiore delle IDF e fondatore del partito centrista Yashar, ha ottenuto la fiducia della Knesset con 58 voti su 120, formando un governo di minoranza con una coalizione eterogenea che va dai centristi ai partiti arabi, dagli ex alleati di Bennett agli ultraortodossi dell'Utj. Nel suo discorso di insediamento ha promesso di aprire «una fase di guarigione» per un Paese profondamente diviso e ha posto tra le priorità il disarmo di Hamas e il contrasto al programma nucleare iraniano. Donald Trump si è congratulato telefonicamente dopo il giuramento."
+            },
+            {
+              "etichetta": "La fragilità del governo",
+              "testo": "Il governo Eisenkot nasce con soli otto voti in più dell'opposizione e dipende da partner con obiettivi difficilmente conciliabili. Per ottenere il sostegno degli ultraortodossi dell'Utj, Eisenkot ha accettato di garantire certezze sull'esenzione degli haredim dal servizio militare — una posizione che contraddice la sua stessa campagna elettorale e che ha già provocato le dimissioni di un suo vice e il voto contrario di un parlamentare del suo partito Yashar. Il sostegno dei partiti arabi Ra'am e Lista Comune è altrettanto condizionale e potrebbe venire meno su singole questioni di policy."
+            },
+            {
+              "etichetta": "Netanyahu all'opposizione",
+              "testo": "Benjamin Netanyahu, premier ininterrottamente dal 2022 e per quasi vent'anni complessivi nella storia di Israele, siede ora all'opposizione. Ha rifiutato di stringere la mano a Eisenkot durante la cerimonia e ha già annunciato l'intenzione di tornare a guidare il governo. Netanyahu resta leader del Likud, il partito più grande della Knesset, e conserva una base elettorale significativa. Il ministro uscente di ultradestra Itamar Ben Gvir ha lasciato più volte il suo posto durante il voto di fiducia, protestando contro ogni voto favorevole."
+            },
+            {
+              "etichetta": "La reazione internazionale e palestinese",
+              "testo": "L'Iran ha espresso plauso per la caduta di Netanyahu. I leader palestinesi hanno ribadito che il cambio di governo israeliano non modifica la realtà dell'occupazione. La giurista sudafricana Navi Pillay, ricevendo il Nobel per la pace a Oslo, ha definito «vergognose» le sanzioni americane contro la Corte penale internazionale, che aveva emesso mandati d'arresto nei confronti di Netanyahu. Israele è attesa a un percorso di ricostruzione della credibilità internazionale, come riconosciuto dallo stesso Eisenkot."
+            }
+          ],
+          "implicazioni": "La formazione del governo Eisenkot apre una fase di incertezza politica in Israele: la coalizione di minoranza è strutturalmente fragile e potrebbe non reggere su questioni divisive come la gestione di Gaza, le esenzioni militari degli ultraortodossi e i rapporti con i partiti arabi. Sul piano internazionale, il nuovo governo dovrà rinegoziare le relazioni con gli alleati occidentali e con Washington, mentre Netanyahu resta una variabile politica interna rilevante. Il nodo delle cause strutturali del conflitto israelo-palestinese rimane irrisolto indipendentemente dal cambio di premier.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Bagarre al Senato: Meloni attacca Scarpinato, M5S insorge",
+          "slug": "meloni-senato-scarpinato-m5s-bagarre-antimafia",
+          "tag": [
+            "meloni",
+            "scarpinato",
+            "m5s",
+            "antimafia"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano / ANSA / Il Messaggero",
+          "cerca_url": "https://www.google.com/search?q=Meloni+Senato+Scarpinato+M5S+bagarre+antimafia+dicembre+2026",
+          "post_x": "Al Senato si discute del Consiglio UE e finisce in rissa su mafia e stragi del '92. Un senatore espulso, la premier che interrompe la replica, Scarpinato che risponde dal podio. Il dibattito europeo? Rimandato a data da destinarsi. #Senato #Meloni",
+          "post_sito": "Le comunicazioni di Giorgia Meloni in Parlamento in vista del Consiglio europeo si sono chiuse con un nulla di fatto sul merito — bilancio UE e Ucraina — e con una bagarre sul tema più esplosivo della politica italiana: il rapporto tra destra, mafia e stragi. Meloni ha attaccato il senatore M5S ed ex magistrato Roberto Scarpinato, contestandogli le intercettazioni con l'ex magistrato Gioacchino Natoli; il capogruppo M5S Pirondini ha risposto accusandola di «squadrismo» e rompendo il microfono sul banco; il senatore Licheri è stato espulso dall'Aula dal presidente La Russa. Il tutto mentre il vero oggetto dell'incontro — la posizione italiana sul bilancio UE e sul sostegno a Kiev — scivolava in secondo piano. Chi guadagna da questo scontro spettacolare? Entrambe le parti: Meloni consolida l'identità anti-antimafia presso il suo elettorato, il M5S si erge a difensore della legalità. Quello che sparisce è il dibattito su come il governo italiano intenda muoversi davvero in Europa nei prossimi mesi, mentre il vertice UE di dicembre sul bilancio è già stato cancellato.",
+          "fatti": [
+            {
+              "testo": "Giorgia Meloni ha attaccato il senatore Roberto Scarpinato durante la replica al Senato sulle comunicazioni in vista del Consiglio europeo, contestandogli il tentativo di concordare domande e risposte con l'ex magistrato Gioacchino Natoli.",
+              "fonte": "LaPresse",
+              "url": "https://www.lapresse.it/politica/2026/12/11/scontro-meloni-opposizioni-in-parlamento-premier-attacca-il-m5s-su-mafia-appalti-e-bagarre-in-senato/"
+            },
+            {
+              "testo": "Il presidente del Senato Ignazio La Russa ha disposto l'allontanamento del senatore M5S Ettore Licheri dall'Aula durante la bagarre.",
+              "fonte": "Sarnò Notizie / Adnkronos",
+              "url": "https://canaledieci.it/2026/12/11/meloni-incassa-rinvio-su-bilancio-ue-e-conferma-sostegno-allucraina-bagarre-con-m5s-al-senato-su-scarpinato/"
+            },
+            {
+              "testo": "Meloni ha interrotto la sua replica prima del tempo; il capogruppo M5S Luca Pirondini l'ha definita «fascista» e ha rotto il microfono sul banco.",
+              "fonte": "Il Messaggero",
+              "url": "https://www.ilmessaggero.it/politica/bagarre_senato_meloni_contro_m5s_cosa_e_successo-9943355.html"
+            },
+            {
+              "testo": "Scarpinato, intervenuto per fatto personale, ha risposto: «Sulle stragi del 1992 dovete sciacquarvi la bocca».",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/10/strage-via-damalio-meloni-scarpinato-senato-notizie/8598861/"
+            }
+          ],
+          "incerto": [
+            "Non è chiaro se lo scontro avrà conseguenze formali: eventuali azioni legali per diffamazione ipotizzate da Conte restano ancora solo annunciate."
+          ],
+          "meccanismi": [
+            "distrazione utile",
+            "doppio standard"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Wall Street crolla: Fed rialza i tassi, timori sull'AI affondano i mercati",
+          "slug": "wall-street-crollo-fed-tassi-ai-borse-11-dicembre-2026",
+          "tag": [
+            "fed",
+            "wall-street",
+            "tassi",
+            "intelligenza-artificiale"
+          ],
+          "evidenza": false,
+          "fonte": "Il Sole 24 Ore / Quotidiano Nazionale / FIRSTonline",
+          "cerca_url": "https://www.google.com/search?q=Wall+Street+crollo+Fed+rialzo+tassi+AI+11+dicembre+2026",
+          "post_x": "La Fed alza i tassi dello 0,25%, l'inflazione USA è al 3,7% e Wall Street perde oltre 3%. I timori sull'AI trascinano giù Nvidia, Microsoft, Amazon. Trump attacca: «La Fed è folle». La Fed tira dritto. #Borse #Fed #AI",
+          "post_sito": "La Federal Reserve ha alzato all'unanimità i tassi di interesse dello 0,25%, portandoli al 4,00%-4,25%, nonostante le pressioni del presidente Trump che chiedeva tagli drastici. Il risultato: il Dow Jones ha perso il 3,13%, il Nasdaq il 3,03%, e le borse europee hanno aperto la mattina dell'11 dicembre in forte ribasso — Milano ha ceduto quasi il 2% in apertura. Ma la parte più interessante non è il dato sull'inflazione al 3,7% di novembre: è il fatto che a trascinare al ribasso i mercati sono i dubbi sulla sostenibilità dei finanziamenti dell'intelligenza artificiale in un contesto di tassi alti. Nscale, partecipata da Nvidia, ha annunciato l'interruzione dei lavori di un data center in West Virginia legato ad Anthropic per mancanza di finanziamenti. La domanda che nessuno pone apertamente: chi ci ha guadagnato negli anni in cui i mercati hanno corso sul mito dell'AI inesauribile? I fondi di investimento e i grandi azionisti istituzionali che ora vendono prima degli altri. Il resto, come sempre, paga il conto.",
+          "fatti": [
+            {
+              "testo": "La Federal Reserve ha alzato all'unanimità i tassi dello 0,25%, portandoli al 4,00%-4,25%, malgrado le pressioni di Trump per un taglio drastico.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi-dello-025-malgrado-le-pressioni-di-trump.-attesi-altri_45b630df-d655-4ee5-840a-aca82da4e6b3.html"
+            },
+            {
+              "testo": "Il Dow Jones ha perso il 3,13% chiudendo a 49.148 punti, mentre il Nasdaq è sceso del 3,03% a 23.334 punti.",
+              "fonte": "Quotidiano Nazionale",
+              "url": "https://www.quotidiano.net/economia/rialzo-dei-tassi-e-dubbi-sulai-dopo-il-tonfo-di-wall-street-crollo-anche-dei-listini-asiatici-dbnqjlwb"
+            },
+            {
+              "testo": "L'inflazione USA di novembre si è attestata al 3,7% su base annua, in linea con le attese ma ancora sopra il target della Fed.",
+              "fonte": "Il Sole 24 Ore",
+              "url": "https://www.ilsole24ore.com/art/borse-asia-rialzo-l-aumento-tassi-fed-settore-tech-volatile-AJpWoThC"
+            },
+            {
+              "testo": "Le borse asiatiche hanno aperto in forte ribasso: Taiwan ha ceduto il 5,3%, Seul il 5,4% e Tokyo il 3,8%.",
+              "fonte": "Quotidiano Nazionale",
+              "url": "https://www.quotidiano.net/economia/rialzo-dei-tassi-e-dubbi-sulai-dopo-il-tonfo-di-wall-street-crollo-anche-dei-listini-asiatici-dbnqjlwb"
+            },
+            {
+              "testo": "Trump ha attaccato la politica monetaria della Fed, definendola «folle» e accusandola di aver bruciato 2.300 miliardi di dollari di valore in borsa.",
+              "fonte": "FocusAmerica",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-venerdi-11-dicembre-2026/"
+            }
+          ],
+          "incerto": [
+            "La Fed ha prospettato altri due rialzi nel 2027: l'effettiva traiettoria dei tassi dipenderà dall'evoluzione dell'inflazione nelle prossime rilevazioni.",
+            "L'entità dell'impatto dei timori sull'AI sui mercati è ancora in corso di valutazione: non è chiaro se si tratti di una correzione temporanea o di un mutamento strutturale del sentiment."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Italia Under 17 in finale mondiale per la prima volta nella storia",
+          "slug": "italia-under-17-finale-mondiale-qatar-spagna",
+          "tag": [
+            "calcio-giovanile",
+            "under-17",
+            "mondiali",
+            "italia"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Tuttosport / Corriere dello Sport",
+          "cerca_url": "https://www.google.com/search?q=Italia+Under+17+finale+mondiale+Qatar+Spagna+dicembre+2026",
+          "post_x": "Prima volta nella storia: l'Italia Under 17 è in finale mondiale. Francia battuta 3-0 a Doha con i gol di Croci e la doppietta di Landi. Domenica c'è la Spagna. Mentre i grandi si azzuffano in Parlamento, i ragazzi scrivono la storia. #Under17 #Mondiali",
+          "post_sito": "Nella semifinale dei Mondiali Under 17 in corso in Qatar, la nazionale di Daniele Franceschini ha battuto la Francia 3-0 all'Aspire Zone di Doha — gol di Federico Croci al 24' e doppietta di Jacopo Landi al 61' e all'80' — conquistando per la prima volta nella storia del calcio italiano un posto in finale di un Mondiale di categoria. Il miglior risultato precedente era il terzo posto nel 2019 e nel 2025. Domenica 13 dicembre alle 17 (ora italiana) gli azzurrini sfideranno la Spagna, che ha eliminato il Senegal ai rigori. L'impresa vale la stessa dignità delle notizie che riempiono i quotidiani sportivi: una generazione di calciatori nati tra il 2008 e il 2009, cresciuti nelle accademie dei club italiani, che costruisce in silenzio ciò che il calcio di vertice degli adulti fatica a garantire. Jacopo Landi, classe 2009 della Lazio, si candida a essere uno dei protagonisti del futuro dell'Italia.",
+          "fatti": [
+            {
+              "testo": "L'Italia Under 17 ha battuto la Francia 3-0 nella semifinale dei Mondiali U17 a Doha, con reti di Federico Croci al 24' e doppietta di Jacopo Landi al 61' e all'80'.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/10/mondiali-under-17-francia-travolta-3-0-litalia-e-in-finale-foto_ff4a052c-6203-40b2-a240-d81200f04c69.html"
+            },
+            {
+              "testo": "È la prima volta nella storia che l'Italia raggiunge la finale di un Mondiale Under 17; il miglior risultato precedente era il terzo posto nel 2019 e nel 2025.",
+              "fonte": "Today.it",
+              "url": "https://www.today.it/sport/calcio/italia-finale-mondiale-under-17.html"
+            },
+            {
+              "testo": "La finale si disputerà domenica 13 dicembre 2026 alle 17 (ora italiana) contro la Spagna, che ha eliminato il Senegal ai rigori.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/mondiali-u17-3-0-alla-francia-italia-in-finale_5314a222-ac52-4f53-b56c-6058a991dbb2.html"
+            },
+            {
+              "testo": "La partita si è giocata sotto gli occhi di Roberto Mancini; l'Italia era già campione d'Europa in carica per la categoria Under 17.",
+              "fonte": "Eurosport",
+              "url": "https://www.eurosport.it/calcio/mondiali-u17/2026/italia-francia-3-0-croci-e-la-doppietta-di-landi-regalano-agli-azzurrini-la-finale-del-mondiale-under-17-sfideranno-la-spagna_sto23363451/story.shtml"
+            }
+          ],
+          "incerto": [
+            "L'esito della finale contro la Spagna, in programma domenica 13 dicembre, non è ancora noto."
+          ],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Omicidio di Riccardo Argint a Milano: confessa David Gatti, 21 anni",
+          "slug": "omicidio-riccardo-argint-milano-confessa-david-gatti",
+          "tag": [
+            "omicidio",
+            "milano",
+            "giovani",
+            "spaccio"
+          ],
+          "evidenza": false,
+          "fonte": "TGCom24 / Fanpage / Today.it",
+          "cerca_url": "https://www.google.com/search?q=omicidio+Riccardo+Argint+Milano+David+Gatti+confessa+2026",
+          "post_x": "David Gatti, 21 anni, si è presentato in Procura e ha confessato l'omicidio di Riccardo Argint, 16 anni, ucciso a Milano l'8 dicembre. Movente: una disputa per 500 grammi di hashish. L'Italia discute di stragi del '92 in Parlamento. #Cronaca #Milano",
+          "post_sito": "David Gatti, 21 anni, si è presentato spontaneamente in Procura accompagnato dalla sua avvocata e ha confessato di aver ucciso Riccardo Argint, il sedicenne accoltellato al petto la sera dell'8 dicembre nel parchetto di via Dezza, quartiere Solari di Milano. Secondo la ricostruzione degli inquirenti, l'incontro era stato organizzato con il pretesto di acquistare 500 grammi di hashish; Gatti è ora nel carcere milanese di San Vittore con l'accusa di omicidio volontario, in concorso con un coetaneo ancora indagato a piede libero. La confessione chiude rapidamente il capitolo dell'identificazione dell'autore materiale, ma lascia aperta la domanda strutturale che ogni episodio simile dovrebbe imporre: perché a Milano — come in altre grandi città — il piccolo spaccio tra giovanissimi continua a produrre violenza mortale? Le risorse dedicate alla prevenzione, all'educazione e ai servizi sociali nei quartieri dove questi fenomeni proliferano restano cronicamente insufficienti rispetto all'entità del problema. Il singolo colpevole viene trovato; il sistema che rende possibile questa violenza resta fuori scena.",
+          "fatti": [
+            {
+              "testo": "David Gatti, 21 anni, si è presentato spontaneamente in Procura e ha confessato di aver accoltellato a morte Riccardo Argint, 16 anni, l'8 dicembre nel parchetto di via Dezza a Milano.",
+              "fonte": "TGCom24",
+              "url": "https://www.tgcom24.mediaset.it/cronaca/riccardo-argint-ucciso-500-grammi-hashish_119999399-202602k.shtml"
+            },
+            {
+              "testo": "Secondo gli inquirenti, il movente è legato allo spaccio di droga: l'appuntamento sarebbe stato organizzato con il pretesto dell'acquisto di 500 grammi di hashish.",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/milano/riccardo-argint-ucciso-per-500-euro-di-fumo-david-gatti-confessa-la-droga-non-pagata-e-i-dissidi-per-lo-spaccio/"
+            },
+            {
+              "testo": "Gatti è stato trasferito nel carcere di San Vittore con l'accusa di omicidio volontario, senza aggravanti, in concorso con un coetaneo indagato a piede libero.",
+              "fonte": "MilanoToday",
+              "url": "https://www.milanotoday.it/cronaca/david-gatti-riccardo-argint-chi-e.html"
+            },
+            {
+              "testo": "Gatti ha precedenti risalenti alla minore età per lesioni, minacce, atti persecutori e resistenza a pubblico ufficiale.",
+              "fonte": "MilanoToday",
+              "url": "https://www.milanotoday.it/cronaca/david-gatti-riccardo-argint-chi-e.html"
+            }
+          ],
+          "incerto": [
+            "Il ruolo del secondo indagato — un coetaneo di Gatti — è ancora in fase di accertamento da parte della Procura di Milano.",
+            "La ricostruzione dei fatti si basa in parte sulla versione resa da Gatti agli inquirenti, che dovrà essere confermata dal gip in sede di convalida del fermo."
+          ],
+          "meccanismi": [
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Le prime immagini del telescopio Roman della NASA: 10 miliardi di pixel sul cuore della Via Lattea",
+          "slug": "telescopio-roman-nasa-prime-immagini-via-lattea",
+          "tag": [
+            "nasa",
+            "telescopio-roman",
+            "astronomia",
+            "spazio"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA Scienza / INAF / Fanpage Innovazione",
+          "cerca_url": "https://www.google.com/search?q=telescopio+Nancy+Grace+Roman+NASA+prime+immagini+dicembre+2026",
+          "post_x": "Il telescopio spaziale Roman della NASA ha pubblicato le prime 7 immagini, con mesi di anticipo. 10 miliardi di pixel sul cuore della Via Lattea, 300 milioni di stelle. Il campo di vista è 100 volte più ampio di Hubble. Il cosmo, per chi vuole guardarlo. #Spazio #NASA",
+          "post_sito": "Il 7 dicembre 2026, durante la conferenza annuale dell'American Geophysical Union a San Francisco, la NASA ha pubblicato le prime sette immagini del telescopio spaziale Nancy Grace Roman, lanciato il 30 agosto e già arrivato al punto lagrangiano L2, a 1,5 milioni di km dalla Terra. Le immagini sono arrivate con mesi di anticipo rispetto alle previsioni — le operazioni scientifiche vere e proprie inizieranno a gennaio 2027 — e mostrano, tra gli altri soggetti, il centro della Via Lattea in un mosaico da 10 miliardi di pixel con 300 milioni di stelle visibili, la Nebulosa della Carena, la galassia Fornax A e l'ammasso Abell 3128. Il telescopio ha la stessa risoluzione di Hubble ma un campo di vista 100 volte più ampio. Vale la pena ricordare che Roman nasce da un finanziamento pubblico della NASA e da decenni di ricerca, e che le sue prime immagini sono disponibili liberamente online: una delle poche cose, in questi tempi, che viene offerta a tutti senza abbonamento.",
+          "fatti": [
+            {
+              "testo": "La NASA ha pubblicato il 7 dicembre 2026 le prime sette immagini del telescopio spaziale Nancy Grace Roman, lanciato il 30 agosto.",
+              "fonte": "Fanpage Innovazione",
+              "url": "https://www.fanpage.it/innovazione/scienze/le-prime-splendide-immagini-dello-spazio-catturate-dal-nuovo-telescopio-della-nasa/"
+            },
+            {
+              "testo": "La più grande delle immagini, da 10 miliardi di pixel, mostra la regione centrale della Via Lattea con circa 300 milioni di stelle, nebulose planetarie e nubi di gas.",
+              "fonte": "ANSA Scienza",
+              "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/08/un-universo-mai-visto-nelle-prime-immagini-del-telescopio-roman_ad29b2f0-1be2-4919-b3de-23cd74cb8927.html"
+            },
+            {
+              "testo": "Il telescopio Roman può osservare con la stessa risoluzione di Hubble ma su un campo di vista 100 volte più ampio.",
+              "fonte": "INAF Media",
+              "url": "https://www.media.inaf.it/2026/12/08/prime-immagini-roman-telescope/"
+            },
+            {
+              "testo": "Le operazioni scientifiche del Roman, che comprenderanno la ricerca di nuovi pianeti e lo studio di materia oscura ed energia oscura, inizieranno ufficialmente a gennaio 2027.",
+              "fonte": "Internazionale",
+              "url": "https://www.internazionale.it/magazine/2026/12/10/scienza-in-breve-numero-1695"
+            }
+          ],
+          "incerto": [
+            "I risultati scientifici veri e propri del Roman — sulla materia oscura, l'energia oscura e i pianeti extrasolari — sono attesi nei prossimi anni e non sono ancora disponibili."
+          ],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Time sceglie Dario Amodei come Persona dell'Anno 2026: il «profeta dell'AI» vale 28 miliardi",
+          "slug": "time-persona-anno-2026-dario-amodei-anthropic",
+          "tag": [
+            "anthropic",
+            "dario-amodei",
+            "time",
+            "intelligenza-artificiale"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / ABC News / UPI",
+          "cerca_url": "https://www.google.com/search?q=Time+persona+anno+2026+Dario+Amodei+Anthropic",
+          "post_x": "Time nomina Dario Amodei «Persona dell'Anno 2026». Il CEO di Anthropic vale 28 miliardi di dollari, avverte che l'AI potrebbe distruggere l'umanità, e nel frattempo la costruisce. Il referee che gioca la partita. #AI #Anthropic #TimePersonOfTheYear",
+          "post_sito": "Time ha scelto Dario Amodei, CEO e cofondatore di Anthropic, come Persona dell'Anno 2026 — secondo anno consecutivo in cui la copertina più famosa del mondo va all'intelligenza artificiale. Il riconoscimento arriva tre settimane dopo che Anthropic ha debuttato in borsa sul Nasdaq con una IPO da 81 miliardi di dollari, la più grande nella storia, e mentre il patrimonio personale di Amodei è stimato in 28 miliardi. Time lo definisce «profeta dell'età dell'AI»: un uomo che costruisce sistemi potenzialmente pericolosi avvertendo pubblicamente dei loro rischi. La domanda che il coro mediatico non si pone è semplice: chi guadagna di più da un ecosistema narrativo in cui il principale sviluppatore di AI è anche il principale avvocato della sua regolamentazione? Anthropic, che si posiziona sul mercato come l'alternativa «sicura» a OpenAI, trae vantaggio competitivo diretto dall'allarme che il suo stesso CEO alimenta. La sicurezza come brand: da quando funziona come strategia di mercato.",
+          "fatti": [
+            {
+              "testo": "Il patrimonio personale di Amodei è stimato in 28 miliardi di dollari, secondo Reuters.",
+              "fonte": "UPI",
+              "url": "https://www.upi.com/Top_News/US/2026/12/10/time-anthropic-ceo-dario-amodei/5941796925171/"
+            },
+            {
+              "testo": "Anthropic è diventata pubblica sul Nasdaq il 19 novembre con una IPO al prezzo di 111,50 dollari per azione, definita la più grande IPO mai realizzata.",
+              "fonte": "ABC News",
+              "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+            },
+            {
+              "testo": "Amodei, 43 anni, ha avvertito pubblicamente che l'AI potrebbe causare rischi catastrofici per l'umanità pur continuando a svilupparla; ha anche chiamato per legislazione che autorizzi il governo a bloccare lo sviluppo di alcuni sistemi avanzati.",
+              "fonte": "UPI",
+              "url": "https://www.upi.com/Top_News/US/2026/12/10/time-anthropic-ceo-dario-amodei/5941796925171/"
+            }
+          ],
+          "incerto": [
+            "Non è ancora chiaro l'impatto effettivo delle politiche di sicurezza di Anthropic rispetto ai concorrenti: il vantaggio del posizionamento «sicuro» è narrativo prima che verificabile."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "coro compatto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "La Wellness Valley della Romagna vale 2 miliardi: Technogym e il benessere come industria",
+          "slug": "wellness-valley-romagna-due-miliardi-technogym",
+          "tag": [
+            "wellness",
+            "romagna",
+            "technogym",
+            "economia-benessere"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Il Piccolo / Wellness Foundation",
+          "cerca_url": "https://www.google.com/search?q=Wellness+Valley+Romagna+due+miliardi+report+2026",
+          "post_x": "Il wellness in Romagna vale oltre 2 miliardi di euro, cresciuto dell'86% in 13 anni. L'idea di Nerio Alessandri di Technogym è diventata un distretto presentato al World Economic Forum. Il benessere come industria: chi produce attrezzatura, chi vende la cura. #Wellness #Romagna",
+          "post_sito": "Il Wellness Valley Report 2026, presentato nella sede Technogym di Cesena dalla Wellness Foundation, fotografa un distretto economico che tra il 2011 e il 2024 è cresciuto dell'86%, superando i 2 miliardi di euro di fatturato, e che ha fatto della Romagna il principale fattore di differenziazione turistica della riviera — oltre 6 milioni di arrivi nei primi 8 mesi del 2026. La Wellness Valley, nata nel 2003 da una visione di Nerio Alessandri — patron di Technogym, azienda quotata in borsa — è oggi riconosciuta come best practice al World Economic Forum di Davos e mette in rete oltre 450 operatori territoriali. I dati sui cittadini sono genuinamente positivi: il 57% degli adulti romagnoli risulta fisicamente attivo contro il 50% della media nazionale, i sedentari sono il 15% contro il 26% italiano. Ciò che il report non dice esplicitamente è che il principale beneficiario industriale di questo «distretto del benessere» è lo stesso soggetto che lo ha promosso, fondato e continua a presentarlo in ogni sede internazionale. Vendere macchine per il fitness e costruire un distretto del fitness non è una contraddizione, ma è una convergenza di interessi che vale la pena nominare.",
+          "fatti": [
+            {
+              "testo": "Il Wellness Valley Report 2026 indica che il settore wellness in Romagna ha superato i 2 miliardi di euro di fatturato, con una crescita dell'86% tra il 2011 e il 2024.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/ansacom/notizie/emiliaromagna/2026/11/26/in-romagna-il-settore-wellness-e-cresciuto-dell86-vale-oltre-2-miliardi_59beb550-3de8-48fd-8324-b522734f2300.html"
+            },
+            {
+              "testo": "La Wellness Valley è stata presentata come best practice al World Economic Forum di Davos e mette in rete oltre 450 operatori territoriali.",
+              "fonte": "Il Resto del Carlino",
+              "url": "https://www.ilrestodelcarlino.it/cesena/cronaca/economia-e-salute-dei-cittadini-dbe02b23"
+            },
+            {
+              "testo": "In Romagna il 57% degli adulti risulta fisicamente attivo contro il 50% della media nazionale, e i sedentari sono il 15% contro il 26% italiano.",
+              "fonte": "Wellness Foundation",
+              "url": "https://www.wellnessfoundation.it/it/wellness-valley-report-2026-in-romagna-si-vive-piu-attivi-piu-in-salute-e-il-wellness-vale-oltre-2-miliardi/"
+            },
+            {
+              "testo": "Nei primi 8 mesi del 2026 gli arrivi in Romagna sono stati oltre 6 milioni, con un incremento del 2,3% rispetto al 2025.",
+              "fonte": "Il Resto del Carlino",
+              "url": "https://www.ilrestodelcarlino.it/cesena/cronaca/economia-e-salute-dei-cittadini-dbe02b23"
+            }
+          ],
+          "incerto": [
+            "I dati di crescita del settore (2011-2024) sono elaborati dall'Osservatorio promosso tra gli altri dalla stessa Wellness Foundation: una verifica indipendente non è disponibile nei materiali consultati."
+          ],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "«Sarà Sanremo» su Rai 1: De Martino annuncia i 23 Big del Festival 2027",
+          "slug": "sara-sanremo-de-martino-big-festival-2027",
+          "tag": [
+            "sanremo",
+            "rai",
+            "de-martino",
+            "musica-italiana"
+          ],
+          "evidenza": false,
+          "fonte": "Wondernet Magazine / TvSia / CronacaPop",
+          "cerca_url": "https://www.google.com/search?q=Sara+Sanremo+De+Martino+Big+Festival+2027+11+dicembre+2026",
+          "post_x": "Stasera su Rai 1 «Sarà Sanremo»: Stefano De Martino annuncia i 23 Big di Sanremo 2027, sua prima edizione come direttore artistico. Il paese si ferma per sapere chi canta a febbraio. Nel frattempo, Brunori Sas pubblica un disco dopo 28 date sold out. #Sanremo2027 #Cultura",
+          "post_sito": "Questa sera alle 21:30 su Rai 1, Stefano De Martino conduce «Sarà Sanremo» in diretta dal Teatro del Casinò di Sanremo al fianco di Mariasole Pollio, annunciando i 23 Campioni selezionati per il 77° Festival della Canzone Italiana, in programma dal 16 al 20 febbraio 2027. È la prima edizione affidata a De Martino come direttore artistico e conduttore: la Rai punta sul personaggio del momento, con la garanzia degli ascolti già messa alla prova da «Affari Tuoi». La commissione musicale che ha selezionato i Big è composta da Noemi, Fabio Volo, Carlo Pastore, Pino Perris, Ema Stokholma, Claudio Fasulo e De Martino stesso. Chi ci guadagna? La Rai, ovviamente, che ogni anno trasforma Sanremo in un evento televisivo a priori e Sanremo in un generatore di contenuti, polemiche e ascolti garantiti per mesi — a partire dalla serata degli annunci. Vale la pena notare che oggi esce anche «Tuttobrunori», l'album dal vivo di Brunori Sas con canzoni e monologhi registrati in 28 date sold out: ecco come la musica italiana si muove anche al di fuori del circo dell'Ariston.",
+          "fatti": [
+            {
+              "testo": "Rai 1 trasmette «Sarà Sanremo» alle 21:30, con Stefano De Martino e Mariasole Pollio in diretta dal Teatro del Casinò di Sanremo.",
+              "fonte": "CronacaPop",
+              "url": "https://cpop.it/notizie/guida-tv-venerdi-11-dicembre-2026-cosa-vedere-stasera-in-tv"
+            },
+            {
+              "testo": "Nel corso della serata saranno annunciati i 23 Campioni selezionati per il 77° Festival della Canzone Italiana, in programma dal 16 al 20 febbraio 2027.",
+              "fonte": "Wondernet Magazine",
+              "url": "https://www.wondernetmag.com/2026/12/11/stasera-in-tv-11-dicembre-2026-sara-sanremo-svela-i-big-su-canale-5-il-gattopardo/"
+            },
+            {
+              "testo": "È uscito oggi l'album dal vivo «Tuttobrunori» di Brunori Sas per Island Records, registrato durante un tour teatrale di 28 date sold out.",
+              "fonte": "Radio Città Fujiko",
+              "url": "https://www.radiocittafujiko.it/gli-ultimi-album-dellanno-le-uscite-discografiche-dell11-dicembre/"
+            },
+            {
+              "testo": "La commissione musicale che ha selezionato i Big è composta da Noemi, Fabio Volo, Carlo Pastore, Pino Perris, Ema Stokholma, Claudio Fasulo e De Martino.",
+              "fonte": "Wondernet Magazine",
+              "url": "https://www.wondernetmag.com/2026/12/11/stasera-in-tv-11-dicembre-2026-sara-sanremo-svela-i-big-su-canale-5-il-gattopardo/"
+            }
+          ],
+          "incerto": [
+            "I nomi dei 23 Big selezionati per Sanremo 2027 non sono ancora stati annunciati al momento della redazione di questo post: verranno resi noti in diretta nella serata dell'11 dicembre."
+          ],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 141,
+        "fatti_proposti": 38,
+        "fatti_scartati": 1,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-10",
       "post": [
         {
@@ -11860,398 +12323,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-11",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Negoziati trilaterali ad Abu Dhabi: Russia, Ucraina e USA al secondo giorno",
-          "slug": "negoziati-abu-dhabi-russia-ucraina-usa-secondo-giorno",
-          "tag": [
-            "ucraina",
-            "russia",
-            "usa",
-            "pace"
-          ],
-          "evidenza": true,
-          "fonte": "AGI / Il Fatto Quotidiano / LaPresse",
-          "cerca_url": "https://www.google.com/search?q=negoziati+Abu+Dhabi+Russia+Ucraina+USA+11+novembre+2026",
-          "post_x": "Pace in Ucraina? Ad Abu Dhabi si tratta — mentre i russi bombardano dieci regioni ucraine. Nel retroscena: chi vuole davvero riaprire il gasdotto russo verso l'Europa. Risposta: non Kiev. #AbuDhabi #Ucraina",
-          "post_sito": "Oggi ad Abu Dhabi si tiene il secondo giorno dei colloqui trilaterali tra Russia, Ucraina e Stati Uniti — mediati dall'inviato Trump Steve Witkoff e da Jared Kushner, con la delegazione russa guidata da Vladimir Medinsky. Il coro mediatico celebra il «dialogo» come un passo verso la pace. Quello che si tace è che sullo sfondo circola una proposta americana — riportata dal Wall Street Journal — di riprendere le forniture di gas russo verso l'Europa attraverso i gasdotti ucraini come parte di un accordo. Beneficio taciuto: Mosca incasserebbe i proventi del gas, le major energetiche europee tornerebbero ad avere un fornitore a basso costo, e gli Emirati — che ospitano il tavolo — consoliderebbero il loro ruolo di hub diplomatico globale. L'Europa, nel frattempo, è stata esclusa dal tavolo da Mosca: partecipa solo a un incontro separato con Washington a Bruxelles. La guerra continua: nelle ore precedenti al secondo round, le forze russe hanno colpito dieci regioni ucraine e cinque sottostazioni elettriche, con un bilancio di almeno nove morti e trentanove feriti. La diplomazia si muove su un binario, i missili su un altro.",
-          "fatti": [
-            {
-              "testo": "Il portavoce del Cremlino Dmitry Peskov ha confermato che i colloqui trilaterali tra Russia, Stati Uniti e Ucraina si sono tenuti ad Abu Dhabi il 10 e 11 novembre, con la delegazione russa guidata da Vladimir Medinsky.",
-              "fonte": "ANSA / RSI",
-              "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/03/witkoff-gli-usa-medieranno-colloqui-abu-dhabi-a-livello-tecnico-tra_f1426921-d8c7-4650-be79-16c63e8fda53.html"
-            },
-            {
-              "testo": "Nelle ore precedenti al secondo giorno di negoziati, le forze russe hanno colpito dieci regioni ucraine e cinque sottostazioni elettriche: il bilancio riportato è di almeno 9 morti e 39 feriti.",
-              "fonte": "Radio Bullets",
-              "url": "https://www.radiobullets.com/notiziari/11-novembre-2026-notiziario-mondo/"
-            },
-            {
-              "testo": "Secondo quanto riferito dal Wall Street Journal, nell'ambito dei negoziati gli USA sostengono una rapida ripresa delle vendite di gas naturale russo verso l'Europa tramite gasdotti che attraversano l'Ucraina.",
-              "fonte": "Il Fatto Quotidiano",
-              "url": "https://www.ilfattoquotidiano.it/2026/11/03/guerra-ucraina-russia-negoziati-abu-dhabi-notizie/8558643/"
-            },
-            {
-              "testo": "La Russia ha escluso l'Europa dal tavolo di Abu Dhabi: le delegazioni UE e NATO hanno tenuto solo un incontro preliminare separato con la parte americana e ucraina, senza la Russia.",
-              "fonte": "AGI",
-              "url": "https://www.agi.it/estero/news/2026-11-10/russia-ucraina-negoziati-abu-dhabi-39972512/"
-            },
-            {
-              "testo": "L'Italia ha partecipato alla riunione di coordinamento con gli inviati statunitensi Witkoff e Kushner tramite il consigliere per la sicurezza nazionale Fabrizio Saggio.",
-              "fonte": "LaPresse",
-              "url": "https://www.lapresse.it/esteri/2026/11/10/ucraina-ad-abu-dhabi-i-negoziati-trilaterali-tra-russia-usa-e-kiev-la-diretta/"
-            }
-          ],
-          "incerto": [
-            "Non è noto se il secondo giorno di negoziati abbia prodotto un accordo o impegni concreti: le parti hanno espresso cauto apprezzamento senza annunciare risultati.",
-            "Non è confermato ufficialmente se la proposta di ripristino del transito del gas russo attraverso l'Ucraina sia stata formalmente discussa al tavolo."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione diplomatica",
-              "testo": "Per la Casa Bianca e l'inviato Witkoff, il secondo giorno di colloqui ad Abu Dhabi rappresenta un avanzamento concreto nel percorso verso la pace, con discussioni su sicurezza nel dopoguerra, de-escalation e interventi umanitari. Il primo giorno è stato definito «costruttivo e piuttosto concreto» dal viceministro russo Ryabkov. La partecipazione attiva di tutte e tre le parti a un tavolo tecnico è presentata come un risultato di per sé rilevante, dopo mesi di stasi diplomatica."
-            },
-            {
-              "etichetta": "La posizione di Kiev e dell'Europa",
-              "testo": "L'Ucraina partecipa ai negoziati con la priorità dichiarata di liberare i prigionieri e preservare l'integrità territoriale del paese. Gli alleati europei, esclusi dal tavolo da Mosca, si confrontano separatamente con Washington a Bruxelles sulle garanzie di sicurezza e sulla ricostruzione. Il ministro Tajani ha dichiarato che l'obiettivo italiano è creare «condizioni per negoziati che rafforzino l'Ucraina, la sua indipendenza e sicurezza»."
-            },
-            {
-              "etichetta": "La posizione russa",
-              "testo": "Mosca ha imposto come condizione per qualsiasi intesa la definizione preventiva della cosiddetta «architettura di sicurezza» in Europa, ovvero il ridimensionamento della presenza NATO ai confini russi. Su questo punto la distanza con l'Occidente resta massima. La Russia ha inoltre escluso l'Europa dal tavolo diretto, limitando la sua interlocuzione agli USA."
-            },
-            {
-              "etichetta": "Il nodo energetico sullo sfondo",
-              "testo": "Secondo fonti citate dal Wall Street Journal, Washington avrebbe proposto nell'ambito delle trattative una ripresa del transito del gas russo attraverso i gasdotti ucraini, con i proventi versati in conti vincolati. Questa ipotesi avvantaggerebbe economicamente sia Mosca (entrate dal gas) sia Kiev (tariffe di transito), ma ricostituirebbe una dipendenza energetica europea dalla Russia che l'UE ha cercato di smantellare dal 2022. La proposta non è stata confermata ufficialmente da nessuna delle parti."
-            }
-          ],
-          "implicazioni": "Se i colloqui di Abu Dhabi producessero anche solo un cessate il fuoco temporaneo, le conseguenze sarebbero enormi: per l'economia europea (prezzi energetici, ricostruzione ucraina), per l'industria della difesa (i titoli del settore hanno registrato forte volatilità nelle ultime settimane), e per gli equilibri interni alle coalizioni di governo in diversi paesi europei, Italia compresa, dove la Lega ha già espresso contrarietà all'ulteriore pacchetto di aiuti militari a Kiev. L'eventuale ripristino del transito del gas russo ridisegnerebbe inoltre la geografia energetica del continente, con effetti sulle scelte di investimento già fatte nell'ultimo biennio su rigassificatori e fonti alternative.",
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Giorgetti e gli aiuti a Kiev: la Lega frena, Meloni assicura",
-          "slug": "giorgetti-aiuti-kiev-lega-frena-meloni-assicura",
-          "tag": [
-            "lega",
-            "ucraina",
-            "manovra",
-            "maggioranza"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Il Post / tp24",
-          "cerca_url": "https://www.google.com/search?q=Giorgetti+aiuti+Ucraina+Lega+Meloni+firma+novembre+2026",
-          "post_x": "Giorgetti non firma il pacchetto di aiuti a Kiev. «Impedimento fisico temporaneo», spiega Meloni. In italiano: Salvini tira il freno a mano, ma nessuno lo dice ad alta voce. Intanto il governo compra 115 F-35. #Lega #Ucraina",
-          "post_sito": "Oggi Palazzo Chigi è teatro di uno dei rituali più rodati della politica italiana: la tensione interna alla maggioranza viene imboscata sotto una spiegazione tecnica. Il ministro dell'Economia Giorgetti non ha ancora firmato il tredicesimo pacchetto di aiuti all'Ucraina — mentre il ministro Crosetto è al Copasir per il passaggio formale. Meloni spiega che si tratta di un «impedimento fisico temporaneo». I giornali titolano diversamente: fonti Lega parlano di «contrarietà politica» del partito di Salvini sugli aiuti per il 2027. Mandante invisibile del gelo: non il singolo ministro, ma la parte di elettorato leghista che preferisce un accordo con Mosca a nuove forniture militari a Kiev. Nel frattempo il governo accelera sull'acquisto di 115 F-35, con buona pace del pacifismo d'accatto. Chi ci guadagna dall'ambiguità? L'industria della difesa — Leonardo è ai massimi storici — e Salvini, che si posiziona per le prossime elezioni su un profilo meno atlantista. Doppio standard: se un ministro di centrosinistra avesse ritardato una firma strategica in sede internazionale, i titoli sarebbero stati tutt'altri.",
-          "fatti": [
-            {
-              "testo": "Meloni ha dichiarato che il mancato invio degli aiuti all'Ucraina da parte di Giorgetti è un «impedimento fisico temporaneo» e che «la posizione dell'Italia non cambierà».",
-              "fonte": "ANSA",
-              "url": "https://ansa.it/sito/notizie/politica/2026/11/10/ucraina-meloni-sempre-trovata-una-sintesi-la-posizione-dellitalia-non-cambiera_83808254-a528-4178-aee1-ade2f46fc15d.html"
-            },
-            {
-              "testo": "Fonti Lega hanno dichiarato la «contrarietà politica» del partito sul decreto legge degli aiuti a Kiev per il 2027, con uno scontro al Copasir tra Borghi e Crosetto sull'elenco delle armi.",
-              "fonte": "tp24 / ANSA",
-              "url": "https://tp24.it/2026/11/11/cronaca/11-novembre-cade-l-inchiesta-sull-urbanistica-a-milano-minacce-a-tajani-colloqui-tra-russi-e-ucraini/242010"
-            },
-            {
-              "testo": "Il governo ha accelerato sull'acquisto di 115 F-35, secondo quanto riportato dalla rassegna stampa del 11 novembre.",
-              "fonte": "tp24",
-              "url": "https://tp24.it/2026/11/11/cronaca/11-novembre-cade-l-inchiesta-sull-urbanistica-a-milano-minacce-a-tajani-colloqui-tra-russi-e-ucraini/242010"
-            }
-          ],
-          "incerto": [
-            "Non è confermato se e quando Giorgetti firmerà effettivamente il pacchetto di aiuti, né se la Lega formalizzerà la sua opposizione in sede parlamentare."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Anthropic verso il Nasdaq: IPO da 1.300 miliardi con una perdita da 104 miliardi",
-          "slug": "anthropic-ipo-nasdaq-valutazione-1300-miliardi",
-          "tag": [
-            "anthropic",
-            "ipo",
-            "intelligenza-artificiale",
-            "wall-street"
-          ],
-          "evidenza": false,
-          "fonte": "Wall Street Italia / Il Fatto Quotidiano / Borsa Italiana",
-          "cerca_url": "https://www.google.com/search?q=Anthropic+IPO+Nasdaq+valutazione+novembre+2026",
-          "post_x": "Anthropic vale 1.300 miliardi con perdite da 104 miliardi. In italiano: un'azienda che brucia denaro come una fonderia viene valutata più di tutta Piazza Affari. La nuova economia spiegata ai nipoti. #Anthropic #IPO",
-          "post_sito": "Anthropic ha depositato i termini della sua offerta pubblica iniziale al Nasdaq con il ticker «ANT», fissando la forchetta di prezzo tra 70 e 78 dollari per azione, con una valutazione diluita che si aggira attorno ai 1.300 miliardi di dollari — cifra già ridimensionata rispetto ai 2.000 miliardi inizialmente previsti. La società di Dario Amodei ha registrato nei primi nove mesi del 2026 ricavi per 33 miliardi di dollari (crescita di circa il 1.200% su base annua), ma ha contestualmente accumulato una perdita netta di 104 miliardi. Il prospetto rivela anche un impegno futuro di circa 895 miliardi di dollari in accordi per computing e infrastrutture. Chi ci guadagna? Sette grandi colossi tecnologici pronti a investire 26 miliardi nel collocamento privato parallelo all'IPO, le banche che gestiscono il deal e i venture capital che entrano con valutazioni da record privato. Il coro compatto attorno all'AI come industria «inevitabile» abbassa la soglia critica degli investitori: nessuno chiede quando arriverà il profitto, si compra la narrativa. Domanda che il mercato non fa: cosa succede se i ricavi non crescono al ritmo promesso e quei 895 miliardi di impegni restano fissi?",
-          "fatti": [
-            {
-              "testo": "Anthropic ha depositato il 10 novembre i termini dell'IPO al Nasdaq con il ticker ANT, con una forchetta tra 70 e 78 dollari per azione e una valutazione diluita di circa 1.300 miliardi di dollari.",
-              "fonte": "Wall Street Italia / Filosofare sui mercati",
-              "url": "https://www.wallstreetitalia.com/anthropic-scopre-le-carte-sullipo-debutto-al-nasdaq-il-19-novembre/"
-            },
-            {
-              "testo": "Nei nove mesi terminati il 30 settembre 2026, Anthropic ha registrato ricavi per 33,24 miliardi di dollari e una perdita netta di 104 miliardi.",
-              "fonte": "Wall Street Italia",
-              "url": "https://www.wallstreetitalia.com/anthropic-scopre-le-carte-sullipo-debutto-al-nasdaq-il-19-novembre/"
-            },
-            {
-              "testo": "Anthropic si è impegnata per circa 895 miliardi di dollari in accordi futuri per computing e infrastrutture, secondo il prospetto IPO citato da BloFin Research.",
-              "fonte": "News Google / Filosofare sui mercati",
-              "url": "https://www.filosofaresuimercati.eu/2026/11/10/10-11-26-barrons-anthropic-tira-dritto-verso-la-borsa-ma-la-valutazione-scende-da-2-000-a-circa-1-300-miliardi/"
-            },
-            {
-              "testo": "Il debutto al Nasdaq di Anthropic è previsto per il 19 novembre 2026.",
-              "fonte": "Wall Street Italia",
-              "url": "https://www.wallstreetitalia.com/anthropic-scopre-le-carte-sullipo-debutto-al-nasdaq-il-19-novembre/"
-            }
-          ],
-          "incerto": [
-            "La valutazione finale dipenderà dall'andamento del book building e dalle condizioni di mercato nei giorni precedenti al 19 novembre: alcuni investitori hanno già ipotizzato un'ulteriore revisione al ribasso."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Mondiali di tiro a segno: in palio tre pass olimpici nella carabina 3 posizioni 50 metri maschile",
-          "slug": "mondiali-tiro-segno-pass-olimpici-carabina-50-metri",
-          "tag": [
-            "tiro-a-segno",
-            "mondiali",
-            "pass-olimpici",
-            "sport-invernali"
-          ],
-          "evidenza": false,
-          "fonte": "OA Sport",
-          "cerca_url": "https://www.google.com/search?q=Mondiali+tiro+segno+carabina+50+metri+pass+olimpici+11+novembre+2026",
-          "post_x": "Oggi si assegnano 3 pass olimpici nel tiro a segno, carabina 3 posizioni 50 m. Nessun telecronista urlerà. Nessun opinionista si scalderà. Lo sport che non fa rumore va avanti lo stesso. #TiroASegno #Mondiali",
-          "post_sito": "Mentre i giornali sportivi riempiono le prime pagine di mercato calcistico — Tresoldi al Milan, Endrick alla Roma, Scamacca alla Juventus — oggi si disputano le finali dei Mondiali di tiro a segno con in palio tre pass olimpici nella carabina 3 posizioni da 50 metri maschile, trasmessi gratuitamente sul canale YouTube ISSF. La finale è accessibile a chiunque, senza abbonamento: informazione che vale la pena dare esplicitamente, visto che gli sport cosiddetti minori vengono spesso raccontati come se esistessero solo quando c'è un oro olimpico da celebrare. Chi ci guadagna dall'invisibilità di questi appuntamenti? Le piattaforme a pagamento che non hanno acquistato i diritti, e quindi non hanno interesse a pubblicizzare contenuti gratuiti concorrenti. Il tiro a segno a livello mondiale è uno sport di precisione assoluta, con atleti che si allenano anni per millimetri: forse merita almeno un titolo.",
-          "fatti": [
-            {
-              "testo": "Oggi 11 novembre si disputano le finali dei Mondiali di tiro a segno con in palio 3 pass olimpici nella carabina 3 posizioni da 50 metri maschile, trasmesse sul canale YouTube ISSF.",
-              "fonte": "OA Sport",
-              "url": "https://www.oasport.it/2026/11/sport-in-tv-oggi-mercoledi-11-novembre-orari-e-programma-completo-come-vedere-gli-eventi-in-streaming-2/"
-            },
-            {
-              "testo": "Proseguono anche le qualificazioni del trap maschile e femminile ai Mondiali 2026 di tiro a volo, senza copertura tv o streaming.",
-              "fonte": "OA Sport",
-              "url": "https://www.oasport.it/2026/11/sport-in-tv-oggi-mercoledi-11-novembre-orari-e-programma-completo-come-vedere-gli-eventi-in-streaming-2/"
-            }
-          ],
-          "incerto": [
-            "Non sono noti in anticipo i nomi degli atleti qualificati alla finale né i risultati, da verificare a gara conclusa."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Milano: procura chiede archiviazione per Sala, Boeri e Catella nell'inchiesta urbanistica",
-          "slug": "archiviazione-sala-boeri-catella-inchiesta-urbanistica-milano",
-          "tag": [
-            "milano",
-            "urbanistica",
-            "archiviazione",
-            "giustizia"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Il Foglio / TGCom24",
-          "cerca_url": "https://www.google.com/search?q=archiviazione+Sala+Boeri+Catella+inchiesta+urbanistica+Milano+2026",
-          "post_x": "La procura di Milano chiede l'archiviazione per Sala, Boeri e Catella: «Manca la prova della corruzione». Un costruttore era già finito in carcere nell'estate 2025 — poi scarcerato. L'inchiesta che aveva scosso la città si sgonfia. #Milano #Urbanistica",
-          "post_sito": "La procura di Milano ha depositato una richiesta di archiviazione per il sindaco Giuseppe Sala, l'architetto Stefano Boeri, l'ex assessore Giancarlo Tancredi e il CEO di Coima Manfredi Catella: le ipotesi di falso, corruzione e induzione indebita legate alla gestione urbanistica milanese e alla Commissione paesaggio non reggono in giudizio, secondo i pm. La causa strutturale rimossa dal racconto dominante è la seguente: l'inchiesta aveva portato nell'estate 2025 all'arresto di Andrea Bezziccheri — costruttore poi scarcerato dopo che il Riesame e la Cassazione avevano bocciato la misura cautelare. Chi ha pagato quel costo? Bezziccheri, con la libertà personale. Ora i suoi avvocati parlano di «atto dovuto che non cancella le tracce indelebili di una restrizione ingiustificata». Il quadro di Milano — città dove il settore immobiliare vale miliardi e il confine tra lobbying e corruzione è spesso questione di interpretazione — rimane intatto. L'archiviazione non è una sentenza: spetta ora al GIP decidere. Le indagini su altri filoni restano aperte.",
-          "fatti": [
-            {
-              "testo": "La Procura di Milano ha chiesto al GIP l'archiviazione per il sindaco Giuseppe Sala, l'architetto Stefano Boeri, l'ex assessore Giancarlo Tancredi e il CEO di Coima Manfredi Catella per le ipotesi di falso, corruzione e induzione indebita legate all'inchiesta urbanistica.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/10/nessuna-corruzione-ne-pressioni-archiviare-sala-boeri-e-catella_88fa0456-761c-47e9-b672-004558a268c2.html"
-            },
-            {
-              "testo": "La richiesta di archiviazione riguarda anche il costruttore Andrea Bezziccheri, che finì in carcere nell'estate 2025 e fu scarcerato dopo che il Riesame e la Cassazione avevano bocciato la misura cautelare.",
-              "fonte": "Gazzetta del Sud / Il Foglio",
-              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/10/nessuna-corruzione-ne-pressioni-archiviare-sala-boeri-e-catella_88fa0456-761c-47e9-b672-004558a268c2.html"
-            },
-            {
-              "testo": "La procura ha formulato la richiesta in sedici pagine, motivando con «l'assenza di una provvista probatoria idonea a sostenere l'accusa in giudizio» per le posizioni di Sala e degli altri indagati.",
-              "fonte": "LaPresse",
-              "url": "https://www.lapresse.it/cronaca/2026/11/10/inchiesta-urbanistica-milano-chiesta-larchiviazione-per-sala-boeri-e-catella/"
-            }
-          ],
-          "incerto": [
-            "La decisione finale sull'archiviazione spetta al GIP, che si esprimerà nei prossimi mesi; altri filoni dell'inchiesta urbanistica milanese restano aperti."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Stop ai farmaci GLP-1: studio AMD su oltre 80mila pazienti associa l'interruzione a rischio doppio di infarto, ictus o morte",
-          "slug": "glp1-stop-rischio-doppio-infarto-ictus-studio-amd-lancet",
-          "tag": [
-            "glp-1",
-            "diabete",
-            "farmaci",
-            "cardiovascolare"
-          ],
-          "evidenza": false,
-          "fonte": "The Wom Healthy / Mondosanità / The Lancet Regional Health – Europe",
-          "cerca_url": "https://www.google.com/search?q=GLP-1+stop+rischio+infarto+ictus+studio+AMD+Lancet+2026",
-          "post_x": "Chi smette i farmaci GLP-1 raddoppia il rischio di infarto o ictus. Pubblicato su The Lancet. Chi ci guadagna? Le aziende farmaceutiche ringraziano: il paziente non può smettere. Lo studio lo ammette: non è causale. #GLP1 #Farmaci #Diabete",
-          "post_sito": "Uno studio dell'Associazione Medici Diabetologi (AMD), pubblicato su «The Lancet Regional Health – Europe» e basato su oltre 80.000 pazienti con diabete di tipo 2, rileva che chi interrompe la terapia con farmaci agonisti del recettore GLP-1 presenta un rischio combinato di infarto, ictus o morte circa doppio rispetto a chi continua: circa 4 eventi ogni 100 persone all'anno contro 2. Il dato circola da ieri su tutti i media sanitari con titoli che richiamano la certezza. Il falso equilibrio sta nell'omettere il limite principale: lo studio è osservazionale, non dimostra un nesso causale, e gli autori lo scrivono esplicitamente. Beneficio taciuto: i GLP-1 (Ozempic, Wegovy, Mounjaro) sono tra i farmaci più venduti al mondo. Uno studio che associa la loro interruzione a eventi gravi rafforza strutturalmente la narrativa della «terapia cronica inevitabile», con vantaggio evidente per chi li produce. Il coordinatore dello studio, Antonio Ceriello, è ricercatore all'IRCCS MultiMedica di Milano: fondi, affiliazioni e conflitti di interesse non emergono dai titoli. Nessuno di questi elementi invalida la ricerca — che resta rilevante — ma il coro mediatico ha già trasformato un dato osservazionale in sentenza.",
-          "fatti": [
-            {
-              "testo": "Uno studio dell'Associazione Medici Diabetologi (AMD) su oltre 80.000 pazienti, pubblicato su The Lancet Regional Health – Europe, rileva che chi interrompe i farmaci GLP-1 presenta circa 4 eventi cardiovascolari o decessi ogni 100 persone all'anno, contro 2 di chi continua la terapia.",
-              "fonte": "Mondosanità / InSaluteNews",
-              "url": "https://www.insalutenews.it/in-salute/diabete-e-farmaci-glp-1-la-continuita-della-terapia-e-associata-a-un-minor-rischio-di-eventi-cardiovascolari-e-morte/"
-            },
-            {
-              "testo": "Gli autori precisano che lo studio è osservazionale e non permette di stabilire un rapporto di causa-effetto tra l'interruzione dei GLP-1 e l'aumento degli eventi cardiovascolari.",
-              "fonte": "The Wom Healthy",
-              "url": "https://healthy.thewom.it/news/stop-ai-farmaci-glp-1-rischio-doppio-di-infarto-ictus-o-morte/"
-            },
-            {
-              "testo": "Il coordinatore dello studio è Antonio Ceriello, ricercatore dell'IRCCS MultiMedica di Milano e past president AMD.",
-              "fonte": "Mondosanità",
-              "url": "https://www.mondosanita.it/news/studi-e-ricerca/114879/diabete-di-tipo-2-chi-interrompe-i-glp-1-ha-un-rischio-doppio-di-infarto-o-ictus.html"
-            }
-          ],
-          "incerto": [
-            "Lo studio non chiarisce se l'aumento del rischio sia determinato direttamente dall'interruzione della terapia o da condizioni di salute peggiori preesistenti in chi sospende il trattamento."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Sciopero dei call center: 43mila lavoratori fermi contro i chatbot che li sostituiscono",
-          "slug": "sciopero-call-center-chatbot-ia-43mila-posti-rischio",
-          "tag": [
-            "intelligenza-artificiale",
-            "lavoro",
-            "call-center",
-            "sciopero"
-          ],
-          "evidenza": false,
-          "fonte": "Il Messaggero / Il Giornale d'Italia / Rivoluzione Anarchica",
-          "cerca_url": "https://www.google.com/search?q=sciopero+call+center+Italia+11+novembre+2026+AI+chatbot",
-          "post_x": "Oggi sciopero nazionale dei call center: 43mila lavoratori contro i chatbot. I sindacati chiedono la settimana di 32 ore coi guadagni dell'automazione. Le aziende ringraziano l'AI e tagliano. Domani tavolo col governo. #CallCenter #Sciopero #AI",
-          "post_sito": "Oggi, 11 novembre, i call center italiani in appalto si sono fermati per uno sciopero nazionale di 24 ore, indetto da Slc Cgil, Fistel Cisl e Uilfpc Uil. Al centro della mobilitazione: l'impatto crescente di chatbot e assistenti virtuali sul settore, che rischiano di mettere a rischio decine di migliaia di posti. Il settore conta circa 43.000 lavoratori ai quali si applica il contratto delle telecomunicazioni, con il 70% concentrato al Sud — un dettaglio che spiega perché la politica risponde con lentezza: il Mezzogiorno non è mai abbastanza urgente finché non è periodo elettorale. Beneficio taciuto: chi guadagna dalla sostituzione degli operatori con l'AI? Le aziende committenti — Telecom, banche, assicurazioni — che risparmiano sul costo del lavoro, e le società che vendono le piattaforme di automazione. Domani, 12 novembre, è previsto un tavolo al Ministero delle Imprese con il ministro Urso e la ministra Calderone. I sindacati propongono di redistribuire i guadagni di produttività generati dall'automazione in una settimana lavorativa di 32 ore senza tagli allo stipendio: una proposta che esiste in altri paesi europei, ma che in Italia viene trattata come fantascienza.",
-          "fatti": [
-            {
-              "testo": "Oggi 11 novembre i call center italiani in appalto si sono fermati per uno sciopero nazionale di 24 ore, indetto da Slc Cgil, Fistel Cisl e Uilfpc Uil.",
-              "fonte": "Il Messaggero",
-              "url": "https://www.ilmessaggero.it/italia/sciopero_call_center_a_rischio_licenziamento-9881741.html"
-            },
-            {
-              "testo": "Il comparto dei call center in appalto conta circa 43.000 lavoratori ai quali si applica il contratto collettivo delle telecomunicazioni, con il 70% dei lavoratori concentrato al Sud.",
-              "fonte": "Il Giornale d'Italia",
-              "url": "https://www.ilgiornaleditalia.it/news/cronaca/836768/call-center-sciopero-nazionale-oggi-11-novembre-13mila-posti-a-rischio-per-l-ia-il-70-dei-lavoratori-e-al-sud.html"
-            },
-            {
-              "testo": "Il giorno dopo lo sciopero, il 12 novembre, è previsto un tavolo nazionale al Ministero delle Imprese con il ministro Urso e la ministra del Lavoro Calderone.",
-              "fonte": "Il Messaggero",
-              "url": "https://www.ilmessaggero.it/italia/sciopero_call_center_a_rischio_licenziamento-9881741.html"
-            },
-            {
-              "testo": "La piattaforma sindacale include la proposta di ridurre l'orario di lavoro a 32 ore settimanali senza tagli allo stipendio, utilizzando i guadagni di produttività generati dall'automazione.",
-              "fonte": "Il Giornale d'Italia",
-              "url": "https://www.ilgiornaleditalia.it/news/cronaca/836768/call-center-sciopero-nazionale-oggi-11-novembre-13mila-posti-a-rischio-per-l-ia-il-70-dei-lavoratori-e-al-sud.html"
-            }
-          ],
-          "incerto": [
-            "Non è noto l'esito del tavolo ministeriale previsto per il 12 novembre, né se il governo accoglierà le richieste sindacali sulla riduzione d'orario o sugli ammortizzatori sociali."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Influenza: meno di un anziano su due si vaccina, l'Italia arretra",
-          "slug": "influenza-vaccinazione-anziani-italia-copertura-bassa",
-          "tag": [
-            "influenza",
-            "vaccini",
-            "prevenzione",
-            "anziani"
-          ],
-          "evidenza": false,
-          "fonte": "Qui Salute Magazine",
-          "cerca_url": "https://www.google.com/search?q=vaccino+influenza+anziani+Italia+copertura+2026",
-          "post_x": "Meno di un anziano su due si vaccina contro l'influenza in Italia. Siamo tornati sotto le soglie OMS. Nel frattempo il mercato degli integratori «immunitari» fattura miliardi. Due sistemi paralleli: uno funziona, l'altro si vende bene. #Influenza #Vaccini",
-          "post_sito": "Meno di un anziano su due si è vaccinato contro l'influenza in Italia: il Paese è tornato sotto le soglie raccomandate dall'OMS, che indica come obiettivo una copertura del 75% nella popolazione anziana. Il dato emerge in apertura di stagione influenzale, mentre sugli scaffali di farmacie e parafarmacie proliferano prodotti «per l'immunità» — integratori di vitamina C, zinco, echinacea, lattoferrina — per i quali l'eufemismo di potere è «supporto alle difese naturali». L'industria del wellness immunitario vale miliardi in Italia, venduta con la stessa urgenza con cui si dovrebbe promuovere un vaccino che costa pochi euro e ha decenni di letteratura scientifica alle spalle. Beneficio taciuto: chi guadagna dalla bassa copertura vaccinale? Chi vende i sostituti. Chi ci rimette? Il Servizio Sanitario Nazionale, con costi di ospedalizzazione per le complicanze influenzali negli anziani che ogni anno costano centinaia di milioni. L'industria del benessere non è colpevole di questa distorsione — ma di essa approfitta.",
-          "fatti": [
-            {
-              "testo": "Meno di un anziano su due si è vaccinato contro l'influenza in Italia nella stagione in corso, secondo quanto riportato da Qui Salute Magazine il 10 novembre 2026.",
-              "fonte": "Qui Salute Magazine",
-              "url": "https://quisalute.online/"
-            }
-          ],
-          "incerto": [
-            "I dati definitivi sulla copertura vaccinale antinfluenzale per la stagione 2026-27 non sono ancora disponibili: il dato citato è preliminare e relativo alle prime settimane della campagna vaccinale."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "«Lo schermo dell'arte» apre a Firenze: cinema d'artista tra capitali del contemporaneo e memoria collettiva",
-          "slug": "lo-schermo-dellarte-firenze-2026-19-edizione",
-          "tag": [
-            "cinema",
-            "arte-contemporanea",
-            "firenze",
-            "festival"
-          ],
-          "evidenza": false,
-          "fonte": "Exibart / TG Regione / Il Giornale d'Italia",
-          "cerca_url": "https://www.google.com/search?q=Lo+schermo+dell+arte+Firenze+2026+19+edizione",
-          "post_x": "Apre a Firenze «Lo schermo dell'arte»: film d'artista, memoria, migrazioni, crisi ambientale. Ingresso libero under 30. Streaming gratuito su MYmovies ONE. Un festival che esiste da 19 anni senza avere bisogno di un supereroe in locandina. #LoSchermoDAarte #Firenze",
-          "post_sito": "Oggi apre a Firenze la 19ª edizione de «Lo schermo dell'arte», festival di cinema e arte contemporanea diretto da Silvia Lucchesi, in programma fino al 15 novembre al Cinema La Compagnia e in diversi luoghi della città — Palazzo Strozzi, il Museo di Geologia e Paleontologia, NYU Florence, l'European University Institute e IED Firenze. La Opening Night presenta «Euphoria» di Julian Rosefeldt, descritto come un ipnotico viaggio attraverso la storia del capitalismo e dell'avidità umana: un tema che gli organizzatori probabilmente non hanno scelto per caso in questo momento storico. Il focus 2026 è dedicato alla regista uzbeka Saodat Ismailova, vincitrice dell'Art Basel Award 2025, la cui ricerca scava nella memoria collettiva dell'Asia centrale. Evento speciale: le ultime opere di Jean-Luc Godard in mostra alla Strozzina, tra cui il cortometraggio completato il giorno prima della sua morte. Una selezione del programma è disponibile in streaming gratuito dall'11 al 22 novembre su MYmovies ONE — l'accesso libero under 30 è garantito anche in sala. Mandante invisibile della sopravvivenza del festival: il sostegno pubblico della Regione Toscana, senza il quale questo tipo di cultura «non commerciale» semplicemente non esiste. Vale la pena dirlo.",
-          "fatti": [
-            {
-              "testo": "La 19ª edizione de «Lo schermo dell'arte», diretta da Silvia Lucchesi, apre l'11 novembre al Cinema La Compagnia di Firenze e prosegue fino al 15 novembre in diversi luoghi della città.",
-              "fonte": "Exibart / TG Regione",
-              "url": "https://exibart.com/cinema/lo-schermo-dellarte-2026-a-firenze-le-nuove-geografie-del-cinema-dartista"
-            },
-            {
-              "testo": "Il film di apertura è «Euphoria» (2026) dell'artista tedesco Julian Rosefeldt, presentato in anteprima italiana l'11 novembre.",
-              "fonte": "Il Giornale d'Italia",
-              "url": "https://www.ilgiornaleditalia.it/news/spettacolo/834493/lo-schermo-dellarte-festival-di-cinema-e-arte-contemporanea-a-firenze-dall11-al-15-novembre-2026.html"
-            },
-            {
-              "testo": "Una selezione dei film sarà disponibile in streaming dall'11 al 22 novembre 2026 sul canale permanente «Lo schermo dell'arte» su MYmovies ONE; l'ingresso in sala è libero per gli under 30.",
-              "fonte": "Mediakey / TG Regione",
-              "url": "https://www.tgregione.it/firenze-torna-lo-schermo-dellarte-dal-cinema-alle-nuove-visioni-contemporanee/"
-            },
-            {
-              "testo": "L'evento speciale include la mostra delle ultime opere di Jean-Luc Godard alla Strozzina, tra cui il cortometraggio «Scénarios» (2024), completato il giorno prima della sua morte.",
-              "fonte": "Exibart",
-              "url": "https://exibart.com/cinema/lo-schermo-dellarte-2026-a-firenze-le-nuove-geografie-del-cinema-dartista"
-            }
-          ],
-          "incerto": [],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 110,
-        "fatti_proposti": 29,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-10T08:21:17.075108+00:00"
+  "ultimo_aggiornamento": "2026-12-11T08:21:55.179165+00:00"
 }

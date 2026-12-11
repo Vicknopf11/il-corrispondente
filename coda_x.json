@@ -1,74 +1,74 @@
 {
-  "data": "2026-12-10",
+  "data": "2026-12-11",
   "tweet": [
     {
-      "testo": "AfD governa la Sassonia-Anhalt e Weidel promette: «Taglieremo i fondi all'Ue, non pagheremo i debiti di Italia e Francia». Prima regione AfD dal 1945. Noi tremiamo. Loro ringraziano.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/10/afd-sassonia-anhalt-weidel-attacca-italia-francia/",
-      "slug": "afd-sassonia-anhalt-weidel-attacca-italia-francia",
+      "testo": "Israele cambia premier dopo quasi vent'anni di Netanyahu. Eisenkot ottiene la fiducia con 58 voti su 120, governo di minoranza sostenuto anche dai partiti arabi. Netanyahu promette già di tornare. La storia, puntuale, si ripete. #Israele",
+      "url": "https://corrispondente.filoclastos.it/2026/12/11/eisenkot-premier-finisce-era-netanyahu/",
+      "slug": "eisenkot-premier-finisce-era-netanyahu",
       "categoria": "Politica Internazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Condono edilizio: Salvini lo vuole, FdI lo vuole ancora di più, Giuli dice no. Il governo che governa con il silenzio-assenso litiga sul silenzio-assenso. Coerenza poetica.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/10/condono-edilizio-spaccatura-maggioranza-fdi-lega-giuli/",
-      "slug": "condono-edilizio-spaccatura-maggioranza-fdi-lega-giuli",
+      "testo": "Al Senato si discute del Consiglio UE e finisce in rissa su mafia e stragi del '92. Un senatore espulso, la premier che interrompe la replica, Scarpinato che risponde dal podio. Il dibattito europeo? Rimandato a data da destinarsi. #Senato #Meloni",
+      "url": "https://corrispondente.filoclastos.it/2026/12/11/meloni-senato-scarpinato-m5s-bagarre-antimafia/",
+      "slug": "meloni-senato-scarpinato-m5s-bagarre-antimafia",
       "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "La Fed alza i tassi ignorando Trump. Trump accusa la Fed di voler «uccidere l'economia». La Fed ignora Trump. Stallo colossale tra l'uomo che vuole i tassi bassi e la banca centrale che li alza. Almeno uno dei due ha letto Friedman.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/10/fed-alza-tassi-sfida-trump-4-percento/",
-      "slug": "fed-alza-tassi-sfida-trump-4-percento",
+      "testo": "La Fed alza i tassi dello 0,25%, l'inflazione USA è al 3,7% e Wall Street perde oltre 3%. I timori sull'AI trascinano giù Nvidia, Microsoft, Amazon. Trump attacca: «La Fed è folle». La Fed tira dritto. #Borse #Fed #AI",
+      "url": "https://corrispondente.filoclastos.it/2026/12/11/wall-street-crollo-fed-tassi-ai-borse-11-dicembre-2026/",
+      "slug": "wall-street-crollo-fed-tassi-ai-borse-11-dicembre-2026",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Next Gen ATP Finals a Reggio Calabria: si ferma anche Cinà, Blanch rimonta e vola. L'Italia ospita il torneo dei migliori under-21 del mondo e resta a secco. La casa è tua, l'ospite vince. Tradizione rispettata.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/10/next-gen-atp-finals-reggio-calabria-italia-secco/",
-      "slug": "next-gen-atp-finals-reggio-calabria-italia-secco",
+      "testo": "Prima volta nella storia: l'Italia Under 17 è in finale mondiale. Francia battuta 3-0 a Doha con i gol di Croci e la doppietta di Landi. Domenica c'è la Spagna. Mentre i grandi si azzuffano in Parlamento, i ragazzi scrivono la storia. #Under17 #Mondiali",
+      "url": "https://corrispondente.filoclastos.it/2026/12/11/italia-under-17-finale-mondiale-qatar-spagna/",
+      "slug": "italia-under-17-finale-mondiale-qatar-spagna",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Riccardo Argint, 16 anni, ucciso a coltellate nel parco Solari di Milano. Assassino ignoto. La politica già litiga su chi ha colpa del degrado. I carabinieri indagano ancora. L'ordine è sempre questo.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/10/riccardo-argint-16-anni-ucciso-milano-parco-solari/",
-      "slug": "riccardo-argint-16-anni-ucciso-milano-parco-solari",
+      "testo": "David Gatti, 21 anni, si è presentato in Procura e ha confessato l'omicidio di Riccardo Argint, 16 anni, ucciso a Milano l'8 dicembre. Movente: una disputa per 500 grammi di hashish. L'Italia discute di stragi del '92 in Parlamento. #Cronaca #Milano",
+      "url": "https://corrispondente.filoclastos.it/2026/12/11/omicidio-riccardo-argint-milano-confessa-david-gatti/",
+      "slug": "omicidio-riccardo-argint-milano-confessa-david-gatti",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Copernicus certifica: novembre 2026 è il primo mese della storia a superare +2°C rispetto ai livelli preindustriali. Notizia epocale. Trend preoccupante. I vertici climatici si riuniscono, le emissioni crescono. Perfetta sincronia.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/10/copernicus-novembre-2026-primo-mese-2-gradi-riscaldamento/",
-      "slug": "copernicus-novembre-2026-primo-mese-2-gradi-riscaldamento",
+      "testo": "Il telescopio spaziale Roman della NASA ha pubblicato le prime 7 immagini, con mesi di anticipo. 10 miliardi di pixel sul cuore della Via Lattea, 300 milioni di stelle. Il campo di vista è 100 volte più ampio di Hubble. Il cosmo, per chi vuole guardarlo. #Spazio #NASA",
+      "url": "https://corrispondente.filoclastos.it/2026/12/11/telescopio-roman-nasa-prime-immagini-via-lattea/",
+      "slug": "telescopio-roman-nasa-prime-immagini-via-lattea",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il Giappone vuole 350.000 robot con AI entro il 2030 e il 30% del mercato globale della robotica. 11,4 miliardi di euro di obiettivo vendite. Chi costruirà i robot per sostituire i lavoratori? Altri robot. Circolo virtuoso.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/10/giappone-piano-350mila-robot-ai-2030/",
-      "slug": "giappone-piano-350mila-robot-ai-2030",
+      "testo": "Time nomina Dario Amodei «Persona dell'Anno 2026». Il CEO di Anthropic vale 28 miliardi di dollari, avverte che l'AI potrebbe distruggere l'umanità, e nel frattempo la costruisce. Il referee che gioca la partita. #AI #Anthropic #TimePersonOfTheYear",
+      "url": "https://corrispondente.filoclastos.it/2026/12/11/time-persona-anno-2026-dario-amodei-anthropic/",
+      "slug": "time-persona-anno-2026-dario-amodei-anthropic",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il settore wellness in Romagna vale 2 miliardi e cresce dell'86% in 13 anni. L'industria del «star bene» produce più di molte industrie tradizionali. Il benessere è diventato un'economia. Il paradosso è servito.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/10/wellness-valley-report-2026-romagna-2-miliardi/",
-      "slug": "wellness-valley-report-2026-romagna-2-miliardi",
+      "testo": "Il wellness in Romagna vale oltre 2 miliardi di euro, cresciuto dell'86% in 13 anni. L'idea di Nerio Alessandri di Technogym è diventata un distretto presentato al World Economic Forum. Il benessere come industria: chi produce attrezzatura, chi vende la cura. #Wellness #Romagna",
+      "url": "https://corrispondente.filoclastos.it/2026/12/11/wellness-valley-romagna-due-miliardi-technogym/",
+      "slug": "wellness-valley-romagna-due-miliardi-technogym",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Roberto Bolle sarà il primo danzatore italiano nella Hollywood Walk of Fame, Classe 2027. Il marciapiede più famoso del mondo accoglie la danza classica. Hollywood scopre il balletto. Con qualche decennio di ritardo, ma ci siamo.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/10/roberto-bolle-walk-of-fame-primo-danzatore-italiano/",
-      "slug": "roberto-bolle-walk-of-fame-primo-danzatore-italiano",
+      "testo": "Stasera su Rai 1 «Sarà Sanremo»: Stefano De Martino annuncia i 23 Big di Sanremo 2027, sua prima edizione come direttore artistico. Il paese si ferma per sapere chi canta a febbraio. Nel frattempo, Brunori Sas pubblica un disco dopo 28 date sold out. #Sanremo2027 #Cultura",
+      "url": "https://corrispondente.filoclastos.it/2026/12/11/sara-sanremo-de-martino-big-festival-2027/",
+      "slug": "sara-sanremo-de-martino-big-festival-2027",
       "categoria": "Cultura",
       "evidenza": false,
       "pubblicato": false
