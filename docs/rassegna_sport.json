@@ -1,53 +1,61 @@
 {
-  "generato": "2026-12-11T06:33:07.920293+00:00",
+  "generato": "2026-12-11T12:32:46.877571+00:00",
   "item": [
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Sollevamento pesi, parte con il piede giusto il percorso olimpico di Massidda: misura discreta a Doha",
+      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-parte-con-il-piede-giusto-il-percorso-olimpico-di-massidda-misura-discreta-a-doha/",
+      "fonte": "OA Sport — Sollevamento pesi",
+      "data_evento": "2026-12-08"
+    },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "LIVE Fury-Joshua, Mondiale WBA super pesi massimi in DIRETTA: il derby britannico atteso da anni!",
-      "link": "https://www.oasport.it/2026/12/live-fury-joshua-mondiale-wba-super-pesi-massimi-in-diretta-finalmente-il-match-atteso-da-anni/",
-      "fonte": "OA Sport — Boxe",
+      "titolo": "Scherma: nove fiorettiste staccano il pass per il tabellone principale a Shanghai",
+      "link": "https://www.oasport.it/2026/12/scherma-nove-fiorettiste-staccano-il-pass-per-il-tabellone-principale-a-shanghai/",
+      "fonte": "OA Sport — Scherma",
       "data_evento": "2026-12-11"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "La Serie A1 chiude il girone di andata. Il Posillipo a caccia del pass per la Coppa Italia. Recco a Napoli",
-      "link": "https://www.oasport.it/2026/12/la-serie-a1-chiude-il-girone-di-andata-il-posillipo-a-caccia-del-pass-per-la-coppa-italia-recco-a-napoli/",
-      "fonte": "OA Sport — Pallanuoto",
+      "titolo": "Ciao Fede, ecco Sara: il miracolo italiano delle donne fenomeno",
+      "link": "https://www.gazzetta.it/Nuoto/11-12-2026/ciao-fede-ecco-sara-il-miracolo-italiano-delle-donne-fenomeno.shtml",
+      "fonte": "Gazzetta — Nuoto e Pallanuoto",
       "data_evento": "2026-12-11"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Rugby, Challenge Cup: Benetton Treviso e Zebre Parma a caccia del primo successo",
-      "link": "https://www.oasport.it/2026/12/rugby-challenge-cup-benetton-treviso-e-zebre-parma-a-caccia-del-primo-successo/",
-      "fonte": "OA Sport — Rugby",
+      "titolo": "Zaire, il figlio di Dwyane Wade, leggenda di Miami, è accusato di tentato omicidio",
+      "link": "https://www.gazzetta.it/Nba/11-12-2026/zaire-wade-il-figlio-di-dwyane-wade-accusato-di-tentato-omicidio.shtml",
+      "fonte": "Gazzetta — Basket",
       "data_evento": "2026-12-11"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "La Ducati ha scelto, sarà Raul Fernandez il dopo Marquez. Manca solo la firma",
-      "link": "https://www.gazzetta.it/Moto/moto-GP/10-12-2026/ducati-motogp-ha-scelto-sara-raul-fernandez-il-dopo-marquez-manca-solo-la-firma.shtml",
+      "titolo": "Valentino, Marquez, Agostini. Ora anche papà Graziano li invita tutti a cena: \"Magari un giorno...\"",
+      "link": "https://www.gazzetta.it/Moto/moto-GP/11-12-2026/valentino-rossi-l-invito-di-papa-graziano-a-cena-con-marquez-e-agostini.shtml",
       "fonte": "Gazzetta — Ciclismo",
-      "data_evento": "2026-12-10"
+      "data_evento": "2026-12-11"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Next Gen Finals, Cinà perde anche con Schwaerzler: highlights",
-      "link": "https://video.gazzetta.it/tennis/atp/highlights/video-next-gen-finals-cina-perde-anche-con-schwaerzler-highlights/869e96eb-efb8-4a8e-9d11-ff4b9ef63xlk",
-      "fonte": "Gazzetta — Tennis",
+      "titolo": "Tennis: Next Gen Finals, Basile e Cinà ancora sconfitti",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/10/tennis-next-gen-finals-altra-sconfitta-per-basile_684c3792-623f-4806-b8d1-b85bf921a4d0.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-10"
     },
     {
       "sottocategoria": "Mente e nicchia",
       "tipo": "notizia",
-      "titolo": "Bocce, l'Italia femminile brilla agli Europei di volo a Vigone: due ori, un argento e un bronzo",
-      "link": "https://www.gazzetta.it/bocce/07-12-2026/bocce-l-italia-femminile-agli-europei-di-volo-a-vigone-due-ori-un-argento-e-un-bronzo.shtml",
-      "fonte": "Gazzetta — Bocce",
-      "data_evento": "2026-12-07"
+      "titolo": "In parità la finale dei Campionati Italiani Assoluti di scacchi tra Lorenzo Lodici e Luca Moroni",
+      "link": "https://www.oasport.it/2026/12/in-parita-la-finale-dei-campionati-italiani-assoluti-di-scacchi-tra-lorenzo-lodici-e-luca-moroni/",
+      "fonte": "OA Sport — Scacchi",
+      "data_evento": "2026-12-10"
     },
     {
       "sottocategoria": "Invernali",
@@ -56,14 +64,6 @@
       "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/10/biathlon-altro-podio-per-vittozzi-2a-nella-sprint-a-le-grand-bornand_929bc901-fa7a-424f-9106-e36970f7dc87.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-10"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Pisa, Maurizio Acquaviva apre il gas e fa il vuoto: suo il 57° Criterium",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/07-153106917/pisa_maurizio_acquaviva_apre_il_gas_e_fa_il_vuoto_suo_il_57_criterium/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-07"
     }
   ]
 }
