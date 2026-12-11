@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-11",
+      "slug": "meloni-senato-scarpinato-m5s-bagarre-antimafia",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-11",
       "slug": "eisenkot-premier-finisce-era-netanyahu",
       "categoria": "Politica Internazionale",
       "evidenza": true,
