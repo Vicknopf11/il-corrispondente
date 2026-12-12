@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-12",
+      "slug": "tregua-capodanno-ucraina-trump-putin-zelensky",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-11",
       "slug": "sara-sanremo-de-martino-big-festival-2027",
       "categoria": "Cultura",
