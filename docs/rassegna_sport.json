@@ -1,13 +1,13 @@
 {
-  "generato": "2026-12-12T12:32:35.440316+00:00",
+  "generato": "2026-12-12T18:32:39.615194+00:00",
   "item": [
     {
-      "sottocategoria": "Altri olimpici",
+      "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Sollevamento pesi: Martina Chiacchio e Chiara Piccinno fuori gara a Doha nella -61 kg",
-      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-martina-chiacchio-e-chiara-piccinno-fuori-gara-a-doha-nella-61-kg/",
-      "fonte": "OA Sport — Sollevamento pesi",
-      "data_evento": "2026-12-11"
+      "titolo": "Figli d'arte, il destino è in acqua: la piccola Maya Cagnotto sulle orme di mamma Tania",
+      "link": "https://www.gazzetta.it/Nuoto/12-12-2026/maya-parolin-debutto-nei-tuffi-la-dinastia-cagnotto-continua.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-12"
     },
     {
       "sottocategoria": "Combattimento",
@@ -18,52 +18,52 @@
       "data_evento": "2026-12-12"
     },
     {
-      "sottocategoria": "Acqua",
-      "tipo": "notizia",
-      "titolo": "Novella Calligaris esclusiva: \"Sara Curtis e il paragone con la Pellegrini? Più individualista…\"",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/nuoto/mondiali-nuoto/2026/12/12-153233226/novella_calligaris_esclusiva_sara_curtis_e_il_paragone_con_la_pellegrini_pi_individualista/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-12"
-    },
-    {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Finale Nba Cup, schiacciata mostruosa di Paul George",
-      "link": "https://video.gazzetta.it/basket/nba/video-boston-san-antonio-94-84-highlights-finale-nba-cup/7f68890b-b9ef-4321-b63f-d5e86cc87xlk",
+      "titolo": "LeBron è ovunque sui muri di Philadelphia. Persino dove i Sixers non sono riusciti ad arrivare",
+      "link": "https://www.gazzetta.it/Nba/12-12-2026/lebron-james-conquista-philadelphia-la-storia-dei-murales-che-hanno-invaso-la-citta.shtml",
       "fonte": "Gazzetta — Basket",
       "data_evento": "2026-12-12"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "EuroCross, ci siamo! Nadia Battocletti a caccia del tris. Dove vedere la gara in tv",
-      "link": "https://www.gazzetta.it/Atletica/12-12-2026/eurocross-ci-siamo-nadia-battocletti-a-caccia-del-tris.shtml",
-      "fonte": "Gazzetta — Atletica",
+      "titolo": "Atletica: Europei di cross, domani in pista Battocletti 'Mi sento pronta'",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/12/atletica-europei-di-cross-domani-in-pista-battocletti-mi-sento-pronta_28f8e6f8-8fed-45d8-bec6-65abb8bcbb3b.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-12"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Due coppie in testa al Grant Thornton Invitational, Korda-Brennan appena dietro",
-      "link": "https://www.oasport.it/2026/12/due-coppie-in-testa-al-grant-thornton-invitational-korda-brennan-appena-dietro/",
-      "fonte": "OA Sport — Golf",
+      "titolo": "Tiro con l’arco: Nikolay Vinogradov va fuori ai quarti a Singapore. Decise tutte le finali della Coppa del Mondo Indoor",
+      "link": "https://www.oasport.it/2026/12/tiro-con-larco-nikolay-vinogradov-va-fuori-ai-quarti-a-singapore-decise-tutte-le-finali-della-coppa-del-mondo-indoor/",
+      "fonte": "OA Sport — Tiro con l'arco",
+      "data_evento": "2026-12-12"
+    },
+    {
+      "sottocategoria": "Invernali",
+      "tipo": "notizia",
+      "titolo": "Biathlon: Giacomel torna sul podio dopo i Giochi, è secondo a Le Grand Bornand",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/12/biathlon-giacomel-torna-sul-podio-dopo-i-giochi-e-secondo-a-le-grand-bornand_64b84ba2-6c30-4784-bec9-f914b2acb385.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-12"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Assalto azzurro a Vincennes: l’Italia del trotto sfida la Francia",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/12-153234787/assalto_azzurro_a_vincennes_litalia_del_trotto_sfida_la_francia/",
+      "fonte": "Corriere dello Sport — Altri sport",
       "data_evento": "2026-12-12"
     },
     {
       "sottocategoria": "Mente e nicchia",
       "tipo": "notizia",
-      "titolo": "Ai Campionati Italiani Assoluti finale Lodici-Moroni agli spareggi. Chi sarà tricolore negli scacchi?",
-      "link": "https://www.oasport.it/2026/12/ai-campionati-italiani-assoluti-finale-lodici-moroni-agli-spareggi-chi-sara-tricolore-negli-scacchi/",
+      "titolo": "Lorenzo Lodici torna Campione d’Italia di scacchi dopo 8 anni. Battuto Luca Moroni negli spareggi della finale",
+      "link": "https://www.oasport.it/2026/12/lorenzo-lodici-torna-campione-ditalia-di-scacchi-dopo-8-anni-battuto-luca-moroni-negli-spareggi-della-finale/",
       "fonte": "OA Sport — Scacchi",
-      "data_evento": "2026-12-11"
-    },
-    {
-      "sottocategoria": "Invernali",
-      "tipo": "notizia",
-      "titolo": "Sci: Goggia ai piedi del podio, la discesa di Beaver Creek alla Huetter",
-      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/11/sci-goggia-ai-piedi-del-podio-la-discesa-di-beaver-creek-alla-huetter_3b863f35-eb28-4282-bb83-bb049e87e5e8.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-11"
+      "data_evento": "2026-12-12"
     }
   ]
 }
