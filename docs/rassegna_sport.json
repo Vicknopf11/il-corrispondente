@@ -1,45 +1,53 @@
 {
-  "generato": "2026-12-12T06:32:49.294796+00:00",
+  "generato": "2026-12-12T12:32:35.440316+00:00",
   "item": [
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Sollevamento pesi: Martina Chiacchio e Chiara Piccinno fuori gara a Doha nella -61 kg",
+      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-martina-chiacchio-e-chiara-piccinno-fuori-gara-a-doha-nella-61-kg/",
+      "fonte": "OA Sport — Sollevamento pesi",
+      "data_evento": "2026-12-11"
+    },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Pochi pugni, tanti abbracci e una valanga di fischi: Joshua batte Fury, ma quante polemiche",
-      "link": "https://www.gazzetta.it/Sport-Vari/12-12-2026/joshua-fury-risultato-chi-ha-vinto-fischi-polemiche.shtml",
+      "titolo": "Fury-Joshua, il pubblico li fischia e l’arbitro si infuria: \"Combattete per l’amor di Dio!\"",
+      "link": "https://video.gazzetta.it/sport-vari/video-fury-joshua-l-arbitro-si-infuria-combattete-per-l-amor-di-dio/a4278c3a-b656-4fe1-9c8a-44d3f8b58xlk",
       "fonte": "Gazzetta — Sport Vari",
       "data_evento": "2026-12-12"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Ciao Fede, ecco Sara: il miracolo italiano delle donne fenomeno",
-      "link": "https://www.gazzetta.it/Nuoto/11-12-2026/ciao-fede-ecco-sara-il-miracolo-italiano-delle-donne-fenomeno.shtml",
-      "fonte": "Gazzetta — Nuoto e Pallanuoto",
-      "data_evento": "2026-12-11"
+      "titolo": "Novella Calligaris esclusiva: \"Sara Curtis e il paragone con la Pellegrini? Più individualista…\"",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/nuoto/mondiali-nuoto/2026/12/12-153233226/novella_calligaris_esclusiva_sara_curtis_e_il_paragone_con_la_pellegrini_pi_individualista/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-12"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Virtus Bologna-Maccabi, highlights Eurolega: Frazier fa esplodere la Unipol Hall",
-      "link": "https://video.gazzetta.it/eurolega/video-virtus-bologna-maccabi-highlights-eurolega-frazier-fa-esplodere-la-unipol-hall/6b4e3cac-8ebc-4c4c-9c53-f3ead33ecxlk",
+      "titolo": "Finale Nba Cup, schiacciata mostruosa di Paul George",
+      "link": "https://video.gazzetta.it/basket/nba/video-boston-san-antonio-94-84-highlights-finale-nba-cup/7f68890b-b9ef-4321-b63f-d5e86cc87xlk",
       "fonte": "Gazzetta — Basket",
-      "data_evento": "2026-12-11"
+      "data_evento": "2026-12-12"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Atletica: Diaz 'il 2026 da 9.5, nel 2027 punto al record mondiale'",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/11/atletica-diaz-il-2026-da-9.5-nel-2027-punto-al-record-mondiale_3a698116-fa8c-47f1-8df8-ce85fdb44ace.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-11"
+      "titolo": "EuroCross, ci siamo! Nadia Battocletti a caccia del tris. Dove vedere la gara in tv",
+      "link": "https://www.gazzetta.it/Atletica/12-12-2026/eurocross-ci-siamo-nadia-battocletti-a-caccia-del-tris.shtml",
+      "fonte": "Gazzetta — Atletica",
+      "data_evento": "2026-12-12"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Tennis: Blanch batte Schwarzler, è il quarto semifinalista delle Next gen",
-      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/11/tennis-blanch-batte-schwarzler-e-il-quarto-semifinalista-delle-next-gen_1c7fd09e-feb7-46ea-9e03-5c0f8114b2a4.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-11"
+      "titolo": "Due coppie in testa al Grant Thornton Invitational, Korda-Brennan appena dietro",
+      "link": "https://www.oasport.it/2026/12/due-coppie-in-testa-al-grant-thornton-invitational-korda-brennan-appena-dietro/",
+      "fonte": "OA Sport — Golf",
+      "data_evento": "2026-12-12"
     },
     {
       "sottocategoria": "Mente e nicchia",
@@ -52,17 +60,9 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "LIVE Sci di fondo, Sprint Davos 2026 in DIRETTA: Iris De Martin Pinter può stupire, occhio a Graz",
-      "link": "https://www.oasport.it/2026/12/live-sci-di-fondo-sprint-davos-2026-in-diretta-iris-de-martin-pinter-sogna-un-acuto/",
-      "fonte": "OA Sport — Sport invernali",
-      "data_evento": "2026-12-12"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Dario Vargiu, primo squillo in India: a Mumbai vince in sella a Lord Murphy",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/11-153222136/dario_vargiu_primo_squillo_in_india_a_mumbai_vince_in_sella_a_lord_murphy/",
-      "fonte": "Corriere dello Sport — Altri sport",
+      "titolo": "Sci: Goggia ai piedi del podio, la discesa di Beaver Creek alla Huetter",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/11/sci-goggia-ai-piedi-del-podio-la-discesa-di-beaver-creek-alla-huetter_3b863f35-eb28-4282-bb83-bb049e87e5e8.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-11"
     }
   ]
