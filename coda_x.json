@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-11",
+  "data": "2026-12-12",
   "tweet": [
     {
-      "testo": "Israele cambia premier dopo quasi vent'anni di Netanyahu. Eisenkot ottiene la fiducia con 58 voti su 120, governo di minoranza sostenuto anche dai partiti arabi. Netanyahu promette già di tornare. La storia, puntuale, si ripete. #Israele",
-      "url": "https://corrispondente.filoclastos.it/2026/12/11/eisenkot-premier-finisce-era-netanyahu/",
-      "slug": "eisenkot-premier-finisce-era-netanyahu",
+      "testo": "Trump annuncia la tregua di Natale in Ucraina. Nel frattempo a Zaporizhzhia muoiono 25 civili. La pace, si sa, si costruisce un comunicato stampa alla volta. #Ucraina #Trump",
+      "url": "https://corrispondente.filoclastos.it/2026/12/12/tregua-capodanno-ucraina-trump-putin-zelensky/",
+      "slug": "tregua-capodanno-ucraina-trump-putin-zelensky",
       "categoria": "Politica Internazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Al Senato si discute del Consiglio UE e finisce in rissa su mafia e stragi del '92. Un senatore espulso, la premier che interrompe la replica, Scarpinato che risponde dal podio. Il dibattito europeo? Rimandato a data da destinarsi. #Senato #Meloni",
-      "url": "https://corrispondente.filoclastos.it/2026/12/11/meloni-senato-scarpinato-m5s-bagarre-antimafia/",
-      "slug": "meloni-senato-scarpinato-m5s-bagarre-antimafia",
+      "testo": "Conte: «Non romperò io l'alleanza». Traduzione: la romperò io l'alleanza, ma in modo che sembri colpa degli altri. L'arte della politica italiana condensata in dodici parole. #campolargo",
+      "url": "https://corrispondente.filoclastos.it/2026/12/12/conte-ucraina-primarie-centrosinistra-rischio/",
+      "slug": "conte-ucraina-primarie-centrosinistra-rischio",
       "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "La Fed alza i tassi dello 0,25%, l'inflazione USA è al 3,7% e Wall Street perde oltre 3%. I timori sull'AI trascinano giù Nvidia, Microsoft, Amazon. Trump attacca: «La Fed è folle». La Fed tira dritto. #Borse #Fed #AI",
-      "url": "https://corrispondente.filoclastos.it/2026/12/11/wall-street-crollo-fed-tassi-ai-borse-11-dicembre-2026/",
-      "slug": "wall-street-crollo-fed-tassi-ai-borse-11-dicembre-2026",
+      "testo": "Italia quarta al mondo per pressione fiscale al 43,1% del PIL. Il governo che aveva promesso di tagliare le tasse festeggia ad Atreju. Coerenza: quella cosa che si chiede agli altri. #fisco #OCSE",
+      "url": "https://corrispondente.filoclastos.it/2026/12/12/italia-quarta-ocse-pressione-fiscale-43-pil/",
+      "slug": "italia-quarta-ocse-pressione-fiscale-43-pil",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Prima volta nella storia: l'Italia Under 17 è in finale mondiale. Francia battuta 3-0 a Doha con i gol di Croci e la doppietta di Landi. Domenica c'è la Spagna. Mentre i grandi si azzuffano in Parlamento, i ragazzi scrivono la storia. #Under17 #Mondiali",
-      "url": "https://corrispondente.filoclastos.it/2026/12/11/italia-under-17-finale-mondiale-qatar-spagna/",
-      "slug": "italia-under-17-finale-mondiale-qatar-spagna",
+      "testo": "Coppa del Mondo di snowboardcross a Cervinia: solo Ferrari e Rezzoli qualificati su 10 azzurri iscritti. Otto eliminati in casa propria. Il vento ha fermato le qualifiche femminili. La montagna, almeno, non ha favoriti. #snowboard #CervINia",
+      "url": "https://corrispondente.filoclastos.it/2026/12/12/snowboardcross-coppa-mondo-cervinia-ferrari-rezzoli/",
+      "slug": "snowboardcross-coppa-mondo-cervinia-ferrari-rezzoli",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "David Gatti, 21 anni, si è presentato in Procura e ha confessato l'omicidio di Riccardo Argint, 16 anni, ucciso a Milano l'8 dicembre. Movente: una disputa per 500 grammi di hashish. L'Italia discute di stragi del '92 in Parlamento. #Cronaca #Milano",
-      "url": "https://corrispondente.filoclastos.it/2026/12/11/omicidio-riccardo-argint-milano-confessa-david-gatti/",
-      "slug": "omicidio-riccardo-argint-milano-confessa-david-gatti",
+      "testo": "Un 15enne accoltella compagno e prof a Urbania, seguito dai servizi psichiatrici e da siti estremisti. Il ministro esprime solidarietà. I fondi alla prevenzione e alla salute mentale scolastica restano quelli di sempre. #scuola #violenza",
+      "url": "https://corrispondente.filoclastos.it/2026/12/12/urbania-quindicenne-accoltella-compagno-professoressa-scuola/",
+      "slug": "urbania-quindicenne-accoltella-compagno-professoressa-scuola",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il telescopio spaziale Roman della NASA ha pubblicato le prime 7 immagini, con mesi di anticipo. 10 miliardi di pixel sul cuore della Via Lattea, 300 milioni di stelle. Il campo di vista è 100 volte più ampio di Hubble. Il cosmo, per chi vuole guardarlo. #Spazio #NASA",
-      "url": "https://corrispondente.filoclastos.it/2026/12/11/telescopio-roman-nasa-prime-immagini-via-lattea/",
-      "slug": "telescopio-roman-nasa-prime-immagini-via-lattea",
+      "testo": "Colossal Biosciences presenta Baer e Ghost, i nuovi «lupi terribili». Sono lupi grigi con 20 geni modificati. L'IUCN dice che non sono lupi terribili. La valutazione dell'azienda punta a 20-30 miliardi. La scienza, nel frattempo, prende nota. #deestinzione",
+      "url": "https://corrispondente.filoclastos.it/2026/12/12/colossal-biosciences-lupi-terribili-cuccioli-geneticamente-modificati/",
+      "slug": "colossal-biosciences-lupi-terribili-cuccioli-geneticamente-modificati",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Time nomina Dario Amodei «Persona dell'Anno 2026». Il CEO di Anthropic vale 28 miliardi di dollari, avverte che l'AI potrebbe distruggere l'umanità, e nel frattempo la costruisce. Il referee che gioca la partita. #AI #Anthropic #TimePersonOfTheYear",
-      "url": "https://corrispondente.filoclastos.it/2026/12/11/time-persona-anno-2026-dario-amodei-anthropic/",
-      "slug": "time-persona-anno-2026-dario-amodei-anthropic",
+      "testo": "OpenAI lancia GPT-6.3 Astra. Anthropic avverte che l'IA supererà l'umanità entro il 2028. Poi ha rinviato il proprio modello di sei settimane. La fine del mondo, come sempre, slitta al trimestre successivo. #AI #Anthropic #OpenAI",
+      "url": "https://corrispondente.filoclastos.it/2026/12/12/openai-gpt-63-astra-anthropic-superamento-capacita-umane-2028/",
+      "slug": "openai-gpt-63-astra-anthropic-superamento-capacita-umane-2028",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il wellness in Romagna vale oltre 2 miliardi di euro, cresciuto dell'86% in 13 anni. L'idea di Nerio Alessandri di Technogym è diventata un distretto presentato al World Economic Forum. Il benessere come industria: chi produce attrezzatura, chi vende la cura. #Wellness #Romagna",
-      "url": "https://corrispondente.filoclastos.it/2026/12/11/wellness-valley-romagna-due-miliardi-technogym/",
-      "slug": "wellness-valley-romagna-due-miliardi-technogym",
+      "testo": "Il settore wellness in Romagna vale 2 miliardi, cresciuto dell'86% in 13 anni. Il report è stato presentato nella sede di Technogym, l'azienda che produce le macchine per il benessere. Nessun conflitto di interessi è stato rilevato dai partecipanti. #wellness #Technogym",
+      "url": "https://corrispondente.filoclastos.it/2026/12/12/wellness-valley-report-2026-romagna-due-miliardi-technogym/",
+      "slug": "wellness-valley-report-2026-romagna-due-miliardi-technogym",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Stasera su Rai 1 «Sarà Sanremo»: Stefano De Martino annuncia i 23 Big di Sanremo 2027, sua prima edizione come direttore artistico. Il paese si ferma per sapere chi canta a febbraio. Nel frattempo, Brunori Sas pubblica un disco dopo 28 date sold out. #Sanremo2027 #Cultura",
-      "url": "https://corrispondente.filoclastos.it/2026/12/11/sara-sanremo-de-martino-big-festival-2027/",
-      "slug": "sara-sanremo-de-martino-big-festival-2027",
+      "testo": "Sanremo 2027: 25 big annunciati da De Martino. Tornano i Jalisse, assenti dal 1997. 30 anni per tornare all'Ariston: o la perseveranza premia, o l'ironia della storia ha un ottimo tempismo. #Sanremo2027 #Jalisse",
+      "url": "https://corrispondente.filoclastos.it/2026/12/12/sanremo-2027-big-annuncio-de-martino-jalisse-annalisa-salmo/",
+      "slug": "sanremo-2027-big-annuncio-de-martino-jalisse-annalisa-salmo",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }

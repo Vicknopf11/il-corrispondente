@@ -1,6 +1,443 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-12",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Tregua di Capodanno in Ucraina: Trump media tra Putin e Zelensky",
+          "slug": "tregua-capodanno-ucraina-trump-putin-zelensky",
+          "tag": [
+            "ucraina",
+            "trump",
+            "putin",
+            "cessate-il-fuoco"
+          ],
+          "evidenza": true,
+          "fonte": "Fanpage / Sky TG24 / focusamerica.it",
+          "cerca_url": "https://www.google.com/search?q=tregua+Capodanno+Ucraina+Trump+Putin+Zelensky+12+dicembre+2026",
+          "post_x": "Trump annuncia la tregua di Natale in Ucraina. Nel frattempo a Zaporizhzhia muoiono 25 civili. La pace, si sa, si costruisce un comunicato stampa alla volta. #Ucraina #Trump",
+          "post_sito": "Donald Trump ha annunciato due cessate il fuoco in Ucraina: dal 31 dicembre al 2 gennaio e dal 6 all'8 gennaio, per il Capodanno e il Natale ortodosso. Sia Putin sia Zelensky hanno dichiarato di accettare, e il Cremlino ha persino rivendicato la paternità della proposta. Nello stesso giorno, a Zaporizhzhia, i raid russi su autobus di civili hanno causato almeno 25 morti, e a Kiev un'autobomba ha ucciso un generale. Viene quasi da chiedersi chi ci guadagni a congelare il conflitto proprio ora — l'industria degli armamenti, forse, ha bisogno di fare inventario — mentre il G20 di Miami si avvicina e Trump ha bisogno di un successo diplomatico da esibire. Il contesto che il racconto della «tregua natalizia» rimuove è che nessuna delle cause strutturali del conflitto è sul tavolo: confini, sicurezza europea, architettura post-guerra. Una pausa non è una pace, ma fa benissimo ai sondaggi.",
+          "fatti": [
+            {
+              "testo": "Trump ha annunciato due tregue in Ucraina: dal 31 dicembre al 2 gennaio e dal 6 all'8 gennaio, dopo telefonate con Putin e Zelensky, che entrambi hanno dichiarato di accettare.",
+              "fonte": "focusamerica.it",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-sabato-12-dicembre-2026/"
+            },
+            {
+              "testo": "Il Cremlino ha confermato il colloquio con Trump e ha attribuito a Putin la proposta delle due pause.",
+              "fonte": "sarnonotizie.it",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-12-dicembre-2026/"
+            },
+            {
+              "testo": "A Zaporizhzhia i raid russi su due autobus hanno causato almeno 25 morti tra i civili.",
+              "fonte": "sarnonotizie.it",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-12-dicembre-2026/"
+            },
+            {
+              "testo": "A Kiev un'autobomba ha ucciso quattro militari e ferito un civile, secondo i media internazionali.",
+              "fonte": "Euronews",
+              "url": "https://it.euronews.com/video/2026/12/12/le-notizie-del-giorno-12-dicembre-2026-mattino"
+            },
+            {
+              "testo": "L'annuncio della tregua arriva alla vigilia del vertice del G20 che Trump ospiterà a Miami.",
+              "fonte": "focusamerica.it",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-sabato-12-dicembre-2026/"
+            }
+          ],
+          "incerto": [
+            "È ancora in discussione una possibile terza tregua per il 24, 25 e 26 dicembre.",
+            "Non è chiaro se le tregue apriranno negoziati più strutturati: Kiev chiede nuove pressioni su Mosca e guida degli Stati Uniti."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "distrazione utile"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione diplomatica",
+              "testo": "Trump ha condotto una serie di telefonate con Putin e Zelensky, ottenendo il consenso di entrambi a due brevi cessate il fuoco in coincidenza con il Capodanno e il Natale ortodosso. La Casa Bianca presenta l'accordo come frutto di una diplomazia diretta e pragmatica. Il Cremlino ha confermato il colloquio e attribuisce a Putin la proposta delle due pause. Zelensky ha dichiarato il suo accordo pur ribadendo che ogni passo verso la pace richiede la leadership americana e pressioni più forti su Mosca."
+            },
+            {
+              "etichetta": "Il costo in vite umane",
+              "testo": "Nello stesso giorno dell'annuncio della tregua, Zaporizhzhia ha registrato almeno 25 morti civili in raid russi su autobus, e a Kiev un'autobomba ha ucciso quattro militari. I dati sul numero totale di vittime dall'inizio del conflitto continuano a essere difficilmente verificabili in modo indipendente. Per molti analisti, le pause temporanee rischiano di consolidare le linee del fronte attuali senza affrontare le questioni territoriali e di sicurezza di fondo."
+            },
+            {
+              "etichetta": "La spaccatura nelle coalizioni europee",
+              "testo": "La notizia della tregua si sovrappone a forti tensioni interne alle coalizioni politiche europee sul tema degli aiuti militari all'Ucraina. In Italia, il Movimento 5 Stelle di Conte si oppone all'invio di armi, mettendo a rischio il percorso verso le primarie del centrosinistra. Bulgaria e Danimarca hanno nel frattempo frenato un nuovo pacchetto di sanzioni UE contro la Russia, segnalando che il fronte europeo non è compatto nemmeno sul piano delle misure economiche."
+            },
+            {
+              "etichetta": "Il nodo geopolitico irrisolto",
+              "testo": "Nessuna delle questioni strutturali — status dei territori occupati, architettura di sicurezza europea, adesione dell'Ucraina alla NATO — è sul tavolo dei negoziati annunciati. Gli esperti ricordano che cessate il fuoco temporanei in conflitti analoghi hanno spesso congelato situazioni favorevoli a chi deteneva vantaggio militare al momento della pausa, senza produrre pace duratura. Il G20 di Miami, in programma la settimana successiva, potrebbe essere il vero contesto in cui si tenterà di impostare una cornice negoziale più ampia."
+            }
+          ],
+          "implicazioni": "Se le tregue venissero rispettate, rappresenterebbero il primo arresto concordato delle ostilità dall'inizio del conflitto su larga scala. L'effetto principale a breve termine sarebbe simbolico e negoziale: la disponibilità delle parti a fermarsi anche per pochi giorni potrebbe aprire spazi per trattative più strutturate al G20 di Miami. Sul piano europeo, la divisione nelle coalizioni nazionali — in particolare in Italia — rischia di indebolire la posizione negoziale dell'UE nel momento in cui sarebbe più necessaria una voce unitaria.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Campo largo sul filo: Conte sull'Ucraina spacca le primarie del centrosinistra",
+          "slug": "conte-ucraina-primarie-centrosinistra-rischio",
+          "tag": [
+            "centrosinistra",
+            "conte",
+            "m5s",
+            "primarie"
+          ],
+          "evidenza": false,
+          "fonte": "Adnkronos / Sky TG24",
+          "cerca_url": "https://www.google.com/search?q=Conte+Ucraina+primarie+centrosinistra+campo+largo+12+dicembre+2026",
+          "post_x": "Conte: «Non romperò io l'alleanza». Traduzione: la romperò io l'alleanza, ma in modo che sembri colpa degli altri. L'arte della politica italiana condensata in dodici parole. #campolargo",
+          "post_sito": "Giuseppe Conte smentisce di voler sabotare il campo largo, ma insiste sulla linea M5S contro l'invio di armi a Kiev, definendola coerente con «gran parte del popolo progressista». I suoi alleati — Magi, Bonelli, il Pd — rispondono che senza accordo sul programma non ci sono primarie. La domanda che nessuno pone apertamente è chi ci guadagni da questa impasse: Conte consolida il proprio elettorato pacifista e si presenta come argine alla guerra, mentre Fratelli d'Italia — che intanto festeggia ad Atreju con i leader della destra europea da Abascal a Le Pen — può guardare soddisfatta una sinistra che si autodistrugge sul tema più divisivo del momento. Il contesto rimosso è che sull'Ucraina anche la maggioranza di governo è divisa: Fazzolari avverte Salvini che gli aiuti militari continueranno, ma il tema è accuratamente tenuto fuori dai riflettori della kermesse di Fratelli d'Italia.",
+          "fatti": [
+            {
+              "testo": "Conte ha dichiarato che nei tavoli di lavoro è stata raggiunta la convergenza sul 90-95% del programma, ma insiste sulla posizione M5S contro l'invio di armi all'Ucraina.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/politica/centrosinistra-conte-ucraina-alleati_6FYubulLlZbUVq9tZVXP7K"
+            },
+            {
+              "testo": "Magi e Bonelli hanno dichiarato che senza un accordo sul programma completo non ci sono primarie del centrosinistra.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/politica/centrosinistra-conte-ucraina-alleati_6FYubulLlZbUVq9tZVXP7K"
+            },
+            {
+              "testo": "Fazzolari ha avvertito Salvini che gli aiuti militari all'Ucraina continueranno, segnalando divisioni anche nella maggioranza di governo.",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/"
+            },
+            {
+              "testo": "Ad Atreju 2026, la festa di Fratelli d'Italia al Circo Massimo, era previsto l'intervento di Santiago Abascal, presidente di Vox.",
+              "fonte": "Borsa Italiana / Radiocor",
+              "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/economia-e-finanza-gli-avvenimenti-di-sabato-12-dicembre-nRC_10122026_1944_706592374.html"
+            }
+          ],
+          "incerto": [
+            "Non è confermato se le primarie del centrosinistra si terranno nei tempi previsti né quale formato assumerebbero in caso di mancato accordo sul programma.",
+            "Non è noto se Conte sia disposto a derogare sulla questione armi in caso di esito contrario alle primarie, come lasciato intendere."
+          ],
+          "meccanismi": [
+            "doppio standard"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Italia quarta nell'OCSE per pressione fiscale: 43,1% del PIL nel 2025",
+          "slug": "italia-quarta-ocse-pressione-fiscale-43-pil",
+          "tag": [
+            "fisco",
+            "ocse",
+            "pressione-fiscale",
+            "manovra"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano / Sky TG24 / AgenSIR",
+          "cerca_url": "https://www.google.com/search?q=Italia+quarta+OCSE+pressione+fiscale+43+PIL+2026",
+          "post_x": "Italia quarta al mondo per pressione fiscale al 43,1% del PIL. Il governo che aveva promesso di tagliare le tasse festeggia ad Atreju. Coerenza: quella cosa che si chiede agli altri. #fisco #OCSE",
+          "post_sito": "Secondo il rapporto Revenue Statistics 2026 dell'OCSE, la pressione fiscale italiana ha raggiunto il 43,1% del PIL nel 2025, in aumento di 0,6 punti rispetto all'anno precedente, collocando l'Italia al quarto posto tra i 38 Paesi dell'organizzazione, dopo Francia, Austria e Danimarca. Il dato supera di 8,9 punti la media OCSE del 34,2%. Il fatto rimosso dal dibattito è che nel 2023 Fratelli d'Italia aveva depositato alla Camera una proposta di legge per introdurre in Costituzione un tetto del 40% alla pressione fiscale: oggi quel tetto viene superato da sinistra. Il gettito complessivo ammonta a 976,5 miliardi di euro, e ogni punto di pressione fiscale vale circa 22,7 miliardi. La domanda che vale la pena porre è chi ci guadagna da un sistema fiscale strutturalmente opaco che sposta il carico dal lavoro al consumo: i grandi patrimoni e le rendite, che restano sotto-tassati rispetto alla media europea, ringraziano in silenzio.",
+          "fatti": [
+            {
+              "testo": "Il dato italiano supera di 8,9 punti la media OCSE del 34,2% e cresce di 0,6 punti rispetto al 2024, quando era al 42,5%.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/economia/2026/12/12/tasse-italia-ocse-pressione-fiscale-classifica"
+            },
+            {
+              "testo": "Nel 2023 Fratelli d'Italia aveva depositato alla Camera una proposta di legge per inserire in Costituzione un tetto del 40% alla pressione fiscale.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/10/pressione-fiscale-italia-ocse-2025-notizie/8598386/"
+            }
+          ],
+          "incerto": [
+            "I dati ISTAT sul secondo trimestre 2026 indicano una pressione al 43,5-43,6%, ma la metodologia differisce da quella OCSE: i due valori non sono direttamente comparabili."
+          ],
+          "meccanismi": [
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Snowboardcross, Coppa del Mondo a Cervinia: Ferrari e Rezzoli gli unici azzurri qualificati",
+          "slug": "snowboardcross-coppa-mondo-cervinia-ferrari-rezzoli",
+          "tag": [
+            "snowboardcross",
+            "coppa-del-mondo",
+            "cervinia",
+            "sport-invernali"
+          ],
+          "evidenza": false,
+          "fonte": "OA Sport / AostaSera / Sportface",
+          "cerca_url": "https://www.google.com/search?q=snowboardcross+Coppa+del+Mondo+Cervinia+12+dicembre+2026",
+          "post_x": "Coppa del Mondo di snowboardcross a Cervinia: solo Ferrari e Rezzoli qualificati su 10 azzurri iscritti. Otto eliminati in casa propria. Il vento ha fermato le qualifiche femminili. La montagna, almeno, non ha favoriti. #snowboard #CervINia",
+          "post_sito": "Si apre a Cervinia, ai piedi del Cervino, la stagione di Coppa del Mondo di snowboardcross 2026-2027. Delle dieci azzurre e degli azzurri iscritti alla gara maschile, solo Filippo Ferrari e Matteo Rezzoli hanno superato le qualifiche anticipate — tenute giovedì a causa delle previsioni meteo avverse — mentre Omar Visintin, Lorenzo Sommariva e altri sei connazionali sono stati eliminati ai sedicesimi. Il vento forte ha imposto lo spostamento delle qualifiche femminili a questa mattina, con Michela Moioli e le compagne che cercano di migliorare il secondo posto colto lo scorso anno proprio su questo tracciato. L'Italia ha vinto a Cervinia sei volte dal 2017, tre con Moioli: la storia pesa, ma non vota. Le finali maschili e femminili si disputano questa mattina a partire dalle 10.45, trasmesse in streaming su Discovery+ e su Rai Play Sport.",
+          "fatti": [
+            {
+              "testo": "La stagione di Coppa del Mondo di snowboardcross 2026-2027 è aperta a Cervinia, con due gare individuali sabato 12 e domenica 13 dicembre.",
+              "fonte": "Sportface",
+              "url": "https://news.sportface.it/sport-invernali/snowboard/snowboardcross-coppa-del-mondo-cervinia-2026-convocati-azzurri/2833735"
+            },
+            {
+              "testo": "Dei dieci azzurri iscritti alla gara maschile, solo Filippo Ferrari e Matteo Rezzoli hanno superato le qualifiche, mentre gli altri sei sono stati eliminati ai sedicesimi.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/snowboardcross-rezzoli-e-ferrari-promossi-agli-ottavi-a-cervinia-qualificazioni-anticipate/"
+            },
+            {
+              "testo": "Il vento forte ha impedito lo svolgimento delle qualifiche femminili nella giornata di venerdì 11, rinviate a sabato mattina.",
+              "fonte": "AostaSera",
+              "url": "https://aostasera.it/notizie/sport/coppa-del-mondo-snowboardcross-cervinia-2026/"
+            },
+            {
+              "testo": "L'Italia ha vinto a Cervinia sei volte dal 2017, tre delle quali con Michela Moioli (2017, 2019, 2021).",
+              "fonte": "Sportface",
+              "url": "https://news.sportface.it/sport-invernali/snowboard/snowboardcross-coppa-del-mondo-cervinia-2026-convocati-azzurri/2833735"
+            }
+          ],
+          "incerto": [
+            "I risultati delle finali maschili e femminili del 12 dicembre non erano ancora disponibili al momento della ricerca."
+          ],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Urbania, 15enne accoltella compagno e professoressa a scuola",
+          "slug": "urbania-quindicenne-accoltella-compagno-professoressa-scuola",
+          "tag": [
+            "violenza-scolastica",
+            "urbania",
+            "marche",
+            "adolescenti"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / torresette.news",
+          "cerca_url": "https://www.google.com/search?q=Urbania+quindicenne+accoltella+compagno+professoressa+scuola+12+dicembre+2026",
+          "post_x": "Un 15enne accoltella compagno e prof a Urbania, seguito dai servizi psichiatrici e da siti estremisti. Il ministro esprime solidarietà. I fondi alla prevenzione e alla salute mentale scolastica restano quelli di sempre. #scuola #violenza",
+          "post_sito": "Un quindicenne ha accoltellato un compagno di 14 anni e una professoressa in una scuola di Urbania, nelle Marche. Secondo gli ultimi aggiornamenti i due feriti non sono in pericolo di vita. Il ragazzo era seguito dai servizi psichiatrici e, secondo le prime ricostruzioni degli inquirenti, frequentava siti di contenuto estremista. È stato sottoposto a fermo. Il ministro dell'Istruzione Valditara ha espresso solidarietà alla comunità scolastica. Quello che il commento istituzionale tende a non dire è che la rete di sostegno psicologico nelle scuole italiane resta cronicamente sottofinanziata: il ragazzo era «seguito», il che significa che il sistema sapeva, ma non ha potuto — o saputo — intervenire prima. La causa strutturale rimossa dalla narrazione del «caso individuale» è la fragilità del sistema di prevenzione, non la cattiveria del singolo ragazzo.",
+          "fatti": [
+            {
+              "testo": "Un quindicenne ha accoltellato un compagno di 14 anni e una professoressa in una scuola di Urbania, nelle Marche; entrambi i feriti non sono in pericolo di vita secondo gli ultimi aggiornamenti.",
+              "fonte": "torresette.news",
+              "url": "https://www.torresette.news/24-news/2026/12/12/rassegna-stampa-12-dicembre-manovra-violenza-a-scuola-camorra-e-trasporti-in-campania"
+            },
+            {
+              "testo": "Il giovane era seguito dai servizi psichiatrici e, secondo le prime ricostruzioni, frequentava siti di contenuto estremista.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/video/2026/12/12/i-titoli-di-sky-tg24-del-12-dicembre-edizione-delle-8-1146948"
+            },
+            {
+              "testo": "Il ministro dell'Istruzione Giuseppe Valditara ha espresso solidarietà alla comunità scolastica di Urbania.",
+              "fonte": "torresette.news",
+              "url": "https://www.torresette.news/24-news/2026/12/12/rassegna-stampa-12-dicembre-manovra-violenza-a-scuola-camorra-e-trasporti-in-campania"
+            }
+          ],
+          "incerto": [
+            "Le indagini sulle cause e i possibili moventi sono ancora in corso; l'ipotesi di matrice razziale è segnalata da alcuni quotidiani ma non confermata dagli inquirenti."
+          ],
+          "meccanismi": [
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Colossal Biosciences: due nuovi cuccioli di «lupo terribile» geneticamente modificato",
+          "slug": "colossal-biosciences-lupi-terribili-cuccioli-geneticamente-modificati",
+          "tag": [
+            "de-estinzione",
+            "bioscienze",
+            "genetica",
+            "colossal"
+          ],
+          "evidenza": false,
+          "fonte": "tech.everyeye.it / Wikipedia / TechCrunch",
+          "cerca_url": "https://www.google.com/search?q=Colossal+Biosciences+lupi+terribili+cuccioli+Baer+Ghost+2026",
+          "post_x": "Colossal Biosciences presenta Baer e Ghost, i nuovi «lupi terribili». Sono lupi grigi con 20 geni modificati. L'IUCN dice che non sono lupi terribili. La valutazione dell'azienda punta a 20-30 miliardi. La scienza, nel frattempo, prende nota. #deestinzione",
+          "post_sito": "Colossal Biosciences ha annunciato la nascita di Baer e Ghost, due nuovi cuccioli che si aggiungono ai tre esemplari presentati in precedenza — Romulus, Remus e Khaleesi — presentati come prima «de-estinzione» al mondo del lupo terribile (Aenocyon dirus). Il problema è che esperti indipendenti, tra cui il gruppo specialistico sui canidi dell'IUCN, hanno chiarito che si tratta di lupi grigi con circa 20 modifiche genetiche, non della specie estinta. La domanda «chi ci guadagna» ha qui una risposta piuttosto esplicita: la startup texana era in trattativa a luglio 2026 per raccogliere nuovi fondi a una valutazione di 20-30 miliardi di dollari, il triplo della valutazione precedente. L'annuncio di nuovi cuccioli arriva in un momento in cui Colossal ha bisogno di tenere alta l'attenzione degli investitori, inclusi l'UAE — che ha già versato 60 milioni — e fondi come Breyer Capital. Il clamore mediatico attorno alla parola «de-estinzione» è benzina per la raccolta fondi, non necessariamente per la scienza.",
+          "fatti": [
+            {
+              "testo": "Colossal Biosciences ha annunciato la nascita di Baer e Ghost, due nuovi cuccioli che si aggiungono ai tre esemplari presentati in precedenza come «lupi terribili de-estinti».",
+              "fonte": "tech.everyeye.it",
+              "url": "https://tech.everyeye.it/notizie/lupi-terribili-geneticamente-modificati-passo-scienza-non-veri-lupi-915154.html"
+            },
+            {
+              "testo": "Il gruppo specialistico sui canidi dell'IUCN e esperti indipendenti hanno dichiarato che gli animali non possono essere equiparati al lupo terribile originale: si tratta di lupi grigi con 20 modifiche genetiche.",
+              "fonte": "Wikipedia / Colossal Biosciences dire wolf project",
+              "url": "https://en.wikipedia.org/wiki/Colossal_Biosciences_dire_wolf_project"
+            },
+            {
+              "testo": "A luglio 2026, Axios e TechCrunch hanno riportato che Colossal era in trattativa per raccogliere nuovi fondi a una valutazione di 20-30 miliardi di dollari, due o tre volte la valutazione precedente di 10,3 miliardi.",
+              "fonte": "TechCrunch",
+              "url": "https://techcrunch.com/2026/07/20/colossal-biosciences-reportedly-in-talks-to-raise-new-capital-at-20b-30b-valuation/"
+            },
+            {
+              "testo": "Gli Emirati Arabi Uniti hanno già investito 60 milioni di dollari in Colossal Biosciences, che ha raccolto complessivamente circa 728 milioni in 8 round di finanziamento.",
+              "fonte": "startupintros.com",
+              "url": "https://startupintros.com/orgs/colossal-bioscience"
+            }
+          ],
+          "incerto": [
+            "Il nuovo round di finanziamento a valutazione 20-30 miliardi non risultava ancora chiuso a luglio 2026 e non sono disponibili aggiornamenti successivi verificati."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "coro compatto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "OpenAI lancia GPT-6.3 Astra e Anthropic avverte: l'IA potrebbe superare l'umanità entro il 2028",
+          "slug": "openai-gpt-63-astra-anthropic-superamento-capacita-umane-2028",
+          "tag": [
+            "intelligenza-artificiale",
+            "openai",
+            "anthropic",
+            "rischi-ai"
+          ],
+          "evidenza": false,
+          "fonte": "smartphonology.it / ANSA / Euronews",
+          "cerca_url": "https://www.google.com/search?q=OpenAI+GPT-6.3+Astra+Anthropic+superamento+capacita+umane+2028+dicembre+2026",
+          "post_x": "OpenAI lancia GPT-6.3 Astra. Anthropic avverte che l'IA supererà l'umanità entro il 2028. Poi ha rinviato il proprio modello di sei settimane. La fine del mondo, come sempre, slitta al trimestre successivo. #AI #Anthropic #OpenAI",
+          "post_sito": "In un solo giorno il settore AI produce due messaggi apparentemente contraddittori: OpenAI presenta GPT-6.3 Astra, il nuovo modello con comprensione nativa di audio e video che arriva a meno di un mese dal precedente, mentre Anthropic — il cui CEO Dario Amodei è stato eletto «persona dell'anno» dal Time — pubblica un documento in cui avverte che l'intelligenza artificiale potrebbe superare le capacità umane entro la fine del 2028, grazie alla tecnica dell'«auto-miglioramento ricorsivo». Nello stesso documento, Anthropic spiega di aver rinviato il proprio nuovo modello di almeno sei settimane — fino a gennaio 2027 — dopo aver riclassificato un prototipo da rischio «basso» a rischio «incerto». La domanda che vale la pena porre è chi ci guadagni dall'allarme: Anthropic è sbarcata al Nasdaq di recente e ha tutto l'interesse a posizionarsi come l'azienda AI «responsabile» in un mercato che ha bisogno di differenziarsi dalla concorrenza. L'allarme esistenziale è anche un eccellente strumento di marketing per chi vuole essere percepito come l'adulto nella stanza.",
+          "fatti": [
+            {
+              "testo": "OpenAI ha presentato GPT-6.3 Astra venerdì 11 dicembre, un modello con comprensione nativa di audio e video e modalità persistente fino a 24 ore, a meno di un mese dal precedente GPT-6.2 Astra.",
+              "fonte": "smartphonology.it",
+              "url": "https://www.smartphonology.it/tech-news-del-12-dicembre-2026"
+            },
+            {
+              "testo": "Anthropic ha pubblicato un documento in cui avverte che l'IA potrebbe superare le capacità umane entro la fine del 2028, con il crescente ricorso all'auto-miglioramento ricorsivo.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/cronaca/2026/12/11/anthropic-lia-potrebbe-superare-le-capacita-umane-entro-il-2028_5f6b4ca1-0fe5-466b-ab0f-cab636bb32e6.html"
+            },
+            {
+              "testo": "Anthropic ha rinviato il proprio nuovo modello di almeno sei settimane, fino a gennaio 2027, dopo aver riclassificato un prototipo da rischio «basso» a rischio «incerto».",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/cronaca/2026/12/11/anthropic-lia-potrebbe-superare-le-capacita-umane-entro-il-2028_5f6b4ca1-0fe5-466b-ab0f-cab636bb32e6.html"
+            },
+            {
+              "testo": "Anthropic è sbarcata al Nasdaq in dicembre 2026, secondo fonti di settore.",
+              "fonte": "lacassettadegliaitrezzi.substack.com",
+              "url": "https://lacassettadegliaitrezzi.substack.com/p/ai-digest-dicembre-2026-notizie-sullai"
+            }
+          ],
+          "incerto": [
+            "Le previsioni di Anthropic sul superamento delle capacità umane entro il 2028 sono ipotesi di scenario, non previsioni certe: lo stesso documento le presenta come «indizi» e non come certezze."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "coro compatto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Wellness Valley Report 2026: il benessere in Romagna vale oltre 2 miliardi, Technogym al centro",
+          "slug": "wellness-valley-report-2026-romagna-due-miliardi-technogym",
+          "tag": [
+            "wellness",
+            "romagna",
+            "technogym",
+            "industria-del-benessere"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Wellness Foundation / Il Piccolo",
+          "cerca_url": "https://www.google.com/search?q=Wellness+Valley+Report+2026+Romagna+due+miliardi+Technogym",
+          "post_x": "Il settore wellness in Romagna vale 2 miliardi, cresciuto dell'86% in 13 anni. Il report è stato presentato nella sede di Technogym, l'azienda che produce le macchine per il benessere. Nessun conflitto di interessi è stato rilevato dai partecipanti. #wellness #Technogym",
+          "post_sito": "Il Wellness Valley Report 2026, elaborato dall'Osservatorio regionale Wellness dell'Emilia-Romagna e presentato nella sede di Technogym a Cesena, fotografa un settore che tra il 2011 e il 2024 è cresciuto dell'86%, superando i 2 miliardi di euro di fatturato. I dati mostrano anche che in Romagna il 57% degli adulti è fisicamente attivo, contro il 50% della media nazionale. Il dettaglio che non figura nei comunicati stampa è che la Wellness Valley è nata nel 2003 da una visione di Nerio Alessandri — fondatore e presidente di Technogym, la multinazionale delle attrezzature per il fitness con sede a Cesena — e che è proprio Technogym ad aver ospitato la presentazione del report che certifica la crescita del settore in cui Technogym opera. L'osservatorio è composto anche da Regione, Università di Bologna e Unioncamere: tutto legittimo, ma vale la pena ricordare che un ecosistema che si auto-certifica la propria crescita merita almeno una domanda sulle metodologie di misurazione e sulle voci di costo — salute mentale, infortuni, pressione estetica — che restano fuori dal perimetro del «benessere».",
+          "fatti": [
+            {
+              "testo": "Il Wellness Valley Report 2026 certifica che il settore wellness in Romagna ha superato i 2 miliardi di euro di fatturato, con una crescita dell'86% tra il 2011 e il 2024.",
+              "fonte": "Wellness Foundation",
+              "url": "https://www.wellnessfoundation.it/it/wellness-valley-report-2026-in-romagna-si-vive-piu-attivi-piu-in-salute-e-il-wellness-vale-oltre-2-miliardi/"
+            },
+            {
+              "testo": "Il report è stato presentato nella sede di Technogym a Cesena; la Wellness Valley è nata nel 2003 da una visione di Nerio Alessandri, fondatore di Technogym.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/videogallery/economia/2026/11/28/la-romagna-scommette-sul-benessere-wellness-foundation-vale-oltre-due-miliardi_78c0a7cc-dcb4-4442-832f-f24f3f29615a.html"
+            },
+            {
+              "testo": "In Romagna il 57% degli adulti risulta fisicamente attivo, contro il 50% della media nazionale; i sedentari sono il 15% contro il 26% nazionale.",
+              "fonte": "Wellness Foundation",
+              "url": "https://www.wellnessfoundation.it/it/wellness-valley-report-2026-in-romagna-si-vive-piu-attivi-piu-in-salute-e-il-wellness-vale-oltre-2-miliardi/"
+            }
+          ],
+          "incerto": [
+            "Il report misura il valore economico del settore, ma non specifica la metodologia con cui vengono computate e classificate le attività incluse nel perimetro «wellness»."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "coro compatto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Sanremo 2027: De Martino svela i 25 big, dai Jalisse ad Annalisa, con Salmo al debutto",
+          "slug": "sanremo-2027-big-annuncio-de-martino-jalisse-annalisa-salmo",
+          "tag": [
+            "sanremo",
+            "musica",
+            "festival",
+            "rai"
+          ],
+          "evidenza": false,
+          "fonte": "Adnkronos / LaPresse / allmusicitalia.it",
+          "cerca_url": "https://www.google.com/search?q=Sanremo+2027+big+annuncio+De+Martino+lista+cantanti",
+          "post_x": "Sanremo 2027: 25 big annunciati da De Martino. Tornano i Jalisse, assenti dal 1997. 30 anni per tornare all'Ariston: o la perseveranza premia, o l'ironia della storia ha un ottimo tempismo. #Sanremo2027 #Jalisse",
+          "post_sito": "Stefano De Martino ha svelato venerdì 11 dicembre a «Sarà Sanremo» su Rai 1 i 25 big in gara al Festival 2027 — in programma dal 16 al 20 febbraio — con un cast che include Salmo, Emma, Loredana Bertè, Annalisa, Achille Lauro, Tananai, Ghali, The Kolors, Paola & Chiara, Rose Villain, Diodato e, fatto che ha già dominato i commenti, i Jalisse, assenti dall'Ariston dal 1997. Il Festival è diventato ormai il principale evento di lancio discografico del Paese — nonché la più efficace operazione di marketing per la Rai e per le major musicali — e la lista dei big è anche una mappa di quali etichette hanno il peso contrattuale per sedersi a quel tavolo. Il formato cambia: quest'anno non ci sono Nuove Proposte separate, e il vincitore di Sarà Sanremo rappresenterà l'Italia all'Eurovision. La domanda che nessuno pone mai è quanta parte del catalogo musicale italiano che non passa dall'Ariston semplicemente non esiste per il grande pubblico.",
+          "fatti": [
+            {
+              "testo": "Stefano De Martino ha annunciato venerdì 11 dicembre a Sarà Sanremo su Rai 1 i 25 big in gara al Festival di Sanremo 2027, in programma dal 16 al 20 febbraio.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/spettacoli/festival-sanremo-annuncio-big-stefano-dei-martino_1Pr3yGzV9uVzeXwMjXYSy0"
+            },
+            {
+              "testo": "Tra i 25 big figurano Salmo con «Non volevo», Emma con «Sempre sempre», Loredana Bertè con «Primafila», Annalisa con «Anna ti sei fatta male», Achille Lauro con «Finché esistono le stelle» e i Jalisse.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/spettacoli/festival-sanremo-annuncio-big-stefano-dei-martino_1Pr3yGzV9uVzeXwMjXYSy0"
+            },
+            {
+              "testo": "Il regolamento 2027 non prevede una categoria Nuove Proposte separata; il vincitore di Sarà Sanremo rappresenterà l'Italia all'Eurovision.",
+              "fonte": "allmusicitalia.it",
+              "url": "https://www.allmusicitalia.it/sanremo/cantanti-sanremo-2027-ultima-lista-big.html"
+            }
+          ],
+          "incerto": [],
+          "meccanismi": [
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 118,
+        "fatti_proposti": 33,
+        "fatti_scartati": 1,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 1,
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-11",
       "post": [
         {
@@ -11929,401 +12366,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-12",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Kushner e Witkoff da Putin: la «benedizione» che vale più di una tregua",
-          "slug": "kushner-witkoff-putin-negoziati-ucraina-benedizione",
-          "tag": [
-            "ucraina",
-            "russia",
-            "usa",
-            "negoziati"
-          ],
-          "evidenza": true,
-          "fonte": "Today.it / Corriere della Sera",
-          "cerca_url": "https://www.google.com/search?q=Kushner+Witkoff+Putin+negoziati+Ucraina+Abu+Dhabi+12+novembre+2026",
-          "post_x": "Kushner e Witkoff volano da Putin a chiedere la sua «benedizione» per allargare il tavolo all'Europa. Mosca non cede un millimetro sul territorio. L'unico risultato: forse uno scambio di prigionieri. Chiamatela pace, se volete.",
-          "post_sito": "Gli inviati di Trump, Jared Kushner e Steve Witkoff, sono atterrati a Mosca per chiedere a Putin la sua «benedizione» — parola di Kushner stesso a Politico — affinché i Paesi europei vengano ammessi al tavolo dei negoziati da cui finora sono stati esclusi. Due giorni di colloqui ad Abu Dhabi, e l'unico punto di accordo raggiunto tra Russia e Ucraina è uno scambio di prigionieri, tutto ancora da definire. Il coro mediatico celebra la «diplomazia coraggiosa» di Trump; chi ci guadagna davvero sono i contractors americani della difesa — già avvantaggiati dall'incertezza prolungata — e i mediatori del Golfo che si comprano influenza geopolitica a prezzo di hotel a cinque stelle. Il contesto rimosso: l'Europa non ha mai smesso di finanziare la guerra e ora viene invitata al tavolo solo quando serve una copertura multilaterale alle condizioni che Washington ha già negoziato da sola. Zelensky dice che la pace è «possibile prima del 2027», ma Mosca non ha dato segnali di voler cedere un centimetro sul piano territoriale.",
-          "fatti": [
-            {
-              "testo": "Gli inviati statunitensi Jared Kushner e Steve Witkoff hanno chiesto a Putin di dare la sua «benedizione» all'allargamento del tavolo negoziale sull'Ucraina ai Paesi europei, finora rimasti esclusi.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-12-novembre-2026.html"
-            },
-            {
-              "testo": "Durante i due giorni di colloqui ad Abu Dhabi, Mosca non ha dato segnali di voler offrire concessioni a Kiev sul piano territoriale; l'unico risultato è un accordo ancora da definire per uno scambio di prigionieri.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-12-novembre-2026.html"
-            },
-            {
-              "testo": "Il ministro dell'Economia Giancarlo Giorgetti ha firmato il decreto con il tredicesimo pacchetto di aiuti all'Ucraina.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-12-novembre-2026.html"
-            },
-            {
-              "testo": "Zelensky ha dichiarato che negoziati di pace sono possibili prima del 2027.",
-              "fonte": "Città di Napoli",
-              "url": "https://cittadinapoli.com/le-prime-pagine-di-giovedi-12-novembre/"
-            }
-          ],
-          "incerto": [
-            "Non è confermato se Putin abbia già accettato o rifiutato l'allargamento del tavolo negoziale all'Europa.",
-            "Le modalità e i tempi dello scambio di prigionieri restano da definire tra le parti."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione di Washington",
-              "testo": "L'amministrazione Trump presenta la missione Kushner-Witkoff come un passo concreto verso una soluzione negoziata. Includere l'Europa nel tavolo viene descritto come un gesto di apertura multilaterale. Il fatto che Mosca abbia ricevuto gli inviati è già considerato un segnale di disponibilità al dialogo, almeno sul piano formale."
-            },
-            {
-              "etichetta": "La posizione di Kiev e dei Paesi europei",
-              "testo": "Zelensky ha ripetuto che senza la presenza europea al tavolo nessuna pace è sostenibile. I partner europei, Italia inclusa, hanno finora finanziato lo sforzo bellico ucraino ma sono stati tenuti fuori dai negoziati diretti, creando una asimmetria tra chi paga e chi decide. Roma ha firmato il tredicesimo pacchetto di aiuti militari, mentre Kiev chiede all'Italia i caccia Eurofighter dismessi."
-            },
-            {
-              "etichetta": "Il silenzio di Mosca",
-              "testo": "La Russia non ha concesso nulla di sostanziale: nessun cessate il fuoco, nessuna apertura territoriale, solo un accordo ancora da definire sullo scambio di prigionieri. I due giorni ad Abu Dhabi hanno confermato che Mosca è disposta a sedersi al tavolo senza abbandonare le proprie posizioni di partenza, usando i negoziati come strumento di legittimazione internazionale più che come percorso verso la pace."
-            },
-            {
-              "etichetta": "Chi ci guadagna",
-              "testo": "Una guerra prolungata in stallo favorisce l'industria della difesa, i fondi speculativi posizionati sui contractor e i Paesi mediatori del Golfo che acquistano influenza diplomatica. La prolungata incertezza spinge anche i Paesi europei ad aumentare le spese militari, un processo già in atto che beneficia i produttori di armamenti continentali. Chi perde sono i contribuenti europei, che finanziano gli aiuti, e la popolazione civile ucraina."
-            }
-          ],
-          "implicazioni": "Se Putin accettasse l'allargamento del tavolo, l'Europa acquisterebbe un ruolo formale nei negoziati che finora non aveva — con possibili implicazioni sulle condizioni di qualsiasi accordo futuro. In caso contrario, la frattura tra la strategia americana e quella europea si approfondirebbe, con ricadute sull'unità dell'alleanza occidentale e sulla continuità degli aiuti a Kiev. Resta aperta la questione di quali concessioni territoriali qualsiasi accordo potrebbe comportare per l'Ucraina.",
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Falsi allarmi bomba in 6.300 scuole: Meloni convoca le opposizioni, l'Italia si scopre fragile",
-          "slug": "allarmi-bomba-scuole-meloni-opposizioni-palazzo-chigi",
-          "tag": [
-            "cybersicurezza",
-            "scuole",
-            "meloni",
-            "attacco-ibrido"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Adnkronos",
-          "cerca_url": "https://www.google.com/search?q=allarmi+bomba+scuole+italiane+6000+Meloni+opposizioni+12+novembre+2026",
-          "post_x": "Una mail firmata «Mikhail Andropov» paralizza 6.300 scuole italiane. Meloni convoca le opposizioni, dà la colpa agli hacker e dice «nessun pericolo». Nel frattempo qualcuno sta già vendendo corsi di cybersecurity alle PA. 🇮🇹",
-          "post_sito": "Un'unica email anonima, partita da un profilo taiwanese e firmata con il nome di un ex capo del KGB, ha mandato in tilt circa 6.300 scuole italiane in un solo mattino — con minacce analoghe arrivate anche in Irlanda, Serbia e Ungheria. La presidente Meloni ha convocato d'urgenza le opposizioni a Palazzo Chigi, esibendo unità nazionale davanti a quello che ha definito «una strategia per creare il caos»; Salvini, nel frattempo, criticava da Rtl i presidi che tenevano le scuole chiuse anche senza nuovi allarmi — una piccola guerra di posizione all'interno della stessa maggioranza, utile a marcare il territorio più che a gestire l'emergenza. Il beneficio taciuto è lampante: una crisi di sicurezza percepita, anche se priva di pericoli reali, legittima ulteriori investimenti pubblici in cybersicurezza — settore dove i contractor privati attendono contratti da mesi. La distrazione utile funziona altrettanto bene: mentre le scuole venivano evacuate, il dibattito sulla manovra economica — e i dati Istat che segnalano tre milioni di famiglie penalizzate — passava in seconda pagina.",
-          "fatti": [
-            {
-              "testo": "Una email anonima ha raggiunto circa 6.300 scuole italiane con minacce di attentati, provocando evacuazioni in circa 1.100 istituti da Milano a Roma.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-12-novembre-2026/"
-            },
-            {
-              "testo": "Le minacce analoghe hanno raggiunto anche scuole in Irlanda, Serbia e Ungheria.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-12-novembre-2026/"
-            },
-            {
-              "testo": "La mail è stata attribuita a un profilo taiwanese e porta la firma di «Mikhail Andropov»; secondo La Stampa, sarebbe stata generata tramite intelligenza artificiale.",
-              "fonte": "Il Meridiano",
-              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/27911-la-rassegna-stampa-del-meridiano-giovedi-12-novembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070001.html"
-            },
-            {
-              "testo": "Meloni ha convocato per le 8:30 a Palazzo Chigi i leader delle opposizioni, tra cui Elly Schlein (prima ad essere ricevuta), per un vertice sulla sicurezza.",
-              "fonte": "Adnkronos",
-              "url": "https://www.adnkronos.com/cronaca/allarmi-bomba-scuole-news-12-novembre-diretta_5xsZY94sYma4VBshA3gzh"
-            }
-          ],
-          "incerto": [
-            "L'origine precisa dell'attacco e la matrice — criminale, hacker attivista o operazione di disinformazione su mandato statale — non è stata ancora confermata ufficialmente."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Sindacati e imprese firmano l'accordo sui salari dopo 18 ore di trattativa",
-          "slug": "accordo-sindacati-imprese-salari-contratti-cgil-confindustria-2026",
-          "tag": [
-            "salari",
-            "contratti",
-            "sindacati",
-            "relazioni-industriali"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / AGI",
-          "cerca_url": "https://www.google.com/search?q=accordo+sindacati+imprese+salari+contratti+Cgil+Confindustria+12+novembre+2026",
-          "post_x": "Cgil, Cisl, Uil e 13 associazioni datoriali firmano l'accordo «storico» sui salari dopo 18 ore di trattativa. Storico, sì. Come i rinnovi contrattuali che vengono rinviati da anni mentre l'inflazione ha già mangiato il potere d'acquisto.",
-          "post_sito": "All'alba del 12 novembre, dopo una maratona negoziale di quasi diciotto ore in viale dell'Astronomia, Cgil, Cisl, Uil e tredici associazioni datoriali — da Confindustria a Confcommercio, dagli artigiani alle cooperative — hanno siglato un'ipotesi di accordo quadro su salari, rappresentanza e rinnovi contrattuali. La ministra Calderone lo ha subito battezzato «accordo storico». Il coro compatto dei consensi dovrebbe però indurre qualche prudenza: si tratta ancora di una «preintesa», e le nuove regole sui rinnovi si applicheranno solo ai contratti che scadranno dopo il 1° luglio 2027. Nel frattempo, i dati Eurostat confermano che gli stipendi italiani continuano a scivolare nella classifica europea, e Istat calcola che la manovra in discussione penalizzerà circa tre milioni di famiglie con redditi tra 35.000 e 50.000 euro. L'accordo punta a contrastare i «contratti pirata» — che abbassano paghe e diritti — attraverso la misurazione della rappresentatività, ma la sua efficacia concreta dipenderà dall'implementazione, terreno su cui accordi analoghi del passato (dal Patto di Palazzo Chigi del 1993 in poi) hanno spesso deluso.",
-          "fatti": [
-            {
-              "testo": "Cgil, Cisl, Uil e tredici associazioni datoriali, tra cui Confindustria e Confcommercio, hanno siglato nella mattinata del 12 novembre un'ipotesi di accordo quadro su rappresentanza, assetti contrattuali e salari, al termine di una trattativa durata quasi diciotto ore.",
-              "fonte": "ANSA",
-              "url": "https://ansa.it/sito/notizie/topnews/2026/11/12/imprese-sindacati-siglata-lintesa-su-rappresentanza-e-contratti_4026ec75-1d1c-4408-aae0-37105f2b1b40.html"
-            },
-            {
-              "testo": "La ministra del Lavoro Marina Calderone ha definito l'intesa «un accordo storico, che dimostra il valore del dialogo tra le parti sociali».",
-              "fonte": "ANSA",
-              "url": "https://ansa.it/sito/notizie/topnews/2026/11/12/calderone-intesa-sindacati-imprese-un-accordo-storico_c5e0fe3c-4fa4-460b-84b6-51b44e2b8e2a.html"
-            },
-            {
-              "testo": "Le nuove regole sui rinnovi contrattuali si applicheranno ai contratti che scadranno dopo il 1° luglio 2027.",
-              "fonte": "Askanews",
-              "url": "https://askanews.it/2026/11/12/lavoro-raggiunto-accordo-tra-imprese-e-sindacati-su-salari-rappresentanza-e-contratti/"
-            },
-            {
-              "testo": "L'accordo prevede criteri per misurare e certificare la rappresentatività delle sigle sindacali e datoriali, con l'obiettivo di contrastare i contratti pirata.",
-              "fonte": "AGI",
-              "url": "https://www.agi.it/economia/news/2026-11-12/salari-contratti-accordo-cgil-cisl-uil-imprese-39991061/"
-            }
-          ],
-          "incerto": [
-            "Le modalità concrete di implementazione dell'accordo e la sua efficacia nel ridurre i contratti pirata non sono ancora verificabili.",
-            "Non è confermato se e quando il governo recepirebbe formalmente l'accordo, come richiesto dai sindacati."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Mondiali di tiro a volo a Doha: Rossi e Sessa al comando nel trap femminile",
-          "slug": "mondiali-tiro-a-volo-doha-rossi-sessa-trap-femminile",
-          "tag": [
-            "tiro-a-volo",
-            "mondiali",
-            "jessica-rossi",
-            "doha"
-          ],
-          "evidenza": false,
-          "fonte": "Sportface.it / OA Sport",
-          "cerca_url": "https://www.google.com/search?q=Mondiali+tiro+a+volo+Doha+2026+trap+femminile+Rossi+Sessa+finale",
-          "post_x": "Ai Mondiali di tiro a volo di Doha, Jessica Rossi ed Erica Sessa guidano le qualificazioni nel trap femminile con 95/100. Mentre tutti guardano San Siro, le azzurre prendono la mira. Due stili di invisibilità a confronto.",
-          "post_sito": "Mentre la stampa sportiva italiana concentra tutte le prime pagine su Italia-Francia di Nations League a San Siro, ai Mondiali di tiro a volo di Doha, in Qatar, Jessica Rossi ed Erica Sessa guidano le qualificazioni del trap femminile con 95 piattelli centrati su 100 — a pari merito con la portoricana Augusta Rose Campos-Martyn. A squadre, le azzurre hanno già messo sei piattelli di vantaggio sulla Turchia. Nessuna diretta tv garantita, copertura stampa minima. Il tiro a volo è una delle discipline dove l'Italia ha storicamente eccellenza mondiale — Jessica Rossi è campionessa olimpica — ma la macchina dell'attenzione mediatica si accende solo per il calcio, lasciando che discipline con reale competitività internazionale restino invisibili ai più. La finale del trap maschile si disputerà oggi con diretta streaming sul canale YouTube ISSF, accessibile gratuitamente.",
-          "fatti": [
-            {
-              "testo": "Ai Mondiali di tiro a volo di Doha, Jessica Rossi ed Erica Sessa guidano le qualificazioni del trap femminile con 95 centri su 100, in coabitazione con la portoricana Augusta Rose Campos-Martyn.",
-              "fonte": "Sportface.it",
-              "url": "https://www.sportface.it/tav/mondiali-tiro-a-volo-doha-2026-trap-rossi-sessa-100-piattelli/2831787"
-            },
-            {
-              "testo": "A squadre, l'Italia è al comando con sei piattelli di vantaggio sulla Turchia nel trap femminile.",
-              "fonte": "Sportface.it",
-              "url": "https://www.sportface.it/tav/mondiali-tiro-a-volo-doha-2026-trap-rossi-sessa-100-piattelli/2831787"
-            },
-            {
-              "testo": "La finale del trap maschile ai Mondiali di Doha è trasmessa in diretta streaming sul canale YouTube ISSF.",
-              "fonte": "OA Sport",
-              "url": "https://www.oasport.it/2026/11/sport-in-tv-oggi-giovedi-12-novembre-orari-e-programma-completo-come-vedere-gli-eventi-in-streaming-2/amp/"
-            }
-          ],
-          "incerto": [
-            "I risultati definitivi delle finali del trap maschile e femminile ai Mondiali di Doha del 12 novembre non erano ancora disponibili al momento della redazione."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Strage di Viareggio: Moretti ai domiciliari dopo 4 mesi, le famiglie delle vittime: «Per noi ergastolo da 17 anni»",
-          "slug": "strage-viareggio-moretti-domiciliari-quattro-mesi-carcere",
-          "tag": [
-            "viareggio",
-            "moretti",
-            "ferrovie",
-            "giustizia"
-          ],
-          "evidenza": false,
-          "fonte": "Il Fatto Quotidiano / ANSA",
-          "cerca_url": "https://www.google.com/search?q=Mauro+Moretti+domiciliari+strage+Viareggio+2026",
-          "post_x": "Mauro Moretti, condannato a 5 anni per la strage di Viareggio (32 morti), è ai domiciliari dopo 4 mesi. Motivazione: ha perso 15 chili. I familiari delle vittime aspettano giustizia da 17 anni. Il conto, come sempre, non torna.",
-          "post_sito": "Mauro Moretti, ex amministratore delegato di Ferrovie dello Stato, ha lasciato il carcere di Orvieto il 3 novembre — dopo appena quattro mesi di detenzione — per scontare nella sua abitazione di Roma i cinque anni di condanna definitiva per la strage ferroviaria di Viareggio del 29 giugno 2009, in cui morirono 32 persone e oltre 100 rimasero ferite. Il Tribunale di sorveglianza di Perugia ha accolto le istanze della difesa, motivando la decisione con le condizioni di salute: secondo l'avvocata, Moretti «ha perso 15 chili ed è molto deperito». La causa strutturale rimossa dalla narrazione dominante è quella che si ripete ogni volta: le responsabilità sistemiche — la gestione della sicurezza ferroviaria, le carenze manutentive sui carri cisterna, il modello di governance delle Ferrovie — erano collettive e diffuse, ma sono state condensate su singoli imputati da un processo durato diciassette anni. Il risultato è una pena definitiva di cinque anni, quattro dei quali già scontati fuori dal carcere prima della sentenza, e ora la conversione in domiciliari dopo quattro mesi. Per i familiari delle vittime — che dal 2009 portano avanti la loro battaglia — il dolore, come ha detto Daniela Rombi, «non andrà mai in prescrizione».",
-          "fatti": [
-            {
-              "testo": "Mauro Moretti, condannato a cinque anni per disastro ferroviario colposo in relazione alla strage di Viareggio del 29 giugno 2009 (32 vittime), ha lasciato il carcere di Orvieto il 3 novembre 2026 per scontare la pena ai domiciliari a Roma.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/11/strage-di-viareggio-moretti-esce-dal-carcere-scontera-la-condanna-a-casa_18081359-f478-46ae-82c6-bff622bb5011.html"
-            },
-            {
-              "testo": "Il Tribunale di sorveglianza di Perugia ha accolto le richieste della difesa motivando la scarcerazione con esigenze di tutela della salute: secondo l'avvocata, Moretti ha perso 15 chili.",
-              "fonte": "Leggo.it",
-              "url": "https://www.leggo.it/italia/cronache/11_novembre_2026_mauro_moretti_domiciliari_dimagrito_deperito-9883267.html"
-            },
-            {
-              "testo": "La Corte di Cassazione aveva reso definitiva la condanna di Moretti il 25 giugno 2026, quasi diciassette anni dopo la strage.",
-              "fonte": "L'Indipendente",
-              "url": "https://lindipendente.online/2026/11/12/strage-di-viareggio-moretti-scarcerato-dopo-4-mesi-perche-e-molto-dimagrito"
-            }
-          ],
-          "incerto": [],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Progetto MERMOZ: rilevate firme biomolecolari della vita a 2 km di distanza",
-          "slug": "progetto-mermoz-biofirme-vita-distanza-ricerca-extraterrestre",
-          "tag": [
-            "astrobiologia",
-            "biofirme",
-            "vita-extraterrestre",
-            "MERMOZ"
-          ],
-          "evidenza": false,
-          "fonte": "Passione Astronomia / Università di Berna",
-          "cerca_url": "https://www.google.com/search?q=progetto+MERMOZ+biofirme+vita+universo+2026",
-          "post_x": "Il progetto MERMOZ rileva firme biomolecolari della vita a 2 km di distanza su una piattaforma mobile. Meraviglia scientifica. Prossimo step: dalla ISS verso la Terra. Intanto si cerca chi finanzia la cosa — perché in scienza ogni grande annuncio ha un portafoglio dietro.",
-          "post_sito": "Un team di scienziati, con riferimento all'Università di Berna, ha annunciato nell'ambito del progetto MERMOZ di essere riuscito a rilevare firme biomolecolari — tecnicamente la «polarizzazione circolare» causata dall'omochiralità della materia biologica — da una distanza di 2 chilometri e a 70 km/h su una piattaforma mobile. Solo quattro anni fa lo stesso tipo di rilevamento richiedeva una distanza di 20 centimetri e diversi minuti di osservazione fissa. Il prossimo step, secondo i ricercatori, sarà eseguire misurazioni analoghe dalla Stazione Spaziale Internazionale guardando la Terra, per valutare la rilevabilità delle biofirme su scala planetaria. La tecnologia è presentata come potenzialmente utile alla ricerca di vita extraterrestre. Vale la domanda che ogni buona notizia scientifica impone: chi finanzia il progetto MERMOZ, e quali applicazioni militari o di sorveglianza ambientale — oltre a quelle astrofisiche — potrebbe avere una tecnologia in grado di riconoscere materia vivente a distanza e in movimento? La fonte primaria disponibile cita l'Università di Berna; lo studio pubblicato non è stato rintracciato direttamente nella ricerca, quindi il dato andrebbe verificato sulla pubblicazione originale prima di considerarlo definitivo.",
-          "fatti": [
-            {
-              "testo": "Nell'ambito del progetto MERMOZ, un team di scienziati è riuscito a rilevare firme biomolecolari (polarizzazione circolare) da una distanza di 2 chilometri e a una velocità di 70 km/h su una piattaforma mobile.",
-              "fonte": "Passione Astronomia",
-              "url": "https://www.passioneastronomia.it/vita-nelluniverso-lultima-scoperta-degli-scienziati/"
-            },
-            {
-              "testo": "Il prossimo passo del progetto prevede rilevamenti simili dalla Stazione Spaziale Internazionale, per valutare la rilevabilità delle biofirme su scala planetaria.",
-              "fonte": "Passione Astronomia",
-              "url": "https://www.passioneastronomia.it/vita-nelluniverso-lultima-scoperta-degli-scienziati/"
-            }
-          ],
-          "incerto": [
-            "Lo studio pubblicato sul progetto MERMOZ non è stato rintracciato direttamente nella ricerca disponibile; i dati riportati provengono da un articolo di divulgazione che cita l'Università di Berna come riferimento.",
-            "Le applicazioni concrete della tecnologia e i soggetti finanziatori del progetto non sono specificati nelle fonti disponibili."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Il CdA di Nvidia si riunisce per decidere se cacciare Jensen Huang: spia cinese, relazione con una dipendente e crollo in Borsa",
-          "slug": "nvidia-jensen-huang-cda-rimozione-spia-cinese-alice-huang",
-          "tag": [
-            "nvidia",
-            "jensen-huang",
-            "intelligenza-artificiale",
-            "sicurezza-nazionale"
-          ],
-          "evidenza": false,
-          "fonte": "Il Sole 24 Ore / Forbes Italia / Open",
-          "cerca_url": "https://www.google.com/search?q=Nvidia+Jensen+Huang+CDA+rimozione+licenziamento+spia+cinese+12+novembre+2026",
-          "post_x": "Il CdA di Nvidia si riunisce per cacciare Jensen Huang: relazione con presunta spia cinese, seconda tresca con una dipendente, titolo -8% after hours. L'uomo che ha costruito il cervello dell'AI mondiale rischia di essere scaricato per gossip di lusso. Chi ci guadagna? Chiedetelo a chi vende i chip rivali.",
-          "post_sito": "Il consiglio di amministrazione di Nvidia — il gruppo da circa 4.200 miliardi di dollari di capitalizzazione che produce i chip su cui gira quasi tutta l'intelligenza artificiale mondiale — si è riunito d'urgenza per discutere la rimozione del cofondatore e CEO Jensen Huang. Il casus belli formale: una seconda relazione extraconiugale, questa volta con Kimberly Powell, vicepresidente Sanità di Nvidia e sua dipendente diretta, emersa dopo lo scandalo della presunta spia cinese Alice Huang (ora, secondo le fonti, a Pechino). Il titolo ha perso oltre l'8% nelle contrattazioni after-hours, trascinando i listini asiatici. Mandante invisibile della narrazione: chi trae vantaggio dalla caduta di Huang? I concorrenti nel settore chip — AMD, Intel, i nuovi produttori cinesi che aspettavano solo una crepa nell'egemonia Nvidia — e chiunque voglia rinegoziare le condizioni di fornitura dei chip AI. Trump lo difende, il senatore repubblicano Kevin Cramer ne chiede le dimissioni, i democratici chiedono la conservazione di tutti i documenti sulle esportazioni verso la Cina: lo scandalo privato è diventato una questione di sicurezza nazionale americana nel mezzo della guerra tecnologica con Pechino. Al mattino del 12 novembre, nessuna decisione definitiva era stata pubblicamente confermata.",
-          "fatti": [
-            {
-              "testo": "Il consiglio di amministrazione di Nvidia si è riunito d'urgenza per discutere la possibile rimozione del CEO Jensen Huang, secondo indiscrezioni del Wall Street Journal riportate da più testate.",
-              "fonte": "Il Sole 24 Ore",
-              "url": "https://www.ilsole24ore.com/art/nvidia-cda-discute-cacciata-jensen-huang-AJsvZbDC"
-            },
-            {
-              "testo": "Le azioni di Nvidia sono crollate di oltre l'8% nelle contrattazioni after-hours dopo le indiscrezioni sulla possibile rimozione di Huang.",
-              "fonte": "Forbes Italia",
-              "url": "https://forbes.it/2026/11/12/crollano-le-azioni-di-nvidia-il-cda-si-prepara-a-rimuovere-il-ceo-jensen-huang"
-            },
-            {
-              "testo": "Al mattino del 12 novembre nessuna decisione definitiva era stata pubblicamente confermata dal CdA di Nvidia.",
-              "fonte": "Open Online",
-              "url": "https://www.open.online/2026/11/12/alice-huang-cina-pechino-jensen-huang-cda-nvidia/"
-            },
-            {
-              "testo": "Il senatore repubblicano Kevin Cramer ha chiesto le dimissioni di Huang, mentre i democratici Elizabeth Warren e Chris Coons hanno chiesto all'Amministrazione di conservare tutti i documenti sulle esportazioni di chip Nvidia verso la Cina.",
-              "fonte": "Focus America",
-              "url": "https://focusamerica.it/la-rassegna-stampa-di-giovedi-12-novembre-2026/"
-            }
-          ],
-          "incerto": [
-            "Al momento della pubblicazione, non è stato confermato se il CdA abbia già deliberato la rimozione di Huang o quale sia l'esito formale della riunione.",
-            "Le accuse di spionaggio nei confronti di Alice Huang, definita presunta spia per la Cina, restano da dimostrare in sede giudiziaria."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Smartwatch e tracker al primo posto nel fitness 2027: l'industria che vende l'ansia di misurarsi",
-          "slug": "fitness-trend-2027-smartwatch-tracker-acsm-survey",
-          "tag": [
-            "fitness",
-            "wearable",
-            "wellness-industry",
-            "tecnologia"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / American College of Sports Medicine",
-          "cerca_url": "https://www.google.com/search?q=trend+fitness+2027+ACSM+smartwatch+tracker+survey",
-          "post_x": "Il report ACSM incorona per la decima volta smartwatch e tracker come trend fitness n°1 del 2027. Non sono mai usciti dal podio dal 2016. Coincidenza: sono anche i prodotti più venduti. Chi ci guadagna? Apple, Garmin, Fitbit, Samsung. Chi paga? Tu, ogni anno con il modello nuovo.",
-          "post_sito": "Il Worldwide Survey of Fitness Trends 2027 dell'American College of Sports Medicine (ACSM), condotto in 16 paesi Europa inclusa e pubblicato sull'Health & Fitness Journal, incorona per la decima volta dal 2016 i dispositivi tecnologici — smartwatch, tracker, sensori per battito cardiaco, sonno e recupero — come principale trend del fitness mondiale. Al secondo posto i programmi per gli over 65, al quinto l'allenamento di forza. Il beneficio taciuto è geometricamente trasparente: l'ACSM pubblica una survey, i media la rilanciano, i consumatori comprano dispositivi di cui spesso non leggono nemmeno i dati. I produttori di wearable — Apple, Garmin, Fitbit, Samsung, e una costellazione di marchi minori — vedono confermata la propria posizione dominante da un'istituzione accademica. Nessuno chiede quanti utenti di tracker migliorano davvero la propria salute rispetto a chi fa movimento senza monitoraggio digitale — domanda che la letteratura scientifica ha già cominciato a porre, con risposte non sempre favorevoli all'industria.",
-          "fatti": [
-            {
-              "testo": "Il Worldwide Survey of Fitness Trends 2027 dell'American College of Sports Medicine (ACSM), condotto in 16 paesi, ha collocato smartwatch e tracker al primo posto per la decima volta dal 2016.",
-              "fonte": "ANSA",
-              "url": "https://ansa.it/canale_lifestyle/notizie/beauty_fitness/2026/11/11/trend-del-fitness-nel-2027-vincono-la-tecnologia-e-i-corsi-per-la-terza_7c628532-719c-42b4-8684-90df148e8d4b.html"
-            },
-            {
-              "testo": "I programmi specifici per gli over 65 sono al secondo posto nella classifica ACSM, progettati per migliorare qualità della vita e prevenire le cadute.",
-              "fonte": "ANSA",
-              "url": "https://ansa.it/canale_lifestyle/notizie/beauty_fitness/2026/11/11/trend-del-fitness-nel-2027-vincono-la-tecnologia-e-i-corsi-per-la-terza_7c628532-719c-42b4-8684-90df148e8d4b.html"
-            }
-          ],
-          "incerto": [
-            "La survey ACSM misura le preferenze dichiarate dai professionisti del fitness, non l'efficacia dei dispositivi sui risultati di salute degli utenti finali."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Guida Michelin Italia 2027: le stelle si svelano a Piacenza, terzo anno di fila in Emilia-Romagna",
-          "slug": "guida-michelin-italia-2027-piacenza-nuove-stelle",
-          "tag": [
-            "michelin",
-            "ristorazione",
-            "emilia-romagna",
-            "food-valley"
-          ],
-          "evidenza": false,
-          "fonte": "Scatti di Gusto / Quotidiano Piacenza",
-          "cerca_url": "https://www.google.com/search?q=Guida+Michelin+Italia+2027+Piacenza+12+novembre+2026+nuove+stelle",
-          "post_x": "Stasera al Teatro Municipale di Piacenza si svelano le stelle Michelin 2027. Terzo anno di fila in Emilia-Romagna. Michelin — che produce pneumatici — decide chi cucina bene in Italia. Nessuno trova strano questo. Tutti in coda per la Rossa.",
-          "post_sito": "Al Teatro Municipale di Piacenza, oggi 12 novembre, va in scena la cerimonia di presentazione della Guida Michelin Italia 2027 — 72ª edizione della «Rossa» — con l'annuncio delle nuove stelle, delle Stelle Verdi per la sostenibilità e dei premi speciali. È il terzo anno consecutivo che la cerimonia si tiene in Emilia-Romagna, dopo Modena e Parma: la Regione ha stretto un sodalizio con Michelin che vale milioni in promozione turistica e visibilità internazionale. Il mandante invisibile è la questione che nessuno pone mai abbastanza: una multinazionale francese produttrice di pneumatici — che ha inventato la guida gastronomica un secolo fa per far circolare più auto e consumare più gomme — continua a essere l'arbitro assoluto dell'eccellenza culinaria mondiale. I ristoratori italiani dipendono da giudici anonimi, non rendicontabili, che operano secondo criteri opachi. Chi ci guadagna: l'Emilia-Romagna ottiene visibilità globale, Michelin rafforza il proprio brand ben oltre il settore automotive, e i ristoranti stellati possono alzare i prezzi del menù con la benedizione della Rossa. La cerimonia è trasmessa in diretta streaming gratuita su YouTube e Facebook di Michelin Guide.",
-          "fatti": [
-            {
-              "testo": "La cerimonia di presentazione della Guida Michelin Italia 2027 (72ª edizione) si tiene il 12 novembre 2026 al Teatro Municipale di Piacenza.",
-              "fonte": "Scatti di Gusto",
-              "url": "https://www.scattidigusto.it/guida-michelin-2027-le-nuove-stelle-a-piacenza-il-12-novembre"
-            },
-            {
-              "testo": "È il terzo anno consecutivo che la cerimonia si svolge in Emilia-Romagna, dopo le edizioni di Modena e Parma.",
-              "fonte": "Cronache di Gusto",
-              "url": "https://www.cronachedigusto.it/scenari/sara-presentata-il-12-novembre-a-piacenza-la-guida-michelin-italia-2027/"
-            },
-            {
-              "testo": "La cerimonia è trasmessa in diretta streaming gratuita sul canale YouTube Michelin Guide e sulla pagina Facebook Michelin Italia.",
-              "fonte": "Quotidiano Piacenza",
-              "url": "https://quotidianopiacenza.online/la-guida-michelin-italia-2027-torna-municipale-piacenza/"
-            }
-          ],
-          "incerto": [
-            "I nomi dei nuovi ristoranti stellati non erano stati resi pubblici prima della cerimonia serale del 12 novembre."
-          ],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 127,
-        "fatti_proposti": 29,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-11T08:21:55.179165+00:00"
+  "ultimo_aggiornamento": "2026-12-12T08:21:08.195447+00:00"
 }
