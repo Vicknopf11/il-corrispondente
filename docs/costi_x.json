@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-12",
+      "slug": "snowboardcross-coppa-mondo-cervinia-ferrari-rezzoli",
+      "categoria": "Sport",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-12",
       "slug": "italia-quarta-ocse-pressione-fiscale-43-pil",
       "categoria": "Economia",
       "evidenza": false,
