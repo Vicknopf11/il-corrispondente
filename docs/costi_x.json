@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-13",
+      "slug": "omicidio-riccardo-argint-milano-via-dezza-spaccio",
+      "categoria": "Cronaca",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-13",
       "slug": "italia-under-17-finale-mondiale-spagna-qatar-2026",
       "categoria": "Sport",
       "evidenza": false,
