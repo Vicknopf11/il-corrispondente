@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-13",
+      "slug": "avengers-doomsday-dune-3-cinema-16-dicembre-2026",
+      "categoria": "Cultura",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-13",
       "slug": "creatina-over-60-forza-muscolare-revisione-2026",
       "categoria": "Wellness",
       "evidenza": false,
