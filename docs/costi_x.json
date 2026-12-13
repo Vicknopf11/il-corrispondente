@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-13",
+      "slug": "creatina-over-60-forza-muscolare-revisione-2026",
+      "categoria": "Wellness",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-13",
       "slug": "anthropic-studio-ai-supera-umani-2028",
       "categoria": "AI",
       "evidenza": false,
