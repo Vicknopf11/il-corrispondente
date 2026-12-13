@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-13",
+      "slug": "g20-miami-zelensky-escluso-lavrov-invitato-trump",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-12",
       "slug": "sanremo-2027-big-annuncio-de-martino-jalisse-annalisa-salmo",
       "categoria": "Cultura",
