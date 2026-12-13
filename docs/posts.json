@@ -1,6 +1,448 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-13",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "G20 Miami: Zelensky escluso, Lavrov invitato. Trump alza la voce",
+          "slug": "g20-miami-zelensky-escluso-lavrov-invitato-trump",
+          "tag": [
+            "ucraina",
+            "g20",
+            "trump",
+            "diplomazia"
+          ],
+          "evidenza": true,
+          "fonte": "Adnkronos / Financial Times / Axios",
+          "cerca_url": "https://www.google.com/search?q=G20+Miami+Trump+Zelensky+escluso+Lavrov+dicembre+2026",
+          "post_x": "Al G20 di Miami entra Lavrov, Zelensky resta fuori. Trump gli ha anche bloccato i Patriot. La logica è semplice: se non sei al tavolo, sei nel menu.",
+          "post_sito": "Al G20 di Miami, in programma il 14 e 15 dicembre nel resort di Trump a Doral, la Russia siede al tavolo con il ministro Lavrov, mentre l'Ucraina — che di quella guerra è protagonista — non è stata invitata. Trump ha risposto alla protesta di Zelensky che «il G20 si concentra sull'economia e l'IA, non sulla guerra». Nella telefonata di 50 minuti che ha preceduto il vertice, Trump avrebbe alzato la voce più volte contro il presidente ucraino, accusandolo di non voler la pace; secondo fonti ucraine, ha anche escluso ulteriori forniture di intercettori Patriot, richiesti da Zelensky per difendersi dai raid russi. Vale la pena ricordare chi guadagna da questo stallo: l'industria della difesa europea, che si sta riorganizzando proprio sull'onda del disimpegno americano, e la Russia, che ottiene visibilità diplomatica senza cedere un centimetro sul campo. La domanda che il coro mediatico non si pone è perché esattamente Zelensky dovrebbe accettare condizioni di pace decise in un resort di proprietà del mediatore.",
+          "fatti": [
+            {
+              "testo": "Trump ha confermato che Putin parteciperà al G20 di Miami in videoconferenza, mentre Zelensky non è stato invitato al vertice.",
+              "fonte": "Adnkronos",
+              "url": "https://vivicentro.it/ultime-notizie/g20-miami-trump-putin-partecipera-in-videoconferenza/"
+            },
+            {
+              "testo": "Secondo Axios, Trump ha alzato la voce più volte in una telefonata di 50 minuti con Zelensky, accusandolo di non voler porre fine alla guerra.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-12-dicembre-2026_4MUIj5eZdqzK6JC0HQKV4U"
+            },
+            {
+              "testo": "Gli Stati Uniti hanno fermato la fornitura di sistemi Patriot all'Ucraina; Trump preme per un accordo entro gennaio.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/internazionale/esteri/g20-miami-trump-meloni-bilaterale_4sv6biOPTjVVsuxCwhZA2w"
+            },
+            {
+              "testo": "Al G20 la delegazione russa sarà guidata dal ministro degli Esteri Sergei Lavrov; Trump ha annunciato un bilaterale con la presidente del Consiglio Giorgia Meloni.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/internazionale/esteri/g20-miami-trump-meloni-bilaterale_4sv6biOPTjVVsuxCwhZA2w"
+            },
+            {
+              "testo": "Trump ha annunciato una doppia mini-tregua: cessate il fuoco a Capodanno e tra il 6 e l'8 gennaio per il Natale ortodosso.",
+              "fonte": "Adnkronos",
+              "url": "https://adnkronos.com/internazionale/esteri/ucraina-trump-zelensky-accordo-putin_2EiDUMcAva14IU6xaCZeMQ"
+            }
+          ],
+          "incerto": [
+            "Se la tregua natalizia annunciata da Trump si tradurrà in una sospensione effettiva delle operazioni militari da parte russa.",
+            "Se e quando riprenderanno le forniture di sistemi Patriot all'Ucraina."
+          ],
+          "meccanismi": [
+            "mandante invisibile",
+            "doppio standard"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La posizione di Washington",
+              "testo": "L'amministrazione Trump sostiene che l'Ucraina non è stata invitata al G20 perché non ne è membro, a differenza della Russia che è uno dei fondatori del forum. Trump ritiene che il vertice debba concentrarsi su economia, energia e intelligenza artificiale, non sulla guerra. La Casa Bianca considera la gestione del negoziato una prerogativa americana, da condurre attraverso canali bilaterali diretti con Mosca e Kiev, senza trasformare il G20 in un'arena di confronto tra le parti belligeranti. L'obiettivo dichiarato è chiudere il conflitto entro l'inizio del nuovo anno parlamentare a guida repubblicana."
+            },
+            {
+              "etichetta": "La posizione di Kiev",
+              "testo": "Zelensky ha denunciato il mancato invito come una scelta politica che indebolisce la posizione ucraina. Il presidente ha rinnovato la richiesta di sistemi Patriot, sostenendo che i ritardi nelle consegne — spiegati da Washington con priorità in Medio Oriente — mettono a rischio la difesa aerea del paese. Zelensky ha accolto l'ipotesi di tregue natalizie, ma ha condizionato qualsiasi accordo di pace a garanzie di sicurezza concrete, non ancora definite. Ha inoltre invitato Trump a recarsi in Ucraina per verificare di persona la situazione."
+            },
+            {
+              "etichetta": "La preoccupazione degli alleati europei",
+              "testo": "Un sondaggio della Körber Foundation indica che il 53% dei tedeschi è contrario alla prosecuzione delle forniture di armi a Kiev. Il premier britannico Andy Burnham ha dichiarato che nessuna delle parti sta vincendo il conflitto e ha annunciato l'intenzione di affrontare il tema della de-escalation al G20. Gli stati baltici stanno nel frattempo erigendo barriere anticarro ai confini con la Russia, con un conseguente boom dell'industria bellica locale. Il nodo per l'Europa resta la dipendenza dall'iniziativa americana in un negoziato di cui non controlla né i tempi né le condizioni."
+            },
+            {
+              "etichetta": "Il nodo della sede",
+              "testo": "Il G20 si tiene nel resort Trump National Doral Miami, di proprietà del presidente americano. Diversi osservatori hanno sollevato la questione del conflitto di interessi implicito nell'ospitare un vertice geopolitico di questa portata in una struttura commerciale del presidente-mediatore. La scelta della sede e degli invitati — Russia presente, Ucraina assente — compone un quadro che diversi analisti leggono come una pressione diplomatica strutturale su Kiev, indipendentemente dal contenuto dei colloqui."
+            }
+          ],
+          "implicazioni": "Se Trump riuscisse a imporre una tregua entro gennaio, i termini di un eventuale accordo potrebbero consolidare i territori oggi sotto controllo russo, con conseguenze di lungo periodo sull'integrità territoriale ucraina. Il ridimensionamento del sostegno militare americano spingerebbe l'Europa a un riarmo accelerato e autonomo, con costi politici ed economici ancora difficili da quantificare. Per l'Ucraina, accettare condizioni senza garanzie internazionali credibili significherebbe esporre il paese a un conflitto rinnovato in condizioni peggiori.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Conte ad Atreju fa saltare il tavolo del campo largo sull'Ucraina",
+          "slug": "conte-atreju-campo-largo-ucraina-tavolo-saltato",
+          "tag": [
+            "m5s",
+            "pd",
+            "campo-largo",
+            "ucraina"
+          ],
+          "evidenza": false,
+          "fonte": "la Repubblica / Il Sole 24 Ore",
+          "cerca_url": "https://www.google.com/search?q=Conte+Atreju+tavolo+campo+largo+Ucraina+dicembre+2026",
+          "post_x": "Conte va ad Atreju — la festa di FdI — a dire no alle armi a Kiev, e il Pd sospende il tavolo del campo largo. L'opposizione si è riunita per litigare in casa del governo. Efficientissimi.",
+          "post_sito": "Giuseppe Conte ha scelto il palco di Atreju, la kermesse di Fratelli d'Italia, per ribadire il no del M5S agli aiuti militari all'Ucraina: «Oggi essere patrioti è dire stop alle armi a Kiev». Il risultato immediato è stato la sospensione del tavolo dei capigruppo sul programma del campo largo, con il Pd che ha dichiarato impossibile andare avanti. Vale la pena chiedersi a chi convenga questa rottura: Conte rafforza la sua identità di candidato pacifista alle primarie, che — parole sue — «penso di vincerle»; Fratelli d'Italia ottiene visibilità cedendo il proprio palco al principale rivale del Pd; e il centrosinistra rimane senza programma né primarie. Nel frattempo, il testo del programma comune viaggiava già con tredici giorni di ritardo. La domanda strutturale che nessuno si pone è se il «campo largo» sia mai stato un progetto politico o soltanto una coalizione di convenienze elettorali tenuta insieme dall'obiettivo di non perdere, prima ancora che da quello di governare.",
+          "fatti": [
+            {
+              "testo": "Conte ha confermato dal palco di Atreju il no del M5S agli aiuti militari a Kiev, interrompendo il confronto sul programma del centrosinistra.",
+              "fonte": "la Repubblica",
+              "url": "https://salernonotizie.it/2026/12/13/rassegna-stampa-del-13-dicembre-2026-a-cura-di-ernesto-pappalardo"
+            },
+            {
+              "testo": "Il Sole 24 Ore riferisce dello stop al tavolo dei capigruppo per il programma del campo largo, bloccato dal disaccordo sulle armi a Kiev.",
+              "fonte": "Il Sole 24 Ore",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/29261-la-rassegna-stampa-del-meridiano-domenica-13-dicembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070002.html"
+            },
+            {
+              "testo": "Conte ha dichiarato che intende correre alle primarie del centrosinistra: «Penso di vincerle».",
+              "fonte": "la Repubblica",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-13-dicembre-2026/"
+            },
+            {
+              "testo": "Francesco Boccia (Pd) ha ricordato il patto tra i leader: prima il programma unitario, poi le primarie.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-13-dicembre-2026/"
+            }
+          ],
+          "incerto": [
+            "Se e quando il tavolo del campo largo riprenderà i lavori e a quali condizioni.",
+            "Se Conte parteciperà effettivamente alle primarie del centrosinistra e con quale esito."
+          ],
+          "meccanismi": [
+            "distrazione utile",
+            "indignazione a costo zero"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Irpef -30% per i giovani under 30: la manovra punta sui neoassunti",
+          "slug": "irpef-sconto-30-percento-under-30-manovra-2027",
+          "tag": [
+            "fisco",
+            "manovra",
+            "giovani",
+            "lavoro"
+          ],
+          "evidenza": false,
+          "fonte": "Il Sole 24 Ore",
+          "cerca_url": "https://www.google.com/search?q=sconto+IRPEF+30+percento+under+30+manovra+2027",
+          "post_x": "Sconto Irpef del 30% per gli under 30 assunti a tempo indeterminato con reddito fino a 40mila euro. Ottimo: i precari, i partite IVA e chi supera la soglia ringraziano per il pensiero.",
+          "post_sito": "Il Sole 24 Ore apre sulla proposta di abbattimento del 30% dell'imponibile Irpef per i lavoratori under 30 assunti a tempo indeterminato nel 2026-2027, con reddito annuo non superiore a 40mila euro. Sulla carta è una misura per contrastare la fuga di cervelli e incentivare le assunzioni stabili. Nella pratica, esclude per definizione chi è già a tempo determinato, chi lavora in proprio, chi supera la soglia o chi è già stato assunto prima. L'industria che ci guadagna concretamente è quella dei professionisti della consulenza fiscale, che dovranno guidare imprese e lavoratori tra i requisiti di accesso. Vale anche la pena chiedersi se uno sgravio temporaneo (due anni) sia sufficiente a modificare comportamenti strutturali delle aziende nella gestione del personale, o se produca semplicemente un'accelerazione delle assunzioni nel biennio per poi tornare alla normalità — lasciando i giovani con un contratto e senza lo sgravio.",
+          "fatti": [
+            {
+              "testo": "L'imponibile Irpef scenderebbe del 30% per gli under 30 assunti a tempo indeterminato nel 2026 e nel 2027, con un reddito annuo fino a 40mila euro.",
+              "fonte": "Il Sole 24 Ore",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-13-dicembre-2026/"
+            },
+            {
+              "testo": "Le borse europee hanno chiuso la settimana in territorio negativo; a Milano hanno sofferto soprattutto i titoli bancari e tecnologici.",
+              "fonte": "Torresette News",
+              "url": "https://www.torresette.news/24-news/2026/12/13/rassegna-stampa-domenica-13-dicembre-2026-ucraina-tensioni-politiche-e-natale-nel-vesuviano"
+            },
+            {
+              "testo": "Milano Finanza segnala che i fondi Cerberus, Pollen Street ed Elliott mettono nel mirino la crisi di Bff e Banca Sistema.",
+              "fonte": "Il Meridiano",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/29266-la-rassegna-stampa-del-meridiano-domenica-13-dicembre-economia-e-sport-083001.html"
+            }
+          ],
+          "incerto": [
+            "Se la misura sarà approvata nella legge di Bilancio nella sua formulazione attuale o verrà modificata.",
+            "Se l'agevolazione genererà un reale effetto strutturale sulle assunzioni stabili o solo un'accelerazione temporanea."
+          ],
+          "meccanismi": [
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Italia Under 17 in finale mondiale contro la Spagna: prima volta nella storia",
+          "slug": "italia-under-17-finale-mondiale-spagna-qatar-2026",
+          "tag": [
+            "calcio-giovanile",
+            "under-17",
+            "mondiale",
+            "qatar"
+          ],
+          "evidenza": false,
+          "fonte": "Sky Sport / Il Messaggero",
+          "cerca_url": "https://www.google.com/search?q=Italia+Under+17+finale+mondiale+Spagna+13+dicembre+2026",
+          "post_x": "Italia U17 in finale mondiale contro la Spagna, oggi alle 17, in chiaro su Rai 2. Prima volta nella storia. Mentre la Serie A celebra se stessa, i ragazzi vanno a giocarsi il mondo. Con buona pace dei procuratori.",
+          "post_sito": "Oggi alle 17 italiane, all'Ahmad Bin Ali Stadium di Al Rayyan in Qatar, gli azzurrini di Daniele Franceschini affrontano la Spagna nella finale del Mondiale Under 17: per l'Italia è la prima finale nella storia della competizione. Il cammino è stato netto: primo nel girone a punteggio pieno, poi Belgio, Brasile (ai rigori), Francia 3-0 in semifinale con gol di Croci e doppietta di Landi. La Spagna — alla quinta finale e ancora senza titolo — arriva dalla vittoria ai rigori sul Senegal. La partita è trasmessa in chiaro su Rai 2 e in streaming su RaiPlay, senza abbonamenti. Il dato che il dibattito calcistico italiano fatica ad affrontare è quello che emerge da questa stessa finale: i talenti azzurrini esistono e vincono, ma nella Serie A le opportunità per i giovani restano pochissime. La finale mondiale è anche una domanda imbarazzante rivolta alla A degli stranieri e dei senatori intoccabili.",
+          "fatti": [
+            {
+              "testo": "La finale Italia-Spagna del Mondiale Under 17 2026 si disputa il 13 dicembre alle 17 italiane all'Ahmad Bin Ali Stadium di Al Rayyan, in Qatar.",
+              "fonte": "Sky Sport",
+              "url": "https://sport.sky.it/calcio/mondiali/2026/12/12/mondiali-under-17-2026-tabellone-calendario-italia"
+            },
+            {
+              "testo": "L'Italia ha raggiunto la finale per la prima volta nella storia, dopo aver battuto la Francia 3-0 in semifinale con reti di Croci e doppietta di Landi.",
+              "fonte": "Stadiosport",
+              "url": "https://www.stadiosport.it/italia-under-17-finale-mondiale-francia-3-0-spagna-371276/"
+            },
+            {
+              "testo": "La Spagna è alla quinta finale del Mondiale Under 17 e non ha mai vinto il titolo; l'Italia è campione d'Europa Under 17 in carica.",
+              "fonte": "Il Messaggero",
+              "url": "https://www.ilmessaggero.it/video/sport/finale_under_17_italia_spagna_diretta_gratis_streaming-9946615.html"
+            },
+            {
+              "testo": "La partita sarà trasmessa in diretta in chiaro su Rai 2 e in live streaming su RaiPlay.",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/sport/calcio/quando-e-dove-si-gioca-italia-spagna-u17-in-finale-ai-mondiali-data-e-orario-della-partita-decisiva/"
+            }
+          ],
+          "incerto": [
+            "Il risultato della finale, che si disputa oggi."
+          ],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Omicidio di Riccardo Argint a Milano: fermato un 21enne, si indaga sul giro dello spaccio",
+          "slug": "omicidio-riccardo-argint-milano-via-dezza-spaccio",
+          "tag": [
+            "milano",
+            "omicidio",
+            "criminalita-giovanile",
+            "indagini"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / Il Giorno / TGCom24",
+          "cerca_url": "https://www.google.com/search?q=omicidio+Riccardo+Argint+Milano+via+Dezza+dicembre+2026",
+          "post_x": "Riccardo Argint, 16 anni, ucciso a coltellate nel parchetto di via Dezza a Milano. Fermato un 21enne. I politici si sono già espressi tutti. Il parchetto non ha ancora i lampioni.",
+          "post_sito": "Riccardo Argint, sedici anni, ex promessa delle giovanili del Milan, è stato accoltellato al torace la sera dell'8 dicembre nel parchetto di via Dezza, nella zona Washington di Milano, e morto all'ospedale Fatebenefratelli. Per il suo omicidio è stato fermato David Gatti, 21 anni, che avrebbe confessato: «L'ho accoltellato io». Secondo le indagini dei carabinieri, l'incontro sarebbe avvenuto per questioni legate allo spaccio che si svolge tra le panchine di quel parco; il complice di Gatti è stato arrestato nei giorni successivi. La reazione politica è stata, come di consueto, immediata e bipartisan: dichiarazioni di orrore, appelli alla sicurezza, promesse di pugno duro. Meno discussa è la causa strutturale: un parco senza sorveglianza adeguata, in un quartiere dove residenti segnalano da tempo la presenza di bande. Non esiste un assassino nato tale: esistono contesti che la politica urbana può scegliere di presidiare o di ignorare.",
+          "fatti": [
+            {
+              "testo": "Riccardo Argint, 16 anni, è stato trovato gravemente ferito il 8 dicembre 2026 nel parco di via Dezza a Milano ed è morto all'ospedale Fatebenefratelli.",
+              "fonte": "TGCom24",
+              "url": "https://www.tgcom24.mediaset.it/cronaca/milano-16enne-riccardo-argint-ucciso-coltellate-centro_119919564-202602k.shtml"
+            },
+            {
+              "testo": "David Gatti, 21 anni, è stato fermato per l'omicidio e avrebbe confessato; la Procura di Milano ha aperto un fascicolo per omicidio.",
+              "fonte": "MilanoToday",
+              "url": "https://www.milanotoday.it/cronaca/omicidio/chi-sono-ragazzi-riccardo-argint-2026.html"
+            },
+            {
+              "testo": "Secondo le indagini, tra Argint e Gatti ci sarebbe stato un incontro per risolvere una questione legata allo spaccio nel parchetto.",
+              "fonte": "MilanoToday",
+              "url": "https://www.milanotoday.it/cronaca/omicidio/chi-sono-ragazzi-riccardo-argint-2026.html"
+            },
+            {
+              "testo": "Il 13 dicembre i giornali riportano il fermo anche del complice del killer.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/13/prime-pagine-quotidiani-oggi-13-dicembre"
+            }
+          ],
+          "incerto": [
+            "L'eventuale coinvolgimento di altri soggetti nella vicenda, oggetto di indagine in corso."
+          ],
+          "meccanismi": [
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Nella notte le Geminidi: fino a 50 meteore l'ora, e un asteroide a 226mila km",
+          "slug": "geminidi-2026-picco-notte-13-14-dicembre-asteroide-xt4",
+          "tag": [
+            "astronomia",
+            "geminidi",
+            "asteroide",
+            "nasa"
+          ],
+          "evidenza": false,
+          "fonte": "Fanpage / GiornaleTecnologico / Meteoweb",
+          "cerca_url": "https://www.google.com/search?q=Geminidi+2026+picco+13+dicembre+asteroide+XT4",
+          "post_x": "Stanotte picco delle Geminidi: fino a 50 meteore l'ora. E un asteroide grande come una casa passerà a 226.000 km. La Terra dice: tutto nella norma. Dicembre è così.",
+          "post_sito": "La notte tra il 13 e il 14 dicembre è il momento di massima intensità delle Geminidi 2026: secondo le previsioni della NASA, in condizioni favorevoli si potranno osservare fino a 50 meteore all'ora, con un picco attorno alle 2 di notte del 14. Contemporaneamente, alle 2:00 italiane del 14 dicembre, l'asteroide 2026 XT4 — grande come una casa, scoperto appena sabato 12 dal sistema ATLAS — transiterà a soli 226.000 chilometri dalla Terra, appena al di sotto della distanza media dalla Luna. NASA ed ESA escludono qualsiasi rischio di impatto. Le Geminidi sono una delle poche piogge meteoriche generate non da una cometa ma da un asteroide, l'oggetto Fetonte, che durante i passaggi ravvicinati al Sole raggiunge temperature superiori ai 700°C. Il tutto mentre l'umanità è impegnata a litigare al G20. Priorità chiare.",
+          "fatti": [
+            {
+              "testo": "Nella notte tra il 13 e il 14 dicembre 2026 le Geminidi raggiungeranno il picco; secondo le previsioni NASA si potranno osservare fino a 50 meteore all'ora.",
+              "fonte": "GiornaleTecnologico",
+              "url": "https://www.giornaletecnologico.net/geminidi-2026-stelle-cadenti/"
+            },
+            {
+              "testo": "L'asteroide 2026 XT4, scoperto il 12 dicembre dal sistema ATLAS, transiterà a 0.001513 unità astronomiche (226.000 km) dalla Terra alle 02:00 del 14 dicembre.",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/innovazione/scienze/asteroide-grande-come-una-casa-passera-vicinissimo-alla-terra-tra-13-e-14-dicembre-i-dati-nasa-ed-esa/"
+            },
+            {
+              "testo": "NASA ed ESA confermano che non vi è alcun rischio di impatto da parte di 2026 XT4.",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/innovazione/scienze/asteroide-grande-come-una-casa-passera-vicinissimo-alla-terra-tra-13-e-14-dicembre-i-dati-nasa-ed-esa/"
+            }
+          ],
+          "incerto": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Studio Anthropic: AI potrebbe superare le capacità umane entro fine 2028",
+          "slug": "anthropic-studio-ai-supera-umani-2028",
+          "tag": [
+            "intelligenza-artificiale",
+            "anthropic",
+            "superintelligenza",
+            "rischi"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / Euronews / Agenparl",
+          "cerca_url": "https://www.google.com/search?q=Anthropic+studio+AI+supera+capacita+umane+2028+dicembre+2026",
+          "post_x": "Anthropic pubblica uno studio: «Probabilità superiore al 50% che l'AI superi gli umani entro il 2028». L'ha scritto Anthropic — che fa AI. Giudici imparzialissimi.",
+          "post_sito": "Il 10 dicembre 2026 l'Anthropic Institute ha pubblicato uno studio firmato da cinque economisti dell'azienda e un ricercatore di Stanford, secondo cui esiste una probabilità superiore al 50% che entro la fine del 2028 l'intelligenza artificiale superi «di gran lunga» le capacità dei migliori esperti umani nella maggior parte dei compiti cognitivi. Lo studio ipotizza un percorso basato sull'«auto-miglioramento ricorsivo», in cui i modelli AI progettano i propri successori riducendo progressivamente il ruolo degli sviluppatori umani. Anthropic aggiunge che il rischio di danni catastrofici da sistemi AI che agiscano contro le intenzioni umane «è in aumento» dall'agosto scorso, anche se lo classifica ancora come «basso». Vale la pena notare chi ci guadagna da questo annuncio: Anthropic è quotata al Nasdaq, è la stessa azienda che produce Claude e che ha appena rinviato di sei settimane il proprio nuovo modello di punta. Uno studio che proietta allarme e urgenza sul proprio settore può servire sia ad attrarre investimenti sia a spingere i regolatori verso framework che avvantaggino i player già consolidati rispetto ai nuovi entranti. I ricercatori stessi specificano che si tratta di una «congettura soggettiva», non di una previsione consolidata.",
+          "fatti": [
+            {
+              "testo": "Il 10 dicembre 2026 l'Anthropic Institute ha pubblicato lo studio «Recursive Self-Improvement and the Pace of AI Progress», firmato da cinque economisti di Anthropic e un ricercatore di Stanford.",
+              "fonte": "Agenparl",
+              "url": "https://agenparl.eu/2026/12/11/intelligenza-artificiale-studio-anthropic-stanford-lia-potrebbe-superare-le-capacita-cognitive-umane-entro-il-2028/"
+            },
+            {
+              "testo": "Lo studio stima che in 69% degli scenari modellati l'indice di capacità AI supererà la soglia di 300 punti entro la fine del 2028.",
+              "fonte": "CryptoBriefing",
+              "url": "https://cryptobriefing.com/anthropic-report-ai-exceed-human-abilities-2028/"
+            },
+            {
+              "testo": "Anthropic dichiara che il rischio di danni catastrofici legati all'AI «è aumentato da agosto», classificandolo ancora come «basso».",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/tecnologia/2026/12/13/ia-supera-capacita-umane-2028"
+            },
+            {
+              "testo": "Gli autori precisano che la proiezione al 2028 rappresenta la loro «congettura soggettiva» e non la posizione ufficiale di Anthropic.",
+              "fonte": "CryptoBriefing",
+              "url": "https://cryptobriefing.com/anthropic-report-ai-exceed-human-abilities-2028/"
+            }
+          ],
+          "incerto": [
+            "Se le proiezioni dello studio si tradurranno in uno scenario reale, data la significativa incertezza metodologica dichiarata dagli stessi autori."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "coro compatto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Creatina dopo i 60 anni: una revisione scientifica valuta i benefici sulla forza muscolare",
+          "slug": "creatina-over-60-forza-muscolare-revisione-2026",
+          "tag": [
+            "creatina",
+            "anziani",
+            "integratori",
+            "ricerca"
+          ],
+          "evidenza": false,
+          "fonte": "Mondosanità / Frontiers in Nutrition",
+          "cerca_url": "https://www.google.com/search?q=creatina+over+60+forza+muscolare+revisione+Frontiers+Nutrition+2026",
+          "post_x": "Studio: la creatina aiuta la forza muscolare negli over 60 se abbinata all'allenamento. L'industria degli integratori ha già trasformato questo in «elisir di giovinezza». I ricercatori chiedono cautela.",
+          "post_sito": "Una revisione sistematica pubblicata il 7 dicembre 2026 su Frontiers in Nutrition, basata su undici studi randomizzati condotti su adulti dai 60 anni in su, ha rilevato che la creatina monoidrato abbinata all'allenamento di resistenza produce un incremento aggiuntivo della forza muscolare di piccola entità, con un livello di evidenza moderato. Non sono invece stati rilevati miglioramenti statisticamente significativi della massa muscolare o della funzionalità fisica. I ricercatori sottolineano esplicitamente che la creatina va intesa come possibile complemento all'allenamento, non come sostituto. L'industria degli integratori sportivi vale miliardi e tende a trasformare ogni risultato preliminare in un claim di marketing universale — motivo per cui vale sempre la pena leggere le limitazioni di questi studi prima del titolo. La domanda che la ricerca pone, e che il marketing non fa mai, è: chi riesce effettivamente ad allenarsi con continuità dopo i 60, e in quale contesto socioeconomico?",
+          "fatti": [
+            {
+              "testo": "Una revisione pubblicata il 7 dicembre 2026 su Frontiers in Nutrition, basata su 11 studi randomizzati in adulti dai 60 anni in su, ha rilevato un incremento modesto della forza muscolare con creatina abbinata all'allenamento.",
+              "fonte": "Mondosanità",
+              "url": "https://www.mondosanita.it/news/salute/119247/creatina-dopo-i-60-anni-la-riserva-di-energia-dei-muscoli-che-puo-aiutare-a-conservare-lautonomia.html"
+            },
+            {
+              "testo": "I miglioramenti di massa muscolare e funzionalità fisica non hanno raggiunto la significatività statistica nella revisione; gli autori raccomandano di non estendere i risultati a soggetti fragili o sarcopenici.",
+              "fonte": "Jackedforums (citando Frontiers in Nutrition)",
+              "url": "https://jackedforums.com/diet/creatine-resistance-training-older-adults-2026-meta-analysis/"
+            }
+          ],
+          "incerto": [
+            "Se i benefici osservati si estendono anche a soggetti fragili o sarcopenici, non rappresentati negli studi analizzati."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "falso equilibrio"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "«Doomsday» contro «Dune 3»: il 16 dicembre il cinema si gioca tutto in un giorno solo",
+          "slug": "avengers-doomsday-dune-3-cinema-16-dicembre-2026",
+          "tag": [
+            "cinema",
+            "blockbuster",
+            "disney",
+            "warner-bros"
+          ],
+          "evidenza": false,
+          "fonte": "The Hollywood Reporter / Cinefily / Recenserie",
+          "cerca_url": "https://www.google.com/search?q=Avengers+Doomsday+Dune+Parte+3+uscita+16+dicembre+2026+prevendite",
+          "post_x": "16 dicembre: «Avengers: Doomsday» e «Dune 3» escono lo stesso giorno. Oltre 200 milioni in prevendite per Marvel, oltre 30 milioni IMAX per Villeneuve. Il cinema è salvo. Le sale rinascono. Almeno per 48 ore.",
+          "post_sito": "Il 16 dicembre 2026 uscirà nelle sale italiane — e il 18 negli USA — una doppietta di proporzioni storiche: «Avengers: Doomsday» di Disney/Marvel e «Dune – Parte Tre» di Denis Villeneuve per Warner Bros., nello stesso giorno. Le prevendite mondiali di «Doomsday» hanno già superato i 200 milioni di dollari secondo alcune stime; le previsioni per il weekend di apertura nordamericano parlano di 270-410 milioni. «Dune 3» ha già battuto ogni record di prevendite Warner nelle sale IMAX, con oltre 30 milioni incassati solo in quel formato, e il BFI IMAX di Londra avrebbe venduto 33.000 biglietti nelle prime 24 ore. Denis Villeneuve ha dichiarato di essere «rimasto profondamente deluso» dall'uscita in contemporanea, che non ha scelto lui. La vera storia non è chi vincerà al botteghino: è che due major si contendono a gomitate le sale premium — Disney ha inventato persino un proprio marchio, «Infinity Vision» — mentre il «cinema d'autore» sopravvive ancora grazie al fatto che il pubblico IMAX esaurisce i biglietti con mesi di anticipo. Il mercato dei formati premium è diventato il vero arbitro di chi ottiene visibilità nelle sale, con buona pace della diversità dell'offerta culturale.",
+          "fatti": [
+            {
+              "testo": "«Avengers: Doomsday» e «Dune – Parte Tre» escono entrambi nelle sale italiane il 16 dicembre 2026 e negli USA il 18 dicembre.",
+              "fonte": "Recenserie",
+              "url": "https://recenserie.com/dune-3-avengers-doomsday-denis-villeneuve-deluso.html"
+            },
+            {
+              "testo": "Le prevendite mondiali di «Avengers: Doomsday» hanno superato i 200 milioni di dollari; le previsioni di National Research Group stimano un debutto nordamericano da circa 270 milioni.",
+              "fonte": "Recenserie",
+              "url": "https://recenserie.com/dune-3-avengers-doomsday-denis-villeneuve-deluso.html"
+            },
+            {
+              "testo": "Le prevendite di «Dune – Parte Tre» nelle sole sale IMAX hanno superato i 30 milioni di dollari secondo The Hollywood Reporter, stabilendo un record per Warner Bros.",
+              "fonte": "Recenserie",
+              "url": "https://recenserie.com/dune-3-avengers-doomsday-denis-villeneuve-deluso.html"
+            },
+            {
+              "testo": "Denis Villeneuve ha dichiarato di essere stato profondamente deluso dall'uscita in contemporanea dei due film.",
+              "fonte": "Recenserie",
+              "url": "https://recenserie.com/dune-3-avengers-doomsday-denis-villeneuve-deluso.html"
+            }
+          ],
+          "incerto": [
+            "Gli incassi effettivi del weekend di apertura, disponibili solo dopo il 18-21 dicembre."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 135,
+        "fatti_proposti": 33,
+        "fatti_scartati": 0,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-12",
       "post": [
         {
@@ -11968,405 +12410,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-13",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Ucraina: Europa al tavolo dei negoziati, ma il Cremlino non conferma",
-          "slug": "ucraina-europa-negoziati-cremlino-non-conferma",
-          "tag": [
-            "ucraina",
-            "russia",
-            "negoziati",
-            "geopolitica"
-          ],
-          "evidenza": true,
-          "fonte": "tp24.it / 10things.news",
-          "cerca_url": "https://www.google.com/search?q=Ucraina+negoziati+Europa+Witkoff+Kushner+Putin+13+novembre+2026",
-          "post_x": "Witkoff e Kushner volano da Putin a Mosca, poi da Zelensky a Dublino. L'Europa «parteciperà ai negoziati». Il Cremlino non conferma. Chi ci guadagna dalla pace? Chiedere ai contractor della difesa. #Ucraina",
-          "post_sito": "Gli inviati di Trump, Steve Witkoff e Jared Kushner, hanno incontrato Putin al Cremlino e poi Zelensky a Dublino, annunciando che i Paesi europei «parteciperanno al prossimo round di negoziati» sulla guerra in Ucraina. Il Cremlino tace: nessuna conferma ufficiale. Nel frattempo Kiev segnala per la seconda volta restrizioni all'accesso a Starlink, che qualcuno legge come pressione americana sul tavolo. Il coro mediatico celebra il «disgelo», ma pochi chiedono: a che condizioni? Putin ha detto di essere disposto solo a una tregua localizzata, sul modello di Oleshky — non a una pace. E mentre si negozia, un drone ucraino colpisce una nave da guerra russa nel Baltico. Sullo sfondo, l'industria della difesa europea — che ha appena moltiplicato i suoi ordini — non ha alcun interesse che la guerra finisca davvero in fretta.",
-          "fatti": [
-            {
-              "testo": "Gli inviati statunitensi Steve Witkoff e Jared Kushner hanno incontrato Vladimir Putin a Mosca, poi Zelensky a Dublino: Witkoff ha annunciato che i Paesi europei parteciperanno al prossimo round di negoziati.",
-              "fonte": "zerosette.it",
-              "url": "https://www.zerosette.it/2026/11/parma-italia-e-mondo-notizie-brevi-del-13-11-26/"
-            },
-            {
-              "testo": "Il presidente ucraino Zelensky ha dichiarato che l'Europa si unirà al prossimo round negoziale, ma il Cremlino non ha confermato la sua partecipazione.",
-              "fonte": "10things.news",
-              "url": "https://www.10things.news/p/10-things-global-news-13th-november-797"
-            },
-            {
-              "testo": "Putin si è detto disposto solo a una tregua localizzata, sul modello di Oleshky, secondo quanto riportato dalla stampa italiana.",
-              "fonte": "tp24.it",
-              "url": "https://tp24.it/2026/11/13/cronaca/13-novembre-vince-l-italia-banche-contro-la-manovra-scandalo-nvidia/242130"
-            },
-            {
-              "testo": "Kiev ha segnalato per la seconda volta restrizioni all'accesso a Starlink e al servizio militare Starshield, suggerendo una possibile forma di pressione da parte di Washington nelle trattative.",
-              "fonte": "focusamerica.it",
-              "url": "https://focusamerica.it/la-rassegna-stampa-di-venerdi-13-novembre-2026/"
-            }
-          ],
-          "incerto": [
-            "Il Cremlino non ha confermato ufficialmente la partecipazione europea ai negoziati.",
-            "Le condizioni di un'eventuale tregua o accordo di pace non sono ancora note."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione di Washington",
-              "testo": "L'amministrazione Trump presenta l'iniziativa diplomatica come un successo della sua strategia di pressione bilaterale: dopo l'incontro di Abu Dhabi — il primo contatto diretto russo-ucraino in nove mesi — Witkoff e Kushner hanno portato al tavolo anche la promessa di un allargamento alla partecipazione europea. Trump avrebbe personalmente telefonato a Putin per sbloccare l'impasse. Per Washington si tratta di un passo verso la fine di un conflitto che ha già costato miliardi di dollari in aiuti militari."
-            },
-            {
-              "etichetta": "La posizione di Mosca",
-              "testo": "Putin ha incontrato gli inviati americani con sorrisi, ma ha comunicato una disponibilità limitata: solo una tregua localizzata, non un accordo di pace generale. Il Cremlino non ha confermato formalmente la partecipazione europea al prossimo round, lasciando aperta la possibilità di usarla come leva negoziale. Mosca considera da mesi il coinvolgimento europeo come un elemento da regolare a proprio vantaggio, non come una concessione scontata."
-            },
-            {
-              "etichetta": "L'Europa divisa",
-              "testo": "I leader europei riuniti a Dublino per il Consiglio informale sono definiti «sulla buona strada» ma «divisi». Nessun Paese ha ancora designato un rappresentante ufficiale per i negoziati. L'UE teme di arrivare a un tavolo dove le decisioni principali siano già state prese da Washington e Mosca, e di dover ratificare condizioni non favorevoli a Kiev."
-            },
-            {
-              "etichetta": "La prospettiva ucraina",
-              "testo": "Zelensky ha dichiarato che l'Europa parteciperà, ma ha denunciato la riduzione dello scudo antimissile americano e le restrizioni a Starlink come segnali di pressione indebita. Per Kiev, ogni negoziato che non preveda il ritiro completo delle truppe russe dai territori occupati rischia di cristallizzare una sconfitta de facto, anche se presentata come accordo di pace."
-            }
-          ],
-          "implicazioni": "Se l'Europa riuscisse a ottenere un seggio formale al tavolo, cambierebbe l'equilibrio diplomatico della crisi: Bruxelles potrebbe vincolare qualsiasi accordo alla restituzione dei territori ucraini e alle garanzie di sicurezza post-conflitto. In caso contrario, una tregua localizzata imposta da Washington e Mosca potrebbe congelare le linee del fronte senza risolvere le cause del conflitto, lasciando l'Ucraina in una posizione di vulnerabilità permanente.",
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Allarmi bomba in 3.778 scuole: ora decide il prefetto, non il preside",
-          "slug": "allarmi-bomba-scuole-prefetto-decide-evacuazioni",
-          "tag": [
-            "sicurezza",
-            "scuole",
-            "governo",
-            "cybersicurezza"
-          ],
-          "evidenza": false,
-          "fonte": "Sarno Notizie / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=allarmi+bomba+scuole+3778+prefetto+evacuazioni+13+novembre+2026",
-          "post_x": "3.778 scuole minacciate via mail. Soluzione del governo: da oggi decide il prefetto, non il preside. Anni di tagli alla cybersicurezza e il problema si risolve spostando la firma. #scuola #sicurezza",
-          "post_sito": "Per la seconda volta in pochi giorni, oltre 3.700 istituti scolastici italiani hanno ricevuto email anonime con false minacce di attentato. Il governo ha risposto spostando la responsabilità delle evacuazioni dai dirigenti scolastici ai prefetti: niente evacuazioni automatiche per una mail. Meloni ha convocato le opposizioni per un fronte unitario — raro momento di civiltà istituzionale, o mossa per blindarsi da ogni critica? La domanda che nessuno fa è: perché le scuole italiane sono così vulnerabili a questo tipo di attacchi di massa? E mentre il governo annuncia nuove misure di sicurezza informatica, Schlein chiede di spostare fondi dalle armi alla cybersicurezza — proposta che almeno ha il pregio della coerenza, anche se arriva quando le mail sono già partite. Chi ci guadagna dal panico? Chi vende soluzioni di sicurezza informatica alla pubblica amministrazione lo sa benissimo.",
-          "fatti": [
-            {
-              "testo": "Una seconda ondata di minacce via mail ha coinvolto 3.778 istituti scolastici italiani il 12 novembre 2026; le evacuazioni sono state solo 77.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-13-novembre-2026/"
-            },
-            {
-              "testo": "Il governo ha stabilito che d'ora in poi le decisioni di evacuazione spetteranno ai prefetti, caso per caso, e non ai dirigenti scolastici.",
-              "fonte": "tp24.it",
-              "url": "https://tp24.it/2026/11/13/cronaca/13-novembre-vince-l-italia-banche-contro-la-manovra-scandalo-nvidia/242130"
-            },
-            {
-              "testo": "La premier Meloni ha incontrato i rappresentanti dell'opposizione per affrontare unitariamente l'emergenza sicurezza nelle scuole.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/11/13/prime-pagine-quotidiani-oggi-13-novembre"
-            },
-            {
-              "testo": "Analoghi allarmi bomba via mail hanno colpito diversi istituti scolastici in Francia nella stessa giornata.",
-              "fonte": "zerosette.it",
-              "url": "https://www.zerosette.it/2026/11/parma-italia-e-mondo-notizie-brevi-del-13-11-26/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora nota l'origine degli attacchi informatici alle scuole, né se siano coordinati a livello internazionale."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Accordo storico sindacati-imprese sul salario giusto: firma il 14 dicembre",
-          "slug": "accordo-sindacati-imprese-salario-giusto-dicembre-2026",
-          "tag": [
-            "salari",
-            "sindacati",
-            "contratti",
-            "lavoro"
-          ],
-          "evidenza": false,
-          "fonte": "AGI / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=accordo+salario+giusto+sindacati+imprese+CGIL+CISL+UIL+novembre+2026",
-          "post_x": "«Accordo storico» su salari e contratti: Cgil, Cisl, Uil e 13 associazioni datoriali firmano dopo 18 ore di trattativa. La firma vera è il 14 dicembre. Intanto i salari reali restano sotto l'inflazione del 2022-2024. #lavoro #salari",
-          "post_sito": "All'alba del 12 novembre, dopo quasi diciotto ore di trattativa, Cgil, Cisl, Uil e tredici associazioni datoriali — tra cui Confindustria e Confcommercio — hanno siglato un'ipotesi di accordo quadro su salari, rappresentanza e contrattazione collettiva. Tutti lo definiscono «storico». La firma formale è attesa il 14 dicembre. L'accordo introduce tempi certi per i rinnovi contrattuali, verifica periodica sull'inflazione e una stretta sui contratti pirata — meccanismi che esistono in quasi tutta Europa da decenni. Il contesto rimosso dal racconto dominante è che i salari reali italiani hanno perso potere d'acquisto negli anni dell'inflazione alta, e che questo accordo arriva quando il danno è già fatto. La ministra del Lavoro Calderone lo definisce un «atto di responsabilità»: il che è vero, ma non risponde alla domanda su chi abbia beneficiato del ritardo. I contratti pirata che si vogliono battere hanno prosperato con la complicità di chi li stipulava.",
-          "fatti": [
-            {
-              "testo": "Cgil, Cisl, Uil e 13 associazioni datoriali hanno siglato il 12 novembre 2026 un'ipotesi di accordo quadro sulla rappresentanza, i salari e la contrattazione collettiva, dopo circa 18 ore di trattativa.",
-              "fonte": "AGI",
-              "url": "https://www.agi.it/economia/news/2026-11-12/salari-contratti-accordo-cgil-cisl-uil-imprese-39991061/"
-            },
-            {
-              "testo": "La firma ufficiale dell'accordo da parte dei presidenti di tutte le organizzazioni firmatarie è prevista per il 14 dicembre 2026.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/economia/2026/11/12/salari-contratti-accordo-sindacati-imprese-cosa-prevede"
-            },
-            {
-              "testo": "L'accordo si aggancia al DL 62/2026 (cosiddetto «decreto Primo Maggio») e prevede un anticipo salariale dopo 9 mesi di contratto scaduto e una stretta sui contratti pirata.",
-              "fonte": "money.it",
-              "url": "https://www.money.it/contratto-scaduto-inflazione-busta-paga-accordo-sindacati-imprese"
-            }
-          ],
-          "incerto": [
-            "L'accordo è ancora un'ipotesi: la firma formale è attesa il 14 dicembre dopo le consultazioni interne delle organizzazioni firmatarie.",
-            "Non è ancora chiaro in tempi concreti quanto tempo impiegherà l'intesa a tradursi in aumenti effettivi in busta paga."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Musetti in semifinale a Stoccolma: sfida Fritz sul cemento indoor",
-          "slug": "musetti-semifinale-stoccolma-atp-250-fritz",
-          "tag": [
-            "tennis",
-            "musetti",
-            "atp-stoccolma",
-            "fritz"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Sky Sport",
-          "cerca_url": "https://www.google.com/search?q=Musetti+semifinale+ATP+Stoccolma+2026+Fritz",
-          "post_x": "Musetti batte Humbert 7-6 3-6 6-4 e vola in semifinale a Stoccolma. La stessa sera l'Italia batteva la Francia 3-1. Una serata azzurra che il calcio si prende tutto il titolo, ma il tennis c'era. #Musetti #ATPStoccolma",
-          "post_sito": "Lorenzo Musetti, 24 anni, numero 25 del mondo, ha superato ai quarti di finale dell'ATP 250 di Stoccolma il francese Ugo Humbert con il punteggio di 7-6, 3-6, 6-4 in due ore e mezza di gioco, centrando la sua 27esima semifinale nel circuito maggiore. Oggi affronterà Taylor Fritz, numero 1 del seeding. È la terza semifinale stagionale per il carrarino, e arriva in un finale d'anno che lo vede in forma crescente: dieci vittorie nelle ultime 30 giornate. La notizia è stata quasi sepolta dalla vittoria della Nazionale di calcio contro la Francia, ma il tennis italiano — sport che esiste anche fuori dai Grand Slam e dalle Finals di Torino — continua a produrre risultati di rilievo nel circuito internazionale. Musetti gioca su Sky Sport, non in chiaro: chi vuole seguirlo paga. Chi invece preferisce aspettare le interviste lo trovava gratis sulle news. Il solito racconto del tifo televisivo che si accende solo quando si vince.",
-          "fatti": [
-            {
-              "testo": "Lorenzo Musetti ha battuto Ugo Humbert 7-6, 3-6, 6-4 in due ore e mezza di gioco, qualificandosi per la semifinale dell'ATP 250 di Stoccolma.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/11/12/tennis-stoccolma-musetti-supera-humbert-e-va-in-semifinale_8c2edb84-43b8-4117-9325-50f9fc5155c1.html"
-            },
-            {
-              "testo": "Musetti (n. 25 ATP, terza testa di serie) affronterà in semifinale Taylor Fritz, numero 1 del seeding; il match è in programma oggi 13 novembre.",
-              "fonte": "Sky Sport",
-              "url": "https://sport.sky.it/tennis/2026/11/12/musetti-humbert-atp-stoccolma-risultato"
-            },
-            {
-              "testo": "La semifinale di Stoccolma è la 27esima semifinale in carriera sul circuito maggiore per Musetti, e la sua 30esima vittoria stagionale.",
-              "fonte": "Sky Sport",
-              "url": "https://sport.sky.it/tennis/2026/11/12/musetti-humbert-atp-stoccolma-risultato"
-            }
-          ],
-          "incerto": [
-            "Il risultato della semifinale contro Fritz non è ancora noto al momento della pubblicazione."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Strage di via D'Amelio: perquisizioni all'ex capo della Polizia De Gennaro",
-          "slug": "strage-via-damelio-perquisizioni-de-gennaro-borsellino",
-          "tag": [
-            "borsellino",
-            "mafia",
-            "depistaggio",
-            "agenda-rossa"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Il Fatto Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=perquisizioni+De+Gennaro+via+D%27Amelio+Borsellino+Caltanissetta+2026",
-          "post_x": "Il ROS perquisisce l'ex capo della Polizia De Gennaro nell'inchiesta sul depistaggio di via D'Amelio e l'agenda rossa di Borsellino. Trentatré anni dopo. Il tempo della giustizia italiana: un caso a sé. #Borsellino #AgendaRossa",
-          "post_sito": "I carabinieri del ROS hanno eseguito il 12 novembre sei decreti di perquisizione in provincia di Roma, emessi dalla Procura di Caltanissetta, nell'ambito dell'inchiesta sul depistaggio delle indagini sulla strage di via D'Amelio e sulla scomparsa dell'agenda rossa del giudice Paolo Borsellino. Tra le persone perquisite c'è l'ex capo della Polizia Gianni De Gennaro, insieme al pentito Salvatore Contorno e ad alcuni ex collaboratori di De Gennaro. La Procura ha precisato con cura che De Gennaro non è indagato per il reato di strage: le perquisizioni riguardano l'ipotesi che egli si sia adoperato per impedire a Contorno di rendere dichiarazioni ai magistrati nisseni. È il 2026, siamo a trentaquattro anni da quella strage, e l'agenda rossa di Borsellino — sparita in pochi minuti dopo l'attentato davanti agli occhi di tutti — non è ancora stata trovata. La causa strutturale rimossa da questa notizia è una sola: i depistaggi sulle stragi del 1992 non sono stati un incidente, ma un sistema che ha coinvolto apparati istituzionali la cui identità completa è ancora da accertare.",
-          "fatti": [
-            {
-              "testo": "I carabinieri del ROS hanno eseguito sei decreti di perquisizione in provincia di Roma emessi dalla Procura di Caltanissetta nell'ambito dell'inchiesta sulla strage di via D'Amelio e la scomparsa dell'agenda rossa di Borsellino.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/12/la-strage-di-via-damelio-perquisizioni-allex-capo-della-polizia-gianni-de-gennaro_4f725d2f-4016-4316-9cbb-d99677d42f7c.html"
-            },
-            {
-              "testo": "Le perquisizioni hanno riguardato l'ex capo della Polizia Gianni De Gennaro, il pentito Salvatore Contorno e tre ex collaboratori di De Gennaro: Donatella Peruzzi, Massimo Carnicelli e Francesco Pacetto.",
-              "fonte": "Il Fatto Quotidiano",
-              "url": "https://www.ilfattoquotidiano.it/2026/11/12/depistaggio-borsellino-de-gennaro-perquisizioni-notizie/8569902/"
-            },
-            {
-              "testo": "La Procura di Caltanissetta ha precisato che De Gennaro e gli altri destinatari delle perquisizioni non sono indagati per il reato di strage.",
-              "fonte": "tp24.it",
-              "url": "https://tp24.it/2026/11/13/antimafia/depistaggio-via-d-amelio-perquisizioni-per-l-ex-capo-della-polizia-de-gennaro/242129"
-            },
-            {
-              "testo": "Secondo la Procura, De Gennaro si sarebbe adoperato, anche attraverso collaboratori, per impedire a Contorno di rendere dichiarazioni ai magistrati nisseni.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/11/12/strage-via-damelio-perquisizioni-de-gennaro-borsellino"
-            }
-          ],
-          "incerto": [
-            "De Gennaro non è indagato per il reato di strage: il procedimento è a carico di ignoti.",
-            "Non sono ancora noti gli esiti delle perquisizioni né il materiale eventualmente trovato."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "COP31 ad Antalya: Guterres chiede 80 milioni di km di reti elettriche entro il 2040",
-          "slug": "cop31-antalya-guterres-reti-elettriche-80-milioni-km",
-          "tag": [
-            "cop31",
-            "clima",
-            "energia",
-            "elettrificazione"
-          ],
-          "evidenza": false,
-          "fonte": "Anadolu Agency / greenreport.it",
-          "cerca_url": "https://www.google.com/search?q=COP31+Antalya+Guterres+reti+elettriche+80+milioni+km+2040",
-          "post_x": "Guterres alla COP31: servono 80 milioni di km di nuove reti elettriche entro il 2040. Chi costruirà quelle reti? Le stesse multinazionali energetiche che finora hanno costruito gasdotti. Il cerchio si chiude. #COP31 #clima",
-          "post_sito": "Alla conferenza ONU sul clima COP31 di Antalya, il segretario generale António Guterres ha chiesto di costruire o ammodernare oltre 80 milioni di chilometri di linee elettriche entro il 2040, e di aumentare del 50% gli investimenti globali nelle reti entro il 2030. La ragione: circa 3.000 gigawatt di progetti rinnovabili già pronti aspettano di essere collegati alla rete. L'obiettivo dichiarato dalla presidenza turco-australiana è portare la quota di elettricità nei consumi globali dal 23% attuale al 35% entro il 2035. Il beneficio taciuto: chi realizzerà fisicamente queste infrastrutture sono i grandi gruppi dell'energia e delle costruzioni — gli stessi che per decenni hanno costruito gasdotti e centrali a carbone. La transizione energetica non abolisce i grandi contractor: li riconverte. E per ogni dollaro investito in rinnovabili, secondo i dati della conferenza, ne arrivano ancora due dai fossili. L'urgenza è reale; chi ci guadagna dalla soluzione lo è altrettanto.",
-          "fatti": [
-            {
-              "testo": "Il segretario generale ONU Guterres ha dichiarato alla COP31 di Antalya che raggiungere gli obiettivi di elettrificazione richiede costruire o ammodernare oltre 80 milioni di chilometri di linee elettriche entro il 2040.",
-              "fonte": "Anadolu Agency",
-              "url": "https://www.aa.com.tr/en/turkiye/un-chief-warns-grid-bottlenecks-stall-clean-energy-transition-at-cop31/4122347"
-            },
-            {
-              "testo": "Circa 3.000 gigawatt di progetti di energia rinnovabile e sistemi a batteria in fase avanzata di sviluppo restano in attesa di connessione alla rete.",
-              "fonte": "Anadolu Agency",
-              "url": "https://www.aa.com.tr/en/turkiye/un-chief-warns-grid-bottlenecks-stall-clean-energy-transition-at-cop31/4122347"
-            },
-            {
-              "testo": "La presidenza turca della COP31 ha proposto l'obiettivo «35x35»: portare la quota di elettricità nei consumi primari globali al 35% entro il 2035, contro l'attuale 23%.",
-              "fonte": "greenreport.it",
-              "url": "https://www.greenreport.it/news/crisi-climatica-e-adattamento/64867-lera-dellelettricita-alla-cop31-tra-ambizioni-resistenze-e-moniti-guterres-i-fossili-devono-sparire-come-i-dinosauri"
-            },
-            {
-              "testo": "Guterres ha invitato le istituzioni finanziarie ad aumentare del 50% gli investimenti globali nelle reti entro il 2030.",
-              "fonte": "Anadolu Agency",
-              "url": "https://www.aa.com.tr/en/turkiye/un-chief-warns-grid-bottlenecks-stall-clean-energy-transition-at-cop31/4122347"
-            }
-          ],
-          "incerto": [
-            "L'obiettivo «35x35» della presidenza turca non è ancora stato inserito formalmente nell'agenda ufficiale della COP31.",
-            "I costi complessivi per raggiungere gli obiettivi di elettrificazione proposti sono stimati in circa 3.500 miliardi di dollari l'anno, contro i 1.800 attuali, ma restano cifre da negoziare."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Nvidia in caduta libera: Huang lascia, AMD guadagna il 5,9% in borsa",
-          "slug": "nvidia-huang-dimissioni-spia-cinese-amd-borsa",
-          "tag": [
-            "nvidia",
-            "jensen-huang",
-            "semiconduttori",
-            "spionaggio"
-          ],
-          "evidenza": false,
-          "fonte": "Il Post / Adnkronos",
-          "cerca_url": "https://www.google.com/search?q=Jensen+Huang+dimissioni+Nvidia+Alice+Huang+spia+cinese+novembre+2026",
-          "post_x": "Huang lascia Nvidia dopo la spia cinese. AMD sale del 5,9%. Il titolo Nvidia crolla. Chi ci guadagna da uno scandalo sessuale che è anche un caso di sicurezza nazionale? Chiedere ai concorrenti. E a Huawei. #Nvidia #AI",
-          "post_sito": "Jensen Huang, cofondatore e amministratore delegato di Nvidia da 33 anni, si è dimesso con effetto immediato da tutte le cariche dopo lo scandalo della sua relazione con Alice Huang — dirigente cinese di Megaspeed, sospettata dai servizi USA di essere un'agente del Ministero della Sicurezza di Stato di Pechino — e di una seconda relazione con una manager interna. Il titolo Nvidia ha perso oltre il 10% a Wall Street; AMD è salita del 5,9%. Chi ci guadagna è scritto nei grafici di borsa. Alice Huang avrebbe avuto partecipazioni in società legate a Huawei, il principale concorrente cinese di Nvidia: se confermato, sarebbe uno dei più gravi casi di spionaggio industriale nel settore dei semiconduttori, l'infrastruttura materiale dell'intelligenza artificiale globale. Trump aveva telefonato personalmente a Huang chiedendogli di resistere; ora scarica la responsabilità sul segretario al Commercio Lutnick, accusato di aver ammorbidito i controlli sulle esportazioni di chip verso la Cina. Il Congresso vuole sapere. Alice Huang è a Pechino. Presunzione di innocenza per tutti i non ancora condannati — la vicenda è ancora in corso di accertamento.",
-          "fatti": [
-            {
-              "testo": "Jensen Huang si è dimesso con effetto immediato da tutte le cariche di Nvidia — CEO, presidente del CdA e membro del board — dopo la rivelazione di due relazioni extraconiugali, una delle quali con Alice Huang, sospettata dai servizi USA di essere una spia cinese.",
-              "fonte": "Il Post",
-              "url": "https://www.ilpost.it/2026/11/12/nvidia-dimissioni-jensen-huang/"
-            },
-            {
-              "testo": "Nel pre-market del Nasdaq, il titolo Nvidia ha ceduto il 10,56% dopo l'annuncio delle dimissioni; AMD è salita del 5,9% nella stessa seduta.",
-              "fonte": "open.online",
-              "url": "https://www.open.online/2026/11/12/alice-huang-cina-pechino-jensen-huang-cda-nvidia/"
-            },
-            {
-              "testo": "Colette Kress, già CFO di Nvidia, ha assunto la carica di CEO ad interim; Harvey Jones è il nuovo presidente del CdA, secondo il modulo 8-K depositato alla SEC.",
-              "fonte": "SEC.gov",
-              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
-            },
-            {
-              "testo": "Secondo quanto scoperto dalla società di intelligence Tesari e reso pubblico dalla CNBC, Alice Huang ha detenuto partecipazioni in società che hanno tratto beneficio da Huawei, principale concorrente di Nvidia in Cina.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/mondo/2026/11/12/jensen-huang-nvidia-dimissioni-ceo"
-            }
-          ],
-          "incerto": [
-            "Alice Huang si trova a Pechino; non è chiaro se si trovi sotto protezione delle autorità cinesi.",
-            "Le accuse di spionaggio nei confronti di Alice Huang non hanno ancora prodotto incriminazioni formali."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Giornata mondiale della gentilezza: l'industria del benessere scopre che sorridere fa bene (e non costa nulla)",
-          "slug": "giornata-mondiale-gentilezza-benessere-industria",
-          "tag": [
-            "gentilezza",
-            "benessere",
-            "salute",
-            "marketing"
-          ],
-          "evidenza": false,
-          "fonte": "Quotidiano Nazionale",
-          "cerca_url": "https://www.google.com/search?q=Giornata+mondiale+gentilezza+13+novembre+2026+benessere+salute",
-          "post_x": "Oggi è la Giornata mondiale della gentilezza. L'unica giornata del calendario del benessere che non richiede un abbonamento, un integratore o un influencer. Irripetibile. #gentilezza #wellness",
-          "post_sito": "Il 13 novembre si celebra la Giornata mondiale della gentilezza, istituita nel 1998 dal World Kindness Movement. I media wellness si affrettano a ricordarci che essere gentili «fa bene al cuore», «riduce lo stress» e «migliora il benessere soggettivo». Tutto vero — e anche verificabile dalla letteratura scientifica sul tema. Ma vale la pena notare l'imbarazzo dell'industria del benessere di fronte a questa ricorrenza: è una delle poche pratiche di cura di sé che non si può vendere, non ha un prezzo, non richiede una app, non genera dati da profilare. Nessun integratore, nessuna membership, nessun retreat. Il paradosso è che il mercato del wellness — stimato in centinaia di miliardi di dollari globalmente — costruisce il proprio business sulla vendita di soluzioni a problemi di isolamento e stress che nascono spesso proprio dalla competizione individuale che lo stesso mercato alimenta. La gentilezza gratuita è, in questo senso, il sovversivo silenzioso della giornata.",
-          "fatti": [
-            {
-              "testo": "Il 13 novembre si celebra la Giornata mondiale della gentilezza, istituita nel 1998 dal World Kindness Movement.",
-              "fonte": "Quotidiano Nazionale",
-              "url": "https://www.quotidiano.net/salute/news/essere-gentili-ci-fa-stare-meglio-che-cosa-dice-la-scienza-su-stress-cuore-e-benessere-ig7gcq5p"
-            },
-            {
-              "testo": "Il collegamento tra gentilezza, riduzione dello stress e salute cardiovascolare è un campo di ricerca scientifica in evoluzione, con risultati che indicano effetti positivi sul benessere di chi compie gesti di cura verso gli altri.",
-              "fonte": "Quotidiano Nazionale",
-              "url": "https://www.quotidiano.net/salute/news/essere-gentili-ci-fa-stare-meglio-che-cosa-dice-la-scienza-su-stress-cuore-e-benessere-ig7gcq5p"
-            }
-          ],
-          "incerto": [],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Matera Film Festival: premi Oscar al festival che sfida la logica del blockbuster",
-          "slug": "matera-film-festival-2026-dante-ferretti-francesca-lo",
-          "tag": [
-            "cinema",
-            "matera",
-            "festival",
-            "cultura"
-          ],
-          "evidenza": false,
-          "fonte": "ondalucana.com",
-          "cerca_url": "https://www.google.com/search?q=Matera+Film+Festival+2026+13+novembre+ospiti+Dante+Ferretti",
-          "post_x": "Al Matera Film Festival ci sono i premi Oscar Dante Ferretti e Francesca Lo Schiavo. Ingresso gratuito. L'industria cinematografica ha scelto di non esistere in questo angolo d'Italia. Il pubblico invece c'è. #MaterapFilmFestival #cinema",
-          "post_sito": "Oggi, 13 novembre, il Matera Film Festival vive la sua settima giornata — settima edizione, nove giorni di proiezioni, concorsi internazionali e masterclass, a ingresso gratuito fino a esaurimento posti. Tra gli ospiti di oggi i premi Oscar Dante Ferretti e Francesca Lo Schiavo, scenografo e costumista tra i più premiati al mondo. Il festival esiste in un sistema in cui la distribuzione culturale segue la logica delle grandi piazze e delle sale multiplex: Matera non è nella lista delle priorità dell'industria. Eppure il festival — gratuito, radicato, con nomi internazionali — dimostra che la cultura può raggiungere il pubblico senza intermediari commerciali, quando qualcuno sceglie di finanziarla come servizio e non come prodotto. Il mandante invisibile di ogni festival che sopravvive è il denaro pubblico, spesso discusso ma raramente citato quando il risultato è buono. Oggi val la pena citarlo.",
-          "fatti": [
-            {
-              "testo": "Il 13 novembre si è svolta la settima giornata della settima edizione del Matera Film Festival, con ingresso gratuito fino a esaurimento posti.",
-              "fonte": "ondalucana.com",
-              "url": "https://ondalucana.com/tante-le-star-al-matera-film-festival-2026/"
-            },
-            {
-              "testo": "Tra gli ospiti del 13 novembre al Matera Film Festival figurano i premi Oscar Dante Ferretti e Francesca Lo Schiavo.",
-              "fonte": "ondalucana.com",
-              "url": "https://ondalucana.com/tante-le-star-al-matera-film-festival-2026/"
-            }
-          ],
-          "incerto": [],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 119,
-        "fatti_proposti": 30,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-12T08:21:08.195447+00:00"
+  "ultimo_aggiornamento": "2026-12-13T08:21:03.840330+00:00"
 }
