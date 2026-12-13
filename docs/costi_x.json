@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-13",
+      "slug": "geminidi-2026-picco-notte-13-14-dicembre-asteroide-xt4",
+      "categoria": "Scienza",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-13",
       "slug": "omicidio-riccardo-argint-milano-via-dezza-spaccio",
       "categoria": "Cronaca",
       "evidenza": false,
