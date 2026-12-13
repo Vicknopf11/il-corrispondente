@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-13",
+      "slug": "irpef-sconto-30-percento-under-30-manovra-2027",
+      "categoria": "Economia",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-13",
       "slug": "conte-atreju-campo-largo-ucraina-tavolo-saltato",
       "categoria": "Politica Nazionale",
       "evidenza": false,
