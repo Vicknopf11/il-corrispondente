@@ -1,11 +1,19 @@
 {
-  "generato": "2026-12-14T06:32:41.028765+00:00",
+  "generato": "2026-12-14T12:32:49.583855+00:00",
   "item": [
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Pentathlon, Aurora Tognetti e Giorgio Micheli trionfano al Campionato Italiano Assoluto",
+      "link": "https://www.oasport.it/2026/12/pentathlon-aurora-tognetti-e-giorgio-micheli-trionfano-al-campionato-italiano-assoluto/",
+      "fonte": "OA Sport — Pentathlon",
+      "data_evento": "2026-12-13"
+    },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Pallanuoto femminile, scatta la World Cup 2027: regolamento e gironi. In palio il primo pass olimpico",
-      "link": "https://www.oasport.it/2026/12/pallanuoto-femminile-scatta-la-world-cup-2027-regolamento-e-gironi-in-palio-il-primo-pass-olimpico/",
+      "titolo": "LIVE Italia-Spagna, World Cup pallanuoto femminile in DIRETTA: esordio complesso per il Setterosa",
+      "link": "https://www.oasport.it/2026/12/live-italia-spagna-world-cup-pallanuoto-femminile-in-diretta-primo-impegno-da-brividi-per-il-setterosa/",
       "fonte": "OA Sport — Pallanuoto",
       "data_evento": "2026-12-14"
     },
@@ -20,18 +28,18 @@
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Librizzi nello show di Varese, maratona Treviso e Scafati sorpresa: il meglio dell'11ª di Serie A",
-      "link": "https://www.gazzetta.it/Basket/SerieA/storie/14-12-2026/basket-il-meglio-dell-11-giornata-di-serie-a-gara-quintetto-top-sorpresa-italiano/l11deg-turno.shtml",
+      "titolo": "NBA, la stoppata di Mara su Barrett è esagerata: le migliori giocate della notte (14 dicembre)",
+      "link": "https://video.gazzetta.it/basket/nba/video-nba-la-stoppata-di-mara-su-barrett-e-esagerata-le-migliori-giocate-della-notte/23d483a5-b88f-4503-8a2e-52ae6fe7dxlk",
       "fonte": "Gazzetta — Basket",
       "data_evento": "2026-12-14"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Battocletti, sei pazzesca! Nadia trionfa all’Eurocross di Belgrado e centra il triplete",
-      "link": "https://www.gazzetta.it/Atletica/13-12-2026/battocletti-super-a-belgrado-trionfa-agli-europei-di-cross-per-la-terza-volta-di-fila.shtml",
+      "titolo": "Battocletti: \"Il freddo mi ha bloccato il sorriso. L'oro? Giusto non festeggiare dopo la tragedia in Serbia\"",
+      "link": "https://www.gazzetta.it/Atletica/14-12-2026/nadia-battocletti-intervista-cross-belgrado.shtml",
       "fonte": "Gazzetta — Atletica",
-      "data_evento": "2026-12-13"
+      "data_evento": "2026-12-14"
     },
     {
       "sottocategoria": "Racchette e precisione",
@@ -44,26 +52,18 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "L’Italia vola negli sport invernali! Domenica da 9 podi, Goggia e Bassino lanciano lo sci alpino",
-      "link": "https://www.oasport.it/2026/12/litalia-vola-negli-sport-invernali-domenica-da-8-podi-goggia-e-bassino-rilanciano-lo-sci-alpino/",
+      "titolo": "Speed skating, Italia in doppia cifra dopo Stavanger: il 2026 si chiude col sorriso",
+      "link": "https://www.oasport.it/2026/12/speed-skating-italia-in-doppia-cifra-dopo-stavanger-il-2026-si-chiude-col-sorriso/",
       "fonte": "OA Sport — Sport invernali",
       "data_evento": "2026-12-14"
     },
     {
       "sottocategoria": "Equitazione e ippica",
       "tipo": "notizia",
-      "titolo": "Assalto azzurro a Vincennes: l’Italia del trotto sfida la Francia",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/12-153234787/assalto_azzurro_a_vincennes_litalia_del_trotto_sfida_la_francia/",
+      "titolo": "Hong Kong, acuto di Andrea Atzeni: una vittoria e due piazzamenti a Sha Tin",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/14-153290466/hong_kong_acuto_di_andrea_atzeni_una_vittoria_e_due_piazzamenti_a_sha_tin/",
       "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-12"
-    },
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "Tre azzurri iscritti ai Mondiali rapid e blitz di scacchi a Istanbul a fine anno. Anche Magnus Carlsen tra i presenti",
-      "link": "https://www.oasport.it/2026/12/tre-azzurri-iscritti-ai-mondiali-rapid-e-blitz-di-scacchi-a-istanbul-a-fine-anno-anche-magnus-carlsen-tra-i-presenti/",
-      "fonte": "OA Sport — Scacchi",
-      "data_evento": "2026-12-13"
+      "data_evento": "2026-12-14"
     }
   ]
 }
