@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-14",
+      "slug": "italia-under-17-campione-mondo-spagna-doha",
+      "categoria": "Sport",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-14",
       "slug": "bce-rialzo-tassi-17-dicembre-2026-mutui",
       "categoria": "Economia",
       "evidenza": false,
