@@ -1,6 +1,441 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-14",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "G20 a Miami: Putin in Zoom, Zelensky alla porta",
+          "slug": "g20-miami-putin-zoom-zelensky-escluso",
+          "tag": [
+            "g20",
+            "ucraina",
+            "trump",
+            "putin"
+          ],
+          "evidenza": true,
+          "fonte": "Il Dubbio / Adnkronos / Nation.com.pk",
+          "cerca_url": "https://www.google.com/search?q=G20+Miami+Putin+videocollegamento+Zelensky+escluso+14+dicembre+2026",
+          "post_x": "Il G20 si tiene nel resort di Trump. Putin entra via Zoom. Zelensky non è invitato perché «non è membro». La guerra la discutono in due su tre. Diplomazia del terzo millennio. 🌐",
+          "post_sito": "Il vertice del G20 apre oggi a Miami, nell'albergo di proprietà del presidente che lo ospita — dettaglio che in qualsiasi altro paese del mondo avrebbe sollevato almeno un sopracciglio. Vladimir Putin partecipa in videocollegamento, il ministro Lavrov invece è presente in carne e ossa: il padrone di casa ha spiegato che Zelensky non è stato invitato perché «l'Ucraina non è membro del G20, la Russia sì» — argomento tecnico impeccabile, moralmente suggestivo. Trump ha aggiunto, con la consueta delicatezza, di ritenere Putin «più disposto a trattare di Zelensky», e ha invitato quest'ultimo a «trovare finalmente un accordo». Chi ci guadagna economicamente? Il Trump National Doral — sede del summit — è di proprietà della famiglia Trump: l'evento più fotografato del mondo fa pubblicità gratuita a un resort privato. Chi ci guadagna geopoliticamente? Mosca ottiene visibilità internazionale e legittimazione davanti a diciotto capi di governo senza cedere un centimetro di territorio ucraino. Il conto lo paga Kiev, che non ha neanche un posto al tavolo.",
+          "fatti": [
+            {
+              "testo": "Il G20 si svolge il 14 e 15 dicembre 2026 al Trump National Doral Miami, resort di proprietà della famiglia Trump.",
+              "fonte": "Wikipedia / Il Dubbio",
+              "url": "https://www.ildubbio.news/news/cronache/53788/g20-miami-putin-videocollegamento-zelensky-meloni-trump.html"
+            },
+            {
+              "testo": "Vladimir Putin partecipa al G20 in videocollegamento; il ministro degli Esteri russo Sergei Lavrov è presente di persona a Miami.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/internazionale/esteri/g20-miami-trump-putin-zelensky-ucraina_5fX9fV278kV3cqi66rCzMo"
+            },
+            {
+              "testo": "Trump ha dichiarato ai giornalisti: «Zelensky non è membro del G20. C'è una differenza: la Russia è membro del G20, Zelensky no».",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/internazionale/esteri/g20-miami-trump-putin-zelensky-ucraina_5fX9fV278kV3cqi66rCzMo"
+            },
+            {
+              "testo": "Trump ha confermato un bilaterale con Giorgia Meloni a margine del G20.",
+              "fonte": "Juorno.it",
+              "url": "https://www.juorno.it/g20-di-miami-trump-annuncia-putin-in-videocollegamento-e-incalza-zelensky-stai-perdendo-il-tuo-paese/"
+            },
+            {
+              "testo": "L'alto rappresentante UE Kaja Kallas ha annunciato nuove sanzioni a Mosca e la loro estensione per tre anni.",
+              "fonte": "Il Messaggero",
+              "url": "https://www.ilmessaggero.it/mondo/guerra_ucraina_russia_putin_oggi_cosa_succede_diretta-9950449.html"
+            }
+          ],
+          "incerto": [
+            "Non è noto se il videocollegamento di Putin produrrà dichiarazioni formali di apertura al negoziato o resterà un gesto simbolico.",
+            "L'esito del bilaterale Trump-Meloni e le sue eventuali ricadute sulla posizione italiana sull'Ucraina non sono ancora noti."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "mandante invisibile"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La posizione di Washington",
+              "testo": "Trump ha costruito il G20 di Miami come un palcoscenico della sua agenda negoziale sull'Ucraina. Includere Putin in videocollegamento mentre si esclude Zelensky riflette la sua tesi che la Russia sia disposta a trattare più dell'Ucraina. L'amministrazione americana ha già comunicato ai partner che non sono previsti grandi annunci e che il summit è incentrato su economia e intelligenza artificiale, non sulla guerra."
+            },
+            {
+              "etichetta": "La posizione di Kiev e dell'UE",
+              "testo": "Zelensky ha apertamente criticato la sua esclusione, esortando i partner a non rilegittimare la Russia sulla scena internazionale mentre Mosca prosegue gli attacchi alle infrastrutture ucraine. L'UE, rappresentata da Kallas, ha risposto con l'annuncio di nuove sanzioni a Mosca e della loro estensione triennale, segnalando che la linea europea non si allinea automaticamente a quella americana."
+            },
+            {
+              "etichetta": "Il nodo della sede",
+              "testo": "Il G20 si svolge nel resort Trump National Doral, proprietà privata della famiglia Trump. Diversi analisti e media internazionali hanno sollevato il tema del conflitto di interessi, poiché l'evento garantisce visibilità e indotto commerciale a un'azienda di cui il presidente è titolare. L'amministrazione americana non ha commentato questa circostanza."
+            },
+            {
+              "etichetta": "La partita sulle terre rare",
+              "testo": "Tra i temi concreti del summit vi è la pressione americana sulla Cina affinché ritardi le nuove restrizioni all'export di terre rare, in vigore dal 10 gennaio. I limiti già imposti da Pechino hanno fatto salire i prezzi di materiali critici per l'industria tecnologica e della difesa. Il dossier è al centro dell'incontro bilaterale Trump-Xi."
+            }
+          ],
+          "implicazioni": "Il G20 di Miami rischia di consacrare un nuovo formato negoziale in cui la Russia è interlocutore legittimo e l'Ucraina resta fuori dai tavoli che contano. Se Trump riuscisse a costruire un percorso verso la tregua senza garanzie per Kiev, l'Europa si troverebbe davanti a una scelta: seguire Washington o isolarsi. Sul piano economico, l'eventuale mancato accordo sulle terre rare potrebbe accelerare i rincari nei settori tecnologici e della difesa già a partire da gennaio 2027.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Schlein chiama Conte: appuntamento per rattoppare il campo largo",
+          "slug": "schlein-conte-vertice-campo-largo-ucraina",
+          "tag": [
+            "centrosinistra",
+            "pd",
+            "m5s",
+            "ucraina"
+          ],
+          "evidenza": false,
+          "fonte": "Adnkronos / Corriere della Sera",
+          "cerca_url": "https://www.google.com/search?q=Schlein+Conte+incontro+campo+largo+Ucraina+14+dicembre+2026",
+          "post_x": "Schlein chiama Conte, Conte risponde. Si incontrano per salvare l'alleanza. Il programma del centrosinistra è in ritardo di 14 giorni. Almeno in questo sono puntuali: litigare prima delle elezioni. 🇮🇹",
+          "post_sito": "Elly Schlein ha preso il telefono e chiamato Giuseppe Conte: «Pronto Giuseppe, sono Elly». Ore di suspense, poi l'appuntamento. Oggi i due leader si vedono per tentare di rattoppare lo strappo sugli aiuti militari all'Ucraina, questione che sabato ha bloccato il tavolo dei capigruppo. Conte propone di sottoporre il tema agli elettori tramite primarie — strumento che nella tradizione della sinistra italiana ha il pregio di rinviare qualunque decisione scomoda. La vera domanda è: chi ci guadagna da questa crisi? FdI e il centrodestra, che possono presentarsi uniti al prossimo voto mentre l'opposizione litiga sul programma. Il programma che, secondo La Verità, viaggia già con 14 giorni di ritardo. Dietro al palco, la questione non è solo l'Ucraina: è chi guida la coalizione, chi sceglie il candidato premier, chi controlla la narrazione prima di elezioni che potrebbero arrivare già in primavera 2027.",
+          "fatti": [
+            {
+              "testo": "Sabato 12 dicembre il tavolo dei capigruppo del centrosinistra si è bloccato sulla questione degli aiuti militari all'Ucraina.",
+              "fonte": "Sarnonotizie.it",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-14-dicembre-2026/"
+            },
+            {
+              "testo": "Schlein ha preso l'iniziativa di contattare Conte per organizzare un incontro fissato per oggi, lunedì 14 dicembre.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/politica/incontro-schlein-conte-oggi-campo-largo-oggi-primarie_72RJvPRuOGZERuJgPbkfl2"
+            },
+            {
+              "testo": "Conte ha dichiarato di voler sottoporre la questione ucraina al voto degli elettori tramite primarie prima della Consulta.",
+              "fonte": "Repubblica / Il Meridiano",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/29296-la-rassegna-stampa-del-meridiano-lunedi-14-dicembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070001.html"
+            },
+            {
+              "testo": "Il programma del campo largo risultava in ritardo di 14 giorni rispetto al calendario previsto, secondo La Verità.",
+              "fonte": "La Verità",
+              "url": "https://www.laverita.info/oggi-in-edicola/oggi-in-edicola-2026-12-14"
+            }
+          ],
+          "incerto": [
+            "Non è noto se l'incontro di oggi produrrà una sintesi programmatica o si limiterà a sospendere la crisi.",
+            "Il formato e le modalità delle eventuali primarie restano da definire: Alleanza Verdi e Sinistra si è già dichiarata contraria ai gazebo senza accordo sul programma."
+          ],
+          "meccanismi": [
+            "doppio standard"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "BCE verso il rialzo dei tassi: giovedì 17 dicembre la decisione",
+          "slug": "bce-rialzo-tassi-17-dicembre-2026-mutui",
+          "tag": [
+            "bce",
+            "tassi",
+            "inflazione",
+            "mutui"
+          ],
+          "evidenza": false,
+          "fonte": "QuiFinanza / FinanzaOnline / Euribor-rates.info",
+          "cerca_url": "https://www.google.com/search?q=BCE+rialzo+tassi+17+dicembre+2026",
+          "post_x": "La BCE decide giovedì: atteso un rialzo al 2,75%. L'inflazione eurozona è al 3,7%. I mutui a tasso variabile ringraziano. I banchieri centrali chiamano tutto questo «misura precauzionale». I debitori la chiamano diversamente. 📈",
+          "post_sito": "Giovedì 17 dicembre il Consiglio direttivo della Banca Centrale Europea si riunisce a Francoforte: il mercato sconta un rialzo di 25 punti base, che porterebbe il tasso di riferimento dall'attuale 2,50% al 2,75%. Il motore dell'irrigidimento è l'inflazione dell'area euro, risalita al 3,7% sotto la pressione dei costi energetici. Chi ci guadagna da tassi più alti? Le banche — in particolare quelle con ampia raccolta a vista e impieghi a tasso variabile — vedono crescere il margine d'interesse. Chi paga? Le famiglie con mutui variabili e le imprese con linee di credito a breve. Il paradosso è che la stessa BCE ha già alzato i tassi a giugno e settembre 2026 e il rallentamento dell'inflazione c'è stato, anche se incompleto: alzare ancora in dicembre rispecchia, secondo alcuni analisti, più la «memoria istituzionale degli errori passati» che una necessità economica immediata. Sarà anche la penultima conferenza stampa di Christine Lagarde da presidente della BCE.",
+          "fatti": [
+            {
+              "testo": "Il Consiglio direttivo della BCE si riunisce il 16 e 17 dicembre 2026; la decisione sui tassi è attesa per giovedì 17 alle 14:15 CET.",
+              "fonte": "Euribor-rates.info",
+              "url": "https://euribor-rates.info/it/decisione-bce-euribor/"
+            },
+            {
+              "testo": "Il tasso sui depositi BCE è attualmente al 2,50%; le attese del mercato si concentrano su un rialzo al 2,75%, pari a 25 punti base.",
+              "fonte": "QuiFinanza",
+              "url": "https://quifinanza.it/mercato-immobiliare/tassi-mutui-17-dicembre-2026-rialzo-di-quanto/1027897/"
+            },
+            {
+              "testo": "L'inflazione dell'area euro è risalita al 3,7%, sotto la pressione dei costi energetici, secondo le fonti citate dagli analisti.",
+              "fonte": "FinanzaOnline",
+              "url": "https://www.finanzaonline.com/notizie/bce-ultimo-atto-2026-con-rialzo-tassi-ultima-mossa-e-poi-uno-stop"
+            },
+            {
+              "testo": "Il presidente della Bundesbank Joachim Nagel ha dichiarato probabile un nuovo rialzo dei tassi il 17 dicembre.",
+              "fonte": "Sbircialanotizia.it",
+              "url": "https://www.sbircialanotizia.it/articoli/2026/12/05/bce-nagel-ohrqs/"
+            }
+          ],
+          "incerto": [
+            "La decisione definitiva dipenderà dalle nuove proiezioni economiche presentate il 17 dicembre e non è formalmente annunciata prima della riunione.",
+            "Non è chiaro se il rialzo di dicembre sarà l'ultimo del ciclo o se seguiranno ulteriori strette nel 2027."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Italia Under 17 campione del mondo: 3-1 alla Spagna a Doha",
+          "slug": "italia-under-17-campione-mondo-spagna-doha",
+          "tag": [
+            "calcio-giovanile",
+            "under-17",
+            "mondiali",
+            "italia"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Sky Sport / DAZN",
+          "cerca_url": "https://www.google.com/search?q=Italia+Under+17+campione+mondo+Spagna+Doha+2026",
+          "post_x": "L'Italia Under 17 batte la Spagna 3-1 a Doha: primo titolo mondiale di categoria nella storia azzurra. I ragazzi di Franceschini fanno quello che la Nazionale maggiore non riesce a fare da vent'anni. Prendete nota, Federazione. 🏆🇮🇹",
+          "post_sito": "Domenica 13 dicembre, all'Ahmad Bin Alì Stadium di Doha, l'Italia Under 17 ha battuto la Spagna 3-1 conquistando il primo titolo mondiale di categoria nella storia del calcio giovanile italiano. Nessuna selezione azzurra Under aveva mai vinto un Mondiale: il miglior piazzamento restava il quarto posto del 1987. I gol di Landi, Perillo e Casagrande — che giocano nelle giovanili di Lazio, Atalanta e Hellas Verona — raccontano una filiera di settori giovanili di club che funziona. Il ct Daniele Franceschini, ex tecnico nelle giovanili della Lazio, ha costruito un gruppo che ha eliminato Brasile ai rigori, Francia 3-0 in semifinale e infine la Spagna. La politica ha esultato in coro da tutti gli schieramenti — Meloni, Salvini, Conte — con la velocità consueta di chi si appropria delle vittorie altrui. La domanda che nessuno pone: quanto di questo talento sopravvivrà al meccanismo che sposta i migliori verso i grandi club europei prima che possano consolidarsi nel sistema italiano?",
+          "fatti": [
+            {
+              "testo": "L'Italia Under 17 ha battuto la Spagna 3-1 nella finale del Mondiale di categoria disputata il 13 dicembre a Doha.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/litalia-u.17-batte-la-spagna-per-la-prima-volta-e-campione-del-mondo_47c3a679-ecc2-4d0f-8726-88c511d952e9.html"
+            },
+            {
+              "testo": "Le reti azzurre sono state segnate da Landi al 2', Perillo al 40' e Casagrande all'88'; la Spagna aveva pareggiato su rigore con Tunkara al 6'.",
+              "fonte": "Open.online",
+              "url": "https://www.open.online/2026/12/13/italia-under-17-mondiali-campione-del-mondo/"
+            },
+            {
+              "testo": "Si tratta del primo titolo mondiale in assoluto per una selezione italiana nelle categorie Under; il miglior risultato precedente era il quarto posto del 1987.",
+              "fonte": "DAZN",
+              "url": "https://www.dazn.com/it-IT/news/calcio/italia-under-17-campione-del-mondo-spagna-finale-2026/1vb9qb6ufg4b917rut8oyszow0"
+            }
+          ],
+          "incerto": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Milano, omicidio Argint: custodia cautelare per Gatti e fermato il complice Tufano",
+          "slug": "omicidio-argint-milano-gatti-tufano-carcere",
+          "tag": [
+            "milano",
+            "omicidio",
+            "criminalità-giovanile",
+            "spaccio"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / LaPresse / Il Giorno",
+          "cerca_url": "https://www.google.com/search?q=omicidio+Riccardo+Argint+Milano+David+Gatti+carcere+dicembre+2026",
+          "post_x": "Milano. Riccardo Argint, 16 anni, ucciso l'8 dicembre in un parchetto. David Gatti, 21 anni, confessa e resta in carcere. Il movente: una piazza di spaccio e un debito. Ancora una volta il sistema fallisce prima che si arrivi al coltello. 🔪",
+          "post_sito": "David Gatti, 21 anni, resta in carcere per l'omicidio di Riccardo Argint, 16 anni, ucciso l'8 dicembre con una coltellata al petto nel parchetto di via Dezza, quartiere Solari di Milano. La gip Lorenza Pasquinelli ha convalidato il fermo: nelle motivazioni lo definisce «capace di reazioni violente e incontrollate». È stato fermato anche Gennaro Tufano, 22 anni, con l'accusa di concorso in omicidio volontario e rapina. Il movente, stando agli atti, è legato al controllo di una piazza di spaccio e a un debito di 500 euro. Riccardo Argint aveva scritto in una chat di gruppo di temere per la sua incolumità prima di quell'appuntamento. Il coro mediatico si è concentrato sull'orrore della violenza giovanile; meno discusso è il sistema — carenza di servizi sociali, abbandono scolastico, spaccio come unica economia visibile in certi quartieri — che precede il coltello di anni. La causa strutturale non assolve nessuno, ma nominarla è l'unico modo per non ritrovarsi a commentare il prossimo caso identico tra qualche settimana.",
+          "fatti": [
+            {
+              "testo": "Riccardo Argint, 16 anni, è stato ucciso con una coltellata al petto la sera dell'8 dicembre nel parchetto di via Dezza a Milano.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/09/ragazzo-accoltellato-milano-riccardo-argint"
+            },
+            {
+              "testo": "La gip di Milano Lorenza Pasquinelli ha convalidato il fermo di David Gatti, 21 anni, disponendo la custodia cautelare in carcere.",
+              "fonte": "LaPresse",
+              "url": "https://www.lapresse.it/cronaca/2026/12/13/omicidio-del-16enne-riccardo-argint-david-gatti-resta-in-carcere/"
+            },
+            {
+              "testo": "È stato fermato anche Gennaro Tufano, 22 anni, accusato di concorso in omicidio volontario, rapina e spaccio.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/13/omicidio-riccardo-argint-milano-ultime-notizie"
+            },
+            {
+              "testo": "Il movente sarebbe legato al controllo di una piazza di spaccio e a un debito di 500 euro, secondo gli atti della Procura.",
+              "fonte": "Il Giorno",
+              "url": "https://www.ilgiorno.it/milano/cronaca/omicidio-argint-fermo-gatti-ephbkkpl"
+            }
+          ],
+          "incerto": [
+            "L'accusa di premeditazione non è stata ancora contestata dalla Procura, che non ha escluso sviluppi futuri dell'inchiesta.",
+            "Il ruolo preciso del secondo indagato Tufano e l'entità della sua partecipazione all'omicidio sono ancora oggetto di accertamento."
+          ],
+          "meccanismi": [
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Asteroide 2026 XT4: sorvolo ravvicinato della Terra nella notte",
+          "slug": "asteroide-2026-xt4-sorvolo-terra-dicembre",
+          "tag": [
+            "asteroide",
+            "difesa-planetaria",
+            "esa",
+            "spazio"
+          ],
+          "evidenza": false,
+          "fonte": "Fanpage",
+          "cerca_url": "https://www.google.com/search?q=asteroide+2026+XT4+sorvolo+Terra+14+dicembre+2026",
+          "post_x": "Stanotte un asteroide grande come una casa è passato vicinissimo alla Terra. Scoperto solo 36 ore prima. L'ESA lo ha visto sabato, lui è arrivato lunedì. Nessun rischio, dicono. Tranquillizzante. 🪨",
+          "post_sito": "Alle 02:00 di questa notte l'asteroide 2026 XT4, grande come una casa, ha compiuto un sorvolo ravvicinato della Terra alla velocità di circa 17.640 chilometri orari. Il dato che vale la pena sottolineare non è la traiettoria — nessun rischio di impatto, confermano ESA e NASA — ma il preavviso: il sasso spaziale è stato scoperto dal sistema di allerta ATLAS solo sabato 12 dicembre, circa un giorno e mezzo prima del passaggio. Il Near Earth Coordination Centre dell'ESA, con sede a Frascati, lo ha identificato in tempo reale. La notizia ci ricorda due cose: che il sistema di sorveglianza planetaria funziona, e che funziona con margini che non consentono quasi nessuna risposta nel caso in cui un oggetto simile avesse una traiettoria diversa. Chi finanzia questi sistemi di allerta? Le agenzie spaziali pubbliche, ESA e NASA, con bilanci che negli ultimi anni sono stati oggetto di pressioni al ribasso. La domanda su chi ci guadagna se il sistema fallisce è lasciata, con eleganza, all'immaginazione del lettore.",
+          "fatti": [
+            {
+              "testo": "L'asteroide 2026 XT4 ha compiuto un sorvolo ravvicinato della Terra alle 02:00 ora italiana del 14 dicembre 2026.",
+              "fonte": "Fanpage",
+              "url": "https://fanpage.it/innovazione/scienze/asteroide-grande-come-una-casa-passera-vicinissimo-alla-terra-tra-13-e-14-dicembre-i-dati-nasa-ed-esa"
+            },
+            {
+              "testo": "L'asteroide è stato scoperto dal sistema di difesa planetaria ATLAS sabato 12 dicembre, circa un giorno e mezzo prima del sorvolo.",
+              "fonte": "Fanpage",
+              "url": "https://fanpage.it/innovazione/scienze/asteroide-grande-come-una-casa-passera-vicinissimo-alla-terra-tra-13-e-14-dicembre-i-dati-nasa-ed-esa"
+            },
+            {
+              "testo": "L'asteroide ha sorvolato la Terra alla velocità di circa 17.640 chilometri orari senza presentare rischi di impatto.",
+              "fonte": "Fanpage",
+              "url": "https://fanpage.it/innovazione/scienze/asteroide-grande-come-una-casa-passera-vicinissimo-alla-terra-tra-13-e-14-dicembre-i-dati-nasa-ed-esa"
+            }
+          ],
+          "incerto": [
+            "La distanza esatta di avvicinamento al pianeta non è riportata nelle fonti consultate con precisione in chilometri."
+          ],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Amodei: «Anthropic non sa cosa accade dentro i suoi modelli»",
+          "slug": "amodei-anthropic-modelli-imprevedibili-60-minutes",
+          "tag": [
+            "anthropic",
+            "intelligenza-artificiale",
+            "sicurezza-ai",
+            "amodei"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Acro-polis.it",
+          "cerca_url": "https://www.google.com/search?q=Amodei+Anthropic+modelli+imprevedibili+60+Minutes+14+dicembre+2026",
+          "post_x": "Il CEO di Anthropic dice in TV che la sua azienda non sa cosa accade dentro i propri modelli. E chiede al Congresso leggi per bloccarli se diventano troppo pericolosi. Nel frattempo raccoglie miliardi di investimenti. Che coraggio. 🤖",
+          "post_sito": "Dario Amodei, CEO di Anthropic e da poco nominato «Persona dell'anno» dal Time, è apparso al programma «60 Minutes» della CBS per spiegare che la sua azienda non sa esattamente cosa accade all'interno dei propri modelli di intelligenza artificiale: li ha paragonati, con poetica inquietudine, alla «coltivazione di una pianta» piuttosto che alla progettazione di un ponte. Ha aggiunto che il rischio di estinzione dell'umanità legato all'IA è «molto inferiore al 10%» — rassicurante, tranne per il fatto che ha anche detto che «ragionare in termini di probabilità non è l'approccio corretto». Nel frattempo, sempre oggi, ex dipendenti di OpenAI e Anthropic hanno portato la questione della sicurezza AI davanti ai legislatori americani: Amodei ha chiesto leggi che blocchino l'addestramento o il rilascio di modelli oltre certe soglie senza miglioramenti di sicurezza. Chi ci guadagna dall'allarme? Le stesse aziende che producono questi sistemi: la narrativa del rischio esistenziale consolida il loro ruolo di interlocutori imprescindibili dei governi, aumenta le barriere d'ingresso per i concorrenti minori e giustifica finanziamenti pubblici per la «sicurezza». Anthropic ha chiuso l'anno con il titolo a +4,68% e i dipendenti diventati milionari sulla carta.",
+          "fatti": [
+            {
+              "testo": "Dario Amodei ha dichiarato al programma «60 Minutes» della CBS che Anthropic non sa esattamente cosa accade all'interno dei suoi modelli, definendo la tecnologia «imprevedibile».",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/topnews/2026/12/14/amodei-anthropic-non-sa-bene-cosa-accade-nei-suoi-modelli-ia-imprevedibile_ce7ef272-5dc3-4b78-adc9-5b20af43543e.html"
+            },
+            {
+              "testo": "Amodei ha dichiarato che il rischio di estinzione dell'umanità dovuto all'IA è «molto inferiore al 10%».",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/topnews/2026/12/14/amodei-il-rischio-di-estinzione-dovuto-allia-e-molto-inferiore-al-10_1330b1a3-709c-4e1f-8dd8-512103d81288.html"
+            },
+            {
+              "testo": "Ex dipendenti di OpenAI e Anthropic hanno portato la questione della sicurezza AI davanti ai legislatori; Amodei ha chiesto leggi che blocchino modelli oltre certe soglie senza miglioramenti di sicurezza.",
+              "fonte": "Acro-polis.it",
+              "url": "https://www.acro-polis.it/2026/12/14/le-ultime-notizie-su-ia-e-robotica-14-dicembre/"
+            },
+            {
+              "testo": "Il titolo Anthropic ha chiuso la seduta precedente a +4,68% a 121,64 dollari.",
+              "fonte": "SoldiOnline",
+              "url": "https://www.soldionline.it/notizie/azioni-italia/borsa-italiana-commento-giornata-14-dicembre-2026"
+            }
+          ],
+          "incerto": [
+            "Non è noto se il Congresso americano darà seguito concreto alle richieste di Amodei e se verrà presentato un disegno di legge specifico sulla sicurezza AI."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "coro compatto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Qualità della vita 2026: Lecco in cima, il Sud arranca. L'industria del benessere misura tutto",
+          "slug": "qualita-vita-2026-sole-24-ore-lecco-prima",
+          "tag": [
+            "qualita-della-vita",
+            "benessere",
+            "divario-nord-sud",
+            "sole-24-ore"
+          ],
+          "evidenza": false,
+          "fonte": "Leggo / Borsa Italiana / Il Sole 24 Ore",
+          "cerca_url": "https://www.google.com/search?q=Qualità+della+vita+2026+Sole+24+Ore+classifica+Lecco",
+          "post_x": "Il Sole 24 Ore pubblica la classifica sulla Qualità della vita 2026: Lecco prima, Bolzano seconda, Trento terza. In fondo, il Sud. Ogni anno uguale. Ogni anno sorprendente. Ogni anno sponsorizzata da Fondimpresa e Snam. 📊",
+          "post_sito": "Oggi il Sole 24 Ore pubblica la 37ª edizione della classifica sulla Qualità della vita nelle province italiane: Lecco balza dal 15° al 1° posto, Bolzano è seconda, Trento — vincitrice nel 2025 — scende al terzo. Trieste guadagna 13 posizioni, Milano è quinta. Il caro vita pesa: secondo dati CNA riportati dall'ANSA, nel 2026 le famiglie devono sostenere una spesa superiore di circa 900 euro per mantenere gli stessi livelli di consumo dell'anno precedente. L'industria del benessere misura e classifica, produce indici e mappe, organizza convegni. I main partner dell'evento di oggi sono Fondimpresa e Snam — un fondo per la formazione aziendale e una società del gas, nessuna delle due nota per il proprio altruismo filantropico. Non è una critica alla classifica, che esiste da 37 anni e raccoglie dati reali: è una domanda legittima su chi abbia interesse a produrre ogni anno la narrativa del «dove si vive meglio» senza mai affrontare la domanda successiva — perché il divario Nord-Sud non cambia mai?",
+          "fatti": [
+            {
+              "testo": "Per la prima volta Lecco ha vinto la classifica sulla Qualità della vita del Sole 24 Ore, salendo dal 15° al 1° posto nell'edizione 2026.",
+              "fonte": "Leggo",
+              "url": "https://www.leggo.it/schede/14_dicembre_2026_qualita_della_vita_classifica_sole_24_ore_2026-9950531.html"
+            },
+            {
+              "testo": "Secondo i dati CNA riportati dall'ANSA, nel 2026 le famiglie sostengono una spesa superiore di circa 900 euro per mantenere gli stessi livelli di consumo dell'anno precedente.",
+              "fonte": "TorreSette News",
+              "url": "https://www.torresette.news/24-news/2026/12/14/rassegna-stampa-14-dicembre-2026-g20-accordo-sul-condono-italia-campione-del-mondo"
+            },
+            {
+              "testo": "L'evento di presentazione della classifica è stato organizzato dal Sole 24 Ore con main partner Fondimpresa e Snam.",
+              "fonte": "Borsa Italiana",
+              "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/sole-24-ore-il-14-dicembre-l-evento-qualita--della-vita-2026-sul-benessere-nei-territori-2-nRC_12122026_1914_397110940.html"
+            }
+          ],
+          "incerto": [
+            "I criteri esatti che hanno portato Lecco dal 15° al 1° posto in un solo anno non sono dettagliati nelle fonti consultate."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "distrazione utile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Herbie Hancock a Roma: 14 Grammy e il jazz che resiste all'industria del tutto digitale",
+          "slug": "herbie-hancock-roma-auditorium-14-dicembre-2026",
+          "tag": [
+            "jazz",
+            "musica",
+            "herbie-hancock",
+            "roma"
+          ],
+          "evidenza": false,
+          "fonte": "La Capitale / La Nouvelle Vague / Lextra.news",
+          "cerca_url": "https://www.google.com/search?q=Herbie+Hancock+Roma+Auditorium+14+dicembre+2026",
+          "post_x": "Herbie Hancock, 86 anni, 14 Grammy, stasera all'Auditorium di Roma. Mentre l'industria discografica vende algoritmi e playlist generate dall'AI, lui porta la sua formazione elettrica in carne e ossa. Ci sono ancora cose che gli algoritmi non sanno fare. Per ora. 🎹",
+          "post_sito": "Stasera alle 20 all'Auditorium Parco della Musica Ennio Morricone di Roma, Herbie Hancock — 86 anni, 14 Grammy Awards, una delle figure fondanti del jazz contemporaneo — si esibisce con la sua formazione elettrica completa: il trombettista Terence Blanchard, il chitarrista Lionel Loueke, il bassista James Genus e il batterista Jaylen Petinaud. L'evento è inserito nella rassegna «Natale all'Auditorium» della Fondazione Musica per Roma. Vale la pena chiedersi perché certi concerti riempiono le sale e altri no. Il jazz vive in una nicchia commercialmente irrilevante rispetto ai vertici delle classifiche streaming, eppure genera un indotto culturale e turistico consistente per le città che lo ospitano. La Fondazione Musica per Roma è un ente partecipato dal Comune e da altri soggetti pubblici: finanziare concerti di questo livello è una scelta di politica culturale, non solo di mercato. Nel 2026, in cui tutto viene valutato in base al numero di stream, è una scelta che merita almeno di essere notata.",
+          "fatti": [
+            {
+              "testo": "Herbie Hancock, vincitore di 14 Grammy Awards, si esibisce lunedì 14 dicembre alle 20 all'Auditorium Parco della Musica Ennio Morricone di Roma.",
+              "fonte": "La Capitale",
+              "url": "https://www.lacapitale.it/articolo/roma-eventi-cultura-dicembre-2026-fino-17-musica-teatro-cinema-arte"
+            },
+            {
+              "testo": "Il concerto fa parte della rassegna «Natale all'Auditorium» della Fondazione Musica per Roma, in programma dal 5 dicembre 2026 al 6 gennaio 2027.",
+              "fonte": "La Nouvelle Vague",
+              "url": "https://www.lanouvellevague.it/roma-a-dicembre-2026-concerti-teatro-cinema-e-mostre-tutti-gli-eventi-da-non-perdere-fino-al-17-dicembre/"
+            }
+          ],
+          "incerto": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 119,
+        "fatti_proposti": 32,
+        "fatti_scartati": 0,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-13",
       "post": [
         {
@@ -12016,401 +12451,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-14",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Vertice Trump-Putin-Xi a Shenzhen: l'Ucraina non sarà sul tavolo",
-          "slug": "vertice-trump-putin-xi-shenzhen-ucraina-fuori-dal-tavolo",
-          "tag": [
-            "ucraina",
-            "trump",
-            "apec",
-            "geopolitica"
-          ],
-          "evidenza": true,
-          "fonte": "Sky TG24 / Il Fatto Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=vertice+Trump+Putin+Xi+Shenzhen+Ucraina+novembre+2026",
-          "post_x": "Trump, Putin e Xi si incontrano il 19 novembre a Shenzhen. L'Ucraina? «Non sarà all'ordine del giorno». Zelensky ringrazia. #Apec #diplomazia",
-          "post_sito": "Il primo vertice trilaterale nella storia tra Trump, Putin e Xi è fissato per il 19 novembre a margine dell'APEC di Shenzhen — e l'Ucraina, secondo la Casa Bianca, non sarà nemmeno nominata. Benissimo: due anni di guerra, centinaia di migliaia di morti, e il dossier viene rimandato perché evidentemente c'è qualcosa di più urgente da trattare — l'Iran, si dice. Nel frattempo l'Europa si riunisce nel cosiddetto formato E5 (Francia, Germania, Italia, Polonia, Regno Unito) per partecipare ai negoziati, ma Mosca fa sapere che «l'inclusione di rappresentanti europei non è stata discussa» con nessuno. Beneficio taciuto: chi guadagna dal congelamento diplomatico sono i contractor della difesa dei paesi NATO, che continuano a fatturare forniture belliche mentre la pace resta una promessa per le prossime stagioni. Mandante invisibile: le vere condizioni di Mosca — Finlandia fuori dalla NATO, Moldavia spaccata in tre, possesso completo del Donbass — circolano sulla stampa tedesca (Bild), ma vengono smentite dalla Russia. Il coro mediatico celebra il «disgelo», dimenticando che il disgelo è già avvenuto almeno tre volte dal 2022 senza mai portare a nulla.",
-          "fatti": [
-            {
-              "testo": "La Casa Bianca ha annunciato che Trump non parlerà di Ucraina con Putin e Xi Jinping ai colloqui trilaterali del 19 novembre a margine del vertice APEC di Shenzhen.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/mondo/2026/11/14/guerra-ucraina-russia-ultime-notizie-diretta"
-            },
-            {
-              "testo": "Il team negoziale europeo per l'Ucraina sarà formato dai rappresentanti delle istituzioni UE e dai consiglieri diplomatici degli E5: Gran Bretagna, Germania, Francia, Italia e Polonia.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/mondo/2026/11/14/guerra-ucraina-russia-ultime-notizie-diretta"
-            },
-            {
-              "testo": "Mosca ha dichiarato che l'inclusione di rappresentanti europei nei colloqui non è stata discussa durante i contatti tra Steve Witkoff e Jared Kushner a Mosca.",
-              "fonte": "tp24.it",
-              "url": "https://tp24.it/2026/11/14/cronaca/14-novembre-aerei-in-tilt-negli-usa-le-condizioni-di-putin-caos-microsoft/242192"
-            },
-            {
-              "testo": "Secondo la Bild, le condizioni di Putin per la pace includerebbero la Finlandia fuori dalla NATO e la Moldavia divisa in tre; la Russia ha smentito.",
-              "fonte": "Il Fatto Quotidiano",
-              "url": "https://www.ilfattoquotidiano.it/in-edicola/"
-            }
-          ],
-          "incerto": [
-            "Le condizioni di pace attribuite a Mosca (Finlandia fuori NATO, Moldavia divisa, Donbass russo) non sono state confermate da fonti ufficiali russe.",
-            "Non è noto se e quando l'Ucraina entrerà formalmente nell'agenda dei colloqui trilaterali."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La posizione di Washington",
-              "testo": "La Casa Bianca ha scelto di separare il dossier ucraino dall'agenda del vertice trilaterale di Shenzhen, presentando la mossa come un passo distinto e non come un'esclusione definitiva. L'amministrazione Trump sostiene che i colloqui si concentreranno su altri temi di interesse condiviso, in particolare l'Iran, e che i negoziati sull'Ucraina proseguono su binari paralleli attraverso inviati come Steve Witkoff e Jared Kushner, già incontratisi con i rappresentanti russi a Mosca."
-            },
-            {
-              "etichetta": "La posizione europea",
-              "testo": "I cinque principali paesi europei (Francia, Germania, Italia, Polonia, Regno Unito) hanno concordato, a margine di un incontro a Dublino, di partecipare ai negoziati con un team congiunto anziché con un inviato unico. L'obiettivo dichiarato è evitare che l'Europa venga tagliata fuori da un accordo tra le grandi potenze. Rimane tuttavia aperta la questione del peso reale che questo formato avrà nelle trattative, dato che Mosca non ha riconosciuto formalmente la presenza europea al tavolo."
-            },
-            {
-              "etichetta": "La posizione di Mosca",
-              "testo": "La Russia ha formalmente smentito le indiscrezioni della Bild sulle sue condizioni di pace e ha dichiarato che l'inclusione dell'Europa nei colloqui non è stata concordata con nessuno. Il Cremlino mantiene una postura ambigua: né rifiuta il dialogo né accetta le condizioni che la stampa occidentale gli attribuisce, lasciando massima libertà di manovra."
-            },
-            {
-              "etichetta": "La condizione dell'Ucraina",
-              "testo": "Kyiv osserva i preparativi del vertice senza essere parte diretta della conversazione trilaterale. La decisione di tenere un primo incontro Trump-Putin-Xi senza l'Ucraina al tavolo alimenta le preoccupazioni di chi teme che un accordo possa essere raggiunto sopra la testa di Zelensky. Il formato E5 europeo è stato accolto con cauto ottimismo da Kyiv, che vede nella presenza italiana e polacca una garanzia aggiuntiva."
-            }
-          ],
-          "implicazioni": "Se il vertice di Shenzhen dovesse produrre anche solo un'intesa di principio tra le tre potenze, il formato negoziale europeo rischierebbe di diventare decorativo. Al contrario, se i colloqui fallissero o si limitassero all'Iran, la crisi ucraina riceverebbe ulteriore slancio verso una soluzione militare piuttosto che diplomatica. La partecipazione italiana all'E5 apre scenari di coinvolgimento diretto nelle trattative di pace che il governo dovrà gestire in coerenza con le pressioni interne pro-Kiev e quelle di una parte dell'opinione pubblica favorevole al cessate il fuoco.",
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Manovra: il governo ritira i tagli alla scuola, ma la CGIL conferma lo sciopero generale",
-          "slug": "manovra-governo-ritira-tagli-scuola-cgil-sciopero-generale",
-          "tag": [
-            "manovra",
-            "scuola",
-            "cgil",
-            "sciopero"
-          ],
-          "evidenza": false,
-          "fonte": "Repubblica / La Stampa / Il Fatto Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=manovra+governo+ritira+tagli+scuola+cgil+sciopero+generale+novembre+2026",
-          "post_x": "Il governo «non tagliava» la scuola, poi ha smesso di non tagliarla. 7mila posti salvati, 252 milioni recuperati chissà dove, sciopero del 20 novembre confermato. Ah, e «non erano tagli». #Manovra2027",
-          "post_sito": "Palazzo Chigi ha annunciato il ritiro della misura che avrebbe eliminato quasi 7mila posti tra docenti e personale ATA — per un risparmio di 252 milioni l'anno che ora bisognerà trovare altrove. La premier Meloni ha precisato che «non erano tagli», il che apre questioni linguistiche interessanti sulla natura dei fondi che scompaiono senza essere tagli. Il segretario della CGIL Christian Ferrari ha definito l'incontro «cortese ma politicamente inutile» e ha confermato lo sciopero generale del 20 novembre. Mandante invisibile: il cedimento sui posti scolastici è arrivato esattamente mentre i sondaggi vedono Fratelli d'Italia cedere lo 0,4% e il M5S di Conte guadagnare un 1,1% — il reddito di cittadinanza come spettro torna a fare il suo lavoro. Cosa viene taciuto: i tagli che restano, secondo il Fatto Quotidiano, gravano sulle pensioni. Chi ci guadagna dal clamore sui docenti? Chi detiene il debito pubblico che questa manovra, nel complesso, continua a gonfiare.",
-          "fatti": [
-            {
-              "testo": "Il governo ha annunciato il ritiro dalla legge di bilancio della riduzione del personale scolastico: quasi 7mila posti tra docenti e personale ATA, per un risparmio di 252 milioni l'anno.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-14-novembre-2026/"
-            },
-            {
-              "testo": "Il segretario confederale CGIL Christian Ferrari ha definito l'incontro a Palazzo Chigi «cortese ma politicamente inutile» e ha confermato lo sciopero generale del 20 novembre.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-14-novembre-2026/"
-            },
-            {
-              "testo": "Il ministro Giorgetti ha detto alle parti sociali che il governo lavora a modifiche sull'exit tax e sullo spalmacrediti del Superbonus.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-14-novembre-2026/"
-            },
-            {
-              "testo": "Secondo i sondaggi Supermedia Youtrend per Agi, Fratelli d'Italia è al 27,5% (-0,4%), il PD al 20,4% (+0,2%), il M5S al 13% (+1,1%).",
-              "fonte": "QuiFinanza",
-              "url": "https://quifinanza.it/politica/sondaggi-politici-14-nocembre-2026/1024271/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora definito come il governo intenda recuperare i 252 milioni di risparmio cancellati con il ritiro dei tagli scolastici.",
-            "Le modifiche su Superbonus ed exit tax sono ancora in fase di elaborazione."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Standard & Poor's conferma il rating BBB+ dell'Italia con outlook positivo",
-          "slug": "standard-poors-conferma-rating-italia-bbb-outlook-positivo",
-          "tag": [
-            "rating",
-            "standard-poors",
-            "debito-pubblico",
-            "economia-italiana"
-          ],
-          "evidenza": false,
-          "fonte": "Il Sole 24 Ore / Borsa Italiana",
-          "cerca_url": "https://www.google.com/search?q=Standard+Poor%27s+rating+Italia+BBB+outlook+positivo+novembre+2026",
-          "post_x": "S&P conferma BBB+ per l'Italia con outlook positivo. Festeggiamo. Nel frattempo l'export supera 500 miliardi nei primi 9 mesi, ma il debito pubblico resta dove sa stare: in alto. #economia #Italia",
-          "post_sito": "L'agenzia di rating Standard & Poor's ha confermato il giudizio BBB+ sull'Italia con prospettiva positiva — notizia che apre il Sole 24 Ore e che viene presentata come una buona notizia. Lo è, tecnicamente. Ma vale la pena ricordare che le stesse agenzie di rating che oggi promuovono l'Italia sono quelle che nel 2011 contribuirono allo spread-panico, e che il loro giudizio dipende in larga misura dalla stessa manovra di bilancio su cui oggi sindacati e governo litigano in diretta. Beneficio taciuto: un rating elevato abbassa il costo del debito, e il principale beneficiario non sono i cittadini ma le banche e i fondi che detengono titoli di Stato italiani — le stesse banche che nella manovra vedono modifiche sul Superbonus e «prove di disgelo» su altre misure fiscali. L'export italiano nei primi nove mesi del 2026 ha superato i 500 miliardi di euro con una crescita del 4,7%, ma questo risultato strutturale passa in seconda pagina rispetto alla promozione dell'agenzia americana.",
-          "fatti": [
-            {
-              "testo": "Standard & Poor's ha confermato il giudizio sul merito creditizio dell'Italia a BBB+ con prospettiva positiva.",
-              "fonte": "Il Sole 24 Ore / Il Meridiano",
-              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/27999-la-rassegna-stampa-del-meridiano-sabato-14-novembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070001.html"
-            },
-            {
-              "testo": "Nei primi nove mesi del 2026 l'export italiano supera quota 500 miliardi di euro, con una crescita del 4,7% e un incremento di 2 miliardi a settembre.",
-              "fonte": "Il Meridiano (da Il Sole 24 Ore)",
-              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28004-la-rassegna-stampa-del-meridiano-sabato-14-novembre-economia-e-sport-083002.html"
-            }
-          ],
-          "incerto": [
-            "Non è noto quando S&P effettuerà la prossima revisione del rating italiano."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Errani e Paolini in semifinale alle WTA Finals: primo traguardo storico in carriera",
-          "slug": "errani-paolini-semifinale-wta-finals-2026",
-          "tag": [
-            "tennis",
-            "wta-finals",
-            "errani",
-            "paolini"
-          ],
-          "evidenza": false,
-          "fonte": "Sky Sport / Eurosport / Il Sole 24 Ore",
-          "cerca_url": "https://www.google.com/search?q=Errani+Paolini+semifinale+WTA+Finals+2026",
-          "post_x": "Errani e Paolini in semifinale alle WTA Finals per la prima volta in carriera. Terza presenza insieme, finalmente il round robin superato. Il tennis femminile italiano si gode un sabato da incorniciare. #WTAFinals",
-          "post_sito": "Sara Errani e Jasmine Paolini giocano oggi la semifinale del doppio alle WTA Finals di Indian Wells — primo posto nel girone con tre vittorie su tre, traguardo mai raggiunto prima in carriera dalla coppia azzurra. La semifinale è in diretta su Sky Sport Tennis e SuperTennis HD. Vale la pena soffermarsi sul percorso: sette vittorie consecutive contando il titolo di Tokyo, un girone chiuso battendo le numero uno del mondo Siniaková e Townsend. Il tennis italiano ha già celebrato la quarantesima vittoria di Mancini sulla panchina azzurra (calcio) con otto milioni di spettatori in tv — Errani e Paolini costruiscono qualcosa di altrettanto solido, con molta meno fanfara. È lo sport minore che funziona in silenzio, che produce risultati storici senza che qualcuno gli costruisca intorno un format televisivo da prime time.",
-          "fatti": [
-            {
-              "testo": "Sara Errani e Jasmine Paolini hanno conquistato per la prima volta in carriera la semifinale delle WTA Finals, chiudendo prime nel Gruppo 2 con tre vittorie su tre.",
-              "fonte": "Sky Sport",
-              "url": "https://sport.sky.it/tennis/2026/11/11/errani-paolini-oggi-wta-finals-doppio-risultato"
-            },
-            {
-              "testo": "La semifinale di doppio contro Hanyu Guo e Kristina Mladenovic è in programma nella notte italiana di domenica 15 novembre, con diretta su Sky Sport Tennis e SuperTennis HD.",
-              "fonte": "OA Sport",
-              "url": "https://www.oasport.it/2026/11/definito-lorario-della-semifinale-di-errani-paolini-alle-wta-finals-programma-avversarie-tv/"
-            },
-            {
-              "testo": "Per Errani e Paolini, contando anche il titolo vinto a Tokyo, si tratta del settimo successo consecutivo.",
-              "fonte": "Eurosport",
-              "url": "https://www.eurosport.it/tennis/wta-finals-2026/2026/erranipaolini-en-plein-nel-girone-delle-wta-finals-tre-vittorie-e-primato-nel-girone_sto23354883/story.shtml"
-            }
-          ],
-          "incerto": [
-            "L'esito della semifinale contro Guo/Mladenovic non è ancora noto al momento della pubblicazione."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "«Italia in piazza» torna a Milano contro carovita e riarmo",
-          "slug": "italia-in-piazza-milano-14-novembre-corteo-carovita-riarmo",
-          "tag": [
-            "manifestazione",
-            "milano",
-            "carovita",
-            "protesta"
-          ],
-          "evidenza": false,
-          "fonte": "Adnkronos / Giornale Radio",
-          "cerca_url": "https://www.google.com/search?q=Italia+in+piazza+Milano+14+novembre+2026+corteo",
-          "post_x": "«Italia in piazza» torna a Milano, 5 km di corteo contro carovita e riarmo. L'appuntamento è a Città Studi. Un mese fa ci furono scontri in centro. Stavolta il percorso evita il centro. Prudenza o strategia? #Milano",
-          "post_sito": "Il movimento «Italia in piazza» — nato contro il carovita e il riarmo — è tornato oggi a Milano per la sua seconda manifestazione, con partenza da piazza Leonardo Da Vinci e un percorso di oltre cinque chilometri che questa volta non dovrebbe toccare il centro della città, teatro delle devastazioni del 17 ottobre scorso. Al corteo aderiscono collettivi studenteschi, l'associazione palestinesi in Italia e altri gruppi. Causa strutturale rimossa: il dibattito sui cortei si concentra quasi sempre sull'ordine pubblico e sugli eventuali incidenti — mentre le ragioni strutturali che portano in piazza decine di migliaia di persone (costo della vita, spesa militare in crescita, erosione del welfare) restano in secondo piano. Doppio standard: le stesse istituzioni che deplorano le piazze «violente» approvano miliardi per riarmi senza dibattito parlamentare sostanziale.",
-          "fatti": [
-            {
-              "testo": "Il movimento «Italia in piazza» ha organizzato per il 14 novembre a Milano una seconda manifestazione con partenza alle 14 da piazza Leonardo Da Vinci, nel quartiere di Città Studi.",
-              "fonte": "Adnkronos",
-              "url": "https://www.adnkronos.com/cronaca/corteo-oggi-milano-14-novembre_44mVchVKhZ5FJNd3RFB6Eg"
-            },
-            {
-              "testo": "Il corteo del 17 ottobre dello stesso movimento era degenerato in scontri e devastazioni nel centro di Milano.",
-              "fonte": "Adnkronos",
-              "url": "https://www.adnkronos.com/cronaca/corteo-oggi-milano-14-novembre_44mVchVKhZ5FJNd3RFB6Eg"
-            },
-            {
-              "testo": "Il percorso di oggi, lungo oltre cinque chilometri, non dovrebbe toccare il centro di Milano.",
-              "fonte": "Adnkronos",
-              "url": "https://www.adnkronos.com/cronaca/corteo-oggi-milano-14-novembre_44mVchVKhZ5FJNd3RFB6Eg"
-            }
-          ],
-          "incerto": [
-            "Non è noto al momento della pubblicazione l'esito della manifestazione odierna né se si siano verificati incidenti."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Giornata mondiale del diabete: 3,8 milioni di italiani malati, oltre un milione senza diagnosi",
-          "slug": "giornata-mondiale-diabete-2026-italia-dati-diagnosi",
-          "tag": [
-            "diabete",
-            "salute-pubblica",
-            "prevenzione",
-            "farmaceutica"
-          ],
-          "evidenza": false,
-          "fonte": "Sky TG24 / Il Farmacista Online / RTL",
-          "cerca_url": "https://www.google.com/search?q=Giornata+mondiale+diabete+2026+Italia+dati",
-          "post_x": "Giornata mondiale del diabete: 3,8 milioni di italiani malati, oltre 1 milione senza diagnosi. Costo per la sanità pubblica: oltre 20 miliardi/anno. E l'industria del glucometro ringrazia. #diabete #salute",
-          "post_sito": "Oggi, 14 novembre, si celebra la Giornata mondiale del diabete — istituita in onore di Frederick Banting, scopritore dell'insulina. I dati dell'Italian Diabetes Barometer Report 2026 dicono che in Italia 3,8 milioni di persone convivono con la malattia (il 7,5% degli adulti), con oltre un milione di casi non diagnosticati. La prevalenza è cresciuta del 23% negli ultimi vent'anni. Beneficio taciuto: il diabete di tipo 2 costa alla sanità pubblica italiana oltre 20 miliardi di euro l'anno tra costi diretti e indiretti — una cifra che fa brillare gli occhi all'industria farmaceutica, ai produttori di dispositivi e alle assicurazioni sanitarie integrative. La campagna istituzionale «Diab&Te» è stata presentata al Senato con il patrocinio di AMD e SID — le stesse società scientifiche che ricevono finanziamenti dall'industria del farmaco. Non è un'accusa: è una domanda che il giornalismo scientifico dovrebbe sempre porre. L'accento mediatico sulla diagnosi precoce — pur legittimo — oscura le determinanti strutturali della malattia: povertà alimentare, sedentarietà da lavoro precario, desertificazione dei consultori territoriali.",
-          "fatti": [
-            {
-              "testo": "Secondo l'Italian Diabetes Barometer Report 2026, in Italia circa 3,8 milioni di persone convivono con il diabete (6,4% della popolazione, 7,5% degli adulti) e oltre un milione potrebbe avere la malattia senza diagnosi.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/salute-e-benessere/2026/11/14/giornata-diabete-dati-italia-mondo"
-            },
-            {
-              "testo": "Negli ultimi vent'anni la prevalenza del diabete in Italia è cresciuta del 23%, al netto dell'invecchiamento della popolazione.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/salute-e-benessere/2026/11/14/giornata-diabete-dati-italia-mondo"
-            },
-            {
-              "testo": "Il diabete rappresenta un costo economico di oltre 20 miliardi di euro l'anno per l'Italia, tra costi diretti e indiretti legati all'assistenza sanitaria.",
-              "fonte": "RTL 102.5",
-              "url": "https://www.rtl.it/notizie/italia/Giornata_mondiale_del_diabete_3,8%20milioni_di_italiani_convivono_con_la_malattia"
-            },
-            {
-              "testo": "Nel mondo sono 589 milioni le persone con diabete; il tema scelto dall'IDF per il biennio 2026-2027 è «Early Action on Diabetes».",
-              "fonte": "Quotidiano Sanità",
-              "url": "https://www.quotidianosanita.it/cronache/giornata-mondiale-del-diabete-in-italia-38-milioni-di-malati-e-oltre-un-milione-senza-diagnosi/"
-            }
-          ],
-          "incerto": [],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Scandalo Nvidia: Jensen Huang si dimette, titolo crolla del 14% e il settore AI trema",
-          "slug": "nvidia-jensen-huang-dimissioni-scandalo-spia-cinese",
-          "tag": [
-            "nvidia",
-            "intelligenza-artificiale",
-            "jensen-huang",
-            "semiconduttori"
-          ],
-          "evidenza": false,
-          "fonte": "Il Post / AGI / SEC Filing",
-          "cerca_url": "https://www.google.com/search?q=Jensen+Huang+dimissioni+Nvidia+scandalo+2026",
-          "post_x": "Jensen Huang lascia Nvidia con effetto immediato. Il titolo apre a -14%. Dal 6 ottobre la filiera AI ha bruciato ~7.000 miliardi di dollari. L'IA che cambia il mondo, però, cambia prima i portafogli di chi ci scommette. #Nvidia #AI",
-          "post_sito": "Jensen Huang, cofondatore e amministratore delegato di Nvidia da 33 anni, si è dimesso con effetto immediato dopo uno scandalo che mescola spionaggio industriale, relazioni extraconiugali con una presunta spia cinese e con una top manager della stessa azienda. L'interim CEO è la CFO Colette Kress. Il titolo ha aperto in pre-market a -14%, e dal 6 ottobre l'intera filiera dell'AI ha bruciato circa 7.000 miliardi di dollari di capitalizzazione. Beneficio taciuto: i concorrenti di Nvidia — AMD, Intel, i produttori di chip cinesi come la divisione T-Head di Alibaba — hanno tutto l'interesse a che la crisi si prolunghi. Distrazione utile: nel caos delle dimissioni si tende a dimenticare che il Congresso indagherà anche sui via libera dell'amministrazione Trump alla vendita di chip avanzati alla Cina — una questione di politica industriale molto più grande dello scandalo personale. Chi ha già smesso di chiedersi perché l'intelligenza artificiale, che promette di cambiare il mondo, finisca sempre per cambiare prima le tasche di chi ci investe?",
-          "fatti": [
-            {
-              "testo": "Jensen Huang si è dimesso con effetto immediato dal ruolo di CEO, presidente del consiglio di amministrazione e membro del board di Nvidia; Colette Kress è stata nominata CEO ad interim.",
-              "fonte": "SEC / NVIDIA Form 8-K",
-              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
-            },
-            {
-              "testo": "Il titolo Nvidia ha aperto in pre-market con un calo vicino al 14% dopo l'annuncio delle dimissioni.",
-              "fonte": "TGCom24",
-              "url": "https://www.tgcom24.mediaset.it/mondo/nvidia-jensen-huang-dimesso_118903531-202602k.shtml"
-            },
-            {
-              "testo": "Dal 6 ottobre 2026, la filiera dell'AI ha bruciato circa 7.000 miliardi di dollari di capitalizzazione di mercato.",
-              "fonte": "Lorenzoait/Substack (VENTI Notizie)",
-              "url": "https://lorenzoait.substack.com/p/14112026-venti-notizie"
-            },
-            {
-              "testo": "Huang ha accettato di riferire al Congresso in merito al suo legame con una donna sospettata di essere una spia cinese.",
-              "fonte": "AGI",
-              "url": "https://www.agi.it/economia/news/2026-11-12/nvidia-dimesso-ceo-huang-39999159/"
-            }
-          ],
-          "incerto": [
-            "L'intelligence americana non ha confermato con certezza che Alice Huang fosse effettivamente una spia cinese.",
-            "Non è noto chi sarà il prossimo CEO permanente di Nvidia: il board ha avviato la ricerca tra candidati interni ed esterni."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Giornata mondiale del diabete e l'industria del benessere: lo screening come prodotto",
-          "slug": "diabete-wellness-industria-prevenzione-prodotto",
-          "tag": [
-            "diabete",
-            "wellness",
-            "industria-farmaceutica",
-            "prevenzione"
-          ],
-          "evidenza": false,
-          "fonte": "Il Farmacista Online / La Freccia Web",
-          "cerca_url": "https://www.google.com/search?q=diabete+prevenzione+industria+farmaceutica+2026+Italia",
-          "post_x": "Giornata del diabete: campagne, app di monitoraggio, integratori, glucometri smart. Tutto molto utile. Tutto molto redditizio. La prevenzione che non fa notizia è quella che costa zero: ridurre la povertà alimentare. #diabete #wellness",
-          "post_sito": "Oggi l'industria del wellness si tinge di blu per la Giornata mondiale del diabete. Campagne istituzionali, app di monitoraggio della glicemia, integratori per il «benessere metabolico», glucometri connessi: il mercato globale del diabete management vale decine di miliardi di dollari e cresce ogni anno proporzionalmente alla prevalenza della malattia — che in Italia negli ultimi vent'anni è aumentata del 23%. L'eufemismo di potere si chiama «diagnosi precoce»: un'espressione giusta scientificamente, che però ha il pregio aggiuntivo — per chi produce farmaci e dispositivi — di allargare il bacino dei potenziali clienti. Vale la pena ricordare che oltre il 90% dei casi riguarda il diabete di tipo 2, strettamente correlato a stili di vita che sono in larga misura determinati da condizioni economiche e sociali. La prevenzione che non genera fatturato — ridurre la povertà alimentare, migliorare i quartieri, rendere sicuro camminare — non trova facilmente sponsor istituzionali per le sue campagne.",
-          "fatti": [
-            {
-              "testo": "Oltre il 90% dei casi di diabete in Italia riguarda il tipo 2, associato a stili di vita.",
-              "fonte": "La Freccia Web",
-              "url": "https://www.lafrecciaweb.it/2026/11/11/farmaci-verso-cure-piu-semplici-per-il-diabete-litalia-puo-aprire-la-strada-in-europa-giornata-mondiale-lappello-di-pazienti-clinici-e-istituzioni-per-un-accesso-rapido-alla-combinazione/"
-            },
-            {
-              "testo": "La campagna nazionale «Diab&Te» è stata presentata al Senato dalla Federazione delle Società Diabetologiche Italiane (FeSDI), che riunisce AMD e SID.",
-              "fonte": "Il Farmacista Online",
-              "url": "https://www.ilfarmacistaonline.it/cronache/articolo.php?articolo_id=135228"
-            }
-          ],
-          "incerto": [],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "«Fjord» di Mungiu arriva in Italia: la Palma d'Oro che divide in uscita il 19 novembre",
-          "slug": "fjord-mungiu-palma-doro-uscita-italia-novembre-2026",
-          "tag": [
-            "cinema",
-            "cannes",
-            "mungiu",
-            "fjord"
-          ],
-          "evidenza": false,
-          "fonte": "Parma Today / Screen Daily / Al Jazeera",
-          "cerca_url": "https://www.google.com/search?q=Fjord+Mungiu+uscita+Italia+novembre+2026",
-          "post_x": "«Fjord» di Mungiu — Palma d'Oro a Cannes 2026 — arriva nei cinema italiani il 19 novembre. Un film su una famiglia cristiana accusata in Norvegia. Mungiu lo chiama «fondamentalismo di sinistra». Settima Palma di fila per Neon. Coincidenze? #cinema",
-          "post_sito": "«Fjord», il film del romeno Cristian Mungiu che ha vinto la Palma d'Oro alla 79ª edizione del Festival di Cannes lo scorso maggio, arriva nei cinema italiani il 19 novembre con BIM Distribuzione — con un'anteprima già sabato 14 al Parma Film Festival. Il film racconta di una famiglia rumena pentecostale accusata di maltrattamenti in Norvegia per pratiche educative ritenute abusive: Mungiu lo ha definito esplicitamente un racconto sul «fondamentalismo di sinistra». Mandante invisibile: per la settima volta consecutiva, i diritti per il mercato americano del film vincitore della Palma d'Oro finiscono alla distribuzione Neon — una striscia di successi che fa riflettere su quanto il circuito festivaliero internazionale sia anche un mercato finanziario con i suoi player dominanti, le sue catene di distribuzione e i suoi interessi commerciali ben prima che artistici. Il dibattito sul film — lecito o censura progressista? empatia o provocazione? — sta già dividendo la critica, il che garantisce pubblicità gratuita e sale piene. Chi ci guadagna? Chi ha comprato i diritti prima che la Palma d'Oro li rivalutasse.",
-          "fatti": [
-            {
-              "testo": "«Fjord» di Cristian Mungiu ha vinto la Palma d'Oro alla 79ª edizione del Festival di Cannes, il 23 maggio 2026.",
-              "fonte": "Screen Daily",
-              "url": "https://www.screendaily.com/news/cristian-mungius-fjord-wins-palme-dor-at-2026-cannes-film-festival/5217162.article"
-            },
-            {
-              "testo": "Il film uscirà nei cinema italiani il 19 novembre 2026 con BIM Distribuzione; il Parma Film Festival ne ospita l'anteprima il 14 novembre.",
-              "fonte": "Parma Today",
-              "url": "https://www.parmatoday.it/eventi/eventi-13-14-15-novembre-2026.html"
-            },
-            {
-              "testo": "Neon, che distribuisce «Fjord» negli USA, ha così confermato sette Palme d'Oro consecutive, a partire da «Parasite» nel 2019.",
-              "fonte": "Awards Watch",
-              "url": "https://awardswatch.com/2026-cannes-film-festival-winners-cristian-mingius-fjord-takes-the-palme-seventh-win-in-a-row-for-neon/"
-            },
-            {
-              "testo": "Mungiu è il 10° regista a vincere la Palma d'Oro per la seconda volta, avendo già vinto nel 2007 con «4 Months, 3 Weeks and 2 Days».",
-              "fonte": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/5/23/fjord-by-romanias-cristian-mungiu-wins-cannes-top-film-prize"
-            }
-          ],
-          "incerto": [],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 119,
-        "fatti_proposti": 30,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-13T08:21:03.840330+00:00"
+  "ultimo_aggiornamento": "2026-12-14T08:21:19.920102+00:00"
 }
