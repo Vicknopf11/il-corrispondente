@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-14",
+      "slug": "qualita-vita-2026-sole-24-ore-lecco-prima",
+      "categoria": "Wellness",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-14",
       "slug": "amodei-anthropic-modelli-imprevedibili-60-minutes",
       "categoria": "AI",
       "evidenza": false,
