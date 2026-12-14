@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-14",
+      "slug": "g20-miami-putin-zoom-zelensky-escluso",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-13",
       "slug": "avengers-doomsday-dune-3-cinema-16-dicembre-2026",
       "categoria": "Cultura",
