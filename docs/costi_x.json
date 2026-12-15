@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-15",
+      "slug": "nvidia-ferma-chip-cina-borse-europa-difesa-sale",
+      "categoria": "Economia",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-15",
       "slug": "schlein-conte-vertice-senza-accordo-ucraina",
       "categoria": "Politica Nazionale",
       "evidenza": false,
