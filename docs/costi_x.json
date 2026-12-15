@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-15",
+      "slug": "wellness-valley-report-2026-romagna-due-miliardi",
+      "categoria": "Wellness",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-15",
       "slug": "ios-273-siri-ai-non-disponibile-europa",
       "categoria": "AI",
       "evidenza": false,
