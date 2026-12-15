@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-14",
+  "data": "2026-12-15",
   "tweet": [
     {
-      "testo": "Il G20 si tiene nel resort di Trump. Putin entra via Zoom. Zelensky non è invitato perché «non è membro». La guerra la discutono in due su tre. Diplomazia del terzo millennio. 🌐",
-      "url": "https://corrispondente.filoclastos.it/2026/12/14/g20-miami-putin-zoom-zelensky-escluso/",
-      "slug": "g20-miami-putin-zoom-zelensky-escluso",
+      "testo": "Putin al G20 (in video, da casa): «Non è un'invasione». Meloni in sala: «Invece lo è». Il dibattito geopolitico del secolo si risolve come una lite di condominio. Chi paga le spese condominiali lo sappiamo già.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/15/g20-miami-putin-nega-invasione-meloni-replica/",
+      "slug": "g20-miami-putin-nega-invasione-meloni-replica",
       "categoria": "Politica Internazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Schlein chiama Conte, Conte risponde. Si incontrano per salvare l'alleanza. Il programma del centrosinistra è in ritardo di 14 giorni. Almeno in questo sono puntuali: litigare prima delle elezioni. 🇮🇹",
-      "url": "https://corrispondente.filoclastos.it/2026/12/14/schlein-conte-vertice-campo-largo-ucraina/",
-      "slug": "schlein-conte-vertice-campo-largo-ucraina",
+      "testo": "Schlein e Conte si sono visti per 4 ore e mezza. Risultato: «lavoro costruttivo». Traduzione: non si sono messi d'accordo su niente, ma almeno si parlano ancora. Il campo largo avanza — a passo di lumaca.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/15/schlein-conte-vertice-senza-accordo-ucraina/",
+      "slug": "schlein-conte-vertice-senza-accordo-ucraina",
       "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "La BCE decide giovedì: atteso un rialzo al 2,75%. L'inflazione eurozona è al 3,7%. I mutui a tasso variabile ringraziano. I banchieri centrali chiamano tutto questo «misura precauzionale». I debitori la chiamano diversamente. 📈",
-      "url": "https://corrispondente.filoclastos.it/2026/12/14/bce-rialzo-tassi-17-dicembre-2026-mutui/",
-      "slug": "bce-rialzo-tassi-17-dicembre-2026-mutui",
+      "testo": "Borse in rosso per i timori sull'AI. L'unico settore in rialzo a Piazza Affari è la difesa (+1,02% Fincantieri). Il mercato ha già deciso chi vince la pace e chi vince la guerra.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/15/nvidia-ferma-chip-cina-borse-europa-difesa-sale/",
+      "slug": "nvidia-ferma-chip-cina-borse-europa-difesa-sale",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "L'Italia Under 17 batte la Spagna 3-1 a Doha: primo titolo mondiale di categoria nella storia azzurra. I ragazzi di Franceschini fanno quello che la Nazionale maggiore non riesce a fare da vent'anni. Prendete nota, Federazione. 🏆🇮🇹",
-      "url": "https://corrispondente.filoclastos.it/2026/12/14/italia-under-17-campione-mondo-spagna-doha/",
-      "slug": "italia-under-17-campione-mondo-spagna-doha",
+      "testo": "Stasera ore 20:30 Perugia-Sada Cruzeiro al Mondiale per club di volley. Mentre mezza Italia parla della Juve che perde in casa col Monza, i Block Devils vanno a caccia del mondo. Sport minore, si dice. Minore per chi.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/15/mondiale-club-volley-2026-perugia-sada-cruzeiro/",
+      "slug": "mondiale-club-volley-2026-perugia-sada-cruzeiro",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Milano. Riccardo Argint, 16 anni, ucciso l'8 dicembre in un parchetto. David Gatti, 21 anni, confessa e resta in carcere. Il movente: una piazza di spaccio e un debito. Ancora una volta il sistema fallisce prima che si arrivi al coltello. 🔪",
-      "url": "https://corrispondente.filoclastos.it/2026/12/14/omicidio-argint-milano-gatti-tufano-carcere/",
-      "slug": "omicidio-argint-milano-gatti-tufano-carcere",
+      "testo": "Oggi finiscono i tre giorni di lutto in Serbia per la fabbrica di Baric: 14 morti, quasi 1.800 feriti, un paese evacuato. Le cause restano da accertare. Il ministro della Difesa non esclude il sabotaggio. Una domanda circola, discreta: la fabbrica produceva esplosivi destinati anche all'Ucraina.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/15/serbia-baric-fabbrica-esplosivi-lutto-14-morti/",
+      "slug": "serbia-baric-fabbrica-esplosivi-lutto-14-morti",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Stanotte un asteroide grande come una casa è passato vicinissimo alla Terra. Scoperto solo 36 ore prima. L'ESA lo ha visto sabato, lui è arrivato lunedì. Nessun rischio, dicono. Tranquillizzante. 🪨",
-      "url": "https://corrispondente.filoclastos.it/2026/12/14/asteroide-2026-xt4-sorvolo-terra-dicembre/",
-      "slug": "asteroide-2026-xt4-sorvolo-terra-dicembre",
+      "testo": "Il telescopio Vera Rubin ha già trovato quasi 50mila nuovi asteroidi in sei mesi. La scienza è finanziata da NSF e DOE americani. Domanda legittima: quanti di quei dati astronomici serviranno anche a tracciare traiettorie balistiche? La risposta è «uso duale», che in linguaggio scientifico significa «non rispondo».",
+      "url": "https://corrispondente.filoclastos.it/2026/12/15/telescopio-vera-rubin-inaugurazione-cile-asteroidi/",
+      "slug": "telescopio-vera-rubin-inaugurazione-cile-asteroidi",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il CEO di Anthropic dice in TV che la sua azienda non sa cosa accade dentro i propri modelli. E chiede al Congresso leggi per bloccarli se diventano troppo pericolosi. Nel frattempo raccoglie miliardi di investimenti. Che coraggio. 🤖",
-      "url": "https://corrispondente.filoclastos.it/2026/12/14/amodei-anthropic-modelli-imprevedibili-60-minutes/",
-      "slug": "amodei-anthropic-modelli-imprevedibili-60-minutes",
+      "testo": "Apple lancia iOS 27.3 con la nuova Siri AI. In Europa e in Cina: non disponibile. Bruxelles regola, Apple si adegua. L'unica cosa che non arriva mai in ritardo è la bolletta dell'iPhone.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/15/ios-273-siri-ai-non-disponibile-europa/",
+      "slug": "ios-273-siri-ai-non-disponibile-europa",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il Sole 24 Ore pubblica la classifica sulla Qualità della vita 2026: Lecco prima, Bolzano seconda, Trento terza. In fondo, il Sud. Ogni anno uguale. Ogni anno sorprendente. Ogni anno sponsorizzata da Fondimpresa e Snam. 📊",
-      "url": "https://corrispondente.filoclastos.it/2026/12/14/qualita-vita-2026-sole-24-ore-lecco-prima/",
-      "slug": "qualita-vita-2026-sole-24-ore-lecco-prima",
+      "testo": "Il Wellness Valley Report 2026 certifica: il benessere in Romagna vale oltre 2 miliardi, +86% dal 2011. Il report è presentato nella sede Technogym. Coincidenza o pubblicità verticale da 2 miliardi? «Entrambe le cose», risponde il mercato.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/15/wellness-valley-report-2026-romagna-due-miliardi/",
+      "slug": "wellness-valley-report-2026-romagna-due-miliardi",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Herbie Hancock, 86 anni, 14 Grammy, stasera all'Auditorium di Roma. Mentre l'industria discografica vende algoritmi e playlist generate dall'AI, lui porta la sua formazione elettrica in carne e ossa. Ci sono ancora cose che gli algoritmi non sanno fare. Per ora. 🎹",
-      "url": "https://corrispondente.filoclastos.it/2026/12/14/herbie-hancock-roma-auditorium-14-dicembre-2026/",
-      "slug": "herbie-hancock-roma-auditorium-14-dicembre-2026",
+      "testo": "Sanremo 2027: tornano i Jalisse dopo 30 anni. Stefano De Martino ha costruito il suo festival. La Rai incassa l'hype. I biglietti aprono a metà dicembre. Il cerchio è perfetto: nostalgia venduta a prezzo di mercato.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/15/sanremo-2027-big-annunciati-de-martino-jalisse/",
+      "slug": "sanremo-2027-big-annunciati-de-martino-jalisse",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }

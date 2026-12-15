@@ -1,6 +1,432 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-15",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "G20 di Miami: Putin nega l'invasione, Meloni lo smentisce in plenaria",
+          "slug": "g20-miami-putin-nega-invasione-meloni-replica",
+          "tag": [
+            "g20",
+            "ucraina",
+            "putin",
+            "meloni"
+          ],
+          "evidenza": true,
+          "fonte": "Sky TG24",
+          "cerca_url": "https://www.google.com/search?q=G20+Miami+Putin+nega+invasione+Meloni+replica+15+dicembre+2026",
+          "post_x": "Putin al G20 (in video, da casa): «Non è un'invasione». Meloni in sala: «Invece lo è». Il dibattito geopolitico del secolo si risolve come una lite di condominio. Chi paga le spese condominiali lo sappiamo già.",
+          "post_sito": "Al G20 ospitato da Trump nel suo resort di Miami, Vladimir Putin ha scelto il videocollegamento per spiegare al mondo che in Ucraina non c'è stata nessuna invasione — solo una gentile protezione dei diritti dei popoli. Giorgia Meloni lo ha smentito in diretta plenaria, guadagnando i ringraziamenti di Zelensky su X e qualche punto nei sondaggi europei. Fin qui, il teatro. La domanda che nessun microfono ha posto è un'altra: mentre i leader europei si indignavano per le parole di Putin, chi stava negoziando cosa con chi nei corridoi del Trump National Doral? Trump nel frattempo stringeva accordi commerciali preliminari con India e Vietnam, e Lavrov si intratteneva amabilmente con Vance, Rubio, Witkoff e Musk a Mar-a-Lago. L'indignazione ha un costo zero per chi la esprime: la guerra va avanti, le sanzioni europee vengono prolungate a 36 mesi, e l'industria della difesa — i cui titoli aprivano in rialzo stamattina a Piazza Affari — ringrazia sentitamente tutti i partecipanti.",
+          "fatti": [
+            {
+              "testo": "Putin, in videocollegamento con il G20 di Miami, ha dichiarato: «Non è un'invasione, proteggiamo diritti legittimi dei popoli».",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/15/g20-miami-oggi-news"
+            },
+            {
+              "testo": "Meloni ha replicato in sessione plenaria: «Quella della Russia è stata un'invasione che continuiamo a condannare. Mosca è la principale minaccia a pace e crescita».",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/15/g20-miami-oggi-news"
+            },
+            {
+              "testo": "Il G20 si è tenuto al Trump National Doral di Miami con cena di gala a Mar-a-Lago, dove Lavrov si è intrattenuto con Vance, Rubio, Witkoff e Musk.",
+              "fonte": "Appia News",
+              "url": "https://appianews.it/le-prime-pagine-di-martedi-15-dicembre/"
+            },
+            {
+              "testo": "A margine del G20 l'Amministrazione Trump ha annunciato intese preliminari con India e Vietnam che prevedono una riduzione dei dazi sulle esportazioni americane.",
+              "fonte": "Focus America",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-martedi-15-dicembre-2026/"
+            },
+            {
+              "testo": "Zelensky ha ringraziato Meloni su X postando il suo intervento al G20.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/15/g20-miami-oggi-news"
+            }
+          ],
+          "incerto": [
+            "Se e quando si terrà un bilaterale tra Meloni e Trump a margine del G20 resta incerto.",
+            "Le cause dell'assenza fisica di Putin al vertice non sono state ufficialmente chiarite."
+          ],
+          "meccanismi": [
+            "indignazione a costo zero",
+            "beneficio taciuto"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La posizione europea",
+              "testo": "Francia, Germania e Italia — con Merz, Macron e Meloni — hanno risposto compattamente alla negazione di Putin, ribadendo il sostegno a Kiev e il quadro delle sanzioni. L'Unione europea ha contestualmente prolungato le sanzioni contro la Russia a 36 mesi. Per i governi europei, il G20 è stata un'occasione per marcare una distanza pubblica da Mosca, in un momento in cui la pressione interna sulle spese militari e il dibattito sull'invio di armi stanno mettendo alla prova la coesione delle coalizioni di governo in diversi Paesi."
+            },
+            {
+              "etichetta": "La posizione di Washington",
+              "testo": "Trump ha dato ampio risalto alla presenza di Xi Jinping e ha annunciato intese commerciali preliminari con India e Vietnam, spostando il centro di gravità del summit lontano dal dossier ucraino. La scelta di ospitare il G20 nei propri resort ha sollevato critiche per il potenziale conflitto di interessi, ma non ha impedito lo svolgimento dei lavori. Musk, presente a Mar-a-Lago, ha avuto contatti informali con la delegazione russa."
+            },
+            {
+              "etichetta": "La narrativa di Mosca",
+              "testo": "Putin ha scelto il videocollegamento — come già in altri vertici internazionali — per presentare l'operazione militare come difesa dei diritti dei popoli e si è detto aperto a una soluzione pacifica, senza tuttavia indicare condizioni concrete. Il Cremlino ha così ottenuto visibilità sul palco principale della diplomazia globale senza che il presidente russo fosse fisicamente sottoposto alle pressioni di un confronto diretto."
+            },
+            {
+              "etichetta": "Il nodo dello scambio di prigionieri",
+              "testo": "Parallelamente al G20, il 15 e 16 dicembre in Bielorussia è in corso quello che viene descritto come il più grande scambio di prigionieri tra Russia e Ucraina dall'inizio del conflitto. Il dato indica che, al di là della retorica pubblica, canali diplomatici operativi tra le parti esistono e funzionano."
+            }
+          ],
+          "implicazioni": "Il G20 non ha prodotto passi formali verso un cessate il fuoco, ma ha certificato la persistenza di due posizioni incompatibili nella narrativa pubblica. Il prolungamento delle sanzioni europee a 36 mesi aumenta la pressione economica su Mosca, ma storicamente non ha modificato la traiettoria militare del conflitto. Gli accordi commerciali annunciati da Trump con India e Vietnam ridisegnano il contesto in cui si colloca la guerra: se Washington privilegia la competizione con la Cina come asse principale della propria politica estera, il sostegno militare a Kiev potrebbe nel medio periodo diventare oggetto di negoziato politico interno.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Schlein e Conte: quattro ore e mezza di vertice, nessun accordo su Kiev",
+          "slug": "schlein-conte-vertice-senza-accordo-ucraina",
+          "tag": [
+            "centrosinistra",
+            "pd",
+            "m5s",
+            "ucraina"
+          ],
+          "evidenza": false,
+          "fonte": "Sarno Notizie / Agenzia Nova",
+          "cerca_url": "https://www.google.com/search?q=Schlein+Conte+vertice+quattro+ore+senza+accordo+15+dicembre+2026",
+          "post_x": "Schlein e Conte si sono visti per 4 ore e mezza. Risultato: «lavoro costruttivo». Traduzione: non si sono messi d'accordo su niente, ma almeno si parlano ancora. Il campo largo avanza — a passo di lumaca.",
+          "post_sito": "Quattro ore e mezza negli uffici del Movimento 5 Stelle alla Camera, un comunicato congiunto che gronda buona volontà e non dice nulla di concreto: né sulle armi all'Ucraina, né sulle primarie, né sul programma. Conte ha detto «ci aggiorniamo presto», Schlein ha parlato di «ferrea volontà di andare avanti insieme». Nel frattempo Carlo Calenda, che non perde un'occasione, ha definito lo spettacolo «il momento moralmente più basso della sinistra italiana». Il punto però non è la crisi del campo largo: è che entrambi i leader hanno tutto l'interesse a tenersi vicini senza decidere niente — Schlein per non perdere i voti grillini, Conte per non perdere la rendita di posizione del no alle armi. Il programma viaggia con 15 giorni di ritardo, stando alla stampa vicina alla maggioranza, e ogni settimana senza accordo è una settimana in cui il governo Meloni non ha un'opposizione credibile. Chi ci guadagna? Chi è già al governo.",
+          "fatti": [
+            {
+              "testo": "Il vertice tra Schlein e Conte si è tenuto negli uffici del Movimento 5 Stelle alla Camera ed è durato quattro ore e mezza, chiudendosi senza accordo su armi all'Ucraina né sulle primarie.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-15-dicembre-2026/"
+            },
+            {
+              "testo": "Conte ha dichiarato: «Il lavoro costruttivo prosegue, ci aggiorniamo presto»; Schlein ha parlato di «clima fortemente costruttivo» e di «volontà ferrea di andare avanti insieme».",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-15-dicembre-2026/"
+            },
+            {
+              "testo": "Carlo Calenda, in un'intervista a La Stampa, ha definito la situazione «il momento moralmente più basso della sinistra italiana» e quello in atto «uno spettacolo indecoroso».",
+              "fonte": "Agenzia Nova",
+              "url": "https://www.agenzianova.com/news/calenda-e-il-momento-moralmente-piu-basso-della-sinistra-italiana/"
+            }
+          ],
+          "incerto": [
+            "Non è noto quando si terrà il prossimo incontro tra i due leader né se si raggiungerà un accordo sulla posizione del campo largo sugli aiuti militari all'Ucraina."
+          ],
+          "meccanismi": [
+            "indignazione a costo zero"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Nvidia ferma i chip AI alla Cina, borse europee in rosso: solo la difesa sale",
+          "slug": "nvidia-ferma-chip-cina-borse-europa-difesa-sale",
+          "tag": [
+            "nvidia",
+            "chip",
+            "borsa",
+            "difesa"
+          ],
+          "evidenza": false,
+          "fonte": "Milano Finanza / QuiFinanza",
+          "cerca_url": "https://www.google.com/search?q=Nvidia+chip+Cina+borse+europee+difesa+15+dicembre+2026",
+          "post_x": "Borse in rosso per i timori sull'AI. L'unico settore in rialzo a Piazza Affari è la difesa (+1,02% Fincantieri). Il mercato ha già deciso chi vince la pace e chi vince la guerra.",
+          "post_sito": "Nvidia ha comunicato ai clienti cinesi la sospensione delle spedizioni di diversi chip per l'intelligenza artificiale, in ossequio ai controlli statunitensi sulle esportazioni. Risultato immediato: titolo in calo del 3,1%, borse europee in apertura negativa, indice di Corea del Sud giù fino al 4,5%, Taiwan — cuore della filiera dei semiconduttori — a -2,5%. Il Ftse Mib di Milano apriva come la peggiore piazza d'Europa. Con un'eccezione: i titoli della difesa. Fincantieri guidava il listino con un +1,02%. Lo spread Btp-Bund si attestava nel frattempo a 101,8 punti, con il rendimento del titolo italiano al 4,1%. Il quadro che emerge è geometrico: ogni volta che la tensione geopolitica sale — guerra, sanzioni, limitazioni tecnologiche — c'è sempre un settore che non scende. Non è una cospirazione, è semplicemente il meccanismo dei mercati che prezza chi ha contratti garantiti dallo Stato, indipendentemente da come va il resto del mondo.",
+          "fatti": [
+            {
+              "testo": "Nvidia è scesa del 3,1% dopo aver comunicato ai clienti cinesi la sospensione delle spedizioni di diversi chip AI conformi ai controlli statunitensi sulle esportazioni.",
+              "fonte": "Milano Finanza",
+              "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-15-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612150754375530"
+            },
+            {
+              "testo": "Il Ftse Mib della Borsa di Milano ha aperto in calo dello 0,36%, risultando la peggiore d'Europa.",
+              "fonte": "QuiFinanza",
+              "url": "https://quifinanza.it/dirette/borsa-ultime-notizie-15-dicembre-2026/1027991/"
+            },
+            {
+              "testo": "I titoli della difesa sono stati i migliori in apertura al Ftse Mib, con Fincantieri che guidava il listino a +1,02%.",
+              "fonte": "QuiFinanza",
+              "url": "https://quifinanza.it/dirette/borsa-ultime-notizie-15-dicembre-2026/1027991/"
+            },
+            {
+              "testo": "Lo spread Btp-Bund a 10 anni era in leggero calo a 101,8 punti in avvio di seduta, con il rendimento del titolo italiano al 4,1% e quello tedesco al 3,09%.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/lo-spread-btp-bund-a-1018-punti_169c119a-455b-4359-9ede-141b9ef5efdf.html"
+            }
+          ],
+          "incerto": [
+            "Il segretario al Commercio USA Howard Lutnick deve testimoniare al Senato il 17 dicembre sull'accesso della Cina ai chip avanzati: l'esito potrebbe modificare ulteriormente le restrizioni in vigore."
+          ],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Mondiale per club volley 2026: Perugia esordisce contro Sada Cruzeiro",
+          "slug": "mondiale-club-volley-2026-perugia-sada-cruzeiro",
+          "tag": [
+            "pallavolo",
+            "mondiale-club",
+            "perugia",
+            "volley"
+          ],
+          "evidenza": false,
+          "fonte": "OA Sport",
+          "cerca_url": "https://www.google.com/search?q=Perugia+Sada+Cruzeiro+Mondiale+club+volley+2026+15+dicembre",
+          "post_x": "Stasera ore 20:30 Perugia-Sada Cruzeiro al Mondiale per club di volley. Mentre mezza Italia parla della Juve che perde in casa col Monza, i Block Devils vanno a caccia del mondo. Sport minore, si dice. Minore per chi.",
+          "post_sito": "Questa sera alle 20:30 i Block Devils di Perugia fanno il loro esordio al Mondiale per club di pallavolo 2026 contro il Sada Cruzeiro, club brasiliano tra i più titolati della storia del torneo. La notizia occupa meno spazio sui giornali sportivi italiani rispetto all'ennesima crisi della Juventus — sconfitta 2-1 in casa dal Monza con un'autorete di Gatti — e alle dimissioni di Vasseur dalla Ferrari. Il palcoscenico, però, è lo stesso: il migliore club contro i migliori club del pianeta. Il volley italiano maschile è da anni tra le eccellenze mondiali, eppure continua a ricevere un decimo della copertura riservata a una partita di Serie A qualsiasi. Non è un dato neutro: i diritti televisivi, gli sponsor e il merchandising seguono l'attenzione, e l'attenzione segue i microfoni. Il circolo è vizioso e si autoalimenta.",
+          "fatti": [
+            {
+              "testo": "Oggi martedì 15 dicembre alle ore 20:30 si gioca Perugia-Sada Cruzeiro per il Mondiale per club di volley 2026, esordio dei Block Devils nel torneo.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/sport-in-tv-oggi-martedi-15-dicembre-orari-e-programma-completo-come-vedere-gli-eventi-in-streaming-2/"
+            }
+          ],
+          "incerto": [
+            "L'esito della partita Perugia-Sada Cruzeiro non è ancora noto al momento della pubblicazione."
+          ],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Serbia, si chiude il lutto per la fabbrica di Baric: 14 morti, 1.800 feriti, ipotesi sabotaggio",
+          "slug": "serbia-baric-fabbrica-esplosivi-lutto-14-morti",
+          "tag": [
+            "serbia",
+            "esplosione",
+            "baric",
+            "prva-iskra"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / ANSA",
+          "cerca_url": "https://www.google.com/search?q=Serbia+Baric+esplosione+Prva+Iskra+morti+lutto+dicembre+2026",
+          "post_x": "Oggi finiscono i tre giorni di lutto in Serbia per la fabbrica di Baric: 14 morti, quasi 1.800 feriti, un paese evacuato. Le cause restano da accertare. Il ministro della Difesa non esclude il sabotaggio. Una domanda circola, discreta: la fabbrica produceva esplosivi destinati anche all'Ucraina.",
+          "post_sito": "Oggi, 15 dicembre, si conclude il lutto nazionale proclamato dal governo serbo per le vittime dell'esplosione alla fabbrica di esplosivi militari Prva Iskra di Baric, una trentina di chilometri a sud-ovest di Belgrado. Il bilancio definitivo parla di 14 morti — tra cui due appartenenti al ministero dell'Interno, un vigile del fuoco e una gendarme — e quasi 1.800 feriti, di cui almeno 90 bambini. Detriti e danni si sono registrati in un raggio di tre chilometri; l'onda acustica della prima esplosione è stata rilevata dai sismografi fino a 200 chilometri di distanza. Le cause restano ufficialmente da accertare: il ministro della Difesa ad interim non ha escluso il sabotaggio. La fabbrica, secondo alcune fonti, produceva esplosivi destinati anche all'Ucraina — un elemento che, se confermato, inserirebbe la tragedia in un contesto geopolitico molto più ampio di un incidente industriale. Le indagini sono in corso. Il sistema di sicurezza dello stabilimento è sotto scrutinio della Procura.",
+          "fatti": [
+            {
+              "testo": "Il bilancio definitivo delle esplosioni alla fabbrica Prva Iskra di Baric è salito a 14 morti e quasi 1.800 feriti.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/13/serbia-esplosione-fabbrica-baric-news"
+            },
+            {
+              "testo": "I tre giorni di lutto nazionale proclamati dal primo ministro ad interim Djuro Macut sono in vigore dal 13 al 15 dicembre.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/13/serbia-esplosione-fabbrica-baric-news"
+            },
+            {
+              "testo": "Il ministro della Difesa ad interim serbo non ha escluso l'ipotesi di sabotaggio allo stabilimento.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/12/esplosioni-belgrado-news"
+            },
+            {
+              "testo": "Detriti e danni sono stati registrati in un raggio di tre chilometri, e l'onda acustica dell'esplosione è stata rilevata da sismografi fino a 200 chilometri di distanza.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/12/esplosione-baric-serbia-fabbrica-esplosivi-vittime-feriti-video/8600568/"
+            }
+          ],
+          "incerto": [
+            "Le cause dell'esplosione — incidente o sabotaggio — non sono ancora state accertate ufficialmente dalla Procura serba.",
+            "Non è confermato ufficialmente se e in quale misura la fabbrica producesse esplosivi destinati all'Ucraina."
+          ],
+          "meccanismi": [
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Il telescopio Vera Rubin è inaugurato: 50mila asteroidi in sei mesi di attività",
+          "slug": "telescopio-vera-rubin-inaugurazione-cile-asteroidi",
+          "tag": [
+            "astronomia",
+            "vera-rubin",
+            "telescopio",
+            "asteroidi"
+          ],
+          "evidenza": false,
+          "fonte": "Vera C. Rubin Observatory / MeteoWeb",
+          "cerca_url": "https://www.google.com/search?q=telescopio+Vera+Rubin+inaugurazione+Cile+dicembre+2026+asteroidi",
+          "post_x": "Il telescopio Vera Rubin ha già trovato quasi 50mila nuovi asteroidi in sei mesi. La scienza è finanziata da NSF e DOE americani. Domanda legittima: quanti di quei dati astronomici serviranno anche a tracciare traiettorie balistiche? La risposta è «uso duale», che in linguaggio scientifico significa «non rispondo».",
+          "post_sito": "Il 10 e 11 dicembre scorsi, sul Cerro Pachón in Cile a 2.682 metri di quota, è stato ufficialmente inaugurato l'Osservatorio NSF–DOE Vera C. Rubin, finanziato congiuntamente dal Dipartimento dell'Energia e dalla National Science Foundation degli Stati Uniti. Il telescopio Simonyi Survey da 8,4 metri con la sua fotocamera da 3,2 gigapixel ha avviato la Legacy Survey of Space and Time a giugno 2026, e in soli sei mesi ha già catalogato quasi 50mila nuovi asteroidi — un risultato che dà la misura delle sue capacità. Il progetto è presentato come un'impresa puramente scientifica di collaborazione internazionale, e probabilmente lo è in larga parte. Vale però la pena notare che uno strumento capace di mappare l'intero cielo australe ogni pochi giorni, gestito da laboratori che lavorano anche per il complesso militare-industriale statunitense — lo SLAC National Accelerator Laboratory è uno dei co-gestori — produce dati che hanno più di un'applicazione. Non è un'accusa: è una domanda metodologica che qualsiasi scienziato dovrebbe potersi fare senza essere tacciato di paranoia.",
+          "fatti": [
+            {
+              "testo": "L'Osservatorio NSF–DOE Vera C. Rubin è stato ufficialmente inaugurato il 10 e 11 dicembre 2026 sul Cerro Pachón, in Cile.",
+              "fonte": "Vera C. Rubin Observatory",
+              "url": "https://rubinobservatory.org/news/rubin-inauguration"
+            },
+            {
+              "testo": "Tra i successi celebrati durante l'inaugurazione spicca la scoperta di quasi 50mila nuovi asteroidi.",
+              "fonte": "MeteoWeb",
+              "url": "https://www.meteoweb.eu/2026/12/ufficialmente-inaugurato-in-cile-losservatorio-vera-c-rubin-ha-gia-scoperto-quasi-50mila-nuovi-asteroidi/1002014467/"
+            },
+            {
+              "testo": "La Legacy Survey of Space and Time (LSST) è stata avviata nel giugno 2026 e punta a costruire un time-lapse decennale del cielo australe.",
+              "fonte": "SLAC National Accelerator Laboratory",
+              "url": "https://www6.slac.stanford.edu/news/2026-12-11-doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile"
+            },
+            {
+              "testo": "L'osservatorio è finanziato congiuntamente dal Dipartimento dell'Energia (DOE) e dalla National Science Foundation (NSF) degli Stati Uniti.",
+              "fonte": "U.S. Department of Energy",
+              "url": "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile"
+            }
+          ],
+          "incerto": [],
+          "meccanismi": [
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "iOS 27.3: la nuova Siri AI di Apple non è disponibile in Europa",
+          "slug": "ios-273-siri-ai-non-disponibile-europa",
+          "tag": [
+            "apple",
+            "siri",
+            "intelligenza-artificiale",
+            "regolamentazione-ue"
+          ],
+          "evidenza": false,
+          "fonte": "TechZilla",
+          "cerca_url": "https://www.google.com/search?q=iOS+27.3+Siri+AI+non+disponibile+Europa+dicembre+2026",
+          "post_x": "Apple lancia iOS 27.3 con la nuova Siri AI. In Europa e in Cina: non disponibile. Bruxelles regola, Apple si adegua. L'unica cosa che non arriva mai in ritardo è la bolletta dell'iPhone.",
+          "post_sito": "Con il rilascio di iOS 27.3 il 14 dicembre 2026, Apple ha introdotto una Siri rinnovata basata su intelligenza artificiale generativa — capace, tra l'altro, di cercare tra mille elementi. Con un dettaglio: la funzione non è disponibile nell'Unione europea né in Cina continentale. Non è una sorpresa. È il copione ormai collaudato tra le grandi piattaforme tecnologiche americane e la regolamentazione europea: si lancia il prodotto, si esclude l'UE, si aspetta che Bruxelles chiarisca i vincoli normativi, poi si valuta se e come rientrare. Nel frattempo, in Corea del Sud il governo ha lanciato oggi tre assistenti AI gratuiti e senza limiti di utilizzo per tutti i cittadini. La differenza tra un continente che costruisce infrastrutture AI sovrane e uno che le regola dall'esterno è già visibile — anche se nessuno dei due approcci garantisce che alla fine sia il cittadino a guadagnarci.",
+          "fatti": [
+            {
+              "testo": "iOS 27.3 è stato rilasciato il 14 dicembre 2026; la nuova Siri AI non è disponibile nell'Unione europea né in Cina continentale.",
+              "fonte": "TechZilla",
+              "url": "https://www.techzilla.it/ios-27-3-arriva-nuova-app-salute-safari-schede-verticali"
+            },
+            {
+              "testo": "In Corea del Sud sono disponibili da oggi tre assistenti AI sostenuti dal governo, gratuiti e senza limiti di utilizzo: A.ll di SK Telecom, EeumCube di KT.",
+              "fonte": "Smartphonology",
+              "url": "https://www.smartphonology.it/tech-news-del-15-dicembre-2026"
+            },
+            {
+              "testo": "Cloudflare ha firmato un accordo di sette anni da oltre 8,6 miliardi di dollari con un'azienda statunitense di intelligenza artificiale di cui non ha divulgato il nome.",
+              "fonte": "Smartphonology",
+              "url": "https://www.smartphonology.it/tech-news-del-15-dicembre-2026"
+            }
+          ],
+          "incerto": [
+            "Non è noto quando Apple potrebbe rendere disponibile la nuova Siri AI nell'Unione europea."
+          ],
+          "meccanismi": [
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Wellness Valley Report 2026: il benessere in Romagna vale oltre 2 miliardi",
+          "slug": "wellness-valley-report-2026-romagna-due-miliardi",
+          "tag": [
+            "wellness",
+            "romagna",
+            "technogym",
+            "economia-della-salute"
+          ],
+          "evidenza": false,
+          "fonte": "In Terris / ANSA",
+          "cerca_url": "https://www.google.com/search?q=Wellness+Valley+Report+2026+Romagna+due+miliardi+Cesena",
+          "post_x": "Il Wellness Valley Report 2026 certifica: il benessere in Romagna vale oltre 2 miliardi, +86% dal 2011. Il report è presentato nella sede Technogym. Coincidenza o pubblicità verticale da 2 miliardi? «Entrambe le cose», risponde il mercato.",
+          "post_sito": "Questa mattina la Wellness Foundation ha presentato nella sede Technogym di Cesena il Wellness Valley Report 2026: il comparto del benessere in Romagna supera i 2 miliardi di euro, con una crescita dell'86% tra il 2011 e il 2024. I turisti nei primi otto mesi del 2026 sono stati oltre sei milioni, con gli arrivi dall'estero cresciuti del 5,4%. Numeri impressionanti, che andrebbero letti con una domanda in mente: chi ha commissionato il report, chi lo ha presentato e chi produce le attrezzature che alimentano buona parte di quell'economia? Technogym — azienda fondata da Nerio Alessandri a Cesena, leader mondiale nel fitness equipment — ha interessi diretti nella narrativa che il benessere sia un settore in espansione inarrestabile. Questo non rende i dati falsi. Rende opportuno chiedersi quale parte del «benessere» valga davvero 2 miliardi e quale parte sia marketing della cura di sé venduto a prezzo pieno.",
+          "fatti": [
+            {
+              "testo": "Secondo il Wellness Valley Report 2026, il comparto del benessere in Romagna supera i 2 miliardi di euro, con una crescita dell'86% tra il 2011 e il 2024.",
+              "fonte": "In Terris",
+              "url": "https://www.interris.it/sociale/wellness-osservatorio/"
+            },
+            {
+              "testo": "I dati sono stati presentati questa mattina dalla Wellness Foundation nella sede Technogym di Cesena.",
+              "fonte": "In Terris",
+              "url": "https://www.interris.it/sociale/wellness-osservatorio/"
+            },
+            {
+              "testo": "Nei primi otto mesi del 2026 gli arrivi turistici in Romagna sono stati oltre sei milioni, il 2,3% in più rispetto al 2025, con quelli dall'estero cresciuti del 5,4%.",
+              "fonte": "In Terris",
+              "url": "https://www.interris.it/sociale/wellness-osservatorio/"
+            }
+          ],
+          "incerto": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "coro compatto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Sanremo 2027: i 25 Big annunciati da De Martino, tornano i Jalisse dopo 30 anni",
+          "slug": "sanremo-2027-big-annunciati-de-martino-jalisse",
+          "tag": [
+            "sanremo",
+            "musica",
+            "rai",
+            "de-martino"
+          ],
+          "evidenza": false,
+          "fonte": "Adnkronos / AllMusicItalia",
+          "cerca_url": "https://www.google.com/search?q=Sanremo+2027+Big+annunciati+De+Martino+Jalisse+lista",
+          "post_x": "Sanremo 2027: tornano i Jalisse dopo 30 anni. Stefano De Martino ha costruito il suo festival. La Rai incassa l'hype. I biglietti aprono a metà dicembre. Il cerchio è perfetto: nostalgia venduta a prezzo di mercato.",
+          "post_sito": "L'11 dicembre scorso Stefano De Martino ha annunciato in prima serata su Rai 1 i 25 Big di Sanremo 2027 — il Festival si terrà dal 16 al 20 febbraio — spostando l'annuncio dal tradizionale Tg1 delle 13:30 a un evento-show in prima serata. Una mossa di marketing televisivo che ha funzionato: l'eco mediatica è stata massiccia. Tra i nomi spiccano Annalisa, Achille Lauro, Salmo, Emma, Loredana Bertè, Ghali, Tananai e — colpo ad effetto — i Jalisse, assenti dall'Ariston da trent'anni. La retorica del «ritorno» è uno degli strumenti più collaudati dell'industria musicale televisiva: costa poco in diritti, garantisce copertura stampa e attiva la nostalgia di chi aveva vent'anni nel 1997. La preregistrazione per i biglietti aprirà a metà dicembre su una piattaforma dedicata. La Rai ha costruito attorno a De Martino un evento in grado di competere con i social per settimane: l'hype è il prodotto, il Festival è il mezzo.",
+          "fatti": [
+            {
+              "testo": "Stefano De Martino ha annunciato l'11 dicembre 2026 i 25 Big in gara a Sanremo 2027 durante «Sarà Sanremo» in diretta su Rai 1.",
+              "fonte": "AllMusicItalia",
+              "url": "https://www.allmusicitalia.it/sanremo/festival-di-sanremo-2027.html"
+            },
+            {
+              "testo": "Il cast include Annalisa, Fresh Mula, Paola e Chiara, Alfa, Sarah Toscano, Ghali, Tananai, Emma, Salmo, Loredana Bertè, Achille Lauro e i Jalisse, assenti da Sanremo da circa trent'anni.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/spettacoli/festival-sanremo-annuncio-big-stefano-dei-martino_1Pr3yGzV9uVzeXwMjXYSy0"
+            },
+            {
+              "testo": "Il Festival di Sanremo 2027 si terrà dal 16 al 20 febbraio 2027 al Teatro Ariston.",
+              "fonte": "AllMusicItalia",
+              "url": "https://www.allmusicitalia.it/sanremo/festival-di-sanremo-2027.html"
+            },
+            {
+              "testo": "La preregistrazione per i biglietti di Sanremo 2027 partirà da metà dicembre 2026 su una piattaforma dedicata.",
+              "fonte": "AllMusicItalia",
+              "url": "https://www.allmusicitalia.it/sanremo/festival-di-sanremo-2027.html"
+            }
+          ],
+          "incerto": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 103,
+        "fatti_proposti": 31,
+        "fatti_scartati": 0,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-14",
       "post": [
         {
@@ -12060,398 +12486,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-15",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Ucraina nella Nato, Donbass alla Russia: la proposta americana che nessuno chiama resa",
-          "slug": "ucraina-nato-donbass-russia-proposta-americana",
-          "tag": [
-            "ucraina",
-            "nato",
-            "negoziati",
-            "trump"
-          ],
-          "evidenza": true,
-          "fonte": "ANSA / Sarno Notizie / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=Ucraina+Nato+Donbass+proposta+americana+Zelensky+novembre+2026",
-          "post_x": "Gli Usa propongono a Kiev: Nato in cambio del Donbass. Chiamatela «svolta diplomatica» se volete. Zelensky la chiamerà «referendum». Il territorio ucraino lo chiameranno qualcos'altro. #Ucraina #NATO",
-          "post_sito": "Per la prima volta Washington ha collegato esplicitamente l'ingresso dell'Ucraina nella Nato con il ritiro delle truppe ucraine dal Donbass — una proposta rivelata da Zelensky dopo i colloqui di Abu Dhabi. Il coro dei giornali la chiama «svolta», ma nessuno si chiede chi ci guadagna davvero: l'industria della difesa americana, che ha già incassato centinaia di miliardi in forniture belliche, non ha alcun interesse a una pace rapida che azzeri commesse future. Il prossimo atto è il trilaterale Trump-Putin-Xi a Shenzhen il 19 novembre, a margine del vertice Apec: tre capi di Stato che discutono del destino di un quarto Paese, assente per definizione. Putin rilancia chiedendo che la Nato si ritiri ai confini del 1997 — ovvero tornare a prima dell'allargamento verso Est che Mosca ha sempre contestato — e l'Europa tenta di inserirsi con il formato «E5» emerso dal vertice di Dublino, come se bastasse un acronimo nuovo per avere peso al tavolo. Zelensky parla di referendum: il bello è che il territorio su cui votare è già occupato.",
-          "fatti": [
-            {
-              "testo": "Per la prima volta gli Stati Uniti hanno collegato l'ingresso dell'Ucraina nella Nato con il ritiro delle truppe ucraine dal Donbass, come rivelato da Zelensky dopo i colloqui di Abu Dhabi.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-15-novembre-2026/"
-            },
-            {
-              "testo": "Putin ha rilancato chiedendo che l'Alleanza atlantica si ritiri ai confini del 1997.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/11/15/prime-pagine-quotidiani-oggi-15-novembre"
-            },
-            {
-              "testo": "Il trilaterale tra Xi, Trump e Putin è confermato per il 19 novembre a Shenzhen, in Cina, a margine del vertice Apec.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-15-novembre-2026/"
-            },
-            {
-              "testo": "Dal vertice della Comunità politica europea svoltosi a Dublino è emersa un'intesa per la costituzione di un formato negoziale europeo denominato E5, destinato a partecipare ai colloqui con Kiev, Mosca e Washington.",
-              "fonte": "Torresette News",
-              "url": "https://www.torresette.news/24-news/2026/11/15/rassegna-stampa-15-novembre-allerta-in-campania-e-negoziati-per-l-ucraina"
-            }
-          ],
-          "incerto": [
-            "Non è chiaro se Zelensky organizzerà davvero un referendum sul Donbass né quando.",
-            "L'esito del trilaterale Trump-Putin-Xi del 19 novembre e i suoi effetti concreti sui negoziati sono ancora del tutto indeterminati."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione di Washington",
-              "testo": "L'amministrazione Trump presenta la proposta come un tentativo pragmatico di sbloccare un conflitto che dura da anni. L'inviato speciale Kushner ha dichiarato che «sono emerse nuove idee» che potrebbero portare a una svolta. Per Washington, legare l'adesione alla Nato alla cessione territoriale è un modo per offrire a Mosca una garanzia di sicurezza concreta, riducendo il rischio di un'escalation nucleare. La logica è quella di un accordo negoziato che preservi la sovranità formale dell'Ucraina garantendole l'ombrello atlantico, pur riconoscendo de facto la perdita dei territori già occupati."
-            },
-            {
-              "etichetta": "La posizione di Kiev",
-              "testo": "Zelensky non ha chiuso alla proposta ma ha rilasciato la notizia pubblicamente, sottoponendola di fatto al vaglio dell'opinione pubblica ucraina. Ha parlato di possibile referendum, trasferendo la decisione al popolo. Questa mossa ha un doppio significato: da un lato segnala disponibilità al dialogo, dall'altro crea uno scudo politico interno, rendendo qualsiasi concessione il frutto di una scelta collettiva piuttosto che di una resa del governo. Le opposizioni interne e i nazionalisti ucraini restano contrari a qualsiasi cessione territoriale, indipendentemente dalle contropartite."
-            },
-            {
-              "etichetta": "La risposta di Mosca",
-              "testo": "Putin ha risposto alla proposta americana con una contromossa negoziale: ha chiesto che la Nato si ritiri ai confini del 1997, cioè prima dell'allargamento verso est che la Russia ha da sempre contestato come minaccia alla propria sicurezza. Si tratta di una richiesta che gli alleati occidentali considerano inaccettabile, poiché implicherebbe l'uscita di Polonia, Romania e degli Stati baltici dall'Alleanza. Mosca appare intenzionata a usare i negoziati come leva per ottenere concessioni più ampie di quelle territoriali strettamente legate all'Ucraina."
-            },
-            {
-              "etichetta": "Il ruolo dell'Europa",
-              "testo": "Dall'incontro della Comunità politica europea a Dublino è emerso il formato «E5», un tentativo europeo di inserirsi formalmente nei colloqui di pace. L'Europa arriva al tavolo in ritardo e con un peso negoziale ridotto rispetto agli attori principali: è essa la principale finanziatrice della ricostruzione futura e la destinataria dei flussi migratori legati al conflitto, ma nelle trattative strategiche tra Washington, Mosca e Pechino resta sostanzialmente marginale. Il cancelliere tedesco Merz ha annunciato che rappresentanti europei parteciperanno «nelle prossime settimane» ai colloqui, senza ulteriori dettagli."
-            }
-          ],
-          "implicazioni": "Se la proposta americana trovasse una base di accordo, si aprirebbe un percorso negoziale formale che potrebbe portare a un cessate il fuoco entro la prima metà del 2027, con conseguenze significative sui mercati energetici europei, sui flussi di aiuti militari e sui piani di ricostruzione dell'Ucraina — in cui fondi privati americani, tra cui veicoli collegati a Kushner, hanno già manifestato interesse. In caso contrario, il fallimento del trilaterale di Shenzhen consoliderebbe lo stallo militare e potrebbe spingere l'Europa a un maggiore impegno diretto, con ulteriori pressioni sui bilanci della difesa nazionali.",
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Manovra 2027, 500 milioni alla sanità: la retromarcia del governo alla vigilia dello sciopero",
-          "slug": "manovra-2027-500-milioni-sanita-retromarcia-governo",
-          "tag": [
-            "manovra",
-            "sanità",
-            "governo-meloni",
-            "legge-di-bilancio"
-          ],
-          "evidenza": false,
-          "fonte": "Il Gazzettino / Quotidiano Nazionale / Il Giornale d'Italia",
-          "cerca_url": "https://www.google.com/search?q=manovra+2027+500+milioni+sanita+emendamenti+novembre+2026",
-          "post_x": "Il governo «aggiunge» 500 milioni alla sanità. Li toglie da dove, non è dato sapere. Medici e infermieri protestano il 5 dicembre. Strana coincidenza. #Manovra2027 #Sanità",
-          "post_sito": "Il ministro Schillaci e il titolare del Tesoro Giorgetti valutano circa 500 milioni aggiuntivi per il personale sanitario nella legge di bilancio 2027 — una cifra ancora non confermata, emersa alla vigilia della presentazione degli emendamenti fissata per il 17 novembre. Il beneficio taciuto è che la stessa manovra già contiene 500 milioni strutturali per le tariffe ospedaliere, secondo il testo bollinato, e che l'aggiunta in discussione servirebbe soprattutto a scongiurare la protesta di piazza del 5 dicembre, quando medici e infermieri hanno già convocato una manifestazione nazionale. La Stampa segnala una «retromarcia del governo sulla sanità» in perfetto stile preelettorale: la Confindustria nel frattempo tuona sul Superbonus — a rischio «patto di fiducia con le istituzioni» per 2 miliardi di crediti — mentre il governatore lombardo Bertolaso (centrodestra) stima per la sua regione un taglio vicino ai 500 milioni rispetto al 2026. Dietro i numeri della manovra c'è un mandante invisibile con un nome semplice: il calendario elettorale.",
-          "fatti": [
-            {
-              "testo": "Il testo bollinato della legge di Bilancio prevede già 500 milioni strutturali annui per aggiornare le tariffe ospedaliere e 300 milioni nel 2027 per le prestazioni aggiuntive contro le liste d'attesa.",
-              "fonte": "Il Farmacista Online",
-              "url": "https://www.ilfarmacistaonline.it/governo-parlamento/articolo.php?articolo_id=135157"
-            }
-          ],
-          "incerto": [
-            "I 500 milioni aggiuntivi per medici e infermieri non sono ancora stati confermati ufficialmente né coperti con fonti specifiche.",
-            "Non è noto se e come la modifica al meccanismo del Superbonus verrà approvata in Parlamento."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Garante privacy multa Meta 805 milioni: lo 0,47% del fatturato per le foto degli italiani",
-          "slug": "garante-privacy-multa-meta-805-milioni-foto-android",
-          "tag": [
-            "meta",
-            "privacy",
-            "garante",
-            "dati-personali"
-          ],
-          "evidenza": false,
-          "fonte": "Il Fatto Quotidiano / Sky TG24 / Gazzetta di Parma",
-          "cerca_url": "https://www.google.com/search?q=Garante+privacy+multa+Meta+805+milioni+Facebook+foto+Android+2026",
-          "post_x": "805 milioni di multa a Meta per le foto degli italiani. Pari allo 0,47% del suo fatturato mondiale. Zuckerberg ha già firmato il ricorso senza alzare gli occhi dal monitor. #Meta #Privacy",
-          "post_sito": "Il Garante per la protezione dei dati personali ha sanzionato Meta per 805 milioni di euro perché l'app Facebook per Android accedeva a fotografie, video e metadati degli smartphone di circa 20 milioni di utenti italiani senza consenso specifico — una funzione attiva dal 2023, tecnicamente mascherata come «suggerimento di pubblicazione». La cifra fa effetto finché non si legge che corrisponde allo 0,47% del fatturato mondiale del gruppo: una multa che per Meta vale quanto un costo operativo di routine. Meta ha già annunciato ricorso, e il Garante ha precisato che il procedimento non ha riguardato l'uso dei contenuti per addestrare l'intelligenza artificiale — pratica che Meta nega ma che resta al centro di un accertamento separato. Il beneficio taciuto è evidente: chi controlla miliardi di fotografie private controlla anche dati biometrici, luoghi, relazioni, abitudini. Il valore di quell'archivio invisibile supera qualunque sanzione europea.",
-          "fatti": [
-            {
-              "testo": "Il Garante per la protezione dei dati personali ha sanzionato Meta per 805 milioni di euro, pari a circa lo 0,47% del fatturato mondiale del gruppo.",
-              "fonte": "Gazzetta di Parma",
-              "url": "https://gds.it/articoli/economia/2026/11/14/il-garante-multa-facebook-sanzione-da-805-milioni-a-meta-per-lutilizzo-di-foto-e-video-senza-il-consenso-48a6bec5-3125-4c05-bfb7-66d5e755ed79/"
-            },
-            {
-              "testo": "La violazione riguarda circa 20 milioni di utenti Android in Italia; la funzione incriminata è disponibile dal 2023.",
-              "fonte": "Gazzetta di Parma",
-              "url": "https://gds.it/articoli/economia/2026/11/14/il-garante-multa-facebook-sanzione-da-805-milioni-a-meta-per-lutilizzo-di-foto-e-video-senza-il-consenso-48a6bec5-3125-4c05-bfb7-66d5e755ed79/"
-            },
-            {
-              "testo": "Meta ha annunciato ricorso dichiarando di essere «in netto disaccordo con la valutazione dei fatti e con l'applicazione della normativa».",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/11/14/garante-805-milioni-multa-a-meta"
-            },
-            {
-              "testo": "Entro 60 giorni Meta dovrà chiedere il consenso con una richiesta distinta per la funzione e mantenerla disattivata per impostazione predefinita.",
-              "fonte": "ANSA",
-              "url": "https://www.adnkronos.com/cronaca/meta-multa-garante-privacy-motivo_79iAHiRlrooXH6ObH2daFB"
-            }
-          ],
-          "incerto": [
-            "L'esito del ricorso annunciato da Meta non è noto.",
-            "Il Garante ha riservato un accertamento separato sull'eventuale uso dei contenuti della galleria per addestrare l'intelligenza artificiale."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Errani e Paolini in finale alle WTA Finals: prima coppia italiana nella storia del Masters",
-          "slug": "errani-paolini-finale-wta-finals-2026-indian-wells",
-          "tag": [
-            "tennis",
-            "wta-finals",
-            "errani",
-            "paolini"
-          ],
-          "evidenza": false,
-          "fonte": "Sky Sport / La Presse",
-          "cerca_url": "https://www.google.com/search?q=Errani+Paolini+finale+WTA+Finals+2026+Indian+Wells",
-          "post_x": "Errani e Paolini in finale alle WTA Finals. Prima coppia italiana nella storia del torneo. Otto vittorie consecutive. Stasera su Sky Sport Arena. Il tennis non è solo Sinner. #WTAFinals",
-          "post_sito": "Sara Errani e Jasmine Paolini hanno battuto Guo e Mladenovic per 6-3, 6-4 diventando la prima coppia italiana di sempre a raggiungere la finale del Masters di fine anno alle WTA Finals di Indian Wells — otto vittorie consecutive tra Tokyo e la California. Stasera sfidano Siniakova e Townsend, già battute nel round robin. Il conto dietro la medaglia è però quello di sempre: la finale è trasmessa in diretta su Sky Sport Arena e in streaming su NOW, ovvero a pagamento. Il tennis femminile di doppio, già penalizzato da anni di scarsa visibilità, raggiunge il suo momento più alto della stagione su una piattaforma accessibile solo agli abbonati. La storia rimane, il pubblico potenziale si restringe.",
-          "fatti": [
-            {
-              "testo": "Errani e Paolini hanno battuto Guo e Mladenovic per 6-3, 6-4 diventando la prima coppia italiana nella storia a raggiungere la finale delle WTA Finals.",
-              "fonte": "Sky Sport",
-              "url": "https://sport.sky.it/tennis/2026/11/15/paolini-errani-wta-finals-2026-doppio-risultato"
-            },
-            {
-              "testo": "La finale del doppio è in programma a Indian Wells dopo la finale del singolare ed è in diretta su Sky Sport Arena e in streaming su NOW.",
-              "fonte": "Sky Sport",
-              "url": "https://sport.sky.it/tennis/2026/11/15/errani-paolini-finale-wta-finals-2026-tv-streaming"
-            },
-            {
-              "testo": "Nella finale le azzurre sfideranno Katerina Siniakova e Taylor Townsend, già battute nel round robin delle Finals.",
-              "fonte": "La Presse",
-              "url": "https://www.lapresse.it/sport/tennis/2026/11/15/wta-finals-2026-errani-e-paolini-volano-in-finale/"
-            }
-          ],
-          "incerto": [
-            "L'esito della finale contro Siniakova/Townsend non è ancora noto al momento della pubblicazione."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Monica Busetto libera dopo quasi 14 anni: innocente per una catenina sbagliata",
-          "slug": "monica-busetto-libera-14-anni-carcere-innocente",
-          "tag": [
-            "errore-giudiziario",
-            "busetto",
-            "revisione-processo",
-            "giustizia"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Avvenire / Libero Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=Monica+Busetto+scarcerata+innocente+Trento+novembre+2026",
-          "post_x": "Monica Busetto: 14 anni di carcere per un omicidio che non ha commesso. L'altra donna aveva confessato. I giudici hanno impiegato oltre un decennio per crederci. La catenina sbagliata l'ha liberata. «Non auguro a nessuno una cosa del genere.»",
-          "post_sito": "Il 13 novembre 2026 la Corte d'appello di Trento ha revocato la condanna a 25 anni di Monica Busetto, 75 anni, operatrice sociosanitaria di Mestre, scarcerata dopo quasi 14 anni per l'omicidio della vicina Lida Taffi Pamio avvenuto nel dicembre 2012. La svolta è arrivata da nuove consulenze tecniche della difesa che hanno dimostrato l'incompatibilità della catenina — l'unico indizio materiale a carico — con quella della vittima. La causa strutturale rimossa dal racconto dominante è che Susanna Milly Lazzarini, già responsabile di un secondo omicidio analogo, aveva confessato anche il delitto di Busetto: ciononostante, la revisione ha richiesto oltre un decennio e due istanze. Per anni due donne erano state condannate in procedimenti distinti per lo stesso omicidio, una situazione paradossale che nessun giudice aveva voluto risolvere prima. «Non ho un lavoro, non ho più casa, però vado avanti», ha detto Busetto ai giornalisti. Il sistema giudiziario non ha risposto.",
-          "fatti": [
-            {
-              "testo": "La Corte d'appello di Trento ha accolto la seconda istanza di revisione e revocato la condanna a 25 anni di Monica Busetto il 13 novembre 2026, dopo quasi 14 anni di detenzione.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/13/monica-busetto-linfermiera-condannata-a-25-anni-torna-libera-non-uccise-lei_8746d202-203b-435f-ac8d-c7ce3495b6fa.html"
-            },
-            {
-              "testo": "Decisive sono state nuove consulenze tecniche della difesa che hanno dimostrato l'incompatibilità della catenina sequestrata a Busetto con quella indossata dalla vittima.",
-              "fonte": "Libero Quotidiano",
-              "url": "https://www.liberoquotidiano.it/news/italia/monica-busetto-esce-dal-carcere-le-prime-parole-sono-uno-schiaffo-alle-toghe/"
-            },
-            {
-              "testo": "Susanna Milly Lazzarini, già responsabile dell'omicidio di un'altra anziana con modalità simili, aveva confessato anche l'omicidio di Lida Taffi Pamio per il quale Busetto era stata condannata.",
-              "fonte": "Avvenire",
-              "url": "https://www.avvenire.it/in-carcere-da-innocente-monica-busetto-libera-dopo-14-anni_115745"
-            },
-            {
-              "testo": "Busetto ha lasciato il carcere di Montorio Veronese il 13 novembre 2026 alle 16.44.",
-              "fonte": "Libero Quotidiano",
-              "url": "https://www.liberoquotidiano.it/news/italia/monica-busetto-esce-dal-carcere-le-prime-parole-sono-uno-schiaffo-alle-toghe/"
-            }
-          ],
-          "incerto": [
-            "Non è stato comunicato se e quando Monica Busetto riceverà un risarcimento dallo Stato per l'ingiusta detenzione."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "COP31 a metà strada ad Antalya: l'elettrificazione entra nel testo o resta volontaria?",
-          "slug": "cop31-antalya-seconda-settimana-elettrificazione-clima",
-          "tag": [
-            "cop31",
-            "clima",
-            "antalya",
-            "emissioni"
-          ],
-          "evidenza": false,
-          "fonte": "Sky TG24 / ANSA / ESG News",
-          "cerca_url": "https://www.google.com/search?q=COP31+Antalya+seconda+settimana+novembre+2026+elettrificazione",
-          "post_x": "COP31 a metà strada. Il nodo è se l'impegno sull'elettrificazione entrerà nel testo finale o resterà volontario. La Turchia ospita la conferenza sul clima ma non ha una tabella di marcia per abbandonare i fossili. Coerenza al potere. #COP31",
-          "post_sito": "La COP31 di Antalya — in corso dal 9 al 20 novembre 2026 — entra nella seconda settimana con il nodo politicamente più caldo ancora irrisolto: se l'impegno sull'elettrificazione sarà vincolante o resterà una misura su base volontaria. Il segretario esecutivo dell'UNFCCC Simon Stiell ha già definito i progressi collettivi «chiaramente insufficienti», e le agenzie Onu hanno lanciato una piattaforma per garantire accesso a oltre 3 miliardi di dollari di finanziamenti per la resilienza climatica di 75 milioni di persone entro il 2030. Il beneficio taciuto è che la Turchia, nazione ospitante e co-presidente, non ha ancora una tabella di marcia per l'abbandono dei combustibili fossili: oltre 7.000 persone hanno manifestato ad Antalya il 14 novembre, e il People's Climate Summit parallelo denuncia che «dalla Cop31 non uscirà nulla». La storia delle Conferenze delle Parti dagli anni Novanta ad oggi suggerisce che il sospetto dei manifestanti abbia basi solide.",
-          "fatti": [
-            {
-              "testo": "La COP31 si svolge ad Antalya, Turchia, dal 9 al 20 novembre 2026; il 15 novembre è giornata di pausa con programma sociale e culturale.",
-              "fonte": "ESG News",
-              "url": "https://esgnews.it/environmental/cop31-conferenza-clima-antalya-turchia-unfccc/"
-            },
-            {
-              "testo": "Il segretario esecutivo dell'UNFCCC Simon Stiell ha definito il progresso collettivo «chiaramente insufficiente».",
-              "fonte": "InfoBuild Energia",
-              "url": "https://www.infobuildenergia.it/cop31-antalya-agenda-obiettivi-conferenza-onu-sul-clima/"
-            },
-            {
-              "testo": "Le agenzie Onu hanno lanciato alla COP31 una piattaforma con l'obiettivo di garantire accesso a oltre 3 miliardi di dollari in finanziamenti per il rischio climatico entro il 2030.",
-              "fonte": "UN News",
-              "url": "https://news.un.org/en/events/cop31"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto se l'impegno sull'elettrificazione entrerà nel testo finale vincolante o resterà una misura volontaria."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Nvidia senza Jensen Huang: lo scandalo spionaggio che ha spaccato il cuore dell'IA mondiale",
-          "slug": "nvidia-jensen-huang-dimissioni-scandalo-spia-cinese",
-          "tag": [
-            "nvidia",
-            "jensen-huang",
-            "intelligenza-artificiale",
-            "spionaggio"
-          ],
-          "evidenza": false,
-          "fonte": "Il Post / AGI / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=Jensen+Huang+dimissioni+Nvidia+scandalo+spia+cinese+novembre+2026",
-          "post_x": "Jensen Huang lascia Nvidia dopo 33 anni. Due relazioni extraconiugali, una con una presunta spia cinese. Il titolo ha perso oltre il 18% in cinque sedute. L'IA globale aveva un punto di vulnerabilità umano, vecchissimo. #Nvidia #AI",
-          "post_sito": "Il 12 novembre 2026 Jensen Huang si è dimesso da CEO, presidente e membro del board di Nvidia, ponendo fine a 33 anni alla guida dell'azienda che ha co-fondato e che vale — o valeva — oltre 5.000 miliardi di dollari di capitalizzazione. Lo scandalo è esploso il 29 ottobre, quando il New York Times ha rivelato un'indagine dei servizi americani su una relazione con Alice Huang, identificata dall'intelligence come collegata al Ministero della Sicurezza di Stato cinese; una seconda relazione con Kimberly Powell, dirigente di Nvidia alle dirette dipendenze di Huang, ha accelerato le dimissioni. La CFO Colette Kress è nominata CEO ad interim. Il mandante invisibile della vicenda non è il gossip: è la guerra tecnologica tra Usa e Cina, in cui Nvidia — che produce i chip Gpu fondamentali per addestrare modelli di IA — è da anni al centro di tensioni su export e controllo strategico. Huang è stato convocato al Congresso per il 18 novembre. Il titolo ha perso oltre il 18% in cinque sedute.",
-          "fatti": [
-            {
-              "testo": "Jensen Huang si è dimesso da CEO, presidente e membro del board di Nvidia con effetto immediato il 12 novembre 2026, dopo 33 anni alla guida dell'azienda.",
-              "fonte": "Il Post",
-              "url": "https://www.ilpost.it/2026/11/12/nvidia-dimissioni-jensen-huang/"
-            },
-            {
-              "testo": "Nvidia ha nominato Colette Kress, attuale CFO, CEO ad interim, mentre il board ha avviato la ricerca di un successore permanente.",
-              "fonte": "SEC — Form 8-K Nvidia",
-              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
-            },
-            {
-              "testo": "Il titolo Nvidia ha perso oltre il 18% in cinque sedute di borsa dopo lo scoppio dello scandalo.",
-              "fonte": "AI News",
-              "url": "https://ainews.it/"
-            },
-            {
-              "testo": "Huang ha accettato di riferire al Congresso in un'audizione a porte chiuse fissata per il 18 novembre.",
-              "fonte": "AGI",
-              "url": "https://www.agi.it/economia/news/2026-11-12/nvidia-dimesso-ceo-huang-39999159/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto se Alice Huang stesse effettivamente operando come agente del governo cinese: il Dipartimento di Giustizia non ha raggiunto una conclusione in merito.",
-            "La ricerca di un CEO permanente per Nvidia è appena avviata e non sono noti i candidati."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Il medico prescrive il teatro: l'Italia fa del welfare culturale una politica pubblica",
-          "slug": "welfare-culturale-prescrizione-arte-italia-politica-pubblica",
-          "tag": [
-            "welfare-culturale",
-            "prescrizione-sociale",
-            "salute-mentale",
-            "cultura"
-          ],
-          "evidenza": false,
-          "fonte": "La Nazione / AgenziaCult / Etica Economia",
-          "cerca_url": "https://www.google.com/search?q=welfare+culturale+prescrizione+sociale+arte+Italia+2026",
-          "post_x": "Il medico ti prescrive una visita al museo o uno spettacolo teatrale. In Italia sta diventando politica pubblica. 918 organizzazioni già attive. Bello. Chi ci guadagna, però? #WelfareCulturale #Salute",
-          "post_sito": "Un articolo della Nazione del 15 novembre rilancia il tema del welfare culturale: in Italia, dopo la firma nel 2026 del Protocollo d'intesa tra Ministero della Cultura e Ministero della Salute, medici e operatori sociali possono prescrivere attività culturali — teatro, musei, biblioteche, laboratori musicali — come strumenti di prevenzione e cura. Una prima indagine nazionale del Cultural Welfare Center ha censito 918 organizzazioni attive. Il meccanismo è scientificamente fondato: studi citati dal protocollo rilevano associazioni tra partecipazione culturale regolare e riduzione del rischio di depressione negli adulti e di demenza negli anziani. L'industria del wellness non c'entra, qui non si vendono integratori. Ma la domanda che il coro mediatico non pone è chi gestirà i fondi pubblici che questa politica attirerà, e se i 200 milioni investiti dall'Emilia-Romagna e dalla Toscana raggiungeranno le periferie o si concentreranno nelle istituzioni culturali già più forti. L'accesso democratico resta la sfida reale.",
-          "fatti": [
-            {
-              "testo": "Il Protocollo d'intesa tra Ministero della Cultura e Ministero della Salute sulla prescrizione sociale dell'arte è stato approvato in sede di Conferenza Stato-Regioni il 5 febbraio 2026.",
-              "fonte": "AgenziaCult",
-              "url": "https://www.agenziacult.it/letture-lente/welfare-culturale/larte-come-prescrizione-sociale-litalia-compie-il-grande-passo/"
-            },
-            {
-              "testo": "La prima indagine nazionale del Cultural Welfare Center e della Fondazione Compagnia di San Paolo ha censito 918 organizzazioni attive in pratiche di welfare culturale in Italia.",
-              "fonte": "Etica Economia",
-              "url": "https://eticaeconomia.it/quando-il-medico-prescrive-arte-e-cultura/"
-            },
-            {
-              "testo": "A luglio 2026 la Toscana ha approvato le prime linee regionali sulla prescrizione sociale; a ottobre 2026 l'Emilia-Romagna ha varato una legge quadro che riconosce il contributo della cultura alla salute.",
-              "fonte": "La Nazione",
-              "url": "https://www.lanazione.it/firenze/cronaca/come-il-welfare-culturale-puo-cambiare-gli-stili-di-vita-fbqjeyao"
-            }
-          ],
-          "incerto": [
-            "Non sono ancora disponibili dati sistematici sull'efficacia della prescrizione culturale nei contesti specifici italiani, né sulla distribuzione geografica dei fondi."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Elisa festeggia 30 anni di musica con «Kintsugi»: il mercato celebra, l'industria incassa",
-          "slug": "elisa-30-anni-album-kintsugi-che-tempo-che-fa",
-          "tag": [
-            "elisa",
-            "musica",
-            "industria-discografica",
-            "che-tempo-che-fa"
-          ],
-          "evidenza": false,
-          "fonte": "Libero / Che Tempo Che Fa",
-          "cerca_url": "https://www.google.com/search?q=Elisa+30+anni+album+Kintsugi+Che+Tempo+Che+Fa+novembre+2026",
-          "post_x": "Elisa festeggia 30 anni con il nuovo album «Kintsugi» da Fazio. Nuovo disco, mediometraggio, tour. L'industria discografica chiama tutto questo «anniversario». Il mercato chiama tutto questo «finestra commerciale». #Elisa #Kintsugi",
-          "post_sito": "Questa sera da Fabio Fazio su NOVE, Elisa presenta il nuovo album «Kintsugi» in uscita il 27 novembre, esibendosi dal vivo con il brano «Ciao», e celebra trent'anni di carriera — dagli esordi in inglese al trionfo di Sanremo con «Luce». Il progetto include anche un mediometraggio presentato in anteprima alla Festa del Cinema di Roma. Il coro mediatico inquadra il tutto come anniversario artistico: guardando dall'altra parte, si vede una finestra commerciale perfettamente orchestrata — uscita del singolo, ospitata televisiva sul canale del Nove, mediometraggio come contenuto promozionale, tour già in agenda. Il mandante invisibile è la logica dell'industria discografica globale, che usa le ricorrenze come occasioni di lancio perché abbassano la soglia critica del pubblico: si celebra e si acquista, senza chiedersi se l'artista abbia davvero qualcosa di nuovo da dire. Elisa probabilmente ce l'ha. L'industria se ne occupa per altri motivi.",
-          "fatti": [
-            {
-              "testo": "Elisa si esibisce dal vivo a «Che Tempo Che Fa» di Fabio Fazio il 15 novembre 2026 sul NOVE con il brano «Ciao», tratto dal nuovo album «Kintsugi» in uscita il 27 novembre.",
-              "fonte": "Libero",
-              "url": "https://www.libero.it/magazine/news/anticipazioni-che-tempo-che-fa-puntata-domenica-15-novembre-2026-231335"
-            },
-            {
-              "testo": "Il progetto «Kintsugi» include anche il mediometraggio «Kintsugi… e sono la mia opera», presentato in anteprima alla Festa del Cinema di Roma.",
-              "fonte": "Libero",
-              "url": "https://www.libero.it/magazine/news/anticipazioni-che-tempo-che-fa-puntata-domenica-15-novembre-2026-231335"
-            }
-          ],
-          "incerto": [
-            "Non sono ancora noti i dati di vendita o streaming dell'album, in uscita il 27 novembre."
-          ],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 123,
-        "fatti_proposti": 32,
-        "fatti_scartati": 4,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-14T08:21:19.920102+00:00"
+  "ultimo_aggiornamento": "2026-12-15T08:20:59.987211+00:00"
 }
