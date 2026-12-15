@@ -1,37 +1,29 @@
 {
-  "generato": "2026-12-14T18:32:38.968816+00:00",
+  "generato": "2026-12-15T06:32:51.348484+00:00",
   "item": [
     {
-      "sottocategoria": "Ginnastica",
+      "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Alice D’Amato: “Mi sono allontanata da Brescia dopo l’operazione. Vedere allenarsi le altre mi faceva male”",
-      "link": "https://www.oasport.it/2026/12/alice-damato-mi-sono-allontanata-da-brescia-dopo-loperazione-vedere-allenarsi-le-altre-mi-faceva-male/",
-      "fonte": "OA Sport — Ginnastica",
-      "data_evento": "2026-12-14"
+      "titolo": "Ue, stop agli atleti russi con bandiera e inno: potranno gareggiare solo da neutrali",
+      "link": "https://www.gazzetta.it/Sport-Vari/15-12-2026/ue-stop-ad-atleti-russi-con-bandiera-e-inno-in-europa-in-gara-solo-da-neutrali.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-15"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Pallanuoto paralimpica: la Waterpolo Napoli Lions conquista la Supercoppa Aubay 2026",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/14/pallanuoto-paralimpica-la-waterpolo-napoli-lions-conquista-la-supercoppa-aubay-2026_4cd34bad-7d95-4f67-9dc1-27743b67300b.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-14"
-    },
-    {
-      "sottocategoria": "Combattimento",
-      "tipo": "notizia",
-      "titolo": "Coppa del Mondo di fioretto, Dream Team femminile devastante: a Shanghai arriva il decimo trionfo consecutivo!",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/scherma/2026/12/13-153277382/coppa_del_mondo_di_fioretto_dream_team_femminile_devastante_a_shanghai_arriva_il_decimo_trionfo_consecutivo_/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-13"
+      "titolo": "Pallanuoto, l’Italia insegue il riscatto con la Russia nella seconda giornata della Division I di World Cup",
+      "link": "https://www.oasport.it/2026/12/pallanuoto-litalia-insegue-il-riscatto-con-la-russia-nella-seconda-giornata-della-division-i-di-world-cup/",
+      "fonte": "OA Sport — Pallanuoto",
+      "data_evento": "2026-12-15"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Milza perforata a 4 anni? Fa nulla. E oggi Flemings supera LeBron: \"Io so già cos'è il vita o morte\"",
-      "link": "https://www.gazzetta.it/Nba/14-12-2026/flemings-l-incidente-e-il-sorpasso-a-lebron-ho-superato-una-situazione-di-vita-o-morte.shtml",
+      "titolo": "Fontecchio: \"La mia Miami tra Giannis, Klay e... la partita di Natale\"",
+      "link": "https://www.gazzetta.it/Nba/15-12-2026/simone-fontecchio-intervista-la-mia-miami-tra-giannis-klay-e-la-partita-di-natale.shtml",
       "fonte": "Gazzetta — Basket",
-      "data_evento": "2026-12-14"
+      "data_evento": "2026-12-15"
     },
     {
       "sottocategoria": "Atletica",
@@ -44,16 +36,24 @@
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Viktoriia, dall’Ucraina a Milano: il tennis per ricominciare",
-      "link": "https://www.gazzetta.it/Tennis/14-12-2026/la-storia-di-viktoriia-dalla-guerra-in-ucraina-al-junior-tennis-milano.shtml",
-      "fonte": "Gazzetta — Tennis",
+      "titolo": "Sinner \"il tennis mi manca, tornerò più forte\"",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/14/sinner-il-tennis-mi-manca-tornero-piu-forte_c4822068-70bf-4760-8aaa-36441f697b7f.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-14"
     },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Sci: a Obereggen più antica gara Coppa Europa, 18 dicembre c'è lo slalom sulla Maierl",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/14/sci-a-obereggen-piu-antica-gara-coppa-europa-18-dicembre-ce-lo-slalom-sulla_d99a6d36-aa4a-4ee7-823e-f12bc9e317a8.html",
+      "titolo": "LIVE Sci alpino, Prova discesa Val Gardena 2026 in DIRETTA: l’Italia si affida a Paris senza Franzoni e spera in qualche novità",
+      "link": "https://www.oasport.it/2026/12/live-sci-alpino-prova-discesa-val-gardena-2026-in-diretta-assente-franzoni-paris-e-gli-azzurri-assaggiano-la-saslong/",
+      "fonte": "OA Sport — Sport invernali",
+      "data_evento": "2026-12-15"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "\"Le stelle del pentathlon\", la federazione celebra i successi 2026",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/14/le-stelle-del-pentathlon-la-federazione-celebra-i-successi-2026_68e661f1-2bd3-485b-9f24-f0aaa1e8b69c.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-14"
     },
