@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-15",
+      "slug": "g20-miami-putin-nega-invasione-meloni-replica",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-14",
       "slug": "herbie-hancock-roma-auditorium-14-dicembre-2026",
       "categoria": "Cultura",
