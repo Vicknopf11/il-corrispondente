@@ -1,22 +1,6 @@
 {
-  "generato": "2026-12-15T12:32:30.968767+00:00",
+  "generato": "2026-12-15T18:32:40.359451+00:00",
   "item": [
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "Tre azzurri iscritti ai Mondiali rapid e blitz di scacchi a Istanbul a fine anno. Anche Magnus Carlsen tra i presenti",
-      "link": "https://www.oasport.it/2026/12/tre-azzurri-iscritti-ai-mondiali-rapid-e-blitz-di-scacchi-a-istanbul-a-fine-anno-anche-magnus-carlsen-tra-i-presenti/",
-      "fonte": "OA Sport — Scacchi",
-      "data_evento": "2026-12-13"
-    },
-    {
-      "sottocategoria": "Ginnastica",
-      "tipo": "notizia",
-      "titolo": "Alberto Busnari: “4° alle Olimpiadi? Niente da rimproverarmi. Ginnastica italiana in salute, ma dobbiamo rimanere sul pezzo”",
-      "link": "https://www.oasport.it/2026/12/alberto-busnari-4-alle-olimpiadi-niente-da-rimproverarmi-ginnastica-italiana-in-salute-ma-dobbiamo-rimanere-sul-pezzo/",
-      "fonte": "OA Sport — Ginnastica",
-      "data_evento": "2026-12-15"
-    },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
@@ -28,7 +12,7 @@
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "LIVE Italia-Russia, World Cup pallanuoto femminile 2027 in DIRETTA: Setterosa per un difficile riscatto",
+      "titolo": "LIVE Italia-Russia 7-5, World Cup pallanuoto femminile 2027 in DIRETTA: gol spettacolare di Chiara Ranalli!",
       "link": "https://www.oasport.it/2026/12/live-italia-russia-world-cup-pallanuoto-femminile-2027-in-diretta-torna-una-sfida-che-mancava-da-anni/",
       "fonte": "OA Sport — Pallanuoto",
       "data_evento": "2026-12-15"
@@ -36,16 +20,16 @@
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Scommesse, debiti e partite truccate: il circolo vizioso a Milwaukee",
-      "link": "https://www.gazzetta.it/Nba/15-12-2026/dai-60-milioni-al-carcere-come-funzionava-la-rete-scommesse-di-malik-beasley-nba-noir.shtml",
-      "fonte": "Gazzetta — Basket",
+      "titolo": "Felicità Giannelli: \"Papà e manager, ora il Mondiale per completare l’anno\"",
+      "link": "https://www.gazzetta.it/Volley/15-12-2026/simone-giannelli-tra-la-gioia-di-essere-papa-e-la-sfida-del-mondiale-per-club-con-perugia.shtml",
+      "fonte": "Gazzetta — Volley",
       "data_evento": "2026-12-15"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Lorenzo attacca Rossi: \"Vale, così diventi triste. E mi hai pure tolto il follow da Instagram\"",
-      "link": "https://www.gazzetta.it/Moto/moto-GP/15-12-2026/motogp-jorge-lorenzo-alleanza-con-marquez-gli-italiani-aiutavano-vale.shtml",
+      "titolo": "Giro d’Italia 2027, Gall guiderà la Lidl-Trek assieme a Skjelmose",
+      "link": "https://www.gazzetta.it/Ciclismo/15-12-2026/giro-d-italia-2027-gall-guidera-la-lidl-trek-assieme-a-skjelmose.shtml",
       "fonte": "Gazzetta — Ciclismo",
       "data_evento": "2026-12-15"
     },
@@ -58,10 +42,26 @@
       "data_evento": "2026-12-15"
     },
     {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "Tre azzurri iscritti ai Mondiali rapid e blitz di scacchi a Istanbul a fine anno. Anche Magnus Carlsen tra i presenti",
+      "link": "https://www.oasport.it/2026/12/tre-azzurri-iscritti-ai-mondiali-rapid-e-blitz-di-scacchi-a-istanbul-a-fine-anno-anche-magnus-carlsen-tra-i-presenti/",
+      "fonte": "OA Sport — Scacchi",
+      "data_evento": "2026-12-13"
+    },
+    {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Sci: a Obereggen più antica gara Coppa Europa, 18 dicembre c'è lo slalom sulla Maierl",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/14/sci-a-obereggen-piu-antica-gara-coppa-europa-18-dicembre-ce-lo-slalom-sulla_d99a6d36-aa4a-4ee7-823e-f12bc9e317a8.html",
+      "titolo": "Combinata nordica, Coppa del Mondo maschile Ramsau 2026. Il salotto stiriano è diventato “Casa Geiger!”",
+      "link": "https://www.oasport.it/2026/12/combinata-nordica-coppa-del-mondo-maschile-ramsau-2026-il-salotto-stiriano-e-diventato-casa-geiger/",
+      "fonte": "OA Sport — Sport invernali",
+      "data_evento": "2026-12-15"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "\"Le stelle del pentathlon\", la federazione celebra i successi 2026",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/14/le-stelle-del-pentathlon-la-federazione-celebra-i-successi-2026_68e661f1-2bd3-485b-9f24-f0aaa1e8b69c.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-14"
     }
