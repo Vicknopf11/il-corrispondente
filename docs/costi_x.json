@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-16",
+      "slug": "g20-miami-putin-nega-invasione-ucraina-esclusa-comunicato",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-15",
       "slug": "sanremo-2027-big-annunciati-de-martino-jalisse",
       "categoria": "Cultura",
