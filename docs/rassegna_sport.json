@@ -1,6 +1,14 @@
 {
-  "generato": "2026-12-15T18:32:40.359451+00:00",
+  "generato": "2026-12-16T06:32:30.827315+00:00",
   "item": [
+    {
+      "sottocategoria": "Acqua",
+      "tipo": "notizia",
+      "titolo": "Iapichino-Curtis, amiche e campionesse da record: \"Ora l'obiettivo sono i Giochi 2028\"",
+      "link": "https://www.gazzetta.it/sportsawards/16-12-2026/iapichino-e-curtis-le-campionesse-da-record-che-puntano-i-giochi-2028.shtml",
+      "fonte": "Gazzetta — Nuoto e Pallanuoto",
+      "data_evento": "2026-12-16"
+    },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
@@ -10,20 +18,12 @@
       "data_evento": "2026-12-15"
     },
     {
-      "sottocategoria": "Acqua",
-      "tipo": "notizia",
-      "titolo": "LIVE Italia-Russia 7-5, World Cup pallanuoto femminile 2027 in DIRETTA: gol spettacolare di Chiara Ranalli!",
-      "link": "https://www.oasport.it/2026/12/live-italia-russia-world-cup-pallanuoto-femminile-2027-in-diretta-torna-una-sfida-che-mancava-da-anni/",
-      "fonte": "OA Sport — Pallanuoto",
-      "data_evento": "2026-12-15"
-    },
-    {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Felicità Giannelli: \"Papà e manager, ora il Mondiale per completare l’anno\"",
-      "link": "https://www.gazzetta.it/Volley/15-12-2026/simone-giannelli-tra-la-gioia-di-essere-papa-e-la-sfida-del-mondiale-per-club-con-perugia.shtml",
-      "fonte": "Gazzetta — Volley",
-      "data_evento": "2026-12-15"
+      "titolo": "LIVE Novara-Dresda, Champions League volley femminile in DIRETTA: scontro diretto delicato per la qualificazione",
+      "link": "https://www.oasport.it/2026/12/live-novara-dresda-champions-league-volley-femminile-in-diretta-scontro-diretto-delicato-per-la-qualificazione/",
+      "fonte": "OA Sport — Pallavolo",
+      "data_evento": "2026-12-16"
     },
     {
       "sottocategoria": "Atletica",
@@ -52,17 +52,17 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Combinata nordica, Coppa del Mondo maschile Ramsau 2026. Il salotto stiriano è diventato “Casa Geiger!”",
-      "link": "https://www.oasport.it/2026/12/combinata-nordica-coppa-del-mondo-maschile-ramsau-2026-il-salotto-stiriano-e-diventato-casa-geiger/",
+      "titolo": "Sci alpino, tre giorni di fuoco in Val Gardena. Paris guida gli azzurri sulla Saslong, Franzoni assente pesante",
+      "link": "https://www.oasport.it/2026/12/sci-alpino-tre-giorni-di-fuoco-in-val-gardena-paris-guida-gli-azzurri-sulla-saslong-franzoni-assente-pesante/",
       "fonte": "OA Sport — Sport invernali",
-      "data_evento": "2026-12-15"
+      "data_evento": "2026-12-16"
     },
     {
-      "sottocategoria": "Altri olimpici",
+      "sottocategoria": "Equitazione e ippica",
       "tipo": "notizia",
-      "titolo": "\"Le stelle del pentathlon\", la federazione celebra i successi 2026",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/14/le-stelle-del-pentathlon-la-federazione-celebra-i-successi-2026_68e661f1-2bd3-485b-9f24-f0aaa1e8b69c.html",
-      "fonte": "ANSA Sport",
+      "titolo": "Hong Kong, acuto di Andrea Atzeni: una vittoria e due piazzamenti a Sha Tin",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/14-153290466/hong_kong_acuto_di_andrea_atzeni_una_vittoria_e_due_piazzamenti_a_sha_tin/",
+      "fonte": "Corriere dello Sport — Altri sport",
       "data_evento": "2026-12-14"
     }
   ]
