@@ -1,6 +1,443 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-16",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "G20 di Miami: Putin nega l'invasione, dal comunicato finale sparisce l'Ucraina",
+          "slug": "g20-miami-putin-nega-invasione-ucraina-esclusa-comunicato",
+          "tag": [
+            "g20",
+            "ucraina",
+            "trump",
+            "putin"
+          ],
+          "evidenza": true,
+          "fonte": "Sky TG24 / Euronews / Focus America",
+          "cerca_url": "https://www.google.com/search?q=G20+Miami+Ucraina+comunicato+finale+dicembre+2026",
+          "post_x": "Al G20 Putin nega l'invasione in diretta mondiale. Dal comunicato finale sparisce l'Ucraina. Trump: «Il tango si balla in due». Meloni: «È Putin che non balla». Il documento balla da solo. #G20 #Ucraina",
+          "post_sito": "Al vertice di Miami — ospitato nel resort di golf del presidente americano, dettaglio che nessuno trova strano — Vladimir Putin interviene in collegamento video e nega che quella in Ucraina sia un'invasione. I leader europei lo smentiscono, ma il comunicato finale li ignora: il riferimento all'Ucraina sparisce dal testo. Trump sintetizza con «il tango si balla in due», attacca Zelensky («vuole la pace meno di Putin, ha avuto troppi soldi dall'Europa»), cena da solo con Xi Jinping e parla di cooperazione sui semiconduttori — proprio mentre il Congresso spinge per nuovi controlli sulle esportazioni verso la Cina. Meloni replica con vigore che «è Putin a non voler ballare» e dichiara che avrebbe invitato Zelensky, dimenticando però di spiegare perché il decreto di aiuti militari a Kiev, in scadenza a fine anno, ha bisogno di un confronto con Salvini per essere rinnovato. La domanda che il coro mediatico non pone: in un comunicato G20 svuotato di ogni riferimento al conflitto, chi ha davvero ottenuto quello che voleva?",
+          "fatti": [
+            {
+              "testo": "Il comunicato finale del G20 di Miami non contiene riferimenti all'Ucraina.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/16/prime-pagine-quotidiani-oggi-16-dicembre"
+            },
+            {
+              "testo": "Putin, intervenuto in collegamento video, ha negato che quella in Ucraina sia un'invasione.",
+              "fonte": "Pavia Uno TV",
+              "url": "https://www.paviaunotv.it/radio-pavia-breakfast-news-16-dicembre-2026/"
+            },
+            {
+              "testo": "Trump ha dichiarato che Zelensky, affinché vi sia la pace, si dovrebbe dimettere.",
+              "fonte": "tp24.it",
+              "url": "https://tp24.it/2026/12/16/cronaca/16-dicembre-g20-in-florida-trump-ed-europa-divisi-si-spacca-l-antimafia/243641"
+            },
+            {
+              "testo": "Trump ha cenato da solo con Xi Jinping; i media statali cinesi riferiscono che Trump si è impegnato a «cooperare» sui semiconduttori proprio mentre il Congresso spinge per nuovi controlli sulle esportazioni.",
+              "fonte": "Focus America",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-mercoledi-16-dicembre-2026/"
+            },
+            {
+              "testo": "Meloni ha dichiarato che avrebbe invitato Zelensky al vertice e ha annunciato un confronto con Salvini per rinnovare il decreto sugli aiuti militari all'Ucraina, in scadenza a fine anno.",
+              "fonte": "Torresette News",
+              "url": "https://www.torresette.news/24-news/2026/12/16/rassegna-stampa-16-dicembre-meloni-ucraina-scioperi-coppa-italia-e-notizie-dal-vesuviano"
+            }
+          ],
+          "incerto": [
+            "Non è confermato se l'esclusione dell'Ucraina dal comunicato finale sia il risultato di una trattativa esplicita tra le delegazioni o di una capitolazione silenziosa alla posizione americana.",
+            "Non è noto l'esito del confronto tra Meloni e Salvini sul rinnovo del decreto aiuti militari a Kiev."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "distrazione utile"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La posizione europea",
+              "testo": "I leader dell'Unione europea presenti a Miami hanno insistito affinché il comunicato finale includesse un riferimento esplicito all'aggressione russa contro l'Ucraina, senza riuscirci. Mattarella, in contemporanea alla Farnesina, ha dichiarato che l'aggressione russa «mette a rischio l'Europa» e che occorre reagire. Meloni ha pubblicamente sconfessato la narrativa di Trump — secondo cui Putin vorrebbe un accordo più di Zelensky — ribadendo il sostegno italiano a Kiev e chiedendo alla Russia di interrompere i bombardamenti sui civili."
+            },
+            {
+              "etichetta": "La posizione americana",
+              "testo": "Trump ha sostenuto nel corso del vertice che Putin sarebbe più disponibile alla pace di Zelensky, ha attaccato gli alleati europei per i fondi trasferiti all'Ucraina e ha respinto l'idea di un organismo internazionale di regolamentazione dell'intelligenza artificiale. Ha incontrato il presidente cinese Xi Jinping in un cena a due, aprendo a una possibile cooperazione bilaterale sui chip, in controtendenza rispetto alle politiche di controllo alle esportazioni sostenute dal Congresso."
+            },
+            {
+              "etichetta": "Il nodo della posizione italiana",
+              "testo": "L'Italia si trova in una posizione di tensione interna: Meloni difende pubblicamente Kiev sul palco del G20, ma deve confrontarsi con Salvini per il rinnovo del decreto sugli aiuti militari, in scadenza a fine anno. L'opposizione di centrosinistra è essa stessa divisa sul tema: Conte ha dichiarato che senza un quadro condiviso di politica estera non è possibile procedere alle primarie di coalizione."
+            },
+            {
+              "etichetta": "Il silenzio sull'economia di guerra",
+              "testo": "Il dibattito pubblico si concentra sulle dichiarazioni dei leader, mentre restano in secondo piano le questioni economiche legate al conflitto: i contratti di fornitura di armamenti, l'andamento dei prezzi dell'energia connesso alla guerra, e gli interessi delle industrie della difesa dei Paesi G20. Nessun passaggio del comunicato finale affronta questi temi in modo esplicito."
+            }
+          ],
+          "implicazioni": "L'assenza dell'Ucraina dal comunicato finale del G20 costituisce un precedente diplomatico rilevante: segnala un allentamento della pressione collettiva su Mosca proprio mentre si discute di possibili trattative. Per l'Italia, il nodo del rinnovo del decreto sugli aiuti e le divisioni interne alla coalizione di governo e all'opposizione rendono incerta la posizione italiana nelle settimane decisive che precedono l'eventuale apertura di negoziati.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Quota 64 entra in manovra: pensione anticipata, ma solo contributiva e solo per un anno",
+          "slug": "quota-64-manovra-2027-pensione-anticipata-contributiva",
+          "tag": [
+            "pensioni",
+            "manovra",
+            "lega",
+            "quota-64"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano / Adnkronos / Corriere Nazionale",
+          "cerca_url": "https://www.google.com/search?q=Quota+64+manovra+2027+pensioni+emendamento",
+          "post_x": "Quota 64 in manovra: vai in pensione prima, ma con l'assegno ricalcolato tutto in contributivo. Ovvero: esci a 64 anni con meno soldi. La Lega esulta. Fornero tace e ha ragione. #Pensioni #Manovra2027",
+          "post_sito": "Dopo anni di promesse sul «superamento della Fornero», la Lega incassa Quota 64 nella legge di Bilancio 2027: si può andare in pensione a 64 anni con 39 anni di contributi (38 per le donne), ma l'intero assegno viene ricalcolato col sistema contributivo, anche per i periodi che ordinariamente beneficerebbero del retributivo. Traduzione: pensione più bassa. La misura è sperimentale per il solo 2027, finanziata con 850 milioni l'anno già stanziati, e vale solo per chi ha maturato i requisiti entro il 31 dicembre 2026 — cioè oggi. +Europa stima il costo in 2,4 miliardi in tre anni e la CGIL parla di «misura spot per una platea ristretta». L'ex ministra Fornero, intervistata, parla di «mossa senza visione che porterà ad assegni più bassi». Nel frattempo salta l'aumento dell'IRES per le banche: chi ci guadagna dalla manovra, alla fine, è facile da identificare — anche senza emendamenti.",
+          "fatti": [
+            {
+              "testo": "Quota 64 sarà inserita direttamente nella legge di Bilancio 2027 con un emendamento del governo, in via sperimentale per il solo 2027.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/economia/pensione-anticipata-64-anni-manovra-2027_2vm0Kse8XZMxbfatvX85kn"
+            },
+            {
+              "testo": "I requisiti sono 64 anni di età e 39 anni di contributi per gli uomini (38 per le donne), da maturare entro il 31 dicembre 2026; le domande vanno presentate entro il 30 aprile 2027, con decorrenza non prima del 1° maggio 2027.",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/politica/pensioni-quota-64-sara-inserita-nella-manovra-2027-chi-potra-lasciare-il-lavoro-in-anticipo-e-come/"
+            },
+            {
+              "testo": "La misura è finanziata attingendo al fondo da 850 milioni di euro l'anno per il triennio 2027-2029 già previsto dalla manovra; +Europa la stima in 2,4 miliardi in tre anni.",
+              "fonte": "Corriere Nazionale",
+              "url": "https://www.corrierenazionale.it/2026/12/15/pensioni-nella-manovra-2027-arriva-quota-64-conferme-per-ape-sociale-e-bonus-giorgetti/"
+            },
+            {
+              "testo": "Con Quota 64 l'intero assegno viene determinato col sistema contributivo, con la conseguenza di una pensione di importo inferiore rispetto ai canali ordinari.",
+              "fonte": "Ascuolaoggi",
+              "url": "https://www.ascuolaoggi.com/post/pensioni-quota-64-entra-nella-manovra-2027-requisiti-entro-dicembre-e-ricalcolo-contributivo-cosa"
+            },
+            {
+              "testo": "Nella stessa manovra salta l'aumento dell'IRES per le banche.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/16/prime-pagine-quotidiani-oggi-16-dicembre"
+            }
+          ],
+          "incerto": [
+            "Il testo definitivo della manovra è atteso per il 21 dicembre, con il voto finale alla Camera entro il 23 dicembre: Quota 64 deve ancora essere votata formalmente.",
+            "Non è confermata la misura minima dell'assegno richiesta per accedere a Quota 64 (ipotizzata a quattro volte il trattamento minimo)."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "BCE in riunione, borse europee in calo: i mercati aspettano la decisione sui tassi",
+          "slug": "bce-riunione-tassi-borse-europee-calo-dicembre-2026",
+          "tag": [
+            "bce",
+            "tassi",
+            "borse",
+            "mercati"
+          ],
+          "evidenza": false,
+          "fonte": "QuiFinanza / Milano Finanza / Torresette News",
+          "cerca_url": "https://www.google.com/search?q=BCE+tassi+interesse+dicembre+2026+borse+europee",
+          "post_x": "Borse europee in rosso, spread a 101 punti base, Piazza Affari -1,16% ieri. La BCE si riunisce. I mercati aspettano. Come sempre, qualcuno ha già scommesso sull'esito. #BCE #Borse #Economia",
+          "post_sito": "Le borse europee aprono in calo il 16 dicembre: i futures sull'Eurostoxx 600 segnano -0,52% e Piazza Affari aveva già perso l'1,16% nella seduta precedente, con il FTSE MIB a 48.685 punti. Lo spread BTP-Bund si attesta a 101 punti base. La causa dichiarata è l'attesa per la riunione del Consiglio direttivo della BCE sulla politica monetaria, mentre i mercati asiatici si muovono in ordine sparso — Nikkei -0,3%, Hang Seng -0,7% — con timori sulla sostenibilità degli investimenti nell'intelligenza artificiale e sui tassi americani. Ciò che raramente si sottolinea: nei giorni di incertezza sui tassi, chi detiene strumenti finanziari derivati e ha già scommesso su un taglio (o su nessun taglio) incassa comunque. I mercati non aspettano davvero: hanno già prezzato qualcosa, e quel qualcosa appartiene a qualcuno.",
+          "fatti": [
+            {
+              "testo": "I futures europei dell'Eurostoxx 600 erano in perdita dello 0,52% alla mattina del 16 dicembre, segnalando un'apertura negativa per le borse europee.",
+              "fonte": "QuiFinanza",
+              "url": "https://quifinanza.it/dirette/borsa-ultime-notizie-16-dicembre-2026/1028186/"
+            },
+            {
+              "testo": "Nella seduta del 15 dicembre Piazza Affari aveva chiuso in calo dell'1,16%, con il FTSE MIB a 48.685 punti; lo spread BTP-Bund si attestava a 101 punti base.",
+              "fonte": "Torresette News",
+              "url": "https://www.torresette.news/24-news/2026/12/16/rassegna-stampa-16-dicembre-meloni-ucraina-scioperi-coppa-italia-e-notizie-dal-vesuviano"
+            },
+            {
+              "testo": "Il 16 dicembre è in calendario la riunione del Consiglio direttivo della BCE dedicata alla politica monetaria.",
+              "fonte": "Torresette News",
+              "url": "https://www.torresette.news/24-news/2026/12/16/rassegna-stampa-16-dicembre-meloni-ucraina-scioperi-coppa-italia-e-notizie-dal-vesuviano"
+            },
+            {
+              "testo": "Le borse asiatiche mostravano andamenti contrastanti: Nikkei -0,3%, Hang Seng -0,7%, Shanghai sotto la parità, con timori sulla sostenibilità degli investimenti nell'intelligenza artificiale.",
+              "fonte": "Milano Finanza",
+              "url": "https://www.milanofinanza.it/news/cina-in-rosso-l-ai-cerca-il-rimbalzo-mentre-i-mercati-vendono-oro-202612160808167589"
+            }
+          ],
+          "incerto": [
+            "La decisione della BCE sui tassi non è ancora nota al momento della pubblicazione."
+          ],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Finale Coppa Intercontinentale: PSG contro il Mamelodi Sundowns, prima africana della storia",
+          "slug": "finale-coppa-intercontinentale-psg-mamelodi-sundowns-qatar",
+          "tag": [
+            "coppa-intercontinentale",
+            "psg",
+            "mamelodi-sundowns",
+            "calcio"
+          ],
+          "evidenza": false,
+          "fonte": "DAZN / Sportmediaset / Sport News Africa",
+          "cerca_url": "https://www.google.com/search?q=PSG+Mamelodi+Sundowns+finale+Coppa+Intercontinentale+16+dicembre+2026",
+          "post_x": "Oggi alle 17 PSG-Mamelodi Sundowns, finale Coppa Intercontinentale in Qatar. Prima squadra africana in finale dal 2013. Gratis su DAZN. Il calcio, ogni tanto, è ancora bello. #CoppaIntercontinentale",
+          "post_sito": "Oggi alle 17 italiane, all'Ahmad Bin Ali Stadium di Al Rayyan (Qatar), si gioca la finale della Coppa Intercontinentale FIFA 2026 tra il Paris Saint-Germain e il Mamelodi Sundowns di Pretoria. Per i sudafricani è la prima finale della storia del club in una competizione mondiale: hanno eliminato il Palmeiras ai rigori (5-4) grazie al portiere Ronwen Williams, autore di due parate decisive. Il PSG arriva diretto come campione della UEFA Champions League — vinta ai rigori contro l'Arsenal a Budapest — e punta al bis dopo il titolo del 2025 contro il Flamengo. Per i Sundowns è solo il terzo club africano a raggiungere una finale del genere, dopo TP Mazembe nel 2010 e Raja Casablanca nel 2013. La partita è trasmessa gratuitamente su DAZN. Chi organizza il torneo in Qatar e chi finanzia le strutture che lo ospitano sono domande che il clamore della finale tende a silenziare, ma la storia di quel Mondiale del 2022 è ancora lì.",
+          "fatti": [
+            {
+              "testo": "La finale della Coppa Intercontinentale FIFA 2026 tra PSG e Mamelodi Sundowns si disputa il 16 dicembre alle 17:00 italiane all'Ahmad Bin Ali Stadium di Al Rayyan, in Qatar.",
+              "fonte": "Sportmediaset",
+              "url": "https://www.sportmediaset.mediaset.it/calcio/finale-coppa-intercontinentale-psg-mamelodi-sundowns-orario-probabili-formazioni-quote-premi-e-parole_120180274-202602k.shtml"
+            },
+            {
+              "testo": "Il Mamelodi Sundowns ha eliminato il Palmeiras ai rigori (5-4) nella Challenger Cup del 12 dicembre, con due parate decisive del portiere Ronwen Williams.",
+              "fonte": "Sport News Africa",
+              "url": "https://sportnewsafrica.com/en/alerts/psg-face-mamelodi-sundowns-in-intercontinental-cup-final/"
+            },
+            {
+              "testo": "Il PSG è il detentore del titolo, avendo battuto il Flamengo nella finale del 2025 ai rigori.",
+              "fonte": "Sortiraparis.com",
+              "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/psg/articles/360294-psg-face-mamelodi-sundowns-in-the-2026-intercontinental-cup-final-on-wednesday-december-16"
+            },
+            {
+              "testo": "La finale è trasmessa gratuitamente e in esclusiva su DAZN in Italia.",
+              "fonte": "DAZN",
+              "url": "https://www.dazn.com/it-IT/news/calcio/coppa-intercontinentale-2026-calendario-e-orari/1h5kyazeajbku1p82rqws0fh7t"
+            }
+          ],
+          "incerto": [
+            "Il risultato della finale non è ancora noto al momento della pubblicazione."
+          ],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Caso Garlasco: interrogato il perito De Stefano, indagato per falsa perizia",
+          "slug": "caso-garlasco-perito-de-stefano-interrogato-falsa-perizia",
+          "tag": [
+            "garlasco",
+            "perizia",
+            "giustizia",
+            "cronaca"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / Primopiano24 / Today.it",
+          "cerca_url": "https://www.google.com/search?q=Caso+Garlasco+perito+De+Stefano+interrogatorio+falsa+perizia+2026",
+          "post_x": "Caso Garlasco: oggi a Pavia interrogato l'ex generale del RIS Garofano. Indagato anche il perito De Stefano per perizia falsa. Un processo lungo vent'anni, una verità ancora mobile. #Garlasco",
+          "post_sito": "Il caso Garlasco continua a produrre sviluppi: oggi a Pavia è in programma l'interrogatorio dell'ex generale del RIS Luciano Garofano, mentre i quotidiani segnalano che il genetista del processo Stasi, il perito De Stefano, risulta indagato per perizia falsa. Un caso che ha attraversato vent'anni di cronaca giudiziaria italiana, con sentenze, revisioni e riaperture che hanno scandito il dibattito pubblico sulla attendibilità delle prove scientifiche nei tribunali. La domanda che il meccanismo del «caso dell'anno» tende a nascondere è sistemica: quante perizie nei processi italiani reggono a un secondo sguardo? Chi risponde quando una perizia sbagliata ha contribuito a una condanna? La causa strutturale — la fragilità del sistema delle prove forensi, spesso affidata a consulenti scelti dalle parti — sparisce ogni volta che la cronaca si concentra su un singolo nome.",
+          "fatti": [
+            {
+              "testo": "Il 16 dicembre è in programma a Pavia l'interrogatorio dell'ex generale del RIS Luciano Garofano nell'ambito del caso Garlasco.",
+              "fonte": "Primopiano24",
+              "url": "https://www.primopiano24.it/le-prime-pagine-di-mercoledi-16-dicembre-2026/"
+            },
+            {
+              "testo": "Il perito genetista del processo Stasi, De Stefano, risulta indagato con l'ipotesi che la perizia fosse falsa.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/16/prime-pagine-quotidiani-oggi-16-dicembre"
+            }
+          ],
+          "incerto": [
+            "Non è noto l'esito dell'interrogatorio di Garofano né i dettagli dell'indagine sul perito De Stefano al momento della pubblicazione."
+          ],
+          "meccanismi": [
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Anthropic porta Claude Science nell'app principale e chiude l'app separata",
+          "slug": "anthropic-claude-science-integrazione-app-chiusura",
+          "tag": [
+            "anthropic",
+            "intelligenza-artificiale",
+            "ricerca-scientifica",
+            "claude"
+          ],
+          "evidenza": false,
+          "fonte": "Smartphonology",
+          "cerca_url": "https://www.google.com/search?q=Anthropic+Claude+Science+app+integrazione+16+dicembre+2026",
+          "post_x": "Anthropic chiude l'app separata di Claude Science e la integra in quella principale. I ricercatori risparmiano un clic. Anthropic risparmia i costi di due infrastrutture. Chi ci guadagna è chiaro. #Claude #AI #Scienza",
+          "post_sito": "Dal 16 dicembre Anthropic integra Claude Science — il proprio strumento per la ricerca scientifica e l'analisi dei dati — direttamente nell'app principale di Claude su web e desktop, chiudendo contestualmente l'applicazione separata. Per i piani Pro, Max, Ultra e Team la finestra di migrazione scade oggi; per i piani Enterprise si avrà tempo fino all'8 gennaio 2027. La mossa è presentata come una semplificazione per i ricercatori, che possono così usare lo strumento accanto agli altri progetti in un'unica interfaccia. Vale però la pena chiedersi chi finanzia la ricerca scientifica che si appoggia a strumenti proprietari di questo tipo, e quali dati scientifici vengono elaborati — e potenzialmente trattenuti — da un'azienda privata. La retorica del «democratizzare la scienza» si sposa raramente con la pubblicazione dei pesi dei modelli o con la trasparenza sulle tecniche usate: lo segnala in questi stessi giorni anche il Financial Times, citato da Milano Finanza.",
+          "fatti": [
+            {
+              "testo": "Il 16 dicembre Anthropic integra Claude Science nell'app principale di Claude su web e desktop, chiudendo l'app separata per i piani Pro, Max, Ultra e Team.",
+              "fonte": "Smartphonology",
+              "url": "https://www.smartphonology.it/anthropic-claude-science-app-claude-condivisione-progetti"
+            },
+            {
+              "testo": "Per i piani Enterprise la scadenza di accesso all'app separata è l'8 gennaio 2027.",
+              "fonte": "Smartphonology",
+              "url": "https://www.smartphonology.it/anthropic-claude-science-app-claude-condivisione-progetti"
+            },
+            {
+              "testo": "Milano Finanza segnala che l'opacità delle tecniche usate nei laboratori di intelligenza artificiale alimenta timori di una bolla speculativa globale.",
+              "fonte": "Milano Finanza",
+              "url": "https://milanofinanza.it/news/sono-troppi-i-misteri-sulle-tecniche-usate-nei-laboratori-di-intelligenza-artificiale-202612152127454605"
+            }
+          ],
+          "incerto": [
+            "Non è noto quali dati scientifici elaborati tramite Claude Science vengano conservati da Anthropic né con quali finalità."
+          ],
+          "meccanismi": [
+            "beneficio taciuto",
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Nuovi dettagli sul caso Nvidia: Huang avrebbe avuto più relazioni con straniere di quanto dichiarato al Congresso",
+          "slug": "nvidia-jensen-huang-relazioni-straniere-congresso-indagine",
+          "tag": [
+            "nvidia",
+            "jensen-huang",
+            "sicurezza-nazionale",
+            "usa"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Sky TG24 / La Voce di New York",
+          "cerca_url": "https://www.google.com/search?q=Jensen+Huang+Nvidia+relazioni+straniere+Congresso+dicembre+2026",
+          "post_x": "Il NYT: Jensen Huang avrebbe avuto più relazioni con cittadine straniere di quanto dichiarato al Congresso. L'uomo che controlla i chip dell'AI mondiale. Domande di sicurezza nazionale. Risposte ancora parziali. #Nvidia #AI",
+          "post_sito": "Il New York Times, citando persone informate sui fatti, riferisce che Jensen Huang — CEO di Nvidia, l'azienda che produce i chip su cui gira quasi tutta l'intelligenza artificiale mondiale — avrebbe ammesso in un'audizione a porte chiuse davanti alla Commissione Intelligence della Camera di aver avuto relazioni con un numero di cittadine straniere superiore a quanto dichiarato pubblicamente alla Commissione Bancaria del Senato. Huang era già stato rimosso temporaneamente dal ruolo (poi reintegrato il 23 novembre) dopo che era emersa la sua relazione con Alice Huang, ex top executive di Megaspeed, sospettata di essere un'agente dei servizi cinesi. I legislatori valutano se le relazioni possano averlo esposto a ricatti o pressioni di intelligence straniera; è aperta anche un'indagine per verificare se abbia reso dichiarazioni false al Congresso. Il tutto mentre Nvidia è al centro della politica sui chip — lo stesso Congresso che interroga Huang ha il potere di allentare o stringere i controlli sulle esportazioni verso la Cina: chi ci guadagna da questa ambiguità è una domanda che vale miliardi di dollari.",
+          "fatti": [
+            {
+              "testo": "Il New York Times riferisce che Jensen Huang, in un'audizione a porte chiuse davanti alla Commissione Intelligence della Camera, avrebbe ammesso di aver avuto relazioni con più cittadine straniere di quanto dichiarato alla Commissione Bancaria del Senato.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/mondo/nordamerica/2026/12/16/nyt-jensen-huang-ha-avuto-relazioni-con-piu-donne-straniere_84b44a0d-4880-4106-bf78-715e1eee7464.html"
+            },
+            {
+              "testo": "Huang aveva pubblicamente ammesso una relazione con Alice Huang, ex top executive di Megaspeed, sospettata di essere una spia cinese, e con una propria dipendente.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/16/nvidia-jensen-huang-relazioni-donne"
+            },
+            {
+              "testo": "Il CDA di Nvidia ha reintegrato Jensen Huang come presidente e CEO il 23 novembre 2026, dopo averlo rimosso temporaneamente, dichiarando di non avere ragioni per ritenere compromessa la sicurezza nazionale.",
+              "fonte": "SEC / NVIDIA Form 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+            },
+            {
+              "testo": "I legislatori stanno valutando se le relazioni con cittadine straniere abbiano esposto Huang al rischio di ricatti da parte di servizi di intelligence stranieri.",
+              "fonte": "La Voce di New York",
+              "url": "https://lavocedinewyork.com/news/2026/12/16/huang-ammette-altre-relazioni-con-donne-straniere-le-perplessita-del-congresso"
+            }
+          ],
+          "incerto": [
+            "Non è confermato se Huang abbia reso dichiarazioni false al Congresso: l'indagine è in corso.",
+            "Non è noto se le relazioni abbiano comportato una reale compromissione di informazioni riservate su Nvidia o sui chip."
+          ],
+          "meccanismi": [
+            "distrazione utile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Fondazione GIMBE presenta il report «Le determinanti della salute»: curare dipende ancora dal CAP e dal reddito",
+          "slug": "gimbe-report-determinanti-salute-reddito-residenza-ssn",
+          "tag": [
+            "ssn",
+            "salute",
+            "gimbe",
+            "diseguaglianze"
+          ],
+          "evidenza": false,
+          "fonte": "Teleborsa / GIMBE / Socialfarma",
+          "cerca_url": "https://www.google.com/search?q=GIMBE+report+determinanti+salute+dicembre+2026+SSN",
+          "post_x": "Oggi al Senato la GIMBE presenta il report sulle determinanti della salute. Il 9° Rapporto SSN già lo diceva: 5,8 milioni di italiani rinunciano alle cure. Chi può paga, chi non può aspetta. Resta un'economia della salute da 7,5 trilioni di dollari globali. #Salute #SSN",
+          "post_sito": "Oggi pomeriggio al Senato, la Fondazione GIMBE presenta il report «Le determinanti della salute», che analizza in quale misura le politiche nazionali e regionali traducono i principi di prevenzione in interventi misurabili. L'appuntamento si inserisce nel solco del 9° Rapporto GIMBE sul SSN, presentato in ottobre: 5,8 milioni di italiani rinunciano ogni anno a visite ed esami, il diritto alla salute dipende sempre più dal codice postale e dalla disponibilità economica, e negli ultimi quattro anni si stimano 18,8 miliardi di «tagli invisibili» — risorse che il SSN avrebbe avuto se il rapporto tra finanziamento e PIL fosse rimasto quello del 2022. Nel frattempo, secondo il Global Wellness Economy Monitor 2026, l'industria globale del benessere ha raggiunto i 7,5 trilioni di dollari, con la medicina personalizzata e il wellness real estate come segmenti a più alta crescita. Due economie della salute parallele: una pubblica che si assottiglia, una privata che prospera. L'industria del benessere cresce anche quando — e forse proprio perché — il servizio sanitario pubblico non arriva.",
+          "fatti": [
+            {
+              "testo": "Il 16 dicembre la Fondazione GIMBE presenta al Senato il report «Le determinanti della salute», che analizza le politiche di prevenzione nazionali e regionali.",
+              "fonte": "Teleborsa",
+              "url": "https://teleborsa.ansa.it/notiziario/finanza/eventi-e-scadenze-del-16-dicembre-2026/"
+            },
+            {
+              "testo": "Il 9° Rapporto GIMBE sul SSN documenta che 5,8 milioni di italiani rinunciano a visite ed esami e stima in 18,8 miliardi i «tagli invisibili» nel periodo 2023-2026.",
+              "fonte": "Socialfarma",
+              "url": "https://www.socialfarma.it/rapporto-gimbe-58-milioni-di-italiani-rinunciano-a-visite-ed-esami-la-salute-dipende-sempre-piu-da-reddito-e-residenza/"
+            },
+            {
+              "testo": "Secondo il Global Wellness Economy Monitor 2026, l'economia del benessere ha raggiunto un picco globale di 7,5 trilioni di dollari, con un tasso di crescita annuo previsto al 7,7% fino al 2030.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_lifestyle/notizie/beauty_fitness/2026/11/14/la-wellness-economy-cresce-ancora-real-estate-e-benessere-mentale-trainano-il-nuovo_7d757e66-436c-4605-b9f5-5f691107f3be.html"
+            }
+          ],
+          "incerto": [
+            "I contenuti specifici del report «Le determinanti della salute» presentato oggi non sono ancora pubblici al momento della pubblicazione."
+          ],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "«L'ultimo Tiziano» al cinema solo oggi: Toni Servillo racconta le opere finali del maestro",
+          "slug": "ultimo-tiziano-cinema-toni-servillo-valeria-parisi",
+          "tag": [
+            "cinema",
+            "tiziano",
+            "arte",
+            "documentario"
+          ],
+          "evidenza": false,
+          "fonte": "Sbircialanotizia / Nexo Studios",
+          "cerca_url": "https://www.google.com/search?q=Ultimo+Tiziano+film+cinema+16+dicembre+2026+Toni+Servillo",
+          "post_x": "«L'ultimo Tiziano» al cinema solo oggi (e ieri). 75 minuti, regia di Valeria Parisi, narrazione di Toni Servillo. Domani sparisce. L'arte in finestre di distribuzione da fast food. #Tiziano #Cinema #Arte",
+          "post_sito": "Oggi, 16 dicembre, è l'ultimo giorno per vedere «L'ultimo Tiziano» al cinema: il documentario di Valeria Parisi, narrato da Toni Servillo e distribuito da Nexo Studios nell'ambito de «La Grande Arte al Cinema», è in sala soltanto il 15 e il 16 dicembre, per 75 minuti. Il film racconta le opere finali del pittore veneziano, con l'Ermitage che ha presentato il dipinto in una mostra dedicata al «suo ultimo capolavoro» e le testimonianze di artiste come Marina Abramović e Jenny Saville. È il modello ormai consolidato del cinema d'arte: una finestra di distribuzione brevissima, pensata per creare urgenza d'acquisto più che per garantire accessibilità. L'industria culturale chiama questo formato «evento»; i distributori lo chiamano opportunità; gli spettatori lo chiamano «non ci sono riuscito». Chi finanzia e chi guadagna dalla brevità di queste finestre — Nexo Studios opera in accordo con i musei e le istituzioni che detengono i diritti delle opere — è una domanda che il clamore dell'«evento unico» aiuta a non fare.",
+          "fatti": [
+            {
+              "testo": "«L'ultimo Tiziano», documentario di Valeria Parisi con la narrazione di Toni Servillo, è al cinema soltanto il 15 e il 16 dicembre 2026, distribuito da Nexo Studios nell'ambito de «La Grande Arte al Cinema».",
+              "fonte": "Sbircialanotizia",
+              "url": "https://www.sbircialanotizia.it/articoli/2026/12/03/ultimo-tiziano-i6042/"
+            },
+            {
+              "testo": "Il film dura 75 minuti e Marina Abramović e Jenny Saville compaiono davanti alla macchina da presa dopo aver esposto a Venezia nel 2026.",
+              "fonte": "Sbircialanotizia",
+              "url": "https://www.sbircialanotizia.it/articoli/2026/12/03/ultimo-tiziano-i6042/"
+            }
+          ],
+          "incerto": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 104,
+        "fatti_proposti": 32,
+        "fatti_scartati": 0,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-15",
       "post": [
         {
@@ -12082,411 +12519,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-16",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Vertice trilaterale Trump-Xi-Putin a Shenzhen il 19 novembre",
-          "slug": "vertice-trilaterale-trump-xi-putin-shenzhen-novembre-2026",
-          "tag": [
-            "geopolitica",
-            "usa-cina-russia",
-            "apec",
-            "nucleare"
-          ],
-          "evidenza": true,
-          "fonte": "AGI / Sky TG24 / CNBC",
-          "cerca_url": "https://www.google.com/search?q=vertice+trilaterale+Trump+Xi+Putin+Shenzhen+19+novembre+2026",
-          "post_x": "Trump, Xi e Putin finalmente nello stesso stanza. L'Ucraina esclusa dall'ordine del giorno. L'Europa, che si batte da anni per contare qualcosa, non è nemmeno invitata al tavolo. #VerticeShenzhen",
-          "post_sito": "Il primo vertice trilaterale nella storia tra i leader delle tre principali potenze nucleari si terrà il 19 novembre a Shenzhen, a margine dell'APEC. Tutti esultano per la «diplomazia storica» — ma la domanda che nessuno fa ad alta voce è: chi ha convocato questo vertice e per fare cosa, esattamente? L'Ucraina, stando alle fonti ufficiali americane, non sarà discussa nel formato a tre: si parlerà di denuclearizzazione e Iran. Il beneficio taciuto è tutto per la Cina: Xi ottiene la consacrazione simbolica di «primo tra pari» senza cedere nulla, semplicemente essendo il padrone di casa. Per Mosca è la fine dell'isolamento diplomatico che l'Occidente aveva costruito a prezzo di centinaia di miliardi in sanzioni. Per Trump, indebolito dalla sconfitta alle elezioni di metà mandato, è una scena da grande schermo che distoglie l'attenzione interna. L'Europa — che nel frattempo propone di ospitare i negoziati di pace in Svizzera, Norvegia o Turchia — scopre che il futuro del continente si decide a Shenzhen, senza di lei.",
-          "fatti": [
-            {
-              "testo": "La Cina ha confermato il 16 novembre che il presidente Xi Jinping incontrerà Trump e Putin il 19 novembre a Shenzhen, nel primo vertice trilaterale in assoluto tra i tre leader.",
-              "fonte": "AGI",
-              "url": "https://www.agi.it/estero/news/2026-11-16/vertice-trilaterale-xi-trump-putin-40044321/"
-            },
-            {
-              "testo": "Secondo fonti dell'amministrazione americana, Trump intende discutere di Iran e riduzione degli armamenti nucleari, ma non affronterà il tema dell'Ucraina nel formato trilaterale.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/mondo/2026/11/16/xi-trump-putin-incontro-apec-2026-cina-shenzhen"
-            },
-            {
-              "testo": "Il vertice si terrà presso il resort Kylin Villa di Shenzhen a partire dalle 14.30 ora locale, a margine del 34° summit APEC.",
-              "fonte": "Spazio50 / Adnkronos",
-              "url": "https://www.spazio50.org/xi-trump-putin-confermato-vertice-in-cina/"
-            },
-            {
-              "testo": "Secondo Bloomberg, Trump si presenta al vertice indebolito in patria dopo la vittoria dei democratici alle elezioni di metà mandato.",
-              "fonte": "FocusAmerica",
-              "url": "https://focusamerica.it/la-rassegna-stampa-di-lunedi-16-novembre-2026/"
-            },
-            {
-              "testo": "L'Europa ha proposto agli USA di tenere i prossimi negoziati sull'Ucraina in Svizzera, Norvegia o nella parte europea della Turchia.",
-              "fonte": "TP24",
-              "url": "https://tp24.it/2026/11/16/cronaca/16-novembre-la-russia-minaccia-l-europa-negozia-perde-l-italia/242267"
-            }
-          ],
-          "incerto": [
-            "Non è confermato se l'Ucraina verrà discussa informalmente a margine del formato trilaterale, nonostante l'esclusione dall'agenda ufficiale.",
-            "L'esito concreto del vertice — se produrrà dichiarazioni congiunte o accordi preliminari — non è noto prima dello svolgimento dell'incontro."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione delle tre potenze",
-              "testo": "Cina, Russia e Stati Uniti presentano l'incontro come un passo verso la stabilità globale. La Casa Bianca lo inquadra come un'occasione per avviare un dialogo al massimo livello su denuclearizzazione e Iran. Il Cremlino lo descrive come un'opportunità per proseguire gli sforzi diplomatici sulla guerra in Ucraina. Pechino sottolinea il proprio ruolo di mediatore e ospite, valorizzando Shenzhen come vetrina del modello di sviluppo cinese."
-            },
-            {
-              "etichetta": "La prospettiva europea",
-              "testo": "L'Unione Europea e i paesi NATO non sono rappresentati al tavolo e hanno appreso dell'incontro attraverso comunicati ufficiali. Diversi leader europei hanno espresso preoccupazione per il fatto che i destini del conflitto ucraino vengano discussi senza la presenza dell'Europa o dell'Ucraina stessa. La proposta europea di ospitare negoziati in territorio neutro — Svizzera, Norvegia o Turchia europea — era rimasta senza risposta. Il presidente tedesco Steinmeier ha riferito che Xi ha mostrato «irritazione» quando gli è stato suggerito che il trilaterale potesse includere il tema ucraino."
-            },
-            {
-              "etichetta": "Il nodo nucleare",
-              "testo": "Al centro dell'agenda americana c'è la questione degli arsenali nucleari: il trattato New Start è scaduto senza rinnovo dopo che Trump aveva rifiutato la proposta russa di proroga, chiedendo un accordo «nuovo e modernizzato» che includesse anche la Cina. Pechino possiede secondo stime del Pentagono circa 600 testate, una sproporzione rispetto alle potenze occidentali che rende complessa qualsiasi intesa trilaterale. L'incontro è considerato dall'amministrazione americana un primo passo esplorativo, senza aspettative di accordi concreti."
-            },
-            {
-              "etichetta": "Il contesto dello scandalo Nvidia",
-              "testo": "Il vertice si svolge mentre pesa lo scandalo legato all'ex CEO di Nvidia Jensen Huang e alle accuse di spionaggio a favore della Cina attraverso la società singaporiana Megaspeed. La Casa Bianca ha precisato che Trump non affronterà questo dossier con Xi. Il caso rischia tuttavia di condizionare il clima politico interno americano e il dibattito sulla filiera tecnologica dell'intelligenza artificiale, già al centro delle tensioni commerciali tra i due paesi."
-            }
-          ],
-          "implicazioni": "Se il vertice producesse anche solo un'intesa di principio sul congelamento del conflitto ucraino, si aprirebbe una fase nuova — e controversa — di architettura della sicurezza globale, con l'Europa potenzialmente marginalizzata nelle decisioni che la riguardano direttamente. Sul fronte nucleare, un eventuale avvio di negoziati a tre potrebbe sbloccare la questione del controllo degli armamenti rimasta ferma dopo la scadenza di New Start. In assenza di risultati concreti, il vertice resterà comunque un segnale politico rilevante: la fine dell'isolamento russo e il consolidamento del ruolo cinese come potenza diplomatica di primo piano.",
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Manovra 2027: le Regioni bocciano i 500 milioni per la sanità, il governo cerca coperture",
-          "slug": "manovra-2027-regioni-sanita-500-milioni-insufficienti",
-          "tag": [
-            "manovra",
-            "sanità",
-            "regioni",
-            "legge-di-bilancio"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Quotidiano Sanità / Today.it",
-          "cerca_url": "https://www.google.com/search?q=manovra+2027+regioni+sanita+500+milioni+insufficienti+novembre+2026",
-          "post_x": "Il governo offre 500 mln alla sanità. Le Regioni rispondono: «Palesemente insufficiente». Nel frattempo 1,6 miliardi vanno ai voucher sanitari privati over-75. Chi ci guadagna? Domanda retorica. #Manovra2027",
-          "post_sito": "Il copione si ripete con la precisione di un orologio svizzero: governo annuncia stanziamento per la sanità pubblica, Regioni lo bocciano, media titolano «braccio di ferro». Ma il vero nodo non è nei 500 milioni — è nell'1,6 miliardi già previsto dalla manovra per i voucher agli over-75 per l'acquisto di prestazioni sanitarie private. Le Regioni lo sanno bene: riconvertire quei fondi al Fondo sanitario nazionale — dove andrebbero a finanziare la sanità pubblica — è la proposta alternativa che circola, ma che incontrerebbe la resistenza di chi trae profitto dal sistema dei voucher: cliniche private, assicurazioni sanitarie, fondi integrativi. La Conferenza delle Regioni chiede 18 miliardi in tre anni, 6,8 miliardi per il solo 2027: il governo ha indicato un incremento del Fondo sanitario di 3,4 miliardi. Il divario è siderale. Domani scade il termine per la presentazione degli emendamenti — circa 5.000 attesi — e il vero assalto alla diligenza può cominciare. Il mandante invisibile, come sempre, non siede in Parlamento.",
-          "fatti": [
-            {
-              "testo": "La Conferenza delle Regioni ha definito «palesemente insufficiente» la somma di 500 milioni ipotizzata per la sanità nella manovra 2027, chiedendo che non derivi da contributi regionali.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/15/regioni-pochi-500-milioni-alla-sanita-non-si-prendano-da-noi_f6a4e71b-fac4-40d3-98fa-4931baf30c7c.html"
-            },
-            {
-              "testo": "La Conferenza delle Regioni chiede circa 18 miliardi di euro aggiuntivi per la sanità nel triennio 2027-2029, di cui 6,8 miliardi per il solo 2027.",
-              "fonte": "Ottopagine / Regioni",
-              "url": "https://www.ottopagine.it/italia/politica/444148/sanita-le-regioni-sfidano-il-governo-500-milioni-non-bastano.shtml"
-            },
-            {
-              "testo": "Il governo ha indicato un incremento del Fondo sanitario nazionale di 3,4 miliardi per il 2027, portandolo a circa 146,3 miliardi di euro.",
-              "fonte": "Ottopagine",
-              "url": "https://www.ottopagine.it/italia/politica/444148/sanita-le-regioni-sfidano-il-governo-500-milioni-non-bastano.shtml"
-            },
-            {
-              "testo": "La manovra prevede 1,6 miliardi per voucher agli over-75 per l'acquisto di prestazioni sanitarie private: le Regioni propongono di riconvertirli nel Fondo sanitario.",
-              "fonte": "Quotidiano Sanità",
-              "url": "https://www.quotidianosanita.it/governo-e-parlamento/manovra-le-regioni-i-500-milioni-aggiuntivi-sono-insufficienti-riconvertire-il-voucher-over-75-nel-fondo-sanitario/"
-            },
-            {
-              "testo": "Medici e infermieri hanno proclamato uno sciopero per il 5 dicembre; domani scade il termine per la presentazione degli emendamenti alla manovra, con circa 5.000 attesi.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-16-novembre-2026.html"
-            }
-          ],
-          "incerto": [
-            "Non è ancora confermato se i 500 milioni aggiuntivi saranno formalmente inseriti nella manovra, né quale sarà la loro copertura definitiva.",
-            "L'esito del vertice di maggioranza tra Meloni, Tajani, Salvini e Giorgetti previsto tra oggi e domani non è noto."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Juventus lancia aumento di capitale da 200 milioni, Bitcoin ai minimi da 4 mesi a 62.000 dollari",
-          "slug": "juventus-aumento-capitale-bitcoin-minimi-novembre-2026",
-          "tag": [
-            "juventus",
-            "borsa",
-            "bitcoin",
-            "mercati"
-          ],
-          "evidenza": false,
-          "fonte": "SoldiOnline / ANSA",
-          "cerca_url": "https://www.google.com/search?q=Juventus+aumento+capitale+borsa+novembre+2026+Bitcoin+62000",
-          "post_x": "Oggi la Juve chiede soldi agli azionisti: 208 milioni di nuove azioni a 0,96 euro l'una. Sul campo perde, in borsa raccoglie. Intanto Bitcoin crolla a 62.000$. Il mercato ha i suoi criteri. #Juve #Bitcoin",
-          "post_sito": "Due segnali economici affiancati che dicono molto sull'economia dell'attenzione: la Juventus FC avvia oggi un aumento di capitale da oltre 200 milioni di euro — 208.516.998 nuove azioni a 0,96 euro — mentre Bitcoin tocca i minimi da quattro mesi a 62.000 dollari. La squadra bianconera, che continua a galleggiare tra risultati sportivi ondivaghi e conti in rosso strutturali, torna a chiedere denaro fresco ai mercati: è il meccanismo noto — beneficio taciuto — per cui i club calcistici quotati trasferiscono il rischio finanziario dagli azionisti di controllo (Exor/Elkann) ai mercati pubblici, mentre i brand rimangono in mano alla famiglia. Sul fronte crypto, il tonfo di Bitcoin a 62.000 dollari arriva a ridosso dell'apertura dei mercati asiatici già in calo per i timori sull'intelligenza artificiale dopo il caso Nvidia: chi ci guadagna dal panico? Come sempre, chi riesce a comprare durante il ribasso.",
-          "fatti": [
-            {
-              "testo": "Prende il via oggi l'aumento di capitale di Juventus FC: 208.516.998 nuove azioni ordinarie nel rapporto di una ogni 2 azioni detenute, al prezzo di 0,96 euro. L'operazione termina il 1° dicembre 2026.",
-              "fonte": "SoldiOnline",
-              "url": "https://www.soldionline.it/notizie/economia-politica/agenda-economica-del-16-novembre-2026"
-            },
-            {
-              "testo": "Bitcoin scende a 62.000 dollari, raggiungendo i minimi da 4 mesi.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/economia/economia.shtml"
-            },
-            {
-              "testo": "Il FTSEMib apre la settimana in calo dello 0,4% a 51.649 punti, con il settore tecnologico in negativo.",
-              "fonte": "SoldiOnline",
-              "url": "https://www.soldionline.it/notizie/azioni-italia/borsa-italiana-commento-giornata-16-novembre-2026"
-            }
-          ],
-          "incerto": [
-            "L'esito dell'aumento di capitale Juventus dipenderà dall'adesione degli azionisti entro il 1° dicembre 2026.",
-            "L'andamento di Bitcoin nelle prossime sedute è incerto in relazione all'evoluzione del caso Nvidia e al sentiment generale sui mercati tech."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Sir Perugia vince l'ottava Supercoppa italiana di volley, quinta consecutiva: rimonta epica su Civitanova",
-          "slug": "sir-perugia-ottava-supercoppa-volley-rimonta-civitanova-2026",
-          "tag": [
-            "volley",
-            "sir-perugia",
-            "supercoppa",
-            "pallavolo"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / OA Sport / La Nazione",
-          "cerca_url": "https://www.google.com/search?q=Sir+Perugia+Supercoppa+volley+2026+Civitanova+ottava",
-          "post_x": "Sotto 0-2 e 11-16, la Sir Perugia rimonta e vince l'ottava Supercoppa di volley — la quinta di fila. Record assoluto. Mentre il calcio occupa 16 prime pagine, il volley maschile più titolato d'Italia gioca al PalaRaschi di Parma davanti a un tutto esaurito. #Volley #SirPerugia",
-          "post_sito": "Mentre i quotidiani sportivi riempiono le prime pagine con il 4-1 dell'Italia contro il Belgio in Nations League, la Sir Susa Scai Perugia compie al PalaRaschi di Parma un'impresa che non ha precedenti nella storia della pallavolo italiana: ottava Supercoppa in bacheca, quinta consecutiva, record assoluto staccando Treviso fermo a quota sette. La finale contro la Cucine Lube Civitanova — sotto per 0-2 e 11-16 nel terzo set — è stata ribaltata in oltre due ore e mezza di battaglia, con il tie-break chiuso 15-13. La finale era trasmessa su RaiPlay Sport: nessun abbonamento richiesto per seguire il volley che domina l'Europa e il mondo, campione in carica di scudetto, Champions e Mondiale per club. Il conto dietro la medaglia esiste eccome — Perugia è una realtà sostenuta da un'imprenditoria locale solida e da sponsorizzazioni industriali — ma questa volta la storia parla da sola, senza bisogno di cercare l'ombra.",
-          "fatti": [
-            {
-              "testo": "La Sir Susa Scai Perugia ha vinto la Supercoppa Italiana 2026 di volley maschile battendo la Cucine Lube Civitanova per 3-2 (21-25, 22-25, 25-22, 25-22, 15-13) al PalaRaschi di Parma il 15 novembre.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/umbria/notizie/2026/11/15/sir-susa-scai-perugia-ha-vinto-a-parma-la-supercoppa-di-volley-maschile_e669ee9c-83e2-4050-a6ab-b3f0630ab022.html"
-            },
-            {
-              "testo": "Per Perugia è l'ottava Supercoppa della storia, la quinta consecutiva: il club diventa la squadra più titolata nella storia della competizione, staccando Treviso (7 titoli).",
-              "fonte": "OA Sport",
-              "url": "https://www.oasport.it/2026/11/perugia-inscena-una-rimonta-surreale-e-vince-la-supercoppa-italiana-giannelli-direttore-civitanova-sciupa/amp/"
-            },
-            {
-              "testo": "Durante la finale, Perugia si è trovata sotto 0-2 e 11-16 prima di ribaltare la partita e vincere il tie-break.",
-              "fonte": "La Nazione",
-              "url": "https://www.lanazione.it/umbria/sport/volley-supercoppa-perugia-macerata-ow14gm39"
-            }
-          ],
-          "incerto": [],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Sciopero generale CGIL il 20 novembre: settimana di mobilitazioni al via oggi",
-          "slug": "sciopero-generale-cgil-20-novembre-2026-settimana-mobilitazioni",
-          "tag": [
-            "sciopero",
-            "cgil",
-            "lavoro",
-            "cooperative"
-          ],
-          "evidenza": false,
-          "fonte": "QuiFinanza / GiornaLeSM",
-          "cerca_url": "https://www.google.com/search?q=sciopero+generale+CGIL+20+novembre+2026",
-          "post_x": "Oggi sciopero cooperative e ANM Napoli. Venerdì sciopero generale CGIL. Sabato sciopero aerei. Una settimana intera di protesta — mentre il Parlamento aspetta 5.000 emendamenti alla manovra. Il dialogo sociale italiano, nella sua forma più espressiva. #ScioperoGenerale",
-          "post_sito": "La settimana che apre si preannuncia come un calendario di mobilitazioni a cadenza quotidiana: oggi sciopero delle cooperative sociali in tutta Italia e dei trasporti pubblici a Napoli (ANM); venerdì 20 novembre lo sciopero generale proclamato dalla CGIL; sabato 22 scioperi locali negli aeroporti. Il tutto si svolge mentre la manovra finanziaria 2027 è nel pieno dell'assalto emendativo — circa 5.000 modifiche attese — e mentre i sindaci segnalano che i fondi per la sanità sono insufficienti. La causa strutturale rimossa nel racconto dominante è semplice: la striscia di scioperi non è un capriccio estivo ma la risposta a una manovra che i lavoratori del pubblico e del sociale leggono come un progressivo svuotamento dei servizi. L'indignazione a costo zero — dei politici che esprimono «comprensione» per le ragioni dei lavoratori senza toccare la sostanza della manovra — è il corollario prevedibile.",
-          "fatti": [
-            {
-              "testo": "Il 16 novembre si fermano le cooperative sociali in tutta Italia e il trasporto pubblico (ANM) a Napoli per l'intera giornata.",
-              "fonte": "QuiFinanza",
-              "url": "https://quifinanza.it/info-utili/scioperi/scioperi-16-22-novembre-2026/1024314"
-            },
-            {
-              "testo": "La CGIL ha proclamato 24 ore di sciopero generale per venerdì 20 novembre, giornata centrale di una settimana di agitazioni nei servizi pubblici e privati.",
-              "fonte": "GiornaLeSM",
-              "url": "https://giornalesm.com/italia-le-5-notizie-di-questa-mattina/"
-            }
-          ],
-          "incerto": [
-            "Non sono noti i livelli di adesione effettiva agli scioperi del 16 novembre nelle cooperative e nei trasporti di Napoli."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "SpaceX recupera per la prima volta lo stadio superiore di Starship dopo 22 ore in orbita",
-          "slug": "spacex-starship-primo-recupero-orbita-15-novembre-2026",
-          "tag": [
-            "spazio",
-            "spacex",
-            "starship",
-            "elon-musk"
-          ],
-          "evidenza": false,
-          "fonte": "Adnkronos / Washington Post / Il Fatto Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=SpaceX+Starship+primo+recupero+orbita+novembre+2026",
-          "post_x": "SpaceX recupera Starship dall'orbita: impresa storica, certo. Ma la stessa Starship durante il rientro ha sorvolato zone abitate del Texas e del Messico. «Tutto sotto controllo», dice SpaceX. Perché crederle? #Starship #SpaceX",
-          "post_sito": "Il 14-15 novembre 2026 SpaceX ha scritto davvero una pagina di storia: per la prima volta, lo stadio superiore di un razzo orbitale — Starship, 124 metri, il più grande e potente mai costruito — è rientrato intatto dalla missione e stato afferrato dalle braccia meccaniche della torre di lancio a Starbase, Texas, dopo 22 ore e mezza in orbita e il rilascio di 26 satelliti Starlink. Il risultato è tecnico e reale. Ma alcune domande sono altrettanto reali: il rientro ha comportato il sorvolo di zone abitate del Texas e del Messico — SpaceX stessa lo ha ammesso — senza che nessuna autorità indipendente abbia certificato la sicurezza di quelle traiettorie. Il primo stadio Super Heavy, ancora una volta, non è tornato alla torre. E soprattutto: i satelliti Starlink lanciati durante il volo rappresentano il vero motore economico dell'intera operazione. Ogni lancio «storico» è anche un espansione di una costellazione commerciale privata che modifica l'accesso allo spazio orbitale basso — risorsa finita — senza che l'umanità abbia mai votato su chi la gestisce.",
-          "fatti": [
-            {
-              "testo": "Il 15 novembre 2026 SpaceX ha recuperato per la prima volta lo stadio superiore del razzo Starship, dopo circa 22 ore e mezza in orbita, usando le braccia meccaniche della torre di lancio a Starbase, Texas.",
-              "fonte": "Adnkronos",
-              "url": "https://www.adnkronos.com/internazionale/esteri/space-x-starhip-storia_2eSugFL6HXTOUCaHDTxRtN"
-            },
-            {
-              "testo": "Durante il volo — il 15° volo sperimentale del sistema Starship — sono stati rilasciati 26 satelliti Starlink in orbita bassa.",
-              "fonte": "Washington Post",
-              "url": "https://www.washingtonpost.com/technology/2026/11/15/spacex-catches-starship-rocket-return-earth/"
-            },
-            {
-              "testo": "Il primo stadio Super Heavy non è riuscito a tornare alla torre di lancio durante questa missione.",
-              "fonte": "Virgilio",
-              "url": "https://www.virgilio.it/video/spacex-starship-primo-recupero-orbita-torre-lancio-235238"
-            },
-            {
-              "testo": "Il rientro di Starship ha comportato il sorvolo di aree abitate del Texas e del Messico, come ammesso da SpaceX stessa.",
-              "fonte": "Il Fatto Quotidiano",
-              "url": "https://www.ilfattoquotidiano.it/2026/11/15/starship-spacex-recupero-storico-notizie/8572597/"
-            }
-          ],
-          "incerto": [
-            "Il recupero non equivale ancora a riutilizzo immediato del veicolo: i tempi per il rilancio operativo di questo stadio superiore specifico non sono stati comunicati."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Anthropic verso l'IPO al Nasdaq il 19 novembre: valutazione fino a 1.400 miliardi, ma ha perso 104 miliardi in 9 mesi",
-          "slug": "anthropic-ipo-nasdaq-19-novembre-2026-valutazione-1400-miliardi",
-          "tag": [
-            "anthropic",
-            "ipo",
-            "intelligenza-artificiale",
-            "nasdaq"
-          ],
-          "evidenza": false,
-          "fonte": "Il Post / Wall Street Italia / Capitalist.it",
-          "cerca_url": "https://www.google.com/search?q=Anthropic+IPO+Nasdaq+19+novembre+2026+valutazione",
-          "post_x": "Anthropic va in borsa a 1.400 miliardi di dollari. Ha perso 104 miliardi in 9 mesi. I ricavi crescono del 1.200%. Goldman Sachs e Morgan Stanley guidano l'offerta. L'AI è il tulipano del 2026? Domanda aperta. #Anthropic #IPO",
-          "post_sito": "Anthropic — l'azienda che ha costruito Claude, concorrente di ChatGPT, fondata da ex dipendenti di OpenAI preoccupati per la sicurezza dell'AI — si quota al Nasdaq il 19 novembre puntando a una valutazione fino a 1.410 miliardi di dollari. Sarà la prima società dedicata esclusivamente all'AI a debuttare in borsa. I numeri fanno girare la testa in entrambe le direzioni: i ricavi nei primi nove mesi del 2026 sono cresciuti del 1.200% rispetto all'anno precedente, ma la perdita netta nello stesso periodo è di 104 miliardi di dollari. L'operazione è guidata da Goldman Sachs e Morgan Stanley — i mandanti invisibili dietro ogni grande IPO tech — e beneficia di un collocamento privato da 26 miliardi sottoscritto da AMD, Broadcom, Google, Micron, Microsoft, Nvidia e TSMC: le stesse aziende che usano e finanziano Claude sono anche i primi azionisti. Il beneficio taciuto di questa IPO non è per Anthropic — che non ha ancora dimostrato un modello sostenibile — ma per chi ha investito negli ultimi round e incassa la liquidità che il mercato pubblico fornisce. Il coro compatto di analisti entusiasti arriva, come di consueto, poco prima che qualcuno si accorga del prezzo.",
-          "fatti": [
-            {
-              "testo": "Anthropic punta a quotarsi al Nasdaq il 19 novembre 2026 con il ticker ANT, con un'offerta di 825 milioni di azioni a un prezzo indicativo tra 70 e 78 dollari, puntando a una valutazione fino a 1.410 miliardi di dollari.",
-              "fonte": "Il Post",
-              "url": "https://www.ilpost.it/2026/11/10/anthropic-quotazione-borsa-ipo/"
-            },
-            {
-              "testo": "Nei primi nove mesi del 2026 Anthropic ha generato 33,24 miliardi di dollari di ricavi (+1.200% rispetto all'anno prima), ma ha registrato una perdita netta di circa 104 miliardi.",
-              "fonte": "Capitalist.it",
-              "url": "https://capitalist.it/anthropic-ipo-nasdaq-valutazione-ricavi-intelligenza-artificiale/"
-            },
-            {
-              "testo": "L'operazione comprende un collocamento privato da 26 miliardi di dollari riservato a AMD, Broadcom, Google, Micron, Microsoft, Nvidia e TSMC.",
-              "fonte": "Wall Street Italia",
-              "url": "https://www.wallstreetitalia.com/anthropic-scopre-le-carte-sullipo-debutto-al-nasdaq-il-19-novembre/"
-            },
-            {
-              "testo": "L'IPO è guidata da Goldman Sachs e Morgan Stanley; il prezzo definitivo è atteso per il 18 novembre.",
-              "fonte": "Forbes Italia",
-              "url": "https://forbes.it/2026/10/26/anthropic-avvia-ipo-cosa-da-sapere/"
-            }
-          ],
-          "incerto": [
-            "Il prezzo definitivo dell'IPO non è ancora fissato: potrebbe discostarsi dalla forchetta indicativa di 70-78 dollari in base alla domanda degli investitori.",
-            "Non è confermato se la quotazione avverrà effettivamente il 19 novembre o se slitterà per motivi regolatori o di mercato."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "L'economia del benessere vale 7,5 trilioni di dollari: +49% dal 2019, e punta a 11 trilioni entro il 2030",
-          "slug": "wellness-economy-75-trilioni-dollari-crescita-49-percento-2026",
-          "tag": [
-            "wellness",
-            "economia-benessere",
-            "turismo-benessere",
-            "global-wellness-institute"
-          ],
-          "evidenza": false,
-          "fonte": "Global Wellness Institute / TravelDailyNews / Agenzia di Viaggi Magazine",
-          "cerca_url": "https://www.google.com/search?q=global+wellness+economy+monitor+2026+7.5+trilioni+crescita",
-          "post_x": "L'industria del benessere vale 7,5 trilioni di dollari. Cresce del 49% dal 2019. È più grande dell'industria farmaceutica globale. Volete stare bene? Pagate. Chi ci guadagna? Chi vi vende l'ansia di non star bene abbastanza. #Wellness #WellnessEconomy",
-          "post_sito": "Il Global Wellness Institute ha appena pubblicato il suo rapporto 2026: l'economia globale del benessere ha raggiunto i 7,5 trilioni di dollari nel 2025, con una crescita dell'8,9% in un anno e del 49% dal 2019. È più grande, ci informa il report, dell'industria farmaceutica mondiale. Il dato è reale e va letto con attenzione: l'industria del wellness — dall'immobiliare «wellness-oriented» ai ritiri termali, dai supplementi al mental wellness coaching — è cresciuta quattro volte rispetto al 2013, quando il GWI ha cominciato a misurarla. L'eufemismo di potere qui è il termine stesso «benessere»: un contenitore che racchiude bisogni autentici (salute mentale, longevità, prevenzione) e prodotti costruiti ad hoc per monetizzare l'insicurezza. Il turismo del benessere da solo dovrebbe crescere del 7,1% annuo fino al 2030. L'immobiliare wellness crescerà del 15,3%. Chi ci guadagna? Non tanto chi vuole stare bene — quanto chi vende l'idea che tu non stia ancora abbastanza bene da solo.",
-          "fatti": [
-            {
-              "testo": "Secondo il Global Wellness Economy Monitor 2026 del Global Wellness Institute, il mercato globale del benessere ha raggiunto 7,5 trilioni di dollari nel 2025, con una crescita dell'8,9% rispetto all'anno precedente.",
-              "fonte": "TravelDailyNews",
-              "url": "https://traveldailynews.com/statistics-trends/global-wellness-economy-growth-2030/"
-            },
-            {
-              "testo": "Il mercato del wellness è cresciuto del 49% rispetto al 2019 e potrebbe raggiungere 10,9 trilioni di dollari entro il 2030, con una crescita media annua del 7,7%.",
-              "fonte": "PR Newswire / Global Wellness Institute",
-              "url": "https://www.prnewswire.com/news-releases/the-global-wellness-economy-hits-new-record-of-7-5-trillion-and-is-forecast-to-reach-10-9-trillion-by-2030--302932781.html"
-            },
-            {
-              "testo": "Il settore immobiliare legato al wellness è il comparto a crescita più rapida, con una previsione di +15,3% annuo fino al 2030; il mental wellness segue con +12,6% annuo.",
-              "fonte": "TravelMole",
-              "url": "https://travelmole.com/news/global-wellness-economy-surges-to-a-record-us-7-5-trillion"
-            }
-          ],
-          "incerto": [
-            "Le proiezioni al 2030 (10,9 trilioni) sono stime basate su trend attuali e potrebbero essere influenzate da rallentamenti economici globali o cambiamenti nei comportamenti di consumo."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Al via la Milano Music Week 2026: Stefano De Martino apre con il tributo a Ornella Vanoni e svela le novità di Sanremo 2027",
-          "slug": "milano-music-week-2026-de-martino-ornella-vanoni-sanremo-2027",
-          "tag": [
-            "milano-music-week",
-            "musica",
-            "sanremo",
-            "ornella-vanoni"
-          ],
-          "evidenza": false,
-          "fonte": "Il Giorno",
-          "cerca_url": "https://www.google.com/search?q=Milano+Music+Week+2026+De+Martino+Ornella+Vanoni+Sanremo+2027",
-          "post_x": "Inizia la Milano Music Week 2026: tributo a Ornella Vanoni e anticipazioni su Sanremo 2027 da Stefano De Martino. La musica si fa evento, l'evento si fa brand, il brand si fa notizia. Il ciclo è completo. #MilanoMusicWeek #Sanremo2027",
-          "post_sito": "Prende il via oggi la Milano Music Week 2026, diretta da Linus: la prima serata è nel segno di Ornella Vanoni, scomparsa un anno fa a 91 anni, con lo show «Ornella Não Tem Fim» condotto da Nicola Savino. A chiudere la serata, Stefano De Martino che — in quanto conduttore di Sanremo 2027 — svelerà alcune anticipazioni sul Festival. Ecco il meccanismo culturale da osservare: la Milano Music Week nasce come iniziativa dell'industria musicale per promuovere la città come polo del settore, ma il suo motore reale è la moltiplicazione di eventi-vetrina in cui i brand (Linus è anche direttore artistico di Radio DeeJay, gruppo GEDI) incrociano i palcoscenici istituzionali. Il tributo a Vanoni è autentico — è una delle artiste più importanti del Novecento italiano — ma il contesto è una macchina economica che trasforma il lutto culturale in contenuto marketizzabile. E le anticipazioni su Sanremo dal vivo a Milano servono a tenere alta l'attenzione mediatica nei mesi di silenzio tra un Festival e l'altro: il mandante invisibile è sempre la RAI, che gestisce il Festival come asset commerciale e reputazionale.",
-          "fatti": [
-            {
-              "testo": "La Milano Music Week 2026, diretta da Linus, prende il via oggi 16 novembre con lo show «Ornella Não Tem Fim», condotto da Nicola Savino, in tributo a Ornella Vanoni scomparsa a 91 anni il 21 novembre 2025.",
-              "fonte": "Il Giorno",
-              "url": "https://ilgiorno.it/cultura/milano-music-week-2026-programma-prima-giornata-pzo6kbd4"
-            },
-            {
-              "testo": "Stefano De Martino, conduttore di Sanremo 2027, svelerà durante la prima serata della Milano Music Week alcune novità sul Festival.",
-              "fonte": "Il Giorno",
-              "url": "https://ilgiorno.it/cultura/milano-music-week-2026-programma-prima-giornata-pzo6kbd4"
-            }
-          ],
-          "incerto": [
-            "I contenuti specifici delle anticipazioni su Sanremo 2027 che De Martino rivelerà stasera non sono ancora noti."
-          ],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 125,
-        "fatti_proposti": 31,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-15T08:20:59.987211+00:00"
+  "ultimo_aggiornamento": "2026-12-16T08:20:58.747497+00:00"
 }
