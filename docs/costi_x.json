@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-16",
+      "slug": "ultimo-tiziano-cinema-toni-servillo-valeria-parisi",
+      "categoria": "Cultura",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-16",
       "slug": "gimbe-report-determinanti-salute-reddito-residenza-ssn",
       "categoria": "Wellness",
       "evidenza": false,
