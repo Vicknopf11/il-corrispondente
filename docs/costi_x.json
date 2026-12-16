@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-16",
+      "slug": "nvidia-jensen-huang-relazioni-straniere-congresso-indagine",
+      "categoria": "AI",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-16",
       "slug": "anthropic-claude-science-integrazione-app-chiusura",
       "categoria": "Scienza",
       "evidenza": false,
