@@ -1,60 +1,44 @@
 {
-  "generato": "2026-12-16T12:32:37.202194+00:00",
+  "generato": "2026-12-16T18:32:32.510193+00:00",
   "item": [
     {
-      "sottocategoria": "Ginnastica",
+      "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Dopo 510 giorni di ricovero il ginnasta Bonicelli dimesso dall'ospedale",
-      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/16/dopo-510-giorni-di-ricovero-il-ginnasta-bonicelli-dimesso-dallospedale_c3b30d9d-4799-417b-a629-e75947299304.html",
-      "fonte": "ANSA Sport",
+      "titolo": "Binaghi: \"Tristezza per Ranieri, ha cercato di condizionare le elezioni Figc\"",
+      "link": "https://video.gazzetta.it/binaghi-tristezza-per-ranieri-ha-cercato-di-condizionare-le-elezioni/06c95c56-a4d4-4b2c-b201-bcf667f2cxlk",
+      "fonte": "Gazzetta — Sport Vari",
       "data_evento": "2026-12-16"
-    },
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Arrampicata sportiva: Beatrice Colli si ferma, costretta a un’operazione",
-      "link": "https://www.oasport.it/2026/12/arrampicata-sportiva-beatrice-colli-si-ferma-azzurra-costretta-a-unoperazione-alla-vigilia-del-2027/",
-      "fonte": "OA Sport — Arrampicata",
-      "data_evento": "2026-12-15"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Olimpiade Brisbane 2032: dalla pallanuoto al nuoto di fondo, tutti gli sport a rischio taglio",
-      "link": "https://www.gazzetta.it/olimpiadi/storie/16-12-2026/olimpiadi-brisbane-2032-gli-sport-a-rischio-taglio/nove-sport-in-bilico-br-a-brisbane-2032.shtml",
+      "titolo": "Buonfiglio: \"Cimici Malagò? Gli ho detto che io avrei reso pubblico subito\". La replica: \"Non fatto per scelta di stile\"",
+      "link": "https://www.gazzetta.it/Sport-Vari/16-12-2026/coni-buonfiglio-e-le-cimici-di-malago.shtml",
       "fonte": "Gazzetta — Sport Vari",
       "data_evento": "2026-12-16"
     },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Pugilato: Khelif torna dopo due anni e vince all'esordio tra le pro, 'è un sogno'",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/16/pugilato-khelif-torna-dopo-due-anni-e-vince-allesordio-tra-le-pro_3b25fe6c-70bf-4edf-b6a6-4b49ce5c6091.html",
+      "titolo": "Taekwondo: Molin bronzo agli Europei Under 21",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/16/taekwondo-molin-bronzo-agli-europei-under-21_25a4fafa-a513-4355-8b16-0dd9a238f630.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-16"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Le 5 migliori giocate della notte Nba: Wembanyama la nasconde dietro la schiena e spara la tripla",
-      "link": "https://video.gazzetta.it/video-nba-wemby-la-nasconde-dietro-la-schiena-e-spara-la-tripla-la-top-5-della-notte/5067da08-1266-4920-b6fd-b309dc5c8xlk",
-      "fonte": "Gazzetta — Basket",
+      "titolo": "Pallavolo in rivolta, 36 nazionali unite contro un \"calendario insostenibile\". Gli atleti chiedono tutele",
+      "link": "https://www.gazzetta.it/Volley/16-12-2026/volley-i-capitani-delle-nazionali-in-rivolta-contro-i-calendari-la-campagna-social.shtml",
+      "fonte": "Gazzetta — Volley",
       "data_evento": "2026-12-16"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Bronson Hearn-Smith corre senza sforzo con gli occhiali da vista: la sua falcata è virale",
-      "link": "https://video.gazzetta.it/video-bronson-hearn-smith-corre-senza-sforzo-con-gli-occhiali-da-vista-e-virale/52f1c3d9-962d-4968-9da0-9e8c74fd2xlk",
-      "fonte": "Gazzetta — Atletica",
-      "data_evento": "2026-12-16"
-    },
-    {
-      "sottocategoria": "Racchette e precisione",
-      "tipo": "notizia",
-      "titolo": "Paolo Monna deciso: “A Los Angeles voglio la medaglia, conosco le mie potenzialità”",
-      "link": "https://www.oasport.it/2026/12/paolo-monna-deciso-a-los-angeles-voglio-la-medaglia-conosco-le-mie-potenzialita/",
-      "fonte": "OA Sport — Tiro a segno",
+      "titolo": "Ciclismo: Seixas punta la corsa di casa, sarà al Tour nel 2027",
+      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/16/seixas-punta-la-corsa-di-casa-sara-al-tour-nel-2027_587c9f7c-1e70-4ade-976d-312a0f560c9a.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-16"
     },
     {
@@ -64,6 +48,22 @@
       "link": "https://www.oasport.it/2026/12/tre-azzurri-iscritti-ai-mondiali-rapid-e-blitz-di-scacchi-a-istanbul-a-fine-anno-anche-magnus-carlsen-tra-i-presenti/",
       "fonte": "OA Sport — Scacchi",
       "data_evento": "2026-12-13"
+    },
+    {
+      "sottocategoria": "Invernali",
+      "tipo": "notizia",
+      "titolo": "Sci: in Val Gardena parte tappone dolomitico, sei gare in sette giorni",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/16/sci-in-val-gardena-parte-tappone-dolomitico-sei-gare-in-sette-giorni_718f8810-54ab-449f-aa61-624cedffd5a7.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-16"
+    },
+    {
+      "sottocategoria": "Ginnastica",
+      "tipo": "notizia",
+      "titolo": "Bonicelli lascia l'ospedale dopo 510 giorni: \"Sono pronto a ripartire\"",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ginnastica/2026/12/16-153339189/bonicelli_lascia_l_ospedale_dopo_510_giorni_sono_pronto_a_ripartire/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-16"
     }
   ]
 }
