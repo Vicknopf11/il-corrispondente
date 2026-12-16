@@ -1,45 +1,61 @@
 {
-  "generato": "2026-12-16T06:32:30.827315+00:00",
+  "generato": "2026-12-16T12:32:37.202194+00:00",
   "item": [
+    {
+      "sottocategoria": "Ginnastica",
+      "tipo": "notizia",
+      "titolo": "Dopo 510 giorni di ricovero il ginnasta Bonicelli dimesso dall'ospedale",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/16/dopo-510-giorni-di-ricovero-il-ginnasta-bonicelli-dimesso-dallospedale_c3b30d9d-4799-417b-a629-e75947299304.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-16"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Arrampicata sportiva: Beatrice Colli si ferma, costretta a un’operazione",
+      "link": "https://www.oasport.it/2026/12/arrampicata-sportiva-beatrice-colli-si-ferma-azzurra-costretta-a-unoperazione-alla-vigilia-del-2027/",
+      "fonte": "OA Sport — Arrampicata",
+      "data_evento": "2026-12-15"
+    },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Iapichino-Curtis, amiche e campionesse da record: \"Ora l'obiettivo sono i Giochi 2028\"",
-      "link": "https://www.gazzetta.it/sportsawards/16-12-2026/iapichino-e-curtis-le-campionesse-da-record-che-puntano-i-giochi-2028.shtml",
-      "fonte": "Gazzetta — Nuoto e Pallanuoto",
+      "titolo": "Olimpiade Brisbane 2032: dalla pallanuoto al nuoto di fondo, tutti gli sport a rischio taglio",
+      "link": "https://www.gazzetta.it/olimpiadi/storie/16-12-2026/olimpiadi-brisbane-2032-gli-sport-a-rischio-taglio/nove-sport-in-bilico-br-a-brisbane-2032.shtml",
+      "fonte": "Gazzetta — Sport Vari",
       "data_evento": "2026-12-16"
     },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Ue, stop agli atleti russi con bandiera e inno: potranno gareggiare solo da neutrali",
-      "link": "https://www.gazzetta.it/Sport-Vari/15-12-2026/ue-stop-ad-atleti-russi-con-bandiera-e-inno-in-europa-in-gara-solo-da-neutrali.shtml",
-      "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-12-15"
+      "titolo": "Pugilato: Khelif torna dopo due anni e vince all'esordio tra le pro, 'è un sogno'",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/16/pugilato-khelif-torna-dopo-due-anni-e-vince-allesordio-tra-le-pro_3b25fe6c-70bf-4edf-b6a6-4b49ce5c6091.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-16"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "LIVE Novara-Dresda, Champions League volley femminile in DIRETTA: scontro diretto delicato per la qualificazione",
-      "link": "https://www.oasport.it/2026/12/live-novara-dresda-champions-league-volley-femminile-in-diretta-scontro-diretto-delicato-per-la-qualificazione/",
-      "fonte": "OA Sport — Pallavolo",
+      "titolo": "Le 5 migliori giocate della notte Nba: Wembanyama la nasconde dietro la schiena e spara la tripla",
+      "link": "https://video.gazzetta.it/video-nba-wemby-la-nasconde-dietro-la-schiena-e-spara-la-tripla-la-top-5-della-notte/5067da08-1266-4920-b6fd-b309dc5c8xlk",
+      "fonte": "Gazzetta — Basket",
       "data_evento": "2026-12-16"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Giro d’Italia 2027, Gall guiderà la Lidl-Trek assieme a Skjelmose",
-      "link": "https://www.gazzetta.it/Ciclismo/15-12-2026/giro-d-italia-2027-gall-guidera-la-lidl-trek-assieme-a-skjelmose.shtml",
-      "fonte": "Gazzetta — Ciclismo",
-      "data_evento": "2026-12-15"
+      "titolo": "Bronson Hearn-Smith corre senza sforzo con gli occhiali da vista: la sua falcata è virale",
+      "link": "https://video.gazzetta.it/video-bronson-hearn-smith-corre-senza-sforzo-con-gli-occhiali-da-vista-e-virale/52f1c3d9-962d-4968-9da0-9e8c74fd2xlk",
+      "fonte": "Gazzetta — Atletica",
+      "data_evento": "2026-12-16"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Tennis: Volandri 'noi più squadra di tutti, avremo fame anche il prossimo anno'",
-      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/15/tennis-volandri-noi-piu-squadra-di-tutti-avremo-fame-anche-il-prossimo_22b49439-d8af-4e3b-aeba-608fb86387cc.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-15"
+      "titolo": "Paolo Monna deciso: “A Los Angeles voglio la medaglia, conosco le mie potenzialità”",
+      "link": "https://www.oasport.it/2026/12/paolo-monna-deciso-a-los-angeles-voglio-la-medaglia-conosco-le-mie-potenzialita/",
+      "fonte": "OA Sport — Tiro a segno",
+      "data_evento": "2026-12-16"
     },
     {
       "sottocategoria": "Mente e nicchia",
@@ -48,22 +64,6 @@
       "link": "https://www.oasport.it/2026/12/tre-azzurri-iscritti-ai-mondiali-rapid-e-blitz-di-scacchi-a-istanbul-a-fine-anno-anche-magnus-carlsen-tra-i-presenti/",
       "fonte": "OA Sport — Scacchi",
       "data_evento": "2026-12-13"
-    },
-    {
-      "sottocategoria": "Invernali",
-      "tipo": "notizia",
-      "titolo": "Sci alpino, tre giorni di fuoco in Val Gardena. Paris guida gli azzurri sulla Saslong, Franzoni assente pesante",
-      "link": "https://www.oasport.it/2026/12/sci-alpino-tre-giorni-di-fuoco-in-val-gardena-paris-guida-gli-azzurri-sulla-saslong-franzoni-assente-pesante/",
-      "fonte": "OA Sport — Sport invernali",
-      "data_evento": "2026-12-16"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Hong Kong, acuto di Andrea Atzeni: una vittoria e due piazzamenti a Sha Tin",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/14-153290466/hong_kong_acuto_di_andrea_atzeni_una_vittoria_e_due_piazzamenti_a_sha_tin/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-14"
     }
   ]
 }
