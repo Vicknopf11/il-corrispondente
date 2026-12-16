@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-16",
+      "slug": "quota-64-manovra-2027-pensione-anticipata-contributiva",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-16",
       "slug": "g20-miami-putin-nega-invasione-ucraina-esclusa-comunicato",
       "categoria": "Politica Internazionale",
       "evidenza": true,
