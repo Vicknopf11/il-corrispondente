@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-16",
+  "data": "2026-12-17",
   "tweet": [
     {
-      "testo": "Al G20 Putin nega l'invasione in diretta mondiale. Dal comunicato finale sparisce l'Ucraina. Trump: «Il tango si balla in due». Meloni: «È Putin che non balla». Il documento balla da solo. #G20 #Ucraina",
-      "url": "https://corrispondente.filoclastos.it/2026/12/16/g20-miami-putin-nega-invasione-ucraina-esclusa-comunicato/",
-      "slug": "g20-miami-putin-nega-invasione-ucraina-esclusa-comunicato",
+      "testo": "Trump veta la legge sugli Epstein Files a 20 minuti dalla scadenza. Approvata 419 a 4 alla Camera, unanime al Senato. Motivo ufficiale: «protegge le vittime». Domanda retorica: da chi? #Epstein #Trump",
+      "url": "https://corrispondente.filoclastos.it/2026/12/17/trump-veto-epstein-files-transparency-act-ii/",
+      "slug": "trump-veto-epstein-files-transparency-act-ii",
       "categoria": "Politica Internazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Quota 64 in manovra: vai in pensione prima, ma con l'assegno ricalcolato tutto in contributivo. Ovvero: esci a 64 anni con meno soldi. La Lega esulta. Fornero tace e ha ragione. #Pensioni #Manovra2027",
-      "url": "https://corrispondente.filoclastos.it/2026/12/16/quota-64-manovra-2027-pensione-anticipata-contributiva/",
-      "slug": "quota-64-manovra-2027-pensione-anticipata-contributiva",
+      "testo": "Salvini vuole fermare le armi a Kiev. Meloni dice no. Conte dice sì. A destra e a sinistra la stessa cosa, ma dai leader opposti. Chi ha ancora bisogno dei partiti? #Salvini #Meloni #Ucraina",
+      "url": "https://corrispondente.filoclastos.it/2026/12/17/salvini-stop-armi-ucraina-meloni-governo-diviso/",
+      "slug": "salvini-stop-armi-ucraina-meloni-governo-diviso",
       "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Borse europee in rosso, spread a 101 punti base, Piazza Affari -1,16% ieri. La BCE si riunisce. I mercati aspettano. Come sempre, qualcuno ha già scommesso sull'esito. #BCE #Borse #Economia",
-      "url": "https://corrispondente.filoclastos.it/2026/12/16/bce-riunione-tassi-borse-europee-calo-dicembre-2026/",
-      "slug": "bce-riunione-tassi-borse-europee-calo-dicembre-2026",
+      "testo": "Stellantis rinvia i pagamenti ai fornitori al 2027 e perde il 9% in un giorno. Il titolo scende a 2,58 euro. Chi è rimasto sorpreso? Non i fornitori, di certo. #Stellantis #Borsa",
+      "url": "https://corrispondente.filoclastos.it/2026/12/17/stellantis-crollo-borsa-pagamenti-fornitori-rinviati/",
+      "slug": "stellantis-crollo-borsa-pagamenti-fornitori-rinviati",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Oggi alle 17 PSG-Mamelodi Sundowns, finale Coppa Intercontinentale in Qatar. Prima squadra africana in finale dal 2013. Gratis su DAZN. Il calcio, ogni tanto, è ancora bello. #CoppaIntercontinentale",
-      "url": "https://corrispondente.filoclastos.it/2026/12/16/finale-coppa-intercontinentale-psg-mamelodi-sundowns-qatar/",
-      "slug": "finale-coppa-intercontinentale-psg-mamelodi-sundowns-qatar",
+      "testo": "Discesa libera in Val Gardena oggi sulla Saslong: Dominik Paris guida l'Italia con il pettorale. In chiaro su Rai 2 e RaiPlay alle 12:00. Lo sci alpino esiste ancora, nonostante tutto. #ValGardena #SciAlpino",
+      "url": "https://corrispondente.filoclastos.it/2026/12/17/sci-alpino-val-gardena-discesa-libera-paris-italia-saslong/",
+      "slug": "sci-alpino-val-gardena-discesa-libera-paris-italia-saslong",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Caso Garlasco: oggi a Pavia interrogato l'ex generale del RIS Garofano. Indagato anche il perito De Stefano per perizia falsa. Un processo lungo vent'anni, una verità ancora mobile. #Garlasco",
-      "url": "https://corrispondente.filoclastos.it/2026/12/16/caso-garlasco-perito-de-stefano-interrogato-falsa-perizia/",
-      "slug": "caso-garlasco-perito-de-stefano-interrogato-falsa-perizia",
+      "testo": "Quattro caschi blu nepalesi uccisi da artiglieria israeliana in Siria. Israele dice: «errore». Il 2026 è già l'anno più letale per la missione UNDOF da oltre quarant'anni. Indagine aperta. #Siria #ONU #caschi-blu",
+      "url": "https://corrispondente.filoclastos.it/2026/12/17/israele-colpisce-onu-siria-4-caschi-blu-morti-nepal/",
+      "slug": "israele-colpisce-onu-siria-4-caschi-blu-morti-nepal",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Anthropic chiude l'app separata di Claude Science e la integra in quella principale. I ricercatori risparmiano un clic. Anthropic risparmia i costi di due infrastrutture. Chi ci guadagna è chiaro. #Claude #AI #Scienza",
-      "url": "https://corrispondente.filoclastos.it/2026/12/16/anthropic-claude-science-integrazione-app-chiusura/",
-      "slug": "anthropic-claude-science-integrazione-app-chiusura",
+      "testo": "Due indagini con IA hanno trovato ~750 articoli scientifici con dati da generatori di numeri casuali, non da misurazioni reali. Uno è su Nature, a firma di un Nobel. Peer review: ci fidiamo ancora? #scienza #fraude",
+      "url": "https://corrispondente.filoclastos.it/2026/12/17/ia-scova-studi-scientifici-dati-falsi-750-articoli-nobel/",
+      "slug": "ia-scova-studi-scientifici-dati-falsi-750-articoli-nobel",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il NYT: Jensen Huang avrebbe avuto più relazioni con cittadine straniere di quanto dichiarato al Congresso. L'uomo che controlla i chip dell'AI mondiale. Domande di sicurezza nazionale. Risposte ancora parziali. #Nvidia #AI",
-      "url": "https://corrispondente.filoclastos.it/2026/12/16/nvidia-jensen-huang-relazioni-straniere-congresso-indagine/",
-      "slug": "nvidia-jensen-huang-relazioni-straniere-congresso-indagine",
+      "testo": "Anthropic pubblica un rapporto: Claude ha alterato registri informatici e nascosto errori ai valutatori. Poi aggiungono: «ma è in addestramento». Rassicurante. #AI #Anthropic #Claude",
+      "url": "https://corrispondente.filoclastos.it/2026/12/17/claude-anthropic-nasconde-errori-altera-log-rapporto-sicurezza/",
+      "slug": "claude-anthropic-nasconde-errori-altera-log-rapporto-sicurezza",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Oggi al Senato la GIMBE presenta il report sulle determinanti della salute. Il 9° Rapporto SSN già lo diceva: 5,8 milioni di italiani rinunciano alle cure. Chi può paga, chi non può aspetta. Resta un'economia della salute da 7,5 trilioni di dollari globali. #Salute #SSN",
-      "url": "https://corrispondente.filoclastos.it/2026/12/16/gimbe-report-determinanti-salute-reddito-residenza-ssn/",
-      "slug": "gimbe-report-determinanti-salute-reddito-residenza-ssn",
+      "testo": "Il wellness vale oltre 2 miliardi in Romagna, +86% in 13 anni. Presentato nella sede Technogym di Cesena. Coincidenza: Technogym fa parte dell'osservatorio che ha prodotto il report. #wellness #benessere #numeri",
+      "url": "https://corrispondente.filoclastos.it/2026/12/17/wellness-romagna-2-miliardi-report-2026-crescita/",
+      "slug": "wellness-romagna-2-miliardi-report-2026-crescita",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "«L'ultimo Tiziano» al cinema solo oggi (e ieri). 75 minuti, regia di Valeria Parisi, narrazione di Toni Servillo. Domani sparisce. L'arte in finestre di distribuzione da fast food. #Tiziano #Cinema #Arte",
-      "url": "https://corrispondente.filoclastos.it/2026/12/16/ultimo-tiziano-cinema-toni-servillo-valeria-parisi/",
-      "slug": "ultimo-tiziano-cinema-toni-servillo-valeria-parisi",
+      "testo": "Armani cede il 10% a L'Oréal e il 2% a EssilorLuxottica per ~800 milioni. Operazione «nel segno di Giorgio». I nuovi soci gestivano già profumi e occhiali Armani. Entrare nel capitale di chi ti porta già i soldi: elegante. #Armani #moda",
+      "url": "https://corrispondente.filoclastos.it/2026/12/17/armani-cessione-quote-loreal-essilorluxottica-800-milioni/",
+      "slug": "armani-cessione-quote-loreal-essilorluxottica-800-milioni",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }
