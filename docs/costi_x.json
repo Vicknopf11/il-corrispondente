@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-17",
+      "slug": "trump-veto-epstein-files-transparency-act-ii",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-16",
       "slug": "ultimo-tiziano-cinema-toni-servillo-valeria-parisi",
       "categoria": "Cultura",
