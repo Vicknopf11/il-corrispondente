@@ -1,22 +1,6 @@
 {
-  "generato": "2026-12-17T12:32:34.505174+00:00",
+  "generato": "2026-12-17T18:32:51.388467+00:00",
   "item": [
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Pochettino sulle orme di Alex Ferguson: dopo lo United, una scuderia di galoppo tutta sua",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/15-153326242/mauricio_pochettino_sulle_orme_di_alex_ferguson_dopo_lo_united_una_scuderia_di_galoppo_tutta_sua/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-15"
-    },
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Arrampicata sportiva: Beatrice Colli si ferma, costretta a un’operazione",
-      "link": "https://www.oasport.it/2026/12/arrampicata-sportiva-beatrice-colli-si-ferma-azzurra-costretta-a-unoperazione-alla-vigilia-del-2027/",
-      "fonte": "OA Sport — Arrampicata",
-      "data_evento": "2026-12-15"
-    },
     {
       "sottocategoria": "Ginnastica",
       "tipo": "notizia",
@@ -36,10 +20,10 @@
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Binaghi: \"Tristezza per Ranieri, ha cercato di condizionare le elezioni Figc\"",
-      "link": "https://video.gazzetta.it/binaghi-tristezza-per-ranieri-ha-cercato-di-condizionare-le-elezioni/06c95c56-a4d4-4b2c-b201-bcf667f2cxlk",
-      "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-12-16"
+      "titolo": "Panatta e i 50 anni della prima Davis: \"Fu un anno pazzesco, ma basta con il 76\"",
+      "link": "https://www.gazzetta.it/Tennis/17-12-2026/adriano-panatta-50-anni-dalla-coppa-davis-del-1976-il-cile-pinochet-sinner-e-musetti.shtml",
+      "fonte": "Gazzetta — Tennis",
+      "data_evento": "2026-12-17"
     },
     {
       "sottocategoria": "Combattimento",
@@ -52,18 +36,34 @@
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "NBA highlights, la top 5: Obi Toppin come alla gara delle schiacciate",
-      "link": "https://video.gazzetta.it/video-nba-highlights-top-5-obi-toppin-schiacciata-da-all-star-game/9a4757a2-82ce-485f-be44-3a612dd14xlk",
+      "titolo": "Maratona Trento, super Tessitori, volata Napoli e BC ritrovata: Eurocup, il meglio del 10° turno",
+      "link": "https://www.gazzetta.it/Eurolega/storie/17-12-2026/basket-eurocup-il-meglio-della-10-giornata-gara-quintetto-ideale-mvp-e-le-italiane/il-10deg-turno.shtml",
       "fonte": "Gazzetta — Basket",
       "data_evento": "2026-12-17"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Ciclismo: Seixas punta la corsa di casa, sarà al Tour nel 2027",
-      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/16/seixas-punta-la-corsa-di-casa-sara-al-tour-nel-2027_587c9f7c-1e70-4ade-976d-312a0f560c9a.html",
+      "titolo": "Nadia Battocletti correrà il Campaccio, svelate le avversarie per la Classica dell’Epifania",
+      "link": "https://www.oasport.it/2026/12/nadia-battocletti-correra-il-campaccio-svelate-le-avversarie-per-la-classica-dellepifania/",
+      "fonte": "OA Sport — Atletica",
+      "data_evento": "2026-12-17"
+    },
+    {
+      "sottocategoria": "Invernali",
+      "tipo": "notizia",
+      "titolo": "Snowboard: fratelli Coratti sul podio a Carezza, Jasmin seconda e Edwin terzo",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/17/snowboard-fratelli-coratti-sul-podio-a-carezza-jasmin-seconda-e-edwin-terzo_f80f1dea-bd9a-4d3d-901b-4ee2d67f9aab.html",
       "fonte": "ANSA Sport",
-      "data_evento": "2026-12-16"
+      "data_evento": "2026-12-17"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Pochettino sulle orme di Alex Ferguson: dopo lo United, una scuderia di galoppo tutta sua",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/15-153326242/mauricio_pochettino_sulle_orme_di_alex_ferguson_dopo_lo_united_una_scuderia_di_galoppo_tutta_sua/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-15"
     }
   ]
 }
