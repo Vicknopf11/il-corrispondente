@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-17",
+      "slug": "sci-alpino-val-gardena-discesa-libera-paris-italia-saslong",
+      "categoria": "Sport",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-17",
       "slug": "stellantis-crollo-borsa-pagamenti-fornitori-rinviati",
       "categoria": "Economia",
       "evidenza": false,
