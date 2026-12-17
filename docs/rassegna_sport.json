@@ -1,13 +1,37 @@
 {
-  "generato": "2026-12-17T06:32:27.744162+00:00",
+  "generato": "2026-12-17T12:32:34.505174+00:00",
   "item": [
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Pochettino sulle orme di Alex Ferguson: dopo lo United, una scuderia di galoppo tutta sua",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/15-153326242/mauricio_pochettino_sulle_orme_di_alex_ferguson_dopo_lo_united_una_scuderia_di_galoppo_tutta_sua/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-15"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Arrampicata sportiva: Beatrice Colli si ferma, costretta a un’operazione",
+      "link": "https://www.oasport.it/2026/12/arrampicata-sportiva-beatrice-colli-si-ferma-azzurra-costretta-a-unoperazione-alla-vigilia-del-2027/",
+      "fonte": "OA Sport — Arrampicata",
+      "data_evento": "2026-12-15"
+    },
+    {
+      "sottocategoria": "Ginnastica",
+      "tipo": "notizia",
+      "titolo": "Bonicelli e la paralisi dopo l'incidente: \"In ospedale io e gli angeli di Crans Montana. All'inizio ero arrabbiato, poi...\"",
+      "link": "https://www.gazzetta.it/Sport-Vari/17-12-2026/lorenzo-bonicelli-intervista-ho-trasformato-la-rabbia-in-forza-voglio-i-giochi.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-17"
+    },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "World Cup: l'Italia lotta, ma cede 18-16 alla Grecia e chiude ultima. Ora il girone di ripescaggio",
-      "link": "https://www.gazzetta.it/Nuoto/16-12-2026/pallanuoto-world-cup-il-setterosa-cede-18-16-alla-grecia.shtml",
-      "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-12-16"
+      "titolo": "Gregorio Paltrinieri non ci sta: “Fondo e pallanuoto fuori dai Giochi nel 2032? Sarebbe uno scandalo. Colpa della Federazione”",
+      "link": "https://www.oasport.it/2026/12/gregorio-paltrinieri-non-ci-sta-fondo-e-pallanuoto-fuori-dai-giochi-nel-2032-sarebbe-uno-scandalo-colpa-della-federazione/",
+      "fonte": "OA Sport — Pallanuoto",
+      "data_evento": "2026-12-17"
     },
     {
       "sottocategoria": "Racchette e precisione",
@@ -28,40 +52,16 @@
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "LIVE Perugia-Jakarta, Mondiale per club volley 2026 in DIRETTA: ultimo match per chiudere a punteggio pieno",
-      "link": "https://www.oasport.it/2026/12/live-perugia-jakarta-mondiale-per-club-volley-2026-in-diretta-si-chiude-la-fase-a-gironi/",
-      "fonte": "OA Sport — Pallavolo",
+      "titolo": "NBA highlights, la top 5: Obi Toppin come alla gara delle schiacciate",
+      "link": "https://video.gazzetta.it/video-nba-highlights-top-5-obi-toppin-schiacciata-da-all-star-game/9a4757a2-82ce-485f-be44-3a612dd14xlk",
+      "fonte": "Gazzetta — Basket",
       "data_evento": "2026-12-17"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Bronson Hearn-Smith corre senza sforzo con gli occhiali da vista: la sua falcata è virale",
-      "link": "https://video.gazzetta.it/video-bronson-hearn-smith-corre-senza-sforzo-con-gli-occhiali-da-vista-e-virale/52f1c3d9-962d-4968-9da0-9e8c74fd2xlk",
-      "fonte": "Gazzetta — Atletica",
-      "data_evento": "2026-12-16"
-    },
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "Tre azzurri iscritti ai Mondiali rapid e blitz di scacchi a Istanbul a fine anno. Anche Magnus Carlsen tra i presenti",
-      "link": "https://www.oasport.it/2026/12/tre-azzurri-iscritti-ai-mondiali-rapid-e-blitz-di-scacchi-a-istanbul-a-fine-anno-anche-magnus-carlsen-tra-i-presenti/",
-      "fonte": "OA Sport — Scacchi",
-      "data_evento": "2026-12-13"
-    },
-    {
-      "sottocategoria": "Invernali",
-      "tipo": "notizia",
-      "titolo": "Sci: in Val Gardena parte tappone dolomitico, sei gare in sette giorni",
-      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/16/sci-in-val-gardena-parte-tappone-dolomitico-sei-gare-in-sette-giorni_718f8810-54ab-449f-aa61-624cedffd5a7.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-16"
-    },
-    {
-      "sottocategoria": "Ginnastica",
-      "tipo": "notizia",
-      "titolo": "Bonicelli a casa 510 giorni dopo l'infortunio: 'Ora mi sento libero'",
-      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/16/bonicelli-a-casa-510-giorni-dopo-linfortunio-ora-mi-sento-libero_c3b30d9d-4799-417b-a629-e75947299304.html",
+      "titolo": "Ciclismo: Seixas punta la corsa di casa, sarà al Tour nel 2027",
+      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/16/seixas-punta-la-corsa-di-casa-sara-al-tour-nel-2027_587c9f7c-1e70-4ade-976d-312a0f560c9a.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-16"
     }
