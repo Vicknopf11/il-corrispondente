@@ -1,6 +1,14 @@
 {
-  "generato": "2026-12-16T18:32:32.510193+00:00",
+  "generato": "2026-12-17T06:32:27.744162+00:00",
   "item": [
+    {
+      "sottocategoria": "Acqua",
+      "tipo": "notizia",
+      "titolo": "World Cup: l'Italia lotta, ma cede 18-16 alla Grecia e chiude ultima. Ora il girone di ripescaggio",
+      "link": "https://www.gazzetta.it/Nuoto/16-12-2026/pallanuoto-world-cup-il-setterosa-cede-18-16-alla-grecia.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-16"
+    },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
@@ -10,35 +18,27 @@
       "data_evento": "2026-12-16"
     },
     {
-      "sottocategoria": "Acqua",
-      "tipo": "notizia",
-      "titolo": "Buonfiglio: \"Cimici Malagò? Gli ho detto che io avrei reso pubblico subito\". La replica: \"Non fatto per scelta di stile\"",
-      "link": "https://www.gazzetta.it/Sport-Vari/16-12-2026/coni-buonfiglio-e-le-cimici-di-malago.shtml",
-      "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-12-16"
-    },
-    {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Taekwondo: Molin bronzo agli Europei Under 21",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/16/taekwondo-molin-bronzo-agli-europei-under-21_25a4fafa-a513-4355-8b16-0dd9a238f630.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-16"
+      "titolo": "Boxe: Francesco De Rosa difende il titolo europeo dei pesi supergallo contro Cherragi",
+      "link": "https://www.oasport.it/2026/12/boxe-francesco-de-rosa-difende-il-titolo-europeo-dei-pesi-supergallo-contro-cherragi/",
+      "fonte": "OA Sport — Boxe",
+      "data_evento": "2026-12-17"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Pallavolo in rivolta, 36 nazionali unite contro un \"calendario insostenibile\". Gli atleti chiedono tutele",
-      "link": "https://www.gazzetta.it/Volley/16-12-2026/volley-i-capitani-delle-nazionali-in-rivolta-contro-i-calendari-la-campagna-social.shtml",
-      "fonte": "Gazzetta — Volley",
-      "data_evento": "2026-12-16"
+      "titolo": "LIVE Perugia-Jakarta, Mondiale per club volley 2026 in DIRETTA: ultimo match per chiudere a punteggio pieno",
+      "link": "https://www.oasport.it/2026/12/live-perugia-jakarta-mondiale-per-club-volley-2026-in-diretta-si-chiude-la-fase-a-gironi/",
+      "fonte": "OA Sport — Pallavolo",
+      "data_evento": "2026-12-17"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Ciclismo: Seixas punta la corsa di casa, sarà al Tour nel 2027",
-      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/16/seixas-punta-la-corsa-di-casa-sara-al-tour-nel-2027_587c9f7c-1e70-4ade-976d-312a0f560c9a.html",
-      "fonte": "ANSA Sport",
+      "titolo": "Bronson Hearn-Smith corre senza sforzo con gli occhiali da vista: la sua falcata è virale",
+      "link": "https://video.gazzetta.it/video-bronson-hearn-smith-corre-senza-sforzo-con-gli-occhiali-da-vista-e-virale/52f1c3d9-962d-4968-9da0-9e8c74fd2xlk",
+      "fonte": "Gazzetta — Atletica",
       "data_evento": "2026-12-16"
     },
     {
@@ -60,9 +60,9 @@
     {
       "sottocategoria": "Ginnastica",
       "tipo": "notizia",
-      "titolo": "Bonicelli lascia l'ospedale dopo 510 giorni: \"Sono pronto a ripartire\"",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ginnastica/2026/12/16-153339189/bonicelli_lascia_l_ospedale_dopo_510_giorni_sono_pronto_a_ripartire/",
-      "fonte": "Corriere dello Sport — Altri sport",
+      "titolo": "Bonicelli a casa 510 giorni dopo l'infortunio: 'Ora mi sento libero'",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/16/bonicelli-a-casa-510-giorni-dopo-linfortunio-ora-mi-sento-libero_c3b30d9d-4799-417b-a629-e75947299304.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-16"
     }
   ]
