@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-18",
+      "slug": "spielberg-80-anni-carriera-cinema",
+      "categoria": "Cultura",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-18",
       "slug": "smog-nuovi-limiti-polveri-sottili-dicembre-2026",
       "categoria": "Wellness",
       "evidenza": false,
