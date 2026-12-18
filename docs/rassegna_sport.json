@@ -1,21 +1,13 @@
 {
-  "generato": "2026-12-18T12:32:44.951194+00:00",
+  "generato": "2026-12-18T18:32:35.349516+00:00",
   "item": [
     {
-      "sottocategoria": "Mente e nicchia",
+      "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "L'anno d'oro delle bocce azzurre: tra raffa, pétanque e volo è una pioggia di medaglie",
-      "link": "https://www.gazzetta.it/bocce/17-12-2026/bocce-2026-d-oro-per-l-italia-tra-raffa-petanque-e-volo-pioggia-di-medaglie.shtml",
-      "fonte": "Gazzetta — Bocce",
-      "data_evento": "2026-12-17"
-    },
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Arrampicata sportiva: Beatrice Colli si ferma, costretta a un’operazione",
-      "link": "https://www.oasport.it/2026/12/arrampicata-sportiva-beatrice-colli-si-ferma-azzurra-costretta-a-unoperazione-alla-vigilia-del-2027/",
-      "fonte": "OA Sport — Arrampicata",
-      "data_evento": "2026-12-15"
+      "titolo": "Pallanuoto, World Cup: Setterosa fuori dalle finali. Ma la Russia è sub iudice",
+      "link": "https://www.gazzetta.it/Nuoto/18-12-2026/pallanuoto-world-cup-setterosa-fuori-dalle-finali-ma-la-russia-e-sub-iudice.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-18"
     },
     {
       "sottocategoria": "Ginnastica",
@@ -26,44 +18,52 @@
       "data_evento": "2026-12-17"
     },
     {
-      "sottocategoria": "Acqua",
-      "tipo": "notizia",
-      "titolo": "SSL Gold Cup 2026: verso il futuro, sulla scia della Spagna Campione del Mondo",
-      "link": "https://www.gazzetta.it/mare/storie/18-12-2026/ssl-gold-cup-2026-verso-il-futuro-con-la-spagna-campione-del-mondo/recap-delle-gare-le-favorite-italia-e-brasile-eliminate-ai-quarti.shtml",
-      "fonte": "Gazzetta — Vela e Nautica",
-      "data_evento": "2026-12-18"
-    },
-    {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Tennis: ancora problemi al gomito, Berrettini salta gli Australian Open",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/18/ancora-problemi-al-gomito-berrettini-salta-gli-australian-open_41e2836e-1724-4dbe-98a1-309971120799.html",
-      "fonte": "ANSA Sport",
+      "titolo": "Quanto hanno guadagnato i tennisti nel 2026? Tutte le cifre: in vetta c'è...",
+      "link": "https://www.gazzetta.it/Tennis/atp/slam/18-12-2026/quanto-hanno-guadagnato-tennisti-2026-classifica.shtml",
+      "fonte": "Gazzetta — Tennis",
       "data_evento": "2026-12-18"
     },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Taekwondo, niente medaglie per gli azzurrini nel day-3 degli Europei U21. Abderrahman Touiar fuori ai quarti",
-      "link": "https://www.oasport.it/2026/12/taekwondo-niente-medaglie-per-gli-azzurrini-nel-day-3-degli-europei-u21-abderrahman-touiar-fuori-ai-quarti/",
-      "fonte": "OA Sport — Taekwondo",
-      "data_evento": "2026-12-17"
+      "titolo": "Judo, prima giornata negativa per l’Italia al Master di Dushanbe. Scutto e Giuffrida fuori dalla top5",
+      "link": "https://www.oasport.it/2026/12/judo-prima-giornata-negativa-per-litalia-al-master-di-dushanbe-scutto-e-giuffrida-fuori-dalla-top5/",
+      "fonte": "OA Sport — Judo",
+      "data_evento": "2026-12-18"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "A1 femminile, scintille nella corsa al podio: Scandicci-Vallefoglia e Bergamo-Novara promettono spettacolo nella 15ma di A1",
-      "link": "https://www.oasport.it/2026/12/a1-femminile-scintille-nella-corsa-al-podio-scandicci-vallefoglia-e-bergamo-novara-promettono-spettacolo-nella-15ma-di-a1/",
-      "fonte": "OA Sport — Pallavolo",
+      "titolo": "Basket: le nazionali in campo a febbraio in Veneto, tre match per Europei e mondiali",
+      "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/18/basket-le-nazionali-in-campo-a-febbraio-in-veneto-tre-match-per-europei-e-mondiali_42a73bf6-4a3a-44e0-a6c1-6198dea5508e.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-18"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Battocletti regina d'Europa, Fugatti la celebra: \"È fonte di ispirazione per i giovani\"",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/atletica/2026/12/14-153298894/battocletti_regina_d_europa_fugatti_la_celebra_fonte_di_ispirazione_per_i_giovani/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-14"
+      "titolo": "Sofia Fiorini torna in gara da Campionessa d’Europa, Antonella Palmisano cambia distanza. E sulla marcia a Brisbane…",
+      "link": "https://www.oasport.it/2026/12/sofia-fiorini-torna-in-gara-da-campionessa-deuropa-antonella-palmisano-cambia-distanza-e-sulla-marcia-a-brisbane/",
+      "fonte": "OA Sport — Atletica",
+      "data_evento": "2026-12-18"
+    },
+    {
+      "sottocategoria": "Invernali",
+      "tipo": "notizia",
+      "titolo": "Sci:Coppa Europa, finlandese Pohjolainen vince slalom di Obereggen, delusione azzurra",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/18/scicoppa-europa-finlandese-pohjolainen-vince-slalom-di-obereggen-delusione-azzurra_44d2aff0-596e-40ae-922a-b1034ac5ec00.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-18"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Equitazione: Charlotte Dujardin profeta in patria. Doppietta nella World Cup di dressage a Londra",
+      "link": "https://www.oasport.it/2026/12/equitazione-charlotte-dujardin-profeta-in-patria-doppietta-nella-world-cup-di-dressage-a-londra/",
+      "fonte": "OA Sport — Equitazione",
+      "data_evento": "2026-12-18"
     }
   ]
 }
