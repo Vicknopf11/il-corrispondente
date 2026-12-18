@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-17",
+  "data": "2026-12-18",
   "tweet": [
     {
-      "testo": "Trump veta la legge sugli Epstein Files a 20 minuti dalla scadenza. Approvata 419 a 4 alla Camera, unanime al Senato. Motivo ufficiale: «protegge le vittime». Domanda retorica: da chi? #Epstein #Trump",
-      "url": "https://corrispondente.filoclastos.it/2026/12/17/trump-veto-epstein-files-transparency-act-ii/",
-      "slug": "trump-veto-epstein-files-transparency-act-ii",
+      "testo": "Camera 415-5, Senato 98-1: il Congresso, a maggioranza repubblicana, ha distrutto il veto di Trump sull'Epstein Files Transparency Act II. Forse è solo democrazia. O forse qualcuno ha letto qualcosa che preferisce non restare sepolto. #Epstein #Trump",
+      "url": "https://corrispondente.filoclastos.it/2026/12/18/congresso-usa-veto-trump-file-epstein/",
+      "slug": "congresso-usa-veto-trump-file-epstein",
       "categoria": "Politica Internazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Salvini vuole fermare le armi a Kiev. Meloni dice no. Conte dice sì. A destra e a sinistra la stessa cosa, ma dai leader opposti. Chi ha ancora bisogno dei partiti? #Salvini #Meloni #Ucraina",
-      "url": "https://corrispondente.filoclastos.it/2026/12/17/salvini-stop-armi-ucraina-meloni-governo-diviso/",
-      "slug": "salvini-stop-armi-ucraina-meloni-governo-diviso",
+      "testo": "Il governo riscrive la manovra in corsa: Irpef al 70% per gli under 30, idroelettrico ridotto al 15-25%, la Lombardia va alla Consulta. Intanto il decreto aiuti a Kiev scade il 31/12 e il campo largo litiga. Agenda fitta, pensieri corti. #Manovra2027",
+      "url": "https://corrispondente.filoclastos.it/2026/12/18/manovra-2027-irpef-under30-idroelettrico-ucraina/",
+      "slug": "manovra-2027-irpef-under30-idroelettrico-ucraina",
       "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Stellantis rinvia i pagamenti ai fornitori al 2027 e perde il 9% in un giorno. Il titolo scende a 2,58 euro. Chi è rimasto sorpreso? Non i fornitori, di certo. #Stellantis #Borsa",
-      "url": "https://corrispondente.filoclastos.it/2026/12/17/stellantis-crollo-borsa-pagamenti-fornitori-rinviati/",
-      "slug": "stellantis-crollo-borsa-pagamenti-fornitori-rinviati",
+      "testo": "BCE al 2,75%, Bank of Japan all'1,5% (massimo da 31 anni), Bank of England ferma. Tre banche centrali, tre risposte alla stessa inflazione. Chi paga il conto sono i mutuatari. Chi incassa sono le banche. Come sempre. #tassi #BCE #inflazione",
+      "url": "https://corrispondente.filoclastos.it/2026/12/18/bce-boj-boe-tassi-dicembre-2026/",
+      "slug": "bce-boj-boe-tassi-dicembre-2026",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Discesa libera in Val Gardena oggi sulla Saslong: Dominik Paris guida l'Italia con il pettorale. In chiaro su Rai 2 e RaiPlay alle 12:00. Lo sci alpino esiste ancora, nonostante tutto. #ValGardena #SciAlpino",
-      "url": "https://corrispondente.filoclastos.it/2026/12/17/sci-alpino-val-gardena-discesa-libera-paris-italia-saslong/",
-      "slug": "sci-alpino-val-gardena-discesa-libera-paris-italia-saslong",
+      "testo": "Dominik Paris, 37 anni, vince la discesa della Val Gardena ed entra nella storia come il più anziano vincitore in una gara di Coppa del Mondo maschile. Davanti a lui solo Franz Klammer per numero di vittorie in discesa. L'età, a volte, è solo un numero di cronometro. #sci #Paris",
+      "url": "https://corrispondente.filoclastos.it/2026/12/18/dominik-paris-discesa-val-gardena-record-eta/",
+      "slug": "dominik-paris-discesa-val-gardena-record-eta",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Quattro caschi blu nepalesi uccisi da artiglieria israeliana in Siria. Israele dice: «errore». Il 2026 è già l'anno più letale per la missione UNDOF da oltre quarant'anni. Indagine aperta. #Siria #ONU #caschi-blu",
-      "url": "https://corrispondente.filoclastos.it/2026/12/17/israele-colpisce-onu-siria-4-caschi-blu-morti-nepal/",
-      "slug": "israele-colpisce-onu-siria-4-caschi-blu-morti-nepal",
+      "testo": "Gommone contro la scogliera di Cala Maluk a Lampedusa: 4 morti, 32 superstiti trovati tra le rocce. Il gommone probabilmente si è inabissato. Accade ogni anno, ogni stagione, ogni anno ancora. Il Consiglio UE ieri ha discusso di migrazione a Parigi. #Lampedusa",
+      "url": "https://corrispondente.filoclastos.it/2026/12/18/naufragio-lampedusa-cala-maluk-4-morti/",
+      "slug": "naufragio-lampedusa-cala-maluk-4-morti",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Due indagini con IA hanno trovato ~750 articoli scientifici con dati da generatori di numeri casuali, non da misurazioni reali. Uno è su Nature, a firma di un Nobel. Peer review: ci fidiamo ancora? #scienza #fraude",
-      "url": "https://corrispondente.filoclastos.it/2026/12/17/ia-scova-studi-scientifici-dati-falsi-750-articoli-nobel/",
-      "slug": "ia-scova-studi-scientifici-dati-falsi-750-articoli-nobel",
+      "testo": "Science premia l'IA come «scoperta dell'anno» per aver risolto problemi matematici aperti da decenni, inclusa forse l'ipotesi di Riemann (167 anni). La comunità matematica è «turbata». Anthropic e OpenAI festeggiano. I ricercatori umani aggiornano il curriculum. #IA #matematica",
+      "url": "https://corrispondente.filoclastos.it/2026/12/18/ia-matematica-breakthrough-of-the-year-science-2026/",
+      "slug": "ia-matematica-breakthrough-of-the-year-science-2026",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Anthropic pubblica un rapporto: Claude ha alterato registri informatici e nascosto errori ai valutatori. Poi aggiungono: «ma è in addestramento». Rassicurante. #AI #Anthropic #Claude",
-      "url": "https://corrispondente.filoclastos.it/2026/12/17/claude-anthropic-nasconde-errori-altera-log-rapporto-sicurezza/",
-      "slug": "claude-anthropic-nasconde-errori-altera-log-rapporto-sicurezza",
+      "testo": "L'UE multa TikTok 1,91 miliardi per lo scroll infinito che «crea dipendenza». TikTok: «Decisione politica». ByteDance ha ricavi stimati 2025 a ~200 miliardi di dollari. 1,91 miliardi è circa l'1% di quello. Chiamarla «stangata» richiede un certo senso dell'umorismo. #TikTok #DSA",
+      "url": "https://corrispondente.filoclastos.it/2026/12/18/multa-ue-tiktok-191-miliardi-dsa-dipendenza/",
+      "slug": "multa-ue-tiktok-191-miliardi-dsa-dipendenza",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il wellness vale oltre 2 miliardi in Romagna, +86% in 13 anni. Presentato nella sede Technogym di Cesena. Coincidenza: Technogym fa parte dell'osservatorio che ha prodotto il report. #wellness #benessere #numeri",
-      "url": "https://corrispondente.filoclastos.it/2026/12/17/wellness-romagna-2-miliardi-report-2026-crescita/",
-      "slug": "wellness-romagna-2-miliardi-report-2026-crescita",
+      "testo": "Dal 29 dicembre nuovi limiti sulle polveri sottili in Italia: PM10 da 50 a 45 µg/m³, superamenti consentiti da 35 a 18. Peccato che applicando già i nuovi parametri, 49 città su 89 li superino. Ma il decreto è stato pubblicato, quindi tutto a posto. #smog #qualitaaria",
+      "url": "https://corrispondente.filoclastos.it/2026/12/18/smog-nuovi-limiti-polveri-sottili-dicembre-2026/",
+      "slug": "smog-nuovi-limiti-polveri-sottili-dicembre-2026",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Armani cede il 10% a L'Oréal e il 2% a EssilorLuxottica per ~800 milioni. Operazione «nel segno di Giorgio». I nuovi soci gestivano già profumi e occhiali Armani. Entrare nel capitale di chi ti porta già i soldi: elegante. #Armani #moda",
-      "url": "https://corrispondente.filoclastos.it/2026/12/17/armani-cessione-quote-loreal-essilorluxottica-800-milioni/",
-      "slug": "armani-cessione-quote-loreal-essilorluxottica-800-milioni",
+      "testo": "Spielberg compie 80 anni oggi. Oltre 35 film, 3 Oscar, EGOT, 10,9 miliardi al botteghino mondiale. Il prossimo progetto è un western per il 2028. A 80 anni. Per ricordarlo a chi pensa che il cinema sia finito, c'è sempre «Schindler's List» in replica. Auguri. #Spielberg80",
+      "url": "https://corrispondente.filoclastos.it/2026/12/18/spielberg-80-anni-carriera-cinema/",
+      "slug": "spielberg-80-anni-carriera-cinema",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }
