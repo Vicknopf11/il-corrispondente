@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-18",
+      "slug": "ia-matematica-breakthrough-of-the-year-science-2026",
+      "categoria": "Scienza",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-18",
       "slug": "naufragio-lampedusa-cala-maluk-4-morti",
       "categoria": "Cronaca",
       "evidenza": false,
