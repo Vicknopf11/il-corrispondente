@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-18",
+      "slug": "multa-ue-tiktok-191-miliardi-dsa-dipendenza",
+      "categoria": "AI",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-18",
       "slug": "ia-matematica-breakthrough-of-the-year-science-2026",
       "categoria": "Scienza",
       "evidenza": false,
