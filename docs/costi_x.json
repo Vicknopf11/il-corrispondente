@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-18",
+      "slug": "congresso-usa-veto-trump-file-epstein",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-17",
       "slug": "armani-cessione-quote-loreal-essilorluxottica-800-milioni",
       "categoria": "Cultura",
