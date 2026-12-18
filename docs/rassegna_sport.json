@@ -1,6 +1,22 @@
 {
-  "generato": "2026-12-18T06:32:27.081700+00:00",
+  "generato": "2026-12-18T12:32:44.951194+00:00",
   "item": [
+    {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "L'anno d'oro delle bocce azzurre: tra raffa, pétanque e volo è una pioggia di medaglie",
+      "link": "https://www.gazzetta.it/bocce/17-12-2026/bocce-2026-d-oro-per-l-italia-tra-raffa-petanque-e-volo-pioggia-di-medaglie.shtml",
+      "fonte": "Gazzetta — Bocce",
+      "data_evento": "2026-12-17"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Arrampicata sportiva: Beatrice Colli si ferma, costretta a un’operazione",
+      "link": "https://www.oasport.it/2026/12/arrampicata-sportiva-beatrice-colli-si-ferma-azzurra-costretta-a-unoperazione-alla-vigilia-del-2027/",
+      "fonte": "OA Sport — Arrampicata",
+      "data_evento": "2026-12-15"
+    },
     {
       "sottocategoria": "Ginnastica",
       "tipo": "notizia",
@@ -12,18 +28,18 @@
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Pallanuoto, Posillipo sconfitto in Ungheria ed eliminato in EuroCup. La RN Savona si congeda con un successo",
-      "link": "https://www.oasport.it/2026/12/euro-cup-posillipo-sconfitto-ed-eliminato-in-ungheria-la-rn-savona-si-congeda-con-un-successo/",
-      "fonte": "OA Sport — Pallanuoto",
-      "data_evento": "2026-12-17"
+      "titolo": "SSL Gold Cup 2026: verso il futuro, sulla scia della Spagna Campione del Mondo",
+      "link": "https://www.gazzetta.it/mare/storie/18-12-2026/ssl-gold-cup-2026-verso-il-futuro-con-la-spagna-campione-del-mondo/recap-delle-gare-le-favorite-italia-e-brasile-eliminate-ai-quarti.shtml",
+      "fonte": "Gazzetta — Vela e Nautica",
+      "data_evento": "2026-12-18"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Murray: \"Con Djokovic stavamo studiando come battere Sinner e Alcaraz. Ma che fatica andare a correre con lui...\"",
-      "link": "https://www.gazzetta.it/Tennis/17-12-2026/murray-e-i-5-mesi-da-allenatore-di-djokovic-le-parole-al-podcast-di-roddick.shtml",
-      "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-17"
+      "titolo": "Tennis: ancora problemi al gomito, Berrettini salta gli Australian Open",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/18/ancora-problemi-al-gomito-berrettini-salta-gli-australian-open_41e2836e-1724-4dbe-98a1-309971120799.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-18"
     },
     {
       "sottocategoria": "Combattimento",
@@ -36,34 +52,18 @@
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Rientra Brown, Philadelphia torna al successo. Toronto nei guai: Leonard si opera",
-      "link": "https://www.gazzetta.it/Nba/storie/18-12-2026/nba-risultati-leonard-philadelphia-atlanta/lo-stop-di-leonard.shtml",
-      "fonte": "Gazzetta — Basket",
+      "titolo": "A1 femminile, scintille nella corsa al podio: Scandicci-Vallefoglia e Bergamo-Novara promettono spettacolo nella 15ma di A1",
+      "link": "https://www.oasport.it/2026/12/a1-femminile-scintille-nella-corsa-al-podio-scandicci-vallefoglia-e-bergamo-novara-promettono-spettacolo-nella-15ma-di-a1/",
+      "fonte": "OA Sport — Pallavolo",
       "data_evento": "2026-12-18"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Nadia Battocletti correrà il Campaccio, svelate le avversarie per la Classica dell’Epifania",
-      "link": "https://www.oasport.it/2026/12/nadia-battocletti-correra-il-campaccio-svelate-le-avversarie-per-la-classica-dellepifania/",
-      "fonte": "OA Sport — Atletica",
-      "data_evento": "2026-12-17"
-    },
-    {
-      "sottocategoria": "Invernali",
-      "tipo": "notizia",
-      "titolo": "Snowboard: fratelli Coratti sul podio a Carezza, Jasmin seconda e Edwin terzo",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/17/snowboard-fratelli-coratti-sul-podio-a-carezza-jasmin-seconda-e-edwin-terzo_f80f1dea-bd9a-4d3d-901b-4ee2d67f9aab.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-17"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Pochettino sulle orme di Alex Ferguson: dopo lo United, una scuderia di galoppo tutta sua",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/15-153326242/mauricio_pochettino_sulle_orme_di_alex_ferguson_dopo_lo_united_una_scuderia_di_galoppo_tutta_sua/",
+      "titolo": "Battocletti regina d'Europa, Fugatti la celebra: \"È fonte di ispirazione per i giovani\"",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/atletica/2026/12/14-153298894/battocletti_regina_d_europa_fugatti_la_celebra_fonte_di_ispirazione_per_i_giovani/",
       "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-15"
+      "data_evento": "2026-12-14"
     }
   ]
 }
