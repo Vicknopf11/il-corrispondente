@@ -194,7 +194,33 @@ def costruisci_pagina(post: dict, data_str: str, anno: str, mese: str, giorno: s
     nuovo_formato = isinstance(post.get("fatti"), list)
     meta_html = f'<div class="post-data">{esc(data_leggibile)}</div>'
     lettura_html = f'<div class="post-testo">{esc(testo)}</div>'
-    fatti_html = incerto_html = generato_html = correlati_html = ""
+    fatti_html = incerto_html = generato_html = correlati_html = stato_html = ""
+    # Stato del procedimento (dal 18/12/2026): in cima alla pagina, prima di
+    # tutto il resto, per le notizie su indagini e processi.
+    stati = [v for v in (post.get("stato_giudiziario") or [])
+             if isinstance(v, dict) and v.get("soggetto") and v.get("stato")]
+    if stati:
+        righe = []
+        for v in stati:
+            url = str(v.get("url") or "")
+            fonte = (f' <a class="fonte-link" href="{esc(url)}" target="_blank" rel="noopener">'
+                     f'{esc(v.get("fonte") or "fonte")} &#8599;</a>'
+                     if url.startswith(("http://", "https://")) else "")
+            dettaglio = f' — {esc(v["dettaglio"])}' if v.get("dettaglio") else ""
+            sentenza = ""
+            if v.get("estremi_sentenza"):
+                url_s = str(v.get("url_sentenza") or "")
+                link_s = (f' <a class="fonte-link" href="{esc(url_s)}" target="_blank" rel="noopener">'
+                          f'leggi la sentenza &#8599;</a>' if url_s.startswith("https://") else "")
+                sentenza = (f'<span class="estremi-sentenza">Sentenza: {esc(v["estremi_sentenza"])}'
+                            f'{link_s}</span>')
+            righe.append(f'<li><strong>{esc(v["soggetto"])}</strong>: '
+                         f'<span class="stato-giud">{esc(v["stato"])}</span>{dettaglio}{fonte}{sentenza}</li>')
+        stato_html = f"""<section class="blocco stato-procedimento">
+      <h2>Stato del procedimento</h2>
+      <ul>{"".join(righe)}</ul>
+      <p class="nota-blocco">Indagato non vuol dire colpevole. Una condanna definitiva resta valida finché una revisione non la revoca.</p>
+    </section>"""
     if nuovo_formato:
         fatti = [f for f in post.get("fatti") if isinstance(f, dict) and f.get("testo")]
         incerto = [t for t in (post.get("incerto") or []) if isinstance(t, str) and t.strip()]
@@ -519,6 +545,11 @@ def costruisci_pagina(post: dict, data_str: str, anno: str, mese: str, giorno: s
     .fonte-link:hover {{ color: var(--accento); }}
     .blocco.lettura h2 {{ color: var(--accento); margin-bottom: 0.2rem; }}
     .blocco.incerto {{ background: #eae3d5; padding: 1rem 1.3rem; }}
+    .blocco.stato-procedimento {{ border-left: 4px solid #c0392b; background: #fbf8f2; padding: 0.9rem 1.2rem; }}
+    .blocco.stato-procedimento ul {{ padding-left: 1.1rem; margin: 0.4rem 0; }}
+    .blocco.stato-procedimento li {{ margin-bottom: 0.4rem; line-height: 1.5; }}
+    .estremi-sentenza {{ display: block; font-size: 0.9em; color: #555; margin-top: 0.15rem; }}
+    .stato-giud {{ text-transform: uppercase; font-size: 0.82em; letter-spacing: 0.04em; font-weight: 600; }}
     .blocco.incerto ul {{ padding-left: 1.1rem; }}
     .blocco.incerto li {{ margin-bottom: 0.4rem; line-height: 1.5; }}
     .blocco.generato {{ border: 1px solid #1a1a1a; padding: 1rem 1.3rem; font-family: Arial, sans-serif; font-size: 0.88rem; line-height: 1.6; color: #333; }}
@@ -568,6 +599,7 @@ def costruisci_pagina(post: dict, data_str: str, anno: str, mese: str, giorno: s
     <div class="categoria-label {cat_slug}">{esc(cat)}</div>
     <h1 class="post-titolo">{esc(titolo)}</h1>
     {meta_html}
+    {stato_html}
     {fatti_html}
     {lettura_html}
     {editoriale_html}
@@ -914,7 +946,8 @@ def main():
                 # si ricostruisce la pagina senza i campi nuovi e si segnala nel log.
                 print(f"  ⚠ Pagina '{slug}': formato nuovo non riuscito ({type(e).__name__}: {e}) "
                       f"— uso il formato semplice")
-                semplice = {k: v for k, v in post.items() if k not in ("fatti", "incerto")}
+                semplice = {k: v for k, v in post.items()
+                            if k not in ("fatti", "incerto", "stato_giudiziario")}
                 html = costruisci_pagina(semplice, data_str, anno, mese, giorno, og_image_url=og_url)
             with open(path, "w", encoding="utf-8") as f:
                 f.write(html)

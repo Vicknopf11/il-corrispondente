@@ -90,6 +90,34 @@ MECCANISMI_PER_SEZIONE = {
 }
 
 
+# Stati ammessi nel campo "stato_giudiziario": elenco chiuso, deciso dal codice.
+STATI_GIUDIZIARI = [
+    "indagato", "rinviato a giudizio", "a processo",
+    "condannato in primo grado", "condannato in appello", "condanna definitiva",
+    "assolto in primo grado", "assolto in appello", "assoluzione definitiva",
+    "archiviazione", "prescrizione",
+    "revisione richiesta", "revisione ammessa", "revisione respinta", "revisione accolta",
+]
+MAX_STATI_GIUDIZIARI = 3
+# Siti da cui si accetta il link al testo integrale di una sentenza: fonti
+# ufficiali e riviste giuridiche. Elenco deciso dal codice, non dal modello.
+SITI_SENTENZE = (
+    "cortedicassazione.it", "italgiure.giustizia.it", "giustizia.it",
+    "cortecostituzionale.it", "giurisprudenzapenale.com", "sistemapenale.it",
+    "questionegiustizia.it",
+)
+
+
+def sito_sentenze_ammesso(url: str) -> bool:
+    from urllib.parse import urlparse
+    try:
+        host = (urlparse(url).hostname or "").lower()
+    except ValueError:
+        return False
+    return url.startswith("https://") and any(
+        host == d or host.endswith("." + d) for d in SITI_SENTENZE)
+
+
 def normalizza_meccanismo(nome) -> str:
     """«Il falso equilibrio» -> «falso equilibrio»; «villan» -> «villain»."""
     if not isinstance(nome, str):
@@ -330,6 +358,47 @@ si applica. Il punto 6 qui significa: numeri di vittime, cause, responsabilità
 accertate — mai approssimati o arrotondati per rendere un argomento più forte.
 Un dato incerto va segnalato come tale, non sostituito con una cifra plausibile.
 
+VICENDE GIUDIZIARIE (vale in TUTTE le sezioni, non solo in Cronaca)
+Il Corrispondente IA non fa true crime: niente suspense, niente serie, niente
+morbosità. Quando una notizia riguarda un'indagine o un processo:
+- Lo STATO DEL PROCEDIMENTO viene prima di tutto, con la sua fonte: per ogni
+  persona coinvolta, a che punto è (indagata, a processo, condannata in primo
+  grado, in appello, in via definitiva, assolta, archiviata...). Va nel campo
+  "stato_giudiziario" e va detto in chiaro anche nel testo, nelle prime righe.
+  Se la notizia riguarda un caso già chiuso da una sentenza definitiva, la
+  sentenza definitiva va sempre ricordata, anche quando la notizia del giorno
+  parla d'altro (nuove indagini, periti, investigatori).
+- Una condanna definitiva resta valida finché non viene revocata. L'unica via
+  per rimetterla in discussione è la revisione (artt. 629 e seguenti del codice
+  di procedura penale): si chiede alla Corte d'appello individuata dall'art. 11
+  (non quella del processo originale), solo nei casi previsti dalla legge, per
+  esempio prove nuove che da sole o con quelle già valutate dimostrino che il
+  condannato va prosciolto. La Corte decide prima se la richiesta è ammissibile;
+  solo se lo è si apre il giudizio di revisione, che può confermare la condanna
+  o revocarla. Quando la notizia tocca una revisione, spiega in una frase a che
+  fase si è e cosa manca. Una nuova indagine su un'altra persona, da sola, non
+  cambia la sentenza definitiva.
+- Quando esiste una sentenza (di qualunque grado), indicane gli estremi nel
+  campo "estremi_sentenza": corte, sezione se c'è, numero e anno, o almeno corte
+  e data (es. «Corte di Cassazione, sez. V penale, sentenza n. …/2015»). Se la
+  ricerca trova il testo integrale della sentenza su un sito ufficiale o su una
+  rivista giuridica, mettine l'indirizzo in "url_sentenza"; altrimenti lascialo
+  vuoto: un indirizzo inventato è un errore grave.
+- Presunzione di innocenza: indagato non vuol dire colpevole, e un indagato non
+  è mai «il vero colpevole» né «il possibile autore» finché non c'è una sentenza.
+- Distingui sempre tre cose: ciò che è accertato da una sentenza, ciò che è
+  un atto d'indagine o un'ipotesi della procura, ciò che è un'ipotesi dei media.
+  Se circola una ricostruzione o un sospetto, dì chiaramente se i fatti noti la
+  sostengono, la smentiscono o non bastano a dirlo. Non aggiungere ipotesi tue.
+- Niente formule da serie: «il caso che non finisce mai», «la verità ancora
+  mobile», «il giallo si infittisce», colpi di scena, conti alla rovescia.
+  Niente dettagli sul corpo della vittima, sulle ferite, sulla scena del crimine.
+- Un nuovo articolo su un caso già seguito ha senso solo se c'è un atto
+  formale che cambia lo stato del procedimento (una sentenza, un rinvio a
+  giudizio, un'archiviazione, una decisione sulla revisione). Iscrizioni nel
+  registro degli indagati di figure secondarie, interrogatori, indiscrezioni e
+  consulenze di parte non bastano: in quel caso scegli un'altra notizia.
+
 SCIENZA — registro: curioso ma diffidente dell'hype mediatico attorno a una
 scoperta: la domanda di fondo è chi finanzia la ricerca e chi guadagna dal
 clamore attorno a un risultato preliminare presentato come rivoluzionario.
@@ -475,6 +544,22 @@ def valida_edizione(edizione: dict) -> dict:
                 puliti.append(n)
         p["meccanismi"] = puliti[:2]
 
+        # Stato giudiziario: solo voci complete e con uno stato dell'elenco.
+        stati = []
+        for v in (p.get("stato_giudiziario") if isinstance(p.get("stato_giudiziario"), list) else []):
+            if not isinstance(v, dict):
+                continue
+            stato = str(v.get("stato") or "").strip().lower()
+            if stato in STATI_GIUDIZIARI and str(v.get("soggetto") or "").strip():
+                url_sentenza = str(v.get("url_sentenza") or "").strip()
+                stati.append({"soggetto": str(v["soggetto"]).strip(), "stato": stato,
+                              "dettaglio": str(v.get("dettaglio") or "").strip(),
+                              "fonte": str(v.get("fonte") or "").strip(),
+                              "url": str(v.get("url") or "").strip(),
+                              "estremi_sentenza": str(v.get("estremi_sentenza") or "").strip()[:160],
+                              "url_sentenza": url_sentenza if sito_sentenze_ammesso(url_sentenza) else ""})
+        p["stato_giudiziario"] = stati[:MAX_STATI_GIUDIZIARI]
+
         # Redattore assegnato dal codice in base alla categoria — mai dal
         # modello. Byline interna, non pubblicata come tale sul sito.
         info = REDATTORI.get(p.get("categoria"))
@@ -603,6 +688,13 @@ Per ogni notizia compila anche questi due campi, in registro neutro e senza iron
 - "incerto": da 0 a 2 stringhe su ciò che NON è noto o non è confermato (esiti
   futuri, notizie riportate al condizionale). Array vuoto se non c'è nulla di
   rilevante.
+- "stato_giudiziario": solo se la notizia riguarda un'indagine o un processo
+  (altrimenti array vuoto). Da 1 a 3 voci, una per persona o procedimento, con
+  "soggetto" (chi), "stato" (ESATTAMENTE uno tra: {stati_giudiziari}),
+  "dettaglio" (una frase neutra: quale corte, quando, cosa manca), la fonte con
+  il suo indirizzo come per i fatti e, se c'è una sentenza, "estremi_sentenza" e
+  "url_sentenza" (vuoto se il testo integrale non è stato trovato). Vedi
+  VICENDE GIUDIZIARIE.
 - "meccanismi": da 0 a 2 nomi, scritti esattamente come nella lista dei
   MECCANISMI ANALITICI e solo tra quelli disponibili per la sezione. Array vuoto
   se nessun meccanismo è davvero riconoscibile. I nomi vanno solo qui, mai nei testi.
@@ -633,6 +725,9 @@ Formato esatto:
         {{"testo": "un fatto verificabile in una frase", "fonte": "nome testata", "url": "https://..."}}
       ],
       "incerto": ["ciò che non è ancora noto o confermato"],
+      "stato_giudiziario": [
+        {{"soggetto": "chi", "stato": "condanna definitiva", "dettaglio": "una frase neutra", "fonte": "nome testata", "url": "https://...", "estremi_sentenza": "corte, sezione, numero e anno", "url_sentenza": ""}}
+      ],
       "meccanismi": [],
       "editoriale": false,
       "prospettive": [
@@ -646,7 +741,11 @@ Formato esatto:
 I campi "editoriale", "prospettive" e "implicazioni" vanno presenti (anche se
 vuoti/false) su ogni post, ma popolati con contenuto reale solo sulla notizia in
 evidenza (vedi sezione SVOLTA EDITORIALE più sopra) — una per edizione. I campi
-"fatti", "incerto" e "meccanismi" vanno presenti su ogni post."""
+"fatti", "incerto", "stato_giudiziario" e "meccanismi" vanno presenti su ogni post."""
+# L'elenco degli stati entra nel testo qui, una volta sola: chi chiama .format()
+# (genera.py e genera_prompt_html.py) non deve passarlo.
+PROMPT_UTENTE_TEMPLATE = PROMPT_UTENTE_TEMPLATE.replace(
+    "{stati_giudiziari}", ", ".join(f"«{s}»" for s in STATI_GIUDIZIARI))
 
 
 def estrai_json(testo: str) -> str:
@@ -925,7 +1024,7 @@ def raccogli_url_ricerca(response) -> set:
 def verifica_fatti(edizione: dict, ammessi: set) -> dict:
     """Tiene solo i fatti il cui indirizzo è tra quelli restituiti dalla ricerca.
     Un fatto senza fonte verificata non entra nella sezione dei fatti."""
-    proposti = scartati = 0
+    proposti = scartati = stati_scartati = 0
     for p in edizione.get("post", []):
         buoni = []
         for f in p.get("fatti", []):
@@ -936,7 +1035,17 @@ def verifica_fatti(edizione: dict, ammessi: set) -> dict:
                 scartati += 1
         p["fatti"] = buoni
         p["fatti_verificati"] = len(buoni) > 0
-    return {"fatti_proposti": proposti, "fatti_scartati": scartati}
+        # Lo stato del procedimento è un fatto: stessa regola della fonte.
+        stati = p.get("stato_giudiziario") or []
+        tenuti = [v for v in stati if normalizza_url(v.get("url")) in ammessi]
+        for v in tenuti:
+            # Il link alla sentenza resta solo se la ricerca l'ha davvero trovato.
+            if v.get("url_sentenza") and normalizza_url(v["url_sentenza"]) not in ammessi:
+                v["url_sentenza"] = ""
+        stati_scartati += len(stati) - len(tenuti)
+        p["stato_giudiziario"] = tenuti
+    return {"fatti_proposti": proposti, "fatti_scartati": scartati,
+            "stati_giudiziari_scartati": stati_scartati}
 
 
 def _testi_dell_edizione(edizione: dict):
