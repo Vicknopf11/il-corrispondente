@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-18T18:32:35.349516+00:00",
+  "generato": "2026-12-19T06:32:49.958412+00:00",
   "item": [
     {
       "sottocategoria": "Acqua",
@@ -28,26 +28,26 @@
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Judo, prima giornata negativa per l’Italia al Master di Dushanbe. Scutto e Giuffrida fuori dalla top5",
-      "link": "https://www.oasport.it/2026/12/judo-prima-giornata-negativa-per-litalia-al-master-di-dushanbe-scutto-e-giuffrida-fuori-dalla-top5/",
-      "fonte": "OA Sport — Judo",
-      "data_evento": "2026-12-18"
+      "titolo": "Francesco De Rosa difende il titolo europeo dei pesi supergallo: Cherragi ko al 2° round!",
+      "link": "https://www.oasport.it/2026/12/boxe-francesco-de-rosa-difende-il-titolo-europeo-dei-pesi-supergallo-cherragi-ko/",
+      "fonte": "OA Sport — Boxe",
+      "data_evento": "2026-12-19"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Basket: le nazionali in campo a febbraio in Veneto, tre match per Europei e mondiali",
-      "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/18/basket-le-nazionali-in-campo-a-febbraio-in-veneto-tre-match-per-europei-e-mondiali_42a73bf6-4a3a-44e0-a6c1-6198dea5508e.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-18"
+      "titolo": "LIVE Zebre-Benetton Treviso, United Rugby Championship in DIRETTA: va in scena il derby italiano",
+      "link": "https://www.oasport.it/2026/12/live-zebre-benetton-treviso-united-rugby-championship-in-diretta-va-in-scena-il-derby-italiano/",
+      "fonte": "OA Sport — Rugby",
+      "data_evento": "2026-12-19"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Sofia Fiorini torna in gara da Campionessa d’Europa, Antonella Palmisano cambia distanza. E sulla marcia a Brisbane…",
-      "link": "https://www.oasport.it/2026/12/sofia-fiorini-torna-in-gara-da-campionessa-deuropa-antonella-palmisano-cambia-distanza-e-sulla-marcia-a-brisbane/",
-      "fonte": "OA Sport — Atletica",
-      "data_evento": "2026-12-18"
+      "titolo": "LIVE Ciclocross, Coppa del Mondo Anversa 2026 in DIRETTA: primo duello stagionale tra Van der Poel e Van Aert!",
+      "link": "https://www.oasport.it/2026/12/live-ciclocross-coppa-del-mondo-anversa-2026-in-diretta-duello-tra-van-der-poel-e-van-aert/",
+      "fonte": "OA Sport — Ciclocross",
+      "data_evento": "2026-12-19"
     },
     {
       "sottocategoria": "Invernali",
@@ -60,10 +60,10 @@
     {
       "sottocategoria": "Equitazione e ippica",
       "tipo": "notizia",
-      "titolo": "Equitazione: Charlotte Dujardin profeta in patria. Doppietta nella World Cup di dressage a Londra",
-      "link": "https://www.oasport.it/2026/12/equitazione-charlotte-dujardin-profeta-in-patria-doppietta-nella-world-cup-di-dressage-a-londra/",
-      "fonte": "OA Sport — Equitazione",
-      "data_evento": "2026-12-18"
+      "titolo": "Pochettino sulle orme di Alex Ferguson: dopo lo United, una scuderia di galoppo tutta sua",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/15-153326242/mauricio_pochettino_sulle_orme_di_alex_ferguson_dopo_lo_united_una_scuderia_di_galoppo_tutta_sua/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-15"
     }
   ]
 }
