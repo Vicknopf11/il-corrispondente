@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-19",
+      "slug": "trump-truppe-corea-sud-deficit-commerciale",
+      "categoria": "Politica Internazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
       "data": "2026-12-18",
       "slug": "spielberg-80-anni-carriera-cinema",
       "categoria": "Cultura",
