@@ -1,22 +1,6 @@
 {
-  "generato": "2026-12-19T12:32:43.838251+00:00",
+  "generato": "2026-12-19T18:32:50.717582+00:00",
   "item": [
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "L'anno d'oro delle bocce azzurre: tra raffa, pétanque e volo è una pioggia di medaglie",
-      "link": "https://www.gazzetta.it/bocce/17-12-2026/bocce-2026-d-oro-per-l-italia-tra-raffa-petanque-e-volo-pioggia-di-medaglie.shtml",
-      "fonte": "Gazzetta — Bocce",
-      "data_evento": "2026-12-17"
-    },
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Arrampicata sportiva: Beatrice Colli si ferma, costretta a un’operazione",
-      "link": "https://www.oasport.it/2026/12/arrampicata-sportiva-beatrice-colli-si-ferma-azzurra-costretta-a-unoperazione-alla-vigilia-del-2027/",
-      "fonte": "OA Sport — Arrampicata",
-      "data_evento": "2026-12-15"
-    },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
@@ -29,42 +13,58 @@
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "\"Non rappresenta niente\", \"Se sto male cancello\": Pellegrini-Ceccon a cena insieme dopo le polemiche di due anni fa",
-      "link": "https://www.gazzetta.it/Nuoto/19-12-2026/ceccon-pellegrini-cena-polemiche.shtml",
+      "titolo": "World Cup pallanuoto: il Setterosa saluta battendo l'Ungheria ai rigori",
+      "link": "https://www.gazzetta.it/Nuoto/19-12-2026/world-cup-di-pallanuoto-il-setterosa-saluta-battendo-l-ungheria-ai-rigori.shtml",
       "fonte": "Gazzetta — Nuoto e Pallanuoto",
       "data_evento": "2026-12-19"
     },
     {
       "sottocategoria": "Ginnastica",
       "tipo": "notizia",
-      "titolo": "Bonicelli lascia l'ospedale dopo 510 giorni: \"Sono pronto a ripartire\"",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ginnastica/2026/12/16-153339189/bonicelli_lascia_l_ospedale_dopo_510_giorni_sono_pronto_a_ripartire/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-16"
+      "titolo": "Francesca Cupisti è la nuova DT delle Farfalle: inizia una nuova era, supervisionerà tutta la ginnastica ritmica",
+      "link": "https://www.oasport.it/2026/12/francesca-cupisti-e-la-nuova-dt-delle-farfalle-inizia-una-nuova-era-supervisionera-tutta-la-ginnastica-ritmica/",
+      "fonte": "OA Sport — Ginnastica",
+      "data_evento": "2026-12-19"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Squash, trionfo per l’Egitto ai Mondiali a squadre",
-      "link": "https://www.oasport.it/2026/12/squash-trionfo-per-legitto-ai-mondiali-a-squadre/",
-      "fonte": "OA Sport — Squash",
+      "titolo": "Sinner, chi si rivede. Jannik tifoso a San Siro, e finalmente è senza stampelle",
+      "link": "https://www.gazzetta.it/Tennis/ATP/19-12-2026/sinner-a-san-siro-senza-stampelle.shtml",
+      "fonte": "Gazzetta — Tennis",
       "data_evento": "2026-12-19"
     },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Francesco De Rosa difende il titolo europeo dei pesi supergallo: Cherragi ko al 2° round!",
-      "link": "https://www.oasport.it/2026/12/boxe-francesco-de-rosa-difende-il-titolo-europeo-dei-pesi-supergallo-cherragi-ko/",
-      "fonte": "OA Sport — Boxe",
+      "titolo": "Judo, Irene Pedrotti sfiora l’impresa e ottiene un buon piazzamento al Master di Dushanbe",
+      "link": "https://www.oasport.it/2026/12/judo-irene-pedrotti-sfiora-limpresa-e-ottiene-un-buon-piazzamento-al-master-di-dushanbe/",
+      "fonte": "OA Sport — Judo",
       "data_evento": "2026-12-19"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Basket: le nazionali in campo a febbraio in Veneto, tre match per Europei e mondiali",
-      "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/18/basket-le-nazionali-in-campo-a-febbraio-in-veneto-tre-match-per-europei-e-mondiali_42a73bf6-4a3a-44e0-a6c1-6198dea5508e.html",
+      "titolo": "Rugby, vittorie esterne per Rovigo e Valorugby nella settima giornata della Serie A élite",
+      "link": "https://www.oasport.it/2026/12/rugby-vittorie-esterne-per-rovigo-e-valorugby-nella-settima-giornata-della-serie-a-elite/",
+      "fonte": "OA Sport — Rugby",
+      "data_evento": "2026-12-19"
+    },
+    {
+      "sottocategoria": "Atletica",
+      "tipo": "notizia",
+      "titolo": "'Giro d'Onore 2026', il ciclismo celebra i suoi campioni",
+      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/19/giro-donore-2026-il-ciclismo-celebra-i-suoi-campioni_31a6e74a-0e4f-43ab-b7fe-4bd2ade90501.html",
       "fonte": "ANSA Sport",
-      "data_evento": "2026-12-18"
+      "data_evento": "2026-12-19"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Napoli, quattro corone d’inverno nei gran premi di fine anno",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/19-153399876/napoli_quattro_corone_dinverno_nei_gran_premi_di_fine_anno/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-19"
     }
   ]
 }
