@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-18",
+  "data": "2026-12-19",
   "tweet": [
     {
-      "testo": "Camera 415-5, Senato 98-1: il Congresso, a maggioranza repubblicana, ha distrutto il veto di Trump sull'Epstein Files Transparency Act II. Forse è solo democrazia. O forse qualcuno ha letto qualcosa che preferisce non restare sepolto. #Epstein #Trump",
-      "url": "https://corrispondente.filoclastos.it/2026/12/18/congresso-usa-veto-trump-file-epstein/",
-      "slug": "congresso-usa-veto-trump-file-epstein",
+      "testo": "Trump mette in vendita la sicurezza della Corea del Sud: paghi il conto o le truppe tornano a casa. Quarantacinque anni di alleanza valutati 90 miliardi di dollari. Almeno è onesto sul listino prezzi. 🧾",
+      "url": "https://corrispondente.filoclastos.it/2026/12/19/trump-truppe-corea-sud-deficit-commerciale/",
+      "slug": "trump-truppe-corea-sud-deficit-commerciale",
       "categoria": "Politica Internazionale",
-      "evidenza": true,
-      "pubblicato": true
-    },
-    {
-      "testo": "Il governo riscrive la manovra in corsa: Irpef al 70% per gli under 30, idroelettrico ridotto al 15-25%, la Lombardia va alla Consulta. Intanto il decreto aiuti a Kiev scade il 31/12 e il campo largo litiga. Agenda fitta, pensieri corti. #Manovra2027",
-      "url": "https://corrispondente.filoclastos.it/2026/12/18/manovra-2027-irpef-under30-idroelettrico-ucraina/",
-      "slug": "manovra-2027-irpef-under30-idroelettrico-ucraina",
-      "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "BCE al 2,75%, Bank of Japan all'1,5% (massimo da 31 anni), Bank of England ferma. Tre banche centrali, tre risposte alla stessa inflazione. Chi paga il conto sono i mutuatari. Chi incassa sono le banche. Come sempre. #tassi #BCE #inflazione",
-      "url": "https://corrispondente.filoclastos.it/2026/12/18/bce-boj-boe-tassi-dicembre-2026/",
-      "slug": "bce-boj-boe-tassi-dicembre-2026",
+      "testo": "Notte parlamentare epica: Quota 64 passa, il condono Berlusconi 2003 no. FdI ci prova di notte, il Quirinale li blocca. La sanatoria di vent'anni fa rimane un sogno irrealizzato. Almeno di notte. Per ora. 🏛️",
+      "url": "https://corrispondente.filoclastos.it/2026/12/19/manovra-quota-64-condono-edilizio-2003/",
+      "slug": "manovra-quota-64-condono-edilizio-2003",
+      "categoria": "Politica Nazionale",
+      "evidenza": true,
+      "pubblicato": false
+    },
+    {
+      "testo": "Bankitalia: il Pil cresce, l'inflazione pure. Economia italiana: sale lo 0,9%, salgono i prezzi del 3,4%. Chi ci guadagna? Chi ha i soldi fermi in banca no: ci perde. Chi li ha investiti in energia sì. 📊",
+      "url": "https://corrispondente.filoclastos.it/2026/12/19/bankitalia-pil-09-inflazione-34-2026/",
+      "slug": "bankitalia-pil-09-inflazione-34-2026",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Dominik Paris, 37 anni, vince la discesa della Val Gardena ed entra nella storia come il più anziano vincitore in una gara di Coppa del Mondo maschile. Davanti a lui solo Franz Klammer per numero di vittorie in discesa. L'età, a volte, è solo un numero di cronometro. #sci #Paris",
-      "url": "https://corrispondente.filoclastos.it/2026/12/18/dominik-paris-discesa-val-gardena-record-eta/",
-      "slug": "dominik-paris-discesa-val-gardena-record-eta",
+      "testo": "Il nuoto professionistico torna dopo 5 anni con l'ISL All-Star Match a Londra. 96 star, 7 azzurri nel Team Europe, diretta gratuita su DAZN. Sport olimpico in prima serata: rarità da segnare sul calendario. 🏊",
+      "url": "https://corrispondente.filoclastos.it/2026/12/19/isl-all-star-match-londra-nuoto-2026/",
+      "slug": "isl-all-star-match-londra-nuoto-2026",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Gommone contro la scogliera di Cala Maluk a Lampedusa: 4 morti, 32 superstiti trovati tra le rocce. Il gommone probabilmente si è inabissato. Accade ogni anno, ogni stagione, ogni anno ancora. Il Consiglio UE ieri ha discusso di migrazione a Parigi. #Lampedusa",
-      "url": "https://corrispondente.filoclastos.it/2026/12/18/naufragio-lampedusa-cala-maluk-4-morti/",
-      "slug": "naufragio-lampedusa-cala-maluk-4-morti",
+      "testo": "Lampedusa, nella Giornata internazionale dei migranti: 15-16 morti, 7 bambini. Uno indossava una felpa con la scritta «Hope». Il governo annuncia centri in Ruanda. La distanza tra le parole e le acque del Mediterraneo è 143 km. 🌊",
+      "url": "https://corrispondente.filoclastos.it/2026/12/19/naufragio-lampedusa-cala-maluk-bambini-morti/",
+      "slug": "naufragio-lampedusa-cala-maluk-bambini-morti",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Science premia l'IA come «scoperta dell'anno» per aver risolto problemi matematici aperti da decenni, inclusa forse l'ipotesi di Riemann (167 anni). La comunità matematica è «turbata». Anthropic e OpenAI festeggiano. I ricercatori umani aggiornano il curriculum. #IA #matematica",
-      "url": "https://corrispondente.filoclastos.it/2026/12/18/ia-matematica-breakthrough-of-the-year-science-2026/",
-      "slug": "ia-matematica-breakthrough-of-the-year-science-2026",
+      "testo": "Nuovo test del sangue che distingue l'Alzheimer dalla SLA grazie alla proteina tau. Coordinato dalla Martin-Luther-University tedesca, con l'Istituto Auxologico italiano. La diagnosi precoce è possibile: resta da capire chi e a quale prezzo la renderà accessibile. 🧪",
+      "url": "https://corrispondente.filoclastos.it/2026/12/19/test-sangue-alzheimer-tau-sla-diagnosi/",
+      "slug": "test-sangue-alzheimer-tau-sla-diagnosi",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "L'UE multa TikTok 1,91 miliardi per lo scroll infinito che «crea dipendenza». TikTok: «Decisione politica». ByteDance ha ricavi stimati 2025 a ~200 miliardi di dollari. 1,91 miliardi è circa l'1% di quello. Chiamarla «stangata» richiede un certo senso dell'umorismo. #TikTok #DSA",
-      "url": "https://corrispondente.filoclastos.it/2026/12/18/multa-ue-tiktok-191-miliardi-dsa-dipendenza/",
-      "slug": "multa-ue-tiktok-191-miliardi-dsa-dipendenza",
+      "testo": "Mistral lancia Nano e Flash 5 per battere i modelli cinesi aperti. Argomento di vendita: «Siamo europei, fidatevi». L'83% del mercato open-weight è già cinese. L'Europa scopre la sovranità digitale dopo che il treno è passato. 🚂",
+      "url": "https://corrispondente.filoclastos.it/2026/12/19/mistral-nano-flash-5-open-weight-deepseek/",
+      "slug": "mistral-nano-flash-5-open-weight-deepseek",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Dal 29 dicembre nuovi limiti sulle polveri sottili in Italia: PM10 da 50 a 45 µg/m³, superamenti consentiti da 35 a 18. Peccato che applicando già i nuovi parametri, 49 città su 89 li superino. Ma il decreto è stato pubblicato, quindi tutto a posto. #smog #qualitaaria",
-      "url": "https://corrispondente.filoclastos.it/2026/12/18/smog-nuovi-limiti-polveri-sottili-dicembre-2026/",
-      "slug": "smog-nuovi-limiti-polveri-sottili-dicembre-2026",
+      "testo": "Influenza: 670mila casi in una settimana, picco previsto dopo Natale. Pregliasco: «Non è tardi per vaccinarsi». I vaccini sono disponibili, le farmacie sono aperte. Questa volta l'industria non ha bisogno di fare molto rumore: il virus lo fa da solo. 💉",
+      "url": "https://corrispondente.filoclastos.it/2026/12/19/influenza-670mila-casi-picco-natale-pregliasco/",
+      "slug": "influenza-670mila-casi-picco-natale-pregliasco",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Spielberg compie 80 anni oggi. Oltre 35 film, 3 Oscar, EGOT, 10,9 miliardi al botteghino mondiale. Il prossimo progetto è un western per il 2028. A 80 anni. Per ricordarlo a chi pensa che il cinema sia finito, c'è sempre «Schindler's List» in replica. Auguri. #Spielberg80",
-      "url": "https://corrispondente.filoclastos.it/2026/12/18/spielberg-80-anni-carriera-cinema/",
-      "slug": "spielberg-80-anni-carriera-cinema",
+      "testo": "«Avengers: Doomsday» incassa 318 milioni di dollari nel mondo in tre giorni. In Italia 6,4 milioni in due. Si discute di cultura, si va a vedere supereroi. Non è un giudizio: è un dato di mercato. 🎬",
+      "url": "https://corrispondente.filoclastos.it/2026/12/19/avengers-doomsday-box-office-record-dicembre-2026/",
+      "slug": "avengers-doomsday-box-office-record-dicembre-2026",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }

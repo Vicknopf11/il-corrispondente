@@ -1,6 +1,485 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-19",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Trump lega il ritiro delle truppe dalla Corea del Sud al deficit commerciale da 90 miliardi",
+          "slug": "trump-truppe-corea-sud-deficit-commerciale",
+          "tag": [
+            "usa",
+            "corea-del-sud",
+            "trump",
+            "commercio"
+          ],
+          "evidenza": false,
+          "fonte": "Reuters / Internazionale",
+          "cerca_url": "https://www.google.com/search?q=Trump+truppe+Corea+del+Sud+deficit+commerciale+dicembre+2026",
+          "post_x": "Trump mette in vendita la sicurezza della Corea del Sud: paghi il conto o le truppe tornano a casa. Quarantacinque anni di alleanza valutati 90 miliardi di dollari. Almeno è onesto sul listino prezzi. 🧾",
+          "post_sito": "Durante l'incontro a Mar-a-Lago con il presidente sudcoreano Lee Jae Myung, Donald Trump ha legato il futuro dei circa 28.500 soldati americani in Corea del Sud alla questione commerciale, citando un deficit di 90 miliardi di dollari. Nessuno si chiede però chi guadagna dalla presenza militare Usa in Asia orientale: i contractor della difesa americani, che vendono a Seul sistemi missilistici, aerei ed equipaggiamenti per miliardi ogni anno. L'alleanza militare non è mai stata solo un ombrello di sicurezza: è anche un mercato captive garantito. Il contesto che si dimentica: in base all'accordo vigente, la Corea del Sud paga già 1,52 trilioni di won (circa 1,1 miliardi di dollari) l'anno per il mantenimento delle truppe. Trump ha citato 45.000 soldati, numero che secondo Korea Herald sovrastima l'effettiva presenza di circa 28.500 unità. La vera partita non è militare: è commerciale e domestica, con un presidente americano che usa la sicurezza regionale come leva negoziale prima delle elezioni di midterm.",
+          "fatti": [
+            {
+              "testo": "Trump ha citato un deficit commerciale Usa-Corea del Sud di 90 miliardi di dollari durante l'incontro con Lee Jae Myung a Mar-a-Lago il 18 dicembre 2026.",
+              "fonte": "Reuters / Internazionale",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more"
+            },
+            {
+              "testo": "In base all'accordo di ripartizione dei costi, la Corea del Sud versa quest'anno 1,52 trilioni di won (circa 1,1 miliardi di dollari) per il mantenimento delle truppe statunitensi.",
+              "fonte": "Reuters / Internazionale",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more"
+            },
+            {
+              "testo": "Il Korea Herald ha riportato un deficit merci Usa-Corea del Sud di 81,7 miliardi di dollari nei primi dieci mesi dell'anno, cifra differente da quella citata da Trump.",
+              "fonte": "The Boston Report",
+              "url": "https://thebostonreport.com/2026/12/18/trump-lee-summit-troops-trade-deficit-south-korea/"
+            },
+            {
+              "testo": "Trump ha dichiarato che gli Usa hanno 45.000 truppe in Corea del Sud, numero che secondo Korea Herald sovrastima l'effettiva presenza di circa 28.500 unità.",
+              "fonte": "The Boston Report",
+              "url": "https://thebostonreport.com/2026/12/18/trump-lee-summit-troops-trade-deficit-south-korea/"
+            }
+          ],
+          "incerto": [
+            "Non è chiaro se le pressioni di Trump porteranno a nuovi negoziati formali sul costo della presenza militare o sul commercio bilaterale."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Manovra: via libera a Quota 64, salta il blitz sul condono edilizio del 2003",
+          "slug": "manovra-quota-64-condono-edilizio-2003",
+          "tag": [
+            "manovra",
+            "pensioni",
+            "condono",
+            "parlamento"
+          ],
+          "evidenza": true,
+          "fonte": "ANSA",
+          "cerca_url": "https://www.google.com/search?q=manovra+Quota+64+condono+edilizio+2003+Camera+dicembre+2026",
+          "post_x": "Notte parlamentare epica: Quota 64 passa, il condono Berlusconi 2003 no. FdI ci prova di notte, il Quirinale li blocca. La sanatoria di vent'anni fa rimane un sogno irrealizzato. Almeno di notte. Per ora. 🏛️",
+          "post_sito": "Nella notte tra il 18 e il 19 dicembre, la commissione Bilancio della Camera ha approvato l'emendamento su Quota 64 — pensionamento sperimentale da maggio 2027 — mentre FdI ha tentato di riaprire il condono edilizio del 2003, introdotto dal governo Berlusconi. Il blitz, targato primo firmatario Vietri, si è arenato dopo i rilievi del Colle e le proteste dell'opposizione: è rimasto solo il silenzio-assenso sulle pratiche già presentate. Nello stesso pacchetto notturno, è caduta anche la norma che avrebbe limitato gli acquisti di intelligenza artificiale da Paesi extraeuropei da parte della Pubblica Amministrazione: maggioranza e opposizione si sono accordate per rimuoverla, non volendo tagliare fuori le grandi piattaforme americane. Chi ci guadagna dal condono rimasto nel cassetto? I proprietari di immobili abusivi in attesa di regolarizzazione da vent'anni. Chi guadagna dalla norma AI caduta? Le big tech americane, che restano libere di rifornire la PA senza vincoli di sovranità digitale.",
+          "fatti": [
+            {
+              "testo": "La commissione Bilancio della Camera ha approvato nella notte del 19 dicembre l'emendamento su Quota 64, con pensionamento sperimentale da maggio 2027.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html"
+            },
+            {
+              "testo": "FdI, con un emendamento a prima firma Vietri, ha tentato di riaprire il condono edilizio del 2003 ma ha ritirato la proposta dopo i rilievi del Quirinale e le proteste delle opposizioni.",
+              "fonte": "Il Messaggero / La Stampa (citati da Il Meridiano)",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/29536-la-rassegna-stampa-del-meridiano-sabato-19-dicembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070002.html"
+            },
+            {
+              "testo": "È caduta la stretta sugli acquisti di intelligenza artificiale e servizi cloud da Paesi extra-europei da parte della PA, su richiesta congiunta di parlamentari di maggioranza e opposizione.",
+              "fonte": "Il Sole 24 Ore",
+              "url": "https://ilsole24ore.com/art/manovra-ultime-notizie-salta-stretta-acquisti-intelligenza-artificiale-pa-AJm6X8pC"
+            },
+            {
+              "testo": "La commissione ha approvato anche la modifica alla exit tax: la soglia passa da 800mila euro di patrimonio finanziario a 2 milioni di plusvalenze latenti per chi trasferisce la residenza fiscale all'estero.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_2bd9cfa4-1480-413e-935b-30de069886ad.html"
+            },
+            {
+              "testo": "Il testo della manovra è atteso in Aula alla Camera domenica 20 dicembre alle 16.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html"
+            }
+          ],
+          "incerto": [
+            "Non è confermato se il testo approderà in Aula nei tempi previsti né se ulteriori emendamenti verranno presentati prima del voto finale."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "mandante invisibile"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione della maggioranza",
+              "testo": "Il governo presenta Quota 64 come una misura di flessibilità previdenziale che dà risposte concrete ai lavoratori prossimi alla pensione. Il ritiro dell'emendamento sul condono edilizio viene letto come una risposta responsabile alle sollecitazioni istituzionali, non come una sconfitta politica. La norma sulla exit tax, alzando la soglia, è presentata come un bilanciamento tra contrasto all'elusione fiscale e competitività del sistema-Paese."
+            },
+            {
+              "etichetta": "Le opposizioni",
+              "testo": "Il Partito Democratico e il Movimento 5 Stelle denunciano il tentativo notturno di riaprire il condono del 2003 come emblematico di un metodo di governo che aggira il dibattito parlamentare aperto. Criticano inoltre la caduta della norma sugli acquisti AI della PA come una resa alle multinazionali tecnologiche americane, che mantengono così un accesso privilegiato ai contratti pubblici."
+            },
+            {
+              "etichetta": "Il nodo dei conti",
+              "testo": "La Banca d'Italia ha pubblicato il 18 dicembre proiezioni che indicano una crescita del Pil dello 0,9% nel 2026 e dello 0,7% nel 2027, con un'inflazione rivista al rialzo al 3,4%. In questo contesto, Quota 64 e altre misure previdenziali di flessibilità aggiungono spesa nel medio periodo. Il tema della sostenibilità dei conti pubblici resta sullo sfondo delle trattative notturne."
+            },
+            {
+              "etichetta": "La questione della sovranità digitale",
+              "testo": "La rimozione della norma che limitava gli acquisti AI da Paesi extra-europei da parte della PA riapre il dibattito sulla dipendenza tecnologica dell'amministrazione pubblica italiana. L'emendamento era stato presentato dai relatori come una misura di sicurezza; la sua caduta, decisa con voti trasversali, segnala la difficoltà politica di regolamentare il mercato AI senza escludere i principali fornitori americani."
+            }
+          ],
+          "implicazioni": "Se la manovra viene approvata nei tempi previsti, Quota 64 diventerà operativa da maggio 2027 in via sperimentale. Il silenzio-assenso sulle pratiche di condono già presentate produrrà effetti su un numero non ancora quantificato di domande pendenti. La mancata limitazione agli acquisti AI della PA lascia aperta la questione della dipendenza digitale degli enti pubblici da fornitori extraeuropei, che potrebbe essere affrontata con norme successive o con il recepimento dell'AI Act europeo.",
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Bankitalia: Pil italiano +0,9% nel 2026, ma inflazione al 3,4% pesa su famiglie e mutui",
+          "slug": "bankitalia-pil-09-inflazione-34-2026",
+          "tag": [
+            "bankitalia",
+            "pil",
+            "inflazione",
+            "economia-italiana"
+          ],
+          "evidenza": false,
+          "fonte": "Sarno Notizie / Il Politico Web",
+          "cerca_url": "https://www.google.com/search?q=Banca+Italia+Pil+0.9+inflazione+3.4+dicembre+2026",
+          "post_x": "Bankitalia: il Pil cresce, l'inflazione pure. Economia italiana: sale lo 0,9%, salgono i prezzi del 3,4%. Chi ci guadagna? Chi ha i soldi fermi in banca no: ci perde. Chi li ha investiti in energia sì. 📊",
+          "post_sito": "La Banca d'Italia ha pubblicato il 18 dicembre le sue proiezioni macroeconomiche: il Pil cresce dello 0,9% nel 2026, dello 0,7% nel 2027, con l'inflazione rivista al rialzo al 3,4% nella media 2026. Il numero che scompare dal titolo dei giornali è che la crescita è trainata dalle esportazioni, mentre i consumi interni restano deboli — ovvero le famiglie spendono meno di quanto producono le aziende che vendono fuori. L'inflazione al 3,4% è spinta dai rincari dell'energia: le società energetiche e i distributori, quindi, incassano i guadagni reali di una crescita che gli stipendi degli italiani rincorrono senza raggiungerla. I consumi, precisa Bankitalia, saranno più deboli nel 2027: il salario reale resta indietro rispetto all'inflazione.",
+          "fatti": [
+            {
+              "testo": "La Banca d'Italia ha pubblicato il 18 dicembre 2026 proiezioni che indicano una crescita del Pil dello 0,9% nel 2026, dello 0,7% nel 2027, dello 0,9% nel 2028 e dello 0,8% nel 2029.",
+              "fonte": "Sarno Notizie",
+              "url": "https://sarnonotizie.it/rassegna-stampa-19-dicembre-2026"
+            },
+            {
+              "testo": "L'inflazione è stata rivista al rialzo al 3,4% nella media del 2026, con i rincari dell'energia indicati come fattore principale.",
+              "fonte": "Sarno Notizie",
+              "url": "https://sarnonotizie.it/rassegna-stampa-19-dicembre-2026"
+            },
+            {
+              "testo": "Le esportazioni sostengono la crescita mentre i consumi interni e la domanda interna restano compressi dai tassi più elevati.",
+              "fonte": "Sarno Notizie",
+              "url": "https://sarnonotizie.it/rassegna-stampa-19-dicembre-2026"
+            }
+          ],
+          "incerto": [
+            "Non è ancora noto se la crescita del Pil nel 2026 verrà confermata dai dati definitivi Istat di fine anno."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "ISL All-Star Match a Londra: il nuoto professionistico torna dopo cinque anni con sette azzurri in vasca",
+          "slug": "isl-all-star-match-londra-nuoto-2026",
+          "tag": [
+            "nuoto",
+            "isl",
+            "internazionale",
+            "azzurri"
+          ],
+          "evidenza": false,
+          "fonte": "nuoto.com / OA Sport",
+          "cerca_url": "https://www.google.com/search?q=ISL+All-Star+Match+Londra+19+dicembre+2026+nuoto",
+          "post_x": "Il nuoto professionistico torna dopo 5 anni con l'ISL All-Star Match a Londra. 96 star, 7 azzurri nel Team Europe, diretta gratuita su DAZN. Sport olimpico in prima serata: rarità da segnare sul calendario. 🏊",
+          "post_sito": "Oggi sabato 19 dicembre, al London Aquatics Centre — teatro delle Olimpiadi 2012 — si disputa l'ISL All-Star Match, il primo evento ufficiale dell'International Swimming League dal 2021: a cinque anni dall'ultima edizione, il circuito professionistico del nuoto rilancia con 96 atleti in quattro selezioni continentali e 41 gare in due ore. Sette azzurri nel Team Europe, delegazione nazionale più folta: tra loro Alberto Razzetti (bronzo nei 200 e 400 misti ai Mondiali di Pechino), Nicolò Martinenghi, Simone Stefanì e Silvia Di Pietro, argento nella staffetta 4×100 mista mixed con record europeo. L'evento è disponibile in diretta gratuita su DAZN — dettaglio che segnala un investimento sulla visibilità più che sul paywall. La corazzata da battere è il Team USA, che ai Mondiali di Pechino ha conquistato 22 ori su 45 e firmato 20 dei 32 record del mondo. Vale la pena chiedersi se il rilancio della ISL abbia trovato un modello economico sostenibile dopo il fallimento del 2022: il montepremi è descritto come «da record», ma la struttura societaria e i finanziatori restano poco trasparenti.",
+          "fatti": [
+            {
+              "testo": "L'ISL All-Star Match si disputa il 19 dicembre 2026 al London Aquatics Centre di Londra, a cinque anni dall'ultima edizione del circuito risalente al 2021.",
+              "fonte": "nuoto.com",
+              "url": "https://www.nuoto.com/articolo/notizie/isl-al-via-oggi-lall-star-match-di-londra-diretta-raisport/"
+            },
+            {
+              "testo": "L'evento è trasmesso in diretta gratuita su DAZN, con 96 atleti suddivisi in quattro selezioni e 41 gare in programma.",
+              "fonte": "nuotounostiledivita.it",
+              "url": "https://nuotounostiledivita.it/news/isl/all-star-match/"
+            },
+            {
+              "testo": "Sette azzurri partecipano nel Team Europe, tra cui Alberto Razzetti (bronzo nei 200 e 400 misti ai Mondiali di Pechino), Nicolò Martinenghi, Simone Stefanì e Silvia Di Pietro.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/nuoto-fari-puntati-sullisl-all-star-match-tanti-azzurri-al-via-in-un-parterre-de-rois-a-londra/"
+            },
+            {
+              "testo": "Il Team USA ai Mondiali in vasca corta di Pechino ha conquistato 22 ori su 45 e firmato 20 dei 32 record mondiali stabiliti nella rassegna.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/nuoto-fari-puntati-sullisl-all-star-match-tanti-azzurri-al-via-in-un-parterre-de-rois-a-londra/"
+            }
+          ],
+          "incerto": [
+            "Non sono ancora disponibili i risultati dell'evento, in programma dalle 18:00 italiane del 19 dicembre."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Naufragio a Lampedusa: 15-16 morti tra cui 7 bambini, gommone partito dalla Libia si schianta sugli scogli di Cala Maluk",
+          "slug": "naufragio-lampedusa-cala-maluk-bambini-morti",
+          "tag": [
+            "migranti",
+            "lampedusa",
+            "naufragio",
+            "mediterraneo"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / Open Online / Adnkronos",
+          "cerca_url": "https://www.google.com/search?q=naufragio+Lampedusa+Cala+Maluk+bambini+morti+dicembre+2026",
+          "post_x": "Lampedusa, nella Giornata internazionale dei migranti: 15-16 morti, 7 bambini. Uno indossava una felpa con la scritta «Hope». Il governo annuncia centri in Ruanda. La distanza tra le parole e le acque del Mediterraneo è 143 km. 🌊",
+          "post_sito": "Nella notte tra il 17 e il 18 dicembre, un gommone partito da Zuwara in Libia con circa 49 persone a bordo — originarie di Etiopia, Ghana, Nigeria, Sudan e Somalia — si è schiantato sugli scogli di Cala Maluk a Lampedusa. Il bilancio è di almeno 15-16 morti, tra cui 7 bambini tra i 5 e i 10 anni e 8 donne. Nessun minore a bordo è sopravvissuto, secondo Sea-Watch. I 32 superstiti sono stati tratti in salvo dalla Guardia Costiera. La tragedia è avvenuta nella Giornata internazionale dei migranti, stabilita dall'ONU. La Procura di Agrigento ha aperto un'indagine per naufragio colposo. Il sistema che ha reso possibile questo esito — l'assenza di canali legali di ingresso, i finanziamenti ai governi di transito che non impediscono le partenze, le politiche di esternalizzazione della frontiera — scompare dal dibattito non appena si nomina un colpevole comodo: il trafficante. Chi ha pagato il viaggio lo ha fatto tra i 700 e i 6.000 euro a persona, secondo TGCom24.",
+          "fatti": [
+            {
+              "testo": "Un gommone partito dalla Libia con circa 49 persone a bordo si è schiantato nella notte tra il 17 e il 18 dicembre sugli scogli di Cala Maluk a Lampedusa: almeno 15 morti, tra cui 7 bambini tra i 5 e i 10 anni e 8 donne.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti"
+            },
+            {
+              "testo": "Sea-Watch ha dichiarato che tutti i minori a bordo risultano morti o dispersi; i 32 superstiti erano tutti adulti.",
+              "fonte": "Open Online",
+              "url": "https://www.open.online/2026/12/18/lampedusa-strage-bambini-naufragio-gommone/"
+            },
+            {
+              "testo": "La Procura di Agrigento ha aperto un'indagine per naufragio colposo.",
+              "fonte": "TGCom24",
+              "url": "https://www.tgcom24.mediaset.it/cronaca/naufragio-lampedusa-migranti_120255571-202602k.shtml"
+            },
+            {
+              "testo": "I migranti a bordo provenivano da cinque Paesi africani e avevano pagato tra i 700 e i 6.000 euro a testa per il viaggio.",
+              "fonte": "TGCom24",
+              "url": "https://www.tgcom24.mediaset.it/cronaca/naufragio-lampedusa-migranti_120255571-202602k.shtml"
+            },
+            {
+              "testo": "Il ministro dell'Interno Piantedosi si è recato sull'isola il 19 dicembre; il governo ha indicato nei trafficanti il bersaglio da colpire e ha spinto per centri in Ruanda e nuovi poteri per Frontex.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/cronaca/naufragio-lampedusa-oggi-piantedosi-isola_6haBbW69Q8djNmI3WIxlYF"
+            }
+          ],
+          "incerto": [
+            "Il numero definitivo delle vittime è ancora provvisorio: alcune fonti indicano 15, altre 16 morti; le ricerche dei dispersi erano ancora in corso al momento della pubblicazione."
+          ],
+          "stato_giudiziario": [
+            {
+              "soggetto": "Procedimento per naufragio colposo (Procura di Agrigento)",
+              "stato": "indagato",
+              "dettaglio": "La Procura di Agrigento ha aperto un fascicolo per naufragio colposo; il pm Giovanni di Leo avrebbe delegato le verifiche sulla dinamica per il 21 dicembre.",
+              "fonte": "TGCom24",
+              "url": "https://www.tgcom24.mediaset.it/cronaca/naufragio-lampedusa-migranti_120255571-202602k.shtml",
+              "estremi_sentenza": "",
+              "url_sentenza": ""
+            }
+          ],
+          "meccanismi": [
+            "responsabilità diffusa",
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Nuovo test del sangue per l'Alzheimer: distingue la malattia dalla SLA grazie alla proteina tau fosforilata",
+          "slug": "test-sangue-alzheimer-tau-sla-diagnosi",
+          "tag": [
+            "alzheimer",
+            "diagnosi",
+            "ricerca",
+            "neurologia"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA Salute",
+          "cerca_url": "https://www.google.com/search?q=Alzheimer+test+sangue+tau+fosforilata+SLA+diagnosi+dicembre+2026",
+          "post_x": "Nuovo test del sangue che distingue l'Alzheimer dalla SLA grazie alla proteina tau. Coordinato dalla Martin-Luther-University tedesca, con l'Istituto Auxologico italiano. La diagnosi precoce è possibile: resta da capire chi e a quale prezzo la renderà accessibile. 🧪",
+          "post_sito": "Una ricerca internazionale coordinata dalla Martin-Luther-University di Halle-Wittenberg e con la partecipazione dell'Istituto Auxologico Italiano ha identificato un test del sangue capace di distinguere la malattia di Alzheimer da altre malattie neurodegenerative come la SLA, misurando la proteina tau fosforilata (p-tau217). Il test isola nel siero la sola proteina Tau di origine cerebrale, eliminando l'interferenza della sostanza rilasciata dai muscoli — limite dei test precedenti. La notizia arriva pochi mesi dopo l'approvazione da parte della FDA statunitense, nell'agosto 2026, di un test Roche basato sulla stessa proteina. Vale la pena chiedersi chi finanzia la corsa ai biomarcatori dell'Alzheimer: il mercato globale della diagnostica delle demenze vale decine di miliardi, e ogni nuovo test brevettato apre una finestra di profitto. La ricerca è pubblicata su riviste scientifiche peer-reviewed, e va trattata con la serietà che merita: resta da capire se e quando questi strumenti saranno accessibili nei sistemi sanitari pubblici europei, o se rimarranno confinati alla medicina privata.",
+          "fatti": [
+            {
+              "testo": "Una ricerca coordinata dalla Martin-Luther-University di Halle-Wittenberg, con partecipazione dell'Istituto Auxologico Italiano, ha sviluppato un test del sangue per distinguere l'Alzheimer dalla SLA tramite la misurazione della proteina tau fosforilata (p-tau)217.",
+              "fonte": "ANSA Salute",
+              "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/alzheimer-diagnosi-piu-affidabile-grazie-a-nuovo-test-del-sangue_ff96521e-e333-42e8-9f41-e0fbb4c3faf7.html"
+            },
+            {
+              "testo": "Il nuovo test consente di isolare nel siero la sola proteina Tau di origine cerebrale, eliminando l'effetto confondente della sostanza rilasciata dai muscoli.",
+              "fonte": "ANSA Salute",
+              "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/alzheimer-diagnosi-piu-affidabile-grazie-a-nuovo-test-del-sangue_ff96521e-e333-42e8-9f41-e0fbb4c3faf7.html"
+            },
+            {
+              "testo": "La FDA statunitense aveva approvato nell'agosto 2026 un test di Roche che utilizza la stessa proteina p-tau217 come marcatore per le placche amiloidi nel cervello.",
+              "fonte": "ANSA Salute",
+              "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/08/25/fda-usa-approva-lesame-del-sangue-a-conferma-della-diagnosi-di-alzheimer_7551e584-dd93-4e85-901b-608dfc5d708e.html"
+            }
+          ],
+          "incerto": [
+            "Non è noto quando e se il test sarà disponibile nei sistemi sanitari pubblici europei, né a quale costo."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Mistral lancia Nano e Flash 5: i modelli aperti europei per sfidare DeepSeek e Kimi cinesi",
+          "slug": "mistral-nano-flash-5-open-weight-deepseek",
+          "tag": [
+            "mistral",
+            "ai",
+            "open-source",
+            "europa"
+          ],
+          "evidenza": false,
+          "fonte": "mistral.ai / TechCrunch / notizie.ai",
+          "cerca_url": "https://www.google.com/search?q=Mistral+Nano+Flash+5+open+weight+DeepSeek+dicembre+2026",
+          "post_x": "Mistral lancia Nano e Flash 5 per battere i modelli cinesi aperti. Argomento di vendita: «Siamo europei, fidatevi». L'83% del mercato open-weight è già cinese. L'Europa scopre la sovranità digitale dopo che il treno è passato. 🚂",
+          "post_sito": "Il 17 dicembre 2026, la startup francese Mistral AI ha rilasciato in preview due nuovi modelli a pesi aperti — Mistral 5 Nano (95 miliardi di parametri, gira su una singola GPU H100) e Mistral 5 Flash (422 miliardi di parametri, sviluppato in collaborazione con Nvidia nel quadro della Nemotron Coalition — con l'obiettivo dichiarato di convincere le imprese occidentali ad abbandonare i modelli cinesi. Il problema: secondo i dati di OpenRouter, nell'83% dei casi chi usa modelli aperti nel 2026 sceglie già prodotti cinesi come DeepSeek, Moonshot o Z.ai. Mistral, con una valutazione salita a 21 miliardi di euro e il supporto di Samsung (3 miliardi di euro di investimento) e Microsoft, non è una startup povera: ma il gap con i colossi americani e cinesi resta imponente. La narrativa della «sovranità digitale europea» fa comodo sia a Mistral — che vende un'alternativa — sia ai governi europei che cercano un campione nazionale dell'AI da mostrare ai cittadini. Chi guadagna davvero dipende da quanto queste parole si tradurranno in contratti pubblici europei.",
+          "fatti": [
+            {
+              "testo": "Mistral AI ha rilasciato il 17 dicembre 2026 i modelli a pesi aperti Mistral 5 Nano (95,2 miliardi di parametri) e Mistral 5 Flash (422 miliardi di parametri), sviluppati con Nvidia attraverso la Nemotron Coalition.",
+              "fonte": "mistral.ai",
+              "url": "https://mistral.ai/news/mistral-5/"
+            },
+            {
+              "testo": "Secondo i dati di OpenRouter, nell'83% dei casi il consumo di modelli AI open-weight nel 2026 è andato a prodotti cinesi come DeepSeek, Moonshot e Z.ai.",
+              "fonte": "notizie.ai",
+              "url": "https://www.notizie.ai/mistral-sfida-il-predominio-cinese-nei-modelli-aperti/"
+            },
+            {
+              "testo": "Mistral ha raggiunto nel 2026 una valutazione complessiva di 21 miliardi di euro; a settembre Samsung Electronics ha acquisito una quota per 3 miliardi di euro.",
+              "fonte": "Wikipedia (Mistral AI)",
+              "url": "https://en.wikipedia.org/wiki/Mistral_AI"
+            },
+            {
+              "testo": "Flash 5, con 422 miliardi di parametri, è dichiarato alla pari con DeepSeek V4.1 Flash; Nano gira su una singola GPU Nvidia H100 e rivaleggia con Claude Haiku 5.5 di Anthropic.",
+              "fonte": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+            }
+          ],
+          "incerto": [
+            "Entrambi i modelli sono ancora in preview e distribuiti con licenza proprietaria Mistral Ecosystem Open-Weight 5, non con licenza Apache 2.0 standard: le restrizioni precise non sono ancora del tutto chiare."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "coro compatto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Influenza: 670mila casi in una settimana, Pregliasco avverte — picco dopo Natale, possibile il milione settimanale",
+          "slug": "influenza-670mila-casi-picco-natale-pregliasco",
+          "tag": [
+            "influenza",
+            "epidemia",
+            "vaccini",
+            "inverno"
+          ],
+          "evidenza": false,
+          "fonte": "MilanoToday / Adnkronos",
+          "cerca_url": "https://www.google.com/search?q=influenza+Italia+Pregliasco+milione+casi+picco+Natale+dicembre+2026",
+          "post_x": "Influenza: 670mila casi in una settimana, picco previsto dopo Natale. Pregliasco: «Non è tardi per vaccinarsi». I vaccini sono disponibili, le farmacie sono aperte. Questa volta l'industria non ha bisogno di fare molto rumore: il virus lo fa da solo. 💉",
+          "post_sito": "Il bollettino RespiVirNet dell'Istituto Superiore di Sanità del 18 dicembre registra circa 670mila infezioni respiratorie acute in una settimana, con un totale di 4,7 milioni dall'inizio della stagione. Fabrizio Pregliasco, direttore della Scuola di specializzazione in Igiene e medicina preventiva della Statale di Milano, stima che si potrebbero raggiungere 800-900mila casi settimanali con possibile superamento del milione negli scenari più severi, e prevede il picco dopo le feste natalizie. L'impatto complessivo della stagione, sommando influenza, Covid e sovrainfezioni batteriche, potrebbe tradursi in 8mila-10mila decessi diretti e indiretti, concentrati per oltre l'85% nella popolazione anziana. Il dato da tenere a mente: l'incidenza attuale è inferiore allo stesso periodo del 2025 (11,7 casi per mille abitanti contro 15,2), segno di una curva più ritardata. Il mercato dei vaccini influenzali è dominato da pochi grandi produttori farmaceutici — l'allarme influenzale ha sempre un effetto positivo sulle loro vendite di fine stagione, anche quando i dati epidemiologici non giustificano il tono catastrofista. In questo caso, tuttavia, il rischio per le persone anziane e fragili è reale e documentato.",
+          "fatti": [
+            {
+              "testo": "Il bollettino RespiVirNet dell'ISS relativo alla settimana 7-13 dicembre registra circa 670mila infezioni respiratorie acute in una settimana e 4,7 milioni dall'inizio della stagione.",
+              "fonte": "MilanoToday",
+              "url": "https://www.milanotoday.it/salute/diffusione-influenza-natale-2026.html"
+            },
+            {
+              "testo": "Fabrizio Pregliasco stima che in Italia si potrebbero registrare tra 12 e 14 milioni di casi di sindromi respiratorie acute nell'intera stagione invernale 2026-2027.",
+              "fonte": "Adnkronos / canaledieci.it",
+              "url": "https://canaledieci.it/2026/12/19/influenza-pregliasco-virus-accelerano-arriveremo-al-milione-di-casi-settimanali-il-picco-dopo-natale/"
+            },
+            {
+              "testo": "L'incidenza attuale è inferiore allo stesso periodo del 2025: 11,7 casi per mille abitanti contro 15,2.",
+              "fonte": "MilanoToday",
+              "url": "https://www.milanotoday.it/salute/diffusione-influenza-natale-2026.html"
+            },
+            {
+              "testo": "L'impatto complessivo dei virus invernali potrebbe tradursi in 8mila-10mila decessi diretti e indiretti, concentrati per oltre l'85% nella popolazione anziana.",
+              "fonte": "canaledieci.it",
+              "url": "https://canaledieci.it/2026/12/19/influenza-pregliasco-virus-accelerano-arriveremo-al-milione-di-casi-settimanali-il-picco-dopo-natale/"
+            }
+          ],
+          "incerto": [
+            "La previsione del milione di casi settimanali è uno scenario possibile ma non certo: dipende dall'andamento delle feste e dalla circolazione nelle riunioni familiari."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "«Avengers: Doomsday» travolge il box office: oltre 318 milioni di dollari in pochi giorni, in Italia già 6,4 milioni in due giorni",
+          "slug": "avengers-doomsday-box-office-record-dicembre-2026",
+          "tag": [
+            "cinema",
+            "marvel",
+            "box-office",
+            "disney"
+          ],
+          "evidenza": false,
+          "fonte": "mymovies.it / boxofficehype.com",
+          "cerca_url": "https://www.google.com/search?q=Avengers+Doomsday+box+office+incassi+dicembre+2026",
+          "post_x": "«Avengers: Doomsday» incassa 318 milioni di dollari nel mondo in tre giorni. In Italia 6,4 milioni in due. Si discute di cultura, si va a vedere supereroi. Non è un giudizio: è un dato di mercato. 🎬",
+          "post_sito": "«Avengers: Doomsday» dei fratelli Russo — distribuito da Walt Disney — ha incassato 318,4 milioni di dollari in tutto il mondo entro il 18 dicembre, di cui 243,4 milioni sui mercati internazionali. In Italia il film ha aperto mercoledì 16 dicembre con 4,18 milioni di euro in un solo giorno (quasi 500mila spettatori), arrivando a 6,4 milioni cumulativi dopo due giorni. Questo weekend, con le previsioni che parlano di un primo fine settimana vicino al miliardo di dollari globale, il film si avvia a diventare uno degli incassi più alti di sempre. Il contesto che scompare dal racconto trionfalistico: il box office mondiale nel 2026 ha registrato una contrazione del 34,7% rispetto al 2025, con 4,88 miliardi di dollari dall'inizio dell'anno. Doomsday arriva a salvare i conti di un'industria in difficoltà strutturale, che ha visto la sala cinematografica perdere pubblico a vantaggio delle piattaforme — anch'esse di proprietà Disney e degli stessi grandi studios. Il risultato: lo stesso gruppo incassa sia quando vendi la sala che quando la svuoti.",
+          "fatti": [
+            {
+              "testo": "«Avengers: Doomsday» ha incassato 318,4 milioni di dollari a livello mondiale entro il 18 dicembre 2026, di cui 243,4 milioni sui mercati internazionali.",
+              "fonte": "boxofficehype.com",
+              "url": "https://boxofficehype.com/avengers-doomsday-2026-box-office-worldwide-domestic-international/"
+            },
+            {
+              "testo": "In Italia il film ha incassato 4,18 milioni di euro nel primo giorno (16 dicembre) con 473.631 spettatori, raggiungendo un cumulativo di 6,4 milioni dopo due giorni.",
+              "fonte": "mymovies.it",
+              "url": "https://www.mymovies.it/cinemanews/2026/197802/"
+            },
+            {
+              "testo": "Il box office mondiale dall'inizio del 2026 ammonta a 4,88 miliardi di dollari, con una contrazione del 34,7% rispetto all'analogo periodo del 2025.",
+              "fonte": "mymovies.it",
+              "url": "https://www.mymovies.it/cinemanews/2026/197793/"
+            },
+            {
+              "testo": "Le prevendite per il primo weekend nordamericano avevano raggiunto 240 milioni di dollari, superando largamente i 150 milioni attribuiti ad «Avengers: Endgame» nel 2019.",
+              "fonte": "4pareteita.it",
+              "url": "https://www.4pareteita.it/2026/12/17/avengers-doomsday-box-office-mondiale-previsione-primo-weekend/"
+            }
+          ],
+          "incerto": [
+            "I dati del primo weekend completo (18-20 dicembre) non sono ancora disponibili; le stime oscillano tra 850 milioni e un miliardo di dollari globali."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "distrazione utile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 138,
+        "fatti_proposti": 36,
+        "fatti_scartati": 0,
+        "stati_giudiziari_scartati": 0,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-18",
       "post": [
         {
@@ -12108,413 +12587,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-19",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Vertice trilaterale Trump-Xi-Putin a Shenzhen: l'Europa guarda da fuori",
-          "slug": "vertice-trump-xi-putin-shenzhen-europa-esclusa",
-          "tag": [
-            "geopolitica",
-            "usa-cina-russia",
-            "apec",
-            "ucraina"
-          ],
-          "evidenza": true,
-          "fonte": "Il Fatto Quotidiano / Today.it / Euronews",
-          "cerca_url": "https://www.google.com/search?q=vertice+trilaterale+Trump+Xi+Putin+Shenzhen+19+novembre+2026",
-          "post_x": "Trump, Xi e Putin seduti allo stesso tavolo per la prima volta nella storia. L'Europa, che paga le guerre di tutti, non è stata invitata. Strano, no? #APEC #Shenzhen",
-          "post_sito": "Oggi a Shenzhen è successa una cosa senza precedenti: i leader delle tre maggiori potenze nucleari si sono seduti allo stesso tavolo per la prima volta nella storia. Tutti a osannare la «svolta storica». Nessuno che faccia notare la cosa più ovvia: l'Ucraina — che combatte da anni con armi e soldi europei — è stata esclusa dall'agenda ufficiale, mentre l'Europa intera non è stata nemmeno invitata alla stanza. Xi abbraccia Trump in aeroporto come non aveva mai fatto con nessun presidente americano, mentre Pechino continua a comprare petrolio russo a prezzi scontati e Mosca usa quei petrodollari per finanziare la guerra. Chi ci guadagna? Chiedetelo alle industrie della difesa americane, ai trader di commodity che arbitrano il prezzo del gas, e ai fondi che scommettono sulla riapertura commerciale USA-Cina. L'Iran — l'unico dossier «ufficialmente» in agenda — è il pretesto che permette a tutti e tre di stare nella stessa foto senza dover rispondere delle proprie responsabilità su Kiev.",
-          "fatti": [
-            {
-              "testo": "Il 19 novembre 2026 a Shenzhen si è tenuto il primo vertice trilaterale nella storia tra i capi di Stato di Stati Uniti, Cina e Russia, a margine del summit APEC.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-19-novembre-2026.html"
-            },
-            {
-              "testo": "Xi Jinping ha atteso Trump sulla pista dell'aeroporto di Shenzhen e lo ha abbracciato: il leader cinese non era mai andato in aeroporto per ricevere un presidente americano.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-19-novembre-2026/"
-            },
-            {
-              "testo": "Un alto funzionario Usa ha dichiarato che Trump intende discutere con Xi e Putin dell'Iran e del disarmo nucleare, evitando ufficialmente il tema Ucraina.",
-              "fonte": "Il Fatto Quotidiano",
-              "url": "https://www.ilfattoquotidiano.it/2026/11/14/vertice-trump-putin-xi-shenzhen-nucleare-notizie/8572128/"
-            },
-            {
-              "testo": "Diversi parlamentari repubblicani, tra cui il senatore Thom Tillis, hanno accolto con freddezza il vertice a tre, avvertendo che Cina e Russia «non sono nostri amici».",
-              "fonte": "FocusAmerica",
-              "url": "https://focusamerica.it/la-rassegna-stampa-di-giovedi-19-novembre-2026/"
-            }
-          ],
-          "incerto": [
-            "Non è confermato se l'Ucraina sarà effettivamente discussa al tavolo trilaterale nonostante le indicazioni contrastanti della vigilia.",
-            "Non è noto l'esito concreto dei colloqui né se verrà firmato alcun documento o dichiarazione congiunta."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione di Washington",
-              "testo": "L'amministrazione Trump presenta il vertice come un'opportunità per avviare un dialogo multilaterale su Iran e proliferazione nucleare, dossier su cui la cooperazione delle tre potenze è ritenuta indispensabile. Trump ha assicurato che non stringerà accordi con Mosca senza coinvolgere Kiev, ma ha ammesso di voler affrontare anche la questione ucraina in via informale. Per la Casa Bianca si tratta di un esercizio di diplomazia diretta coerente con l'approccio transazionale dell'amministrazione."
-            },
-            {
-              "etichetta": "La posizione di Pechino",
-              "testo": "La Cina ha organizzato il vertice a margine del summit APEC di cui è paese ospitante, traendo un vantaggio simbolico di primo piano: Xi Jinping si presenta come mediatore globale e interlocutore paritario delle due superpotenze. Pechino ha evitato finora di assumere un ruolo negoziale diretto sul conflitto ucraino, e il formato trilaterale le permette di sedere al tavolo senza impegnarsi formalmente su nessuno dei dossier più delicati."
-            },
-            {
-              "etichetta": "L'Europa esclusa",
-              "testo": "Nessun leader europeo è presente a Shenzhen né, secondo le fonti disponibili, è stato consultato in anticipo sul formato del vertice. L'Unione Europea, che ha finanziato con decine di miliardi di euro il sostegno militare ed economico all'Ucraina, si trova di fronte a trattative che riguardano direttamente la sicurezza del continente ma in cui non ha voce. La proposta di Von der Leyen di un nuovo prestito UE da 45 miliardi per Kiev — da portare al Consiglio europeo straordinario del 25-26 novembre — arriva proprio mentre i tre grandi decidono altrove."
-            },
-            {
-              "etichetta": "Kiev e il nodo ucraino",
-              "testo": "Il presidente Zelensky ha espresso preoccupazione per un formato negoziale che esclude l'Ucraina. Le truppe ucraine hanno lanciato un nuovo attacco al ponte di Crimea nelle stesse ore del vertice, in un segnale che Kiev non intende restare a guardare. L'assenza ufficiale dell'Ucraina dall'agenda non garantisce che il suo destino non sia discusso informalmente: le indicazioni della vigilia sul tema sono rimaste contrastanti fino all'ultimo."
-            }
-          ],
-          "implicazioni": "Se dal vertice emergesse anche solo un quadro informale di intesa sulle condizioni di un cessate il fuoco in Ucraina, l'Europa si troverebbe di fronte a un accordo già delineato senza avervi partecipato, con conseguenze dirette sulla propria architettura di sicurezza e sulla sostenibilità politica del sostegno a Kiev. Sul fronte nucleare, un eventuale avvio di colloqui trilaterali sul disarmo ridisegnerebbe gli equilibri del controllo degli armamenti globale, in un contesto in cui il trattato New START è già scaduto senza sostituto.",
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "FdI vuole bloccare le demolizioni in Campania per 24 mesi: il condono torna in manovra",
-          "slug": "fdi-condono-demolizioni-campania-manovra-2026",
-          "tag": [
-            "condono-edilizio",
-            "campania",
-            "manovra",
-            "fratelli-ditalia"
-          ],
-          "evidenza": false,
-          "fonte": "Il Fatto Quotidiano / Sarno Notizie / Stylo24",
-          "cerca_url": "https://www.google.com/search?q=FdI+condono+edilizio+demolizioni+Campania+manovra+novembre+2026",
-          "post_x": "FdI vuole fermare le demolizioni in Campania per 24 mesi. 330mila pratiche di condono inevase solo lì. Strana coincidenza: il Mezzogiorno vota. #Manovra #Condono",
-          "post_sito": "Fratelli d'Italia ha depositato otto emendamenti alla legge di bilancio: sette per riaprire il condono edilizio — compreso quello sugli abusi sismici, con azzeramento delle sanzioni penali — e un ottavo che sospende per 24 mesi tutte le demolizioni in Campania. In Campania restano da definire circa 330mila pratiche di condono pendenti, 42mila solo a Napoli. Il beneficio taciuto è evidente: chi ha costruito in zona sismica senza autorizzazione viene amnistiato mentre chi ha rispettato le regole paga. Il mandante invisibile non è difficile da individuare: il Sud, e la Campania in particolare, sono serbatoi elettorali decisivi per il centrodestra. La storia del condono edilizio italiano è lunga quanto la storia della Repubblica: ogni volta che si avvicina una scadenza elettorale o si ha bisogno di gettito facile, rispunta. Vale anche la pena ricordare che la frana di Ischia del 2022 avvenne in un contesto in cui sull'isola esistevano migliaia di domande di condono pendenti. Nessuno oggi cita quel precedente.",
-          "fatti": [
-            {
-              "testo": "Fratelli d'Italia ha depositato sette emendamenti alla legge di bilancio sul condono edilizio e un ottavo che sospende per 24 mesi le demolizioni in Campania.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-19-novembre-2026/"
-            },
-            {
-              "testo": "In Campania restano da definire circa 330mila pratiche di condono, 42mila soltanto a Napoli.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-19-novembre-2026/"
-            },
-            {
-              "testo": "Il pacchetto FdI include un emendamento per sanare abusi edilizi in zone sismiche con autorizzazioni postume ed esclusione delle sanzioni penali.",
-              "fonte": "Il Fatto Quotidiano",
-              "url": "https://www.ilfattoquotidiano.it/2026/11/18/condono-edilizio-abusi-sismici-fdi-notizie/8576351/"
-            },
-            {
-              "testo": "Secondo Stylo24, nel complesso in Italia risultano oltre 4,2 milioni di pratiche di condono ferme.",
-              "fonte": "Stylo24",
-              "url": "https://www.stylo24.it/condono-edilizio-emendamenti-fdi-pratiche-inevase/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto se gli emendamenti saranno approvati dalla commissione Bilancio del Senato, dove la maggioranza è divisa.",
-            "Non è confermato se Forza Italia e Lega voteranno a favore dell'intero pacchetto o solo di alcune misure."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Anthropic debutta al Nasdaq: IPO da 81 miliardi, la più grande della storia",
-          "slug": "anthropic-ipo-nasdaq-81-miliardi-record",
-          "tag": [
-            "anthropic",
-            "ipo",
-            "intelligenza-artificiale",
-            "nasdaq"
-          ],
-          "evidenza": false,
-          "fonte": "Anthropic / FocusAmerica / Euronews",
-          "cerca_url": "https://www.google.com/search?q=Anthropic+IPO+Nasdaq+19+novembre+2026",
-          "post_x": "Anthropic vale 1.500 miliardi. Google e Nvidia dentro col privato. Amazon dentro col privato. Poi ci stupiremo che Claude risponde sempre «tutto bene». #Anthropic #IPO",
-          "post_sito": "Oggi Anthropic — la società che sviluppa Claude — debutta al Nasdaq con il simbolo ANT, raccogliendo 81,3 miliardi di dollari, la più grande IPO della storia, superando quella di SpaceX di giugno. Il prezzo fissato a 83 dollari per azione ha superato la forchetta iniziale di 70-78 dollari, con una valutazione diluita di circa 1.500 miliardi. Chi ci guadagna? Google e Nvidia hanno già sottoscritto un placement privato da 26 miliardi prima ancora che il pubblico potesse comprare un'azione. L'eufemismo di potere qui è «safety-first AI»: Anthropic si è costruita una reputazione di azienda responsabile distaccandosi da OpenAI, ma la struttura del capitale che emerge dall'IPO vede i due grandi finanziatori strategici — Google e Nvidia — con interessi commerciali diretti nelle scelte di sviluppo. La domanda che nessuno pone: un'AI «sicura» il cui principale investitore è anche il suo principale cliente commerciale è davvero indipendente?",
-          "fatti": [
-            {
-              "testo": "Anthropic ha fissato il prezzo delle azioni a 83 dollari, sopra la forchetta di 70-78 dollari, raccogliendo 81,3 miliardi di dollari nella IPO.",
-              "fonte": "FocusAmerica",
-              "url": "https://focusamerica.it/la-rassegna-stampa-di-giovedi-19-novembre-2026/"
-            },
-            {
-              "testo": "Le azioni Anthropic hanno iniziato a essere scambiate sul Nasdaq il 19 novembre 2026 con il simbolo ANT.",
-              "fonte": "Anthropic",
-              "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
-            },
-            {
-              "testo": "La valutazione diluita di Anthropic è di circa 1.500 miliardi di dollari, superando l'IPO di SpaceX come la più grande quotazione di sempre.",
-              "fonte": "FocusAmerica",
-              "url": "https://focusamerica.it/la-rassegna-stampa-di-giovedi-19-novembre-2026/"
-            },
-            {
-              "testo": "Il placement privato da 26 miliardi di Google e Nvidia è stato sottoscritto contestualmente all'IPO pubblica.",
-              "fonte": "CryptoBriefing",
-              "url": "https://cryptobriefing.com/anthropic-ipo-november-19-trillion-valuation/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto il prezzo di apertura effettivo delle azioni sul mercato secondario dopo l'inizio delle contrattazioni."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "ATP Finals Torino: Cobolli eliminato, Zverev-Fils decide il gruppo McEnroe",
-          "slug": "atp-finals-torino-cobolli-eliminato-zverev-fils",
-          "tag": [
-            "tennis",
-            "atp-finals",
-            "cobolli",
-            "zverev"
-          ],
-          "evidenza": false,
-          "fonte": "Sky Sport / OA Sport / Sportpress24",
-          "cerca_url": "https://www.google.com/search?q=ATP+Finals+Torino+Cobolli+eliminato+19+novembre+2026",
-          "post_x": "Cobolli fuori dalle ATP Finals. Tiafoe vince 7-6 6-0. Stasera Zverev-Fils su Italia 1 in chiaro. Il tennis è ancora gratis, ogni tanto. #ATPFinals #Torino",
-          "post_sito": "Flavio Cobolli saluta le ATP Finals di Torino con due sconfitte su due: Frances Tiafoe lo elimina con il punteggio di 7-6 6-0, rifilando un bagel nel secondo set. La notizia buona — verificata — è che la partita serale tra il numero 1 del mondo Alexander Zverev e il giovane talento francese Arthur Fils, che vale la qualificazione alla semifinale del gruppo McEnroe, è trasmessa in chiaro su Italia 1 alle 20.30. In un panorama dove quasi tutto lo sport di vertice richiede abbonamenti multipli, le ATP Finals restano un'eccezione parziale: il segnale in chiaro esiste, e va detto. La sconfitta di Cobolli è comunque una storia sportiva reale: la prima qualificazione alle Finals di un italiano della nuova generazione, con tutto il peso di un palcoscenico che brucia più del solito.",
-          "fatti": [
-            {
-              "testo": "Flavio Cobolli è stato eliminato dalle ATP Finals 2026 di Torino dopo due sconfitte su due partite nel girone.",
-              "fonte": "OA Sport",
-              "url": "https://www.oasport.it/2026/11/sport-in-tv-oggi-giovedi-19-novembre-orari-e-programma-completo-come-vedere-gli-eventi-in-streaming-2/"
-            },
-            {
-              "testo": "Frances Tiafoe ha battuto Cobolli con il punteggio di 7-6(6) 6-0.",
-              "fonte": "Sportpress24",
-              "url": "https://www.sportpress24.com/2026/11/18/le-prime-pagine-di-sportpress24-giovedi-19-novembre-2026/"
-            },
-            {
-              "testo": "La partita Zverev-Fils, decisiva per il gruppo McEnroe, è trasmessa in chiaro su Italia 1 alle 20.30.",
-              "fonte": "Lopinionista.it",
-              "url": "https://lopinionista.it/programmi-tv-19-novembre-2026-232148.html"
-            },
-            {
-              "testo": "Alexander Zverev è già qualificato alla semifinale delle ATP Finals 2026.",
-              "fonte": "Sky Sport",
-              "url": "https://sport.sky.it/tennis/2026/11/19/atp-finals-2026-partite-oggi-19-novembre"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto il risultato della partita Zverev-Fils, in programma serale."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Ultraleggero precipita a Lonato del Garda: morto il pilota",
-          "slug": "ultraleggero-precipita-lonato-garda-pilota-morto",
-          "tag": [
-            "incidente-aereo",
-            "lonato-del-garda",
-            "aviazione-leggera",
-            "brescia"
-          ],
-          "evidenza": false,
-          "fonte": "Italpress / Pavia Uno TV",
-          "cerca_url": "https://www.google.com/search?q=ultraleggero+precipita+Lonato+Garda+19+novembre+2026",
-          "post_x": "Un ultraleggero precipita a Lonato del Garda, pilota morto. L'aviazione leggera ha regole di sicurezza che si discutono da anni. Se ne riparlerà per un giorno, poi si dimentica. #Brescia",
-          "post_sito": "Un aeromobile ultraleggero è precipitato nella frazione Barcuzzi di Lonato del Garda, in provincia di Brescia, nel pomeriggio del 19 novembre. Il pilota ha perso la vita. L'aviazione leggera è un settore dove la causa strutturale rimossa torna puntuale dopo ogni incidente: le norme sui requisiti tecnici e di manutenzione per gli ultraleggeri italiani sono oggetto di dibattito da anni tra i sostenitori di una regolamentazione più stringente e chi ritiene le attuali sufficienti. Ogni volta che accade una tragedia il dibattito dura qualche ora, poi sparisce. Le dinamiche dell'incidente sono ancora al vaglio delle autorità competenti.",
-          "fatti": [
-            {
-              "testo": "Un ultraleggero è precipitato nella frazione Barcuzzi di Lonato del Garda (Brescia) nel pomeriggio del 19 novembre 2026, causando la morte del pilota.",
-              "fonte": "Pavia Uno TV / Italpress",
-              "url": "https://www.paviaunotv.it/radio-pavia-breakfast-news-19-novembre-2026/"
-            }
-          ],
-          "incerto": [
-            "Le cause e la dinamica dell'incidente sono ancora al vaglio delle autorità competenti.",
-            "Non è stata ancora diffusa l'identità del pilota."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Hayabusa2 cambia asteroide-bersaglio: il motore ionico cede dopo 12 anni",
-          "slug": "hayabusa2-cambia-asteroide-bersaglio-motore-guasto",
-          "tag": [
-            "spazio",
-            "jaxa",
-            "hayabusa2",
-            "asteroide"
-          ],
-          "evidenza": false,
-          "fonte": "JAXA / Japan Times / Meteoweb",
-          "cerca_url": "https://www.google.com/search?q=Hayabusa2+cambia+asteroide+motore+guasto+novembre+2026",
-          "post_x": "Hayabusa2 vaga nello spazio da 12 anni, il motore cede e deve cambiare asteroide. JAXA rilancia: «missione più difficile del mondo». Rispetto. #Hayabusa2 #JAXA",
-          "post_sito": "La sonda giapponese Hayabusa2, lanciata nel 2014 e già protagonista del ritorno di campioni dall'asteroide Ryugu nel 2020, ha dovuto cambiare obiettivo: il guasto all'unico motore ionico ancora funzionante, scoperto ad agosto 2026, le impedisce di eseguire la manovra gravitazionale attorno alla Terra necessaria per raggiungere l'asteroide 1998 KY26 nel 2031 come previsto. JAXA ha annunciato un flyby dell'asteroide 2015 BM510 nell'aprile 2028, descritto dal responsabile della missione come «una delle missioni di sorvolo più difficili al mondo». C'è qualcosa di genuinamente commovente in questa storia: una sonda che ha già fatto l'impossibile, che invecchia nello spazio come invecchiamo noi, e che i tecnici cercano di tenere viva a costo di riscrivere il piano di volo. Il sospetto verso l'hype scientifico non si applica qui — questa è semplicemente scienza che si adatta alla realtà dei motori usurati.",
-          "fatti": [
-            {
-              "testo": "JAXA ha annunciato che Hayabusa2 non raggiungerà l'asteroide 1998 KY26 nel 2031 a causa di un guasto al motore ionico scoperto ad agosto 2026.",
-              "fonte": "Japan Times",
-              "url": "https://www.japantimes.co.jp/news/2026/11/17/japan/science-health/hayabusa2-probe-changes-course/"
-            },
-            {
-              "testo": "Il nuovo obiettivo è un flyby ad alta velocità dell'asteroide 2015 BM510, previsto per aprile 2028.",
-              "fonte": "Nippon.com / Jiji Press",
-              "url": "https://www.nippon.com/en/articles/-/57606"
-            },
-            {
-              "testo": "Hayabusa2 era stata lanciata nel 2014 e aveva riportato campioni dall'asteroide Ryugu nel 2020.",
-              "fonte": "Meteoweb",
-              "url": "https://www.meteoweb.eu/2026/11/problemi-ai-motori-la-sonda-hayabusa-costretta-a-cambiare-asteroide-bersaglio/1002005069/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto se la sonda disporrà di sufficiente propulsione residua per completare il flyby del 2028."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Anthropic sbarca in Borsa: la «AI sicura» vale 1.500 miliardi, Google e Nvidia già dentro",
-          "slug": "anthropic-borsa-ipo-sicura-google-nvidia",
-          "tag": [
-            "anthropic",
-            "intelligenza-artificiale",
-            "ipo",
-            "big-tech"
-          ],
-          "evidenza": false,
-          "fonte": "Anthropic / CNBC / Euronews",
-          "cerca_url": "https://www.google.com/search?q=Anthropic+IPO+AI+sicura+Google+Nvidia+novembre+2026",
-          "post_x": "Anthropic: «AI sicura e responsabile». Google dentro. Nvidia dentro. Amazon dentro. 81 miliardi raccolti. La sicurezza rende bene. #Claude #AIHype",
-          "post_sito": "Oggi debutta in Borsa Anthropic, la società fondata da ex-OpenAI che ha costruito il proprio brand sulla «sicurezza dell'intelligenza artificiale». La valutazione diluita tocca 1.500 miliardi di dollari, l'IPO è la più grande della storia. Il beneficio taciuto è scritto nel capitale: Google e Nvidia hanno sottoscritto un placement privato da 26 miliardi di dollari parallelo all'offerta pubblica. Detto in altre parole: i due principali fornitori di infrastruttura AI del pianeta sono anche i principali investitori dell'unica grande AI company che si presenta al mercato come «alternativa etica» a OpenAI. Il coro compatto dei media saluta l'IPO come una vittoria della «responsible AI». Vale la pena ricordare che Anthropic è stata fondata cinque anni fa da persone che avevano lasciato OpenAI per motivi di sicurezza, e che ora ottengono le stesse valutazioni miliardarie per gli stessi motivi che dicevano di voler evitare. La storia si ripete, solo con più marketing sulla sicurezza.",
-          "fatti": [
-            {
-              "testo": "Anthropic ha prezzato la sua IPO a 83 dollari per azione, raccogliendo 81,3 miliardi di dollari, superando SpaceX come più grande quotazione della storia.",
-              "fonte": "Anthropic",
-              "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
-            },
-            {
-              "testo": "La valutazione diluita di Anthropic è di circa 1.500 miliardi di dollari.",
-              "fonte": "FocusAmerica",
-              "url": "https://focusamerica.it/la-rassegna-stampa-di-giovedi-19-novembre-2026/"
-            },
-            {
-              "testo": "Google e Nvidia hanno sottoscritto un placement privato da 26 miliardi di dollari contestualmente all'IPO pubblica di Anthropic.",
-              "fonte": "CryptoBriefing",
-              "url": "https://cryptobriefing.com/anthropic-ipo-november-19-trillion-valuation/"
-            },
-            {
-              "testo": "L'ultima valutazione privata di Anthropic risaliva al maggio 2026 ed era di 965 miliardi di dollari.",
-              "fonte": "CryptoBriefing",
-              "url": "https://cryptobriefing.com/anthropic-ipo-november-19-trillion-valuation/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto il prezzo di mercato effettivo delle azioni nelle prime ore di contrattazione."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "RFK Jr. liberalizza i peptidi sperimentali: dimagrire, ringiovanire, tutto senza approvazione FDA",
-          "slug": "rfk-peptidi-sperimentali-fda-usa-wellness",
-          "tag": [
-            "peptidi",
-            "fda",
-            "rfk-jr",
-            "wellness-industry"
-          ],
-          "evidenza": false,
-          "fonte": "The Conversation / US News / tp24.it",
-          "cerca_url": "https://www.google.com/search?q=RFK+peptidi+FDA+liberalizzazione+novembre+2026",
-          "post_x": "RFK Jr. liberalizza 6 peptidi sperimentali: dimagrire, ringiovanire, muscoli, sesso. Nessuna prova di sicurezza. Gli scienziati FDA contrari. Il mercato esulta. #MAHA #Peptidi",
-          "post_sito": "Il segretario alla Salute americano Robert F. Kennedy Jr. ha annunciato che le farmacie specializzate potranno vendere sei peptidi finora non autorizzati — tra cui BPC-157 e TB-500 — promossi nell'industria del wellness per perdita di peso, ringiovanimento della pelle, aumento della massa muscolare e miglioramento delle performance sessuali. Il tutto senza che nessuno di questi composti abbia superato i test di sicurezza ed efficacia della FDA. Anzi: secondo AP, gli scienziati della FDA erano contrari alla decisione e avevano avuto pochissimo peso nel processo. Il beneficio taciuto è evidente: alcuni dei principali promotori del movimento MAHA (Make America Healthy Again) di cui Kennedy è il simbolo vendono già peptidi e integratori. La decisione trasforma un mercato grigio in un mercato ufficiale, con profitto diretto per chi era già posizionato. L'industria del wellness non vende salute — vende l'insicurezza di non averla abbastanza.",
-          "fatti": [
-            {
-              "testo": "Una policy HHS del 29 ottobre 2026, promossa da RFK Jr., consente alle farmacie specializzate di produrre e vendere sei peptidi finora non approvati dalla FDA, tra cui BPC-157 e TB-500.",
-              "fonte": "The Conversation",
-              "url": "https://theconversation.com/rfk-jr-loosens-access-to-unapproved-peptides-a-health-law-scholar-explains-what-consumers-need-to-know-295526"
-            },
-            {
-              "testo": "Secondo AP, gli scienziati della FDA hanno avuto scarso peso nel processo decisionale e si sono opposti alle modifiche.",
-              "fonte": "US News / AP",
-              "url": "https://www.usnews.com/news/business/articles/2026-10-28/fda-scientists-opposed-the-trump-administrations-effort-to-ease-peptides-access"
-            },
-            {
-              "testo": "I peptidi oggetto della policy sono promossi per dimagrire, ringiovanire la pelle, aumentare la massa muscolare e migliorare le performance sessuali.",
-              "fonte": "tp24.it",
-              "url": "https://www.tp24.it/notizie-inchieste-eventi-a-trapani/19-novembre-vertice-usa-russia-cina-alta-tensione-con-teheran-i-dem-vincono-in-alaska/242420"
-            }
-          ],
-          "incerto": [
-            "Non sono ancora disponibili dati su eventuali effetti avversi segnalati dopo l'entrata in vigore della policy.",
-            "Non è noto se altri paesi seguiranno l'approccio americano alla liberalizzazione dei peptidi."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "GTA 6 esce oggi dopo 13 anni: Vice City torna, con due rinvii e 212 GB da scaricare",
-          "slug": "gta-6-uscita-19-novembre-2026-vice-city",
-          "tag": [
-            "gta6",
-            "rockstar",
-            "videogiochi",
-            "take-two"
-          ],
-          "evidenza": false,
-          "fonte": "Sky TG24 / Rockstar Games / ItaliaTopGames",
-          "cerca_url": "https://www.google.com/search?q=GTA+6+uscita+19+novembre+2026",
-          "post_x": "GTA 6 esce oggi dopo 4.811 giorni di attesa, due rinvii e 212 GB di spazio. Nessuna data per PC. Take-Two ringrazia, le tasche dei giocatori meno. #GTA6 #ViceCity",
-          "post_sito": "Oggi, 19 novembre 2026, Grand Theft Auto VI arriva su PS5 e Xbox Series X|S dopo tredici anni dall'uscita di GTA V, due rinvii (prima al maggio 2026, poi a novembre) e un preload da 212 gigabyte. Il coro compatto dei media lo celebra come evento culturale del decennio. Un angolo meno celebrato: la versione PC non ha ancora una data ufficiale, il che significa che chi vuole giocare deve comprare ora una console di ultima generazione oppure aspettare — mesi o anni — per la versione desktop. Rockstar e la casa madre Take-Two non l'hanno annunciato per caso: il gap console-PC è uno strumento di monetizzazione collaudato che massimizza le vendite hardware delle console partner. Detto questo, 4.811 giorni di attesa sono una storia culturale reale: GTA V è stato il prodotto d'intrattenimento più venduto al mondo per oltre un decennio. Se GTA VI manterrà anche solo metà di quella longevità, le entrate di Take-Two nei prossimi anni saranno difficili da immaginare.",
-          "fatti": [
-            {
-              "testo": "Grand Theft Auto VI è uscito il 19 novembre 2026 su PlayStation 5 e Xbox Series X|S, dopo due rinvii rispetto alla finestra iniziale del 2025.",
-              "fonte": "Rockstar Games",
-              "url": "https://www.rockstargames.com/it/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026"
-            },
-            {
-              "testo": "Tra l'uscita di GTA V il 17 settembre 2013 e quella di GTA VI il 19 novembre 2026 sono trascorsi 4.811 giorni.",
-              "fonte": "ItaliaTopGames",
-              "url": "https://www.italiatopgames.it/articoli/news/gta-6-finalmente-ci-siamo-la-storia-infinita-dallannuncio-alluscita-del-19-novembre-2026/161687/"
-            },
-            {
-              "testo": "Il precaricamento digitale di GTA 6 richiede fino a 212 GB di spazio su disco.",
-              "fonte": "PopTalks",
-              "url": "https://www.poptalks.it/gta-6-data-di-uscita/"
-            },
-            {
-              "testo": "Non è stata annunciata una data di uscita per la versione PC di GTA 6.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/tecnologia/2026/11/18/gta-6-uscita-numeri-curiosita"
-            }
-          ],
-          "incerto": [
-            "Non è stata ancora annunciata una data ufficiale per la versione PC di GTA 6."
-          ],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 111,
-        "fatti_proposti": 31,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-18T08:21:53.654824+00:00"
+  "ultimo_aggiornamento": "2026-12-19T08:21:26.954622+00:00"
 }

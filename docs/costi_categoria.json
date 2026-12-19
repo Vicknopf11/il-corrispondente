@@ -1,6 +1,60 @@
 {
   "generazioni": [
     {
+      "data": "2026-12-19",
+      "modello": "claude-sonnet-4-6",
+      "input_tokens": 208646,
+      "output_tokens": 12582,
+      "web_search_richieste": 16,
+      "stop_reason": "end_turn",
+      "costo_stimato_usd": 0.9747,
+      "costo_dettaglio_usd": {
+        "lettura": 0.6259,
+        "scrittura": 0.1887,
+        "ricerche": 0.16
+      },
+      "cambio_usd_per_eur": 1.0704,
+      "cambio_data": "2026-12-18",
+      "breakdown_per_categoria_stimato": {
+        "Politica Internazionale": {
+          "frazione_stimata": 0.0896,
+          "output_tokens_stimati": 1127
+        },
+        "Politica Nazionale": {
+          "frazione_stimata": 0.261,
+          "output_tokens_stimati": 3284
+        },
+        "Economia": {
+          "frazione_stimata": 0.0698,
+          "output_tokens_stimati": 878
+        },
+        "Sport": {
+          "frazione_stimata": 0.096,
+          "output_tokens_stimati": 1207
+        },
+        "Cronaca": {
+          "frazione_stimata": 0.0881,
+          "output_tokens_stimati": 1109
+        },
+        "Scienza": {
+          "frazione_stimata": 0.1006,
+          "output_tokens_stimati": 1266
+        },
+        "AI": {
+          "frazione_stimata": 0.095,
+          "output_tokens_stimati": 1195
+        },
+        "Wellness": {
+          "frazione_stimata": 0.1079,
+          "output_tokens_stimati": 1358
+        },
+        "Cultura": {
+          "frazione_stimata": 0.092,
+          "output_tokens_stimati": 1157
+        }
+      }
+    },
+    {
       "data": "2026-12-18",
       "modello": "claude-sonnet-4-6",
       "input_tokens": 183114,
