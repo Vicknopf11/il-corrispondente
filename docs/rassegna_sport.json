@@ -1,29 +1,54 @@
 {
-  "generato": "2026-12-19T06:32:49.958412+00:00",
+  "generato": "2026-12-19T12:32:43.838251+00:00",
   "item": [
+    {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "L'anno d'oro delle bocce azzurre: tra raffa, pétanque e volo è una pioggia di medaglie",
+      "link": "https://www.gazzetta.it/bocce/17-12-2026/bocce-2026-d-oro-per-l-italia-tra-raffa-petanque-e-volo-pioggia-di-medaglie.shtml",
+      "fonte": "Gazzetta — Bocce",
+      "data_evento": "2026-12-17"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Arrampicata sportiva: Beatrice Colli si ferma, costretta a un’operazione",
+      "link": "https://www.oasport.it/2026/12/arrampicata-sportiva-beatrice-colli-si-ferma-azzurra-costretta-a-unoperazione-alla-vigilia-del-2027/",
+      "fonte": "OA Sport — Arrampicata",
+      "data_evento": "2026-12-15"
+    },
+    {
+      "sottocategoria": "Invernali",
+      "tipo": "notizia",
+      "titolo": "Impresa sulla neve per Gianfranco Paglia: 21 chilometri di sci di fondo in tre ore",
+      "link": "https://www.gazzetta.it/Paralimpici/14-12-2026/gianfranco-paglia-21-km-di-sci-di-fondo-in-3-ore-ad-armentarola-per-no-limits.shtml",
+      "fonte": "Gazzetta — Paralimpici",
+      "data_evento": "2026-12-14",
+      "paralimpico": true
+    },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Pallanuoto, World Cup: Setterosa fuori dalle finali. Ma la Russia è sub iudice",
-      "link": "https://www.gazzetta.it/Nuoto/18-12-2026/pallanuoto-world-cup-setterosa-fuori-dalle-finali-ma-la-russia-e-sub-iudice.shtml",
-      "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-12-18"
+      "titolo": "\"Non rappresenta niente\", \"Se sto male cancello\": Pellegrini-Ceccon a cena insieme dopo le polemiche di due anni fa",
+      "link": "https://www.gazzetta.it/Nuoto/19-12-2026/ceccon-pellegrini-cena-polemiche.shtml",
+      "fonte": "Gazzetta — Nuoto e Pallanuoto",
+      "data_evento": "2026-12-19"
     },
     {
       "sottocategoria": "Ginnastica",
       "tipo": "notizia",
-      "titolo": "Bonicelli e la paralisi dopo l'incidente: \"In ospedale io e gli angeli di Crans Montana. All'inizio ero arrabbiato, poi...\"",
-      "link": "https://www.gazzetta.it/Sport-Vari/17-12-2026/lorenzo-bonicelli-intervista-ho-trasformato-la-rabbia-in-forza-voglio-i-giochi.shtml",
-      "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-12-17"
+      "titolo": "Bonicelli lascia l'ospedale dopo 510 giorni: \"Sono pronto a ripartire\"",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ginnastica/2026/12/16-153339189/bonicelli_lascia_l_ospedale_dopo_510_giorni_sono_pronto_a_ripartire/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-16"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Quanto hanno guadagnato i tennisti nel 2026? Tutte le cifre: in vetta c'è...",
-      "link": "https://www.gazzetta.it/Tennis/atp/slam/18-12-2026/quanto-hanno-guadagnato-tennisti-2026-classifica.shtml",
-      "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-18"
+      "titolo": "Squash, trionfo per l’Egitto ai Mondiali a squadre",
+      "link": "https://www.oasport.it/2026/12/squash-trionfo-per-legitto-ai-mondiali-a-squadre/",
+      "fonte": "OA Sport — Squash",
+      "data_evento": "2026-12-19"
     },
     {
       "sottocategoria": "Combattimento",
@@ -36,34 +61,10 @@
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "LIVE Zebre-Benetton Treviso, United Rugby Championship in DIRETTA: va in scena il derby italiano",
-      "link": "https://www.oasport.it/2026/12/live-zebre-benetton-treviso-united-rugby-championship-in-diretta-va-in-scena-il-derby-italiano/",
-      "fonte": "OA Sport — Rugby",
-      "data_evento": "2026-12-19"
-    },
-    {
-      "sottocategoria": "Atletica",
-      "tipo": "notizia",
-      "titolo": "LIVE Ciclocross, Coppa del Mondo Anversa 2026 in DIRETTA: primo duello stagionale tra Van der Poel e Van Aert!",
-      "link": "https://www.oasport.it/2026/12/live-ciclocross-coppa-del-mondo-anversa-2026-in-diretta-duello-tra-van-der-poel-e-van-aert/",
-      "fonte": "OA Sport — Ciclocross",
-      "data_evento": "2026-12-19"
-    },
-    {
-      "sottocategoria": "Invernali",
-      "tipo": "notizia",
-      "titolo": "Sci:Coppa Europa, finlandese Pohjolainen vince slalom di Obereggen, delusione azzurra",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/18/scicoppa-europa-finlandese-pohjolainen-vince-slalom-di-obereggen-delusione-azzurra_44d2aff0-596e-40ae-922a-b1034ac5ec00.html",
+      "titolo": "Basket: le nazionali in campo a febbraio in Veneto, tre match per Europei e mondiali",
+      "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/18/basket-le-nazionali-in-campo-a-febbraio-in-veneto-tre-match-per-europei-e-mondiali_42a73bf6-4a3a-44e0-a6c1-6198dea5508e.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-18"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Pochettino sulle orme di Alex Ferguson: dopo lo United, una scuderia di galoppo tutta sua",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/15-153326242/mauricio_pochettino_sulle_orme_di_alex_ferguson_dopo_lo_united_una_scuderia_di_galoppo_tutta_sua/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-15"
     }
   ]
 }
