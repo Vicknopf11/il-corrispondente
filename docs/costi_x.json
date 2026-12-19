@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-19",
+      "slug": "bankitalia-pil-09-inflazione-34-2026",
+      "categoria": "Economia",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-19",
       "slug": "manovra-quota-64-condono-edilizio-2003",
       "categoria": "Politica Nazionale",
       "evidenza": true,
