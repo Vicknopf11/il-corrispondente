@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-20",
+      "slug": "wellness-economy-75-trilioni-farmaceutica-global-wellness-institute-2026",
+      "categoria": "Wellness",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-20",
       "slug": "anthropic-limita-ricerca-ia-claude-opus-preaddestramento",
       "categoria": "AI",
       "evidenza": false,
