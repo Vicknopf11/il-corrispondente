@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-19",
+  "data": "2026-12-20",
   "tweet": [
     {
-      "testo": "Trump mette in vendita la sicurezza della Corea del Sud: paghi il conto o le truppe tornano a casa. Quarantacinque anni di alleanza valutati 90 miliardi di dollari. Almeno è onesto sul listino prezzi. 🧾",
-      "url": "https://corrispondente.filoclastos.it/2026/12/19/trump-truppe-corea-sud-deficit-commerciale/",
-      "slug": "trump-truppe-corea-sud-deficit-commerciale",
+      "testo": "Zelensky manda Zaluzhny a Londra per tenerlo lontano dalla politica. Zaluzhny manda le dimissioni. Piano perfetto. #Ucraina #Zaluzhny",
+      "url": "https://corrispondente.filoclastos.it/2026/12/20/zaluzhny-dimissioni-ambasciatore-londra-sfida-zelensky/",
+      "slug": "zaluzhny-dimissioni-ambasciatore-londra-sfida-zelensky",
       "categoria": "Politica Internazionale",
-      "evidenza": false,
-      "pubblicato": true
-    },
-    {
-      "testo": "Notte parlamentare epica: Quota 64 passa, il condono Berlusconi 2003 no. FdI ci prova di notte, il Quirinale li blocca. La sanatoria di vent'anni fa rimane un sogno irrealizzato. Almeno di notte. Per ora. 🏛️",
-      "url": "https://corrispondente.filoclastos.it/2026/12/19/manovra-quota-64-condono-edilizio-2003/",
-      "slug": "manovra-quota-64-condono-edilizio-2003",
-      "categoria": "Politica Nazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Bankitalia: il Pil cresce, l'inflazione pure. Economia italiana: sale lo 0,9%, salgono i prezzi del 3,4%. Chi ci guadagna? Chi ha i soldi fermi in banca no: ci perde. Chi li ha investiti in energia sì. 📊",
-      "url": "https://corrispondente.filoclastos.it/2026/12/19/bankitalia-pil-09-inflazione-34-2026/",
-      "slug": "bankitalia-pil-09-inflazione-34-2026",
+      "testo": "La manovra da 26 miliardi arriva in Aula. C'è il condono edilizio «non è un condono», Quota 64 «sperimentale» e 630 milioni per il Ponte «che non si chiama opera pubblica». La lingua italiana è salva. #Manovra2027",
+      "url": "https://corrispondente.filoclastos.it/2026/12/20/manovra-2027-aula-camera-condono-quota-64-ponte-stretto/",
+      "slug": "manovra-2027-aula-camera-condono-quota-64-ponte-stretto",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "pubblicato": false
+    },
+    {
+      "testo": "Stellantis brucia il 73% del valore in un anno. Capitalizzazione intorno a 7,8 miliardi. Per confronto: il Ponte sullo Stretto è già a 630 milioni di nuovi fondi solo in questa manovra. L'auto italiana sta benissimo, grazie. #Stellantis",
+      "url": "https://corrispondente.filoclastos.it/2026/12/20/stellantis-minimo-storico-borsa-crollo-2026/",
+      "slug": "stellantis-minimo-storico-borsa-crollo-2026",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il nuoto professionistico torna dopo 5 anni con l'ISL All-Star Match a Londra. 96 star, 7 azzurri nel Team Europe, diretta gratuita su DAZN. Sport olimpico in prima serata: rarità da segnare sul calendario. 🏊",
-      "url": "https://corrispondente.filoclastos.it/2026/12/19/isl-all-star-match-londra-nuoto-2026/",
-      "slug": "isl-all-star-match-londra-nuoto-2026",
+      "testo": "Alta Badia, Gran Risa: il brasiliano Pinheiro Braathen guida la classifica generale con 580 punti davanti allo svizzero Odermatt. Mentre il calcio occupa 14 pagine di giornale, qui si decide la Coppa del Mondo. #SciAlpino #AltaBadia",
+      "url": "https://corrispondente.filoclastos.it/2026/12/20/gigante-alta-badia-odermatt-pinheiro-braathen-coppa-mondo-2026/",
+      "slug": "gigante-alta-badia-odermatt-pinheiro-braathen-coppa-mondo-2026",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Lampedusa, nella Giornata internazionale dei migranti: 15-16 morti, 7 bambini. Uno indossava una felpa con la scritta «Hope». Il governo annuncia centri in Ruanda. La distanza tra le parole e le acque del Mediterraneo è 143 km. 🌊",
-      "url": "https://corrispondente.filoclastos.it/2026/12/19/naufragio-lampedusa-cala-maluk-bambini-morti/",
-      "slug": "naufragio-lampedusa-cala-maluk-bambini-morti",
+      "testo": "19 morti a Lampedusa, nove sono bambini. La Procura di Agrigento indaga sui tempi dei soccorsi. Piantedosi: «Nessuna sottovalutazione». Intanto si discute se aprire un centro in Ruanda. La burocrazia è efficiente quando vuole. #Lampedusa",
+      "url": "https://corrispondente.filoclastos.it/2026/12/20/naufragio-lampedusa-19-morti-bambini-inchiesta-soccorsi/",
+      "slug": "naufragio-lampedusa-19-morti-bambini-inchiesta-soccorsi",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Nuovo test del sangue che distingue l'Alzheimer dalla SLA grazie alla proteina tau. Coordinato dalla Martin-Luther-University tedesca, con l'Istituto Auxologico italiano. La diagnosi precoce è possibile: resta da capire chi e a quale prezzo la renderà accessibile. 🧪",
-      "url": "https://corrispondente.filoclastos.it/2026/12/19/test-sangue-alzheimer-tau-sla-diagnosi/",
-      "slug": "test-sangue-alzheimer-tau-sla-diagnosi",
+      "testo": "«Totalmente un disastro»: Report stasera indaga su Tempa Rossa, il giacimento petrolifero in Basilicata gestito da TotalEnergies (50%), Shell e Mitsui. Contaminazioni da idrocarburi pesanti nelle falde. Il Texas d'Italia è sempre un affare — per chi estrae. #Report #BasilicataPetrolio",
+      "url": "https://corrispondente.filoclastos.it/2026/12/20/report-tempa-rossa-basilicata-idrocarburi-totalenergies/",
+      "slug": "report-tempa-rossa-basilicata-idrocarburi-totalenergies",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Mistral lancia Nano e Flash 5 per battere i modelli cinesi aperti. Argomento di vendita: «Siamo europei, fidatevi». L'83% del mercato open-weight è già cinese. L'Europa scopre la sovranità digitale dopo che il treno è passato. 🚂",
-      "url": "https://corrispondente.filoclastos.it/2026/12/19/mistral-nano-flash-5-open-weight-deepseek/",
-      "slug": "mistral-nano-flash-5-open-weight-deepseek",
+      "testo": "Anthropic annuncia che dal prossimo Claude Opus sarà vietato usare il modello per ricercare su dati di preaddestramento, architetture e scaling. Traducendo: l'azienda che vende sicurezza IA si mette al riparo dalla concorrenza accademica. #AI #Anthropic #Claude",
+      "url": "https://corrispondente.filoclastos.it/2026/12/20/anthropic-limita-ricerca-ia-claude-opus-preaddestramento/",
+      "slug": "anthropic-limita-ricerca-ia-claude-opus-preaddestramento",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Influenza: 670mila casi in una settimana, picco previsto dopo Natale. Pregliasco: «Non è tardi per vaccinarsi». I vaccini sono disponibili, le farmacie sono aperte. Questa volta l'industria non ha bisogno di fare molto rumore: il virus lo fa da solo. 💉",
-      "url": "https://corrispondente.filoclastos.it/2026/12/19/influenza-670mila-casi-picco-natale-pregliasco/",
-      "slug": "influenza-670mila-casi-picco-natale-pregliasco",
+      "testo": "Il Global Wellness Economy Monitor 2026: l'industria del benessere vale 7,5 trilioni di dollari — quasi quattro volte la farmaceutica. Siamo sicuri che vendano salute, e non insicurezza con un abbonamento mensile? #Wellness #WellnessEconomy",
+      "url": "https://corrispondente.filoclastos.it/2026/12/20/wellness-economy-75-trilioni-farmaceutica-global-wellness-institute-2026/",
+      "slug": "wellness-economy-75-trilioni-farmaceutica-global-wellness-institute-2026",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "«Avengers: Doomsday» incassa 318 milioni di dollari nel mondo in tre giorni. In Italia 6,4 milioni in due. Si discute di cultura, si va a vedere supereroi. Non è un giudizio: è un dato di mercato. 🎬",
-      "url": "https://corrispondente.filoclastos.it/2026/12/19/avengers-doomsday-box-office-record-dicembre-2026/",
-      "slug": "avengers-doomsday-box-office-record-dicembre-2026",
+      "testo": "Stasera Report racconta la società «Dicembre»: la cassaforte da cui John Elkann controlla un impero da ~33 miliardi. Elkann è a udienza preliminare a Torino per truffa ai danni dello Stato. Nessun condono edilizio per lui, però. #Report #Elkann #Exor",
+      "url": "https://corrispondente.filoclastos.it/2026/12/20/report-elkann-societa-dicembre-exor-udienza-torino-2026/",
+      "slug": "report-elkann-societa-dicembre-exor-udienza-torino-2026",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }

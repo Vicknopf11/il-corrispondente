@@ -1,6 +1,485 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-20",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Zaluzhny si dimette da ambasciatore a Londra: sfida aperta a Zelensky",
+          "slug": "zaluzhny-dimissioni-ambasciatore-londra-sfida-zelensky",
+          "tag": [
+            "ucraina",
+            "zelensky",
+            "zaluzhny",
+            "elezioni"
+          ],
+          "evidenza": true,
+          "fonte": "Adnkronos / ANSA",
+          "cerca_url": "https://www.google.com/search?q=Zaluzhny+dimissioni+ambasciatore+Londra+Zelensky+dicembre+2026",
+          "post_x": "Zelensky manda Zaluzhny a Londra per tenerlo lontano dalla politica. Zaluzhny manda le dimissioni. Piano perfetto. #Ucraina #Zaluzhny",
+          "post_sito": "Quando vuoi neutralizzare un rivale popolare, la mossa classica è spedirlo all'estero con un incarico onorevole: Zelensky ci aveva provato con Zaluzhny, nominandolo ambasciatore a Londra nel 2024 dopo averlo rimosso dal comando militare. Il problema è che il generale ha gradito il soggiorno britannico quanto un derby perso: ha presentato le dimissioni, e secondo un sondaggio del Rating Group gode della fiducia del 65% degli ucraini contro il 59% del presidente. Zelensky, stando a fonti citate dal Financial Times, era a conoscenza delle ambizioni politiche dell'ex generale e durante un incontro estivo avrebbe tentato di dissuaderlo offrendogli qualsiasi incarico, compreso quello di ambasciatore a Washington. Ciò che nessun media racconta abbastanza è che il nodo delle elezioni presidenziali ucraine — sospese per via della guerra ma rivendicate da Mosca come prova di illegittimità delle autorità di Kiev — è il vero terreno su cui si gioca questa partita: una candidatura di Zaluzhny trasformerebbe un problema diplomatico in una crisi costituzionale.",
+          "fatti": [
+            {
+              "testo": "Valery Zaluzhny, ex comandante in capo delle forze armate ucraine, ha presentato le dimissioni dall'incarico di ambasciatore nel Regno Unito.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/si-dimette-zaluzhny-ambasciatore-ucraino-a-londra-considerato-rivale-di-zelensky_617f42a1-4375-4b1f-affe-375a3cce8574.html"
+            },
+            {
+              "testo": "Secondo un sondaggio del Rating Group, Zaluzhny gode della fiducia del 65% degli ucraini, contro il 59% di Zelensky.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/internazionale/esteri/zaluzhny-zelensky-elezioni-presidente-ucraina_2xBZQxIDRGOqO9Wd1wSp0P"
+            },
+            {
+              "testo": "Zaluzhny ricopriva l'incarico di ambasciatore nel Regno Unito dal 2024, dopo essere stato rimosso dal vertice dell'esercito da Zelensky.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/si-dimette-zaluzhny-ambasciatore-ucraino-a-londra-considerato-rivale-di-zelensky_617f42a1-4375-4b1f-affe-375a3cce8574.html"
+            },
+            {
+              "testo": "Zelensky avrebbe cercato di dissuadere Zaluzhny dal candidarsi alle prossime presidenziali, offrendogli qualsiasi incarico compreso quello di ambasciatore negli USA, secondo fonti citate dal Financial Times.",
+              "fonte": "IlFaroOnline / Adnkronos",
+              "url": "https://www.ilfaroonline.it/2026/12/20/zaluzhny-presenta-le-dimissioni-da-ambasciatore-nel-regno-unito-fiducia-al-65/664564"
+            },
+            {
+              "testo": "Le dimissioni non sono ancora effettive: Zaluzhny rimarrà formalmente ambasciatore fino alla firma del relativo decreto presidenziale.",
+              "fonte": "Notizie Geopolitiche",
+              "url": "https://www.notiziegeopolitiche.net/ucraina-zaluzhny-lascia-lambasciata-a-londra-si-apre-la-prospettiva-di-una-candidatura-presidenziale/"
+            }
+          ],
+          "incerto": [
+            "Zaluzhny non ha ancora annunciato pubblicamente una candidatura presidenziale né un programma politico.",
+            "Non è chiaro quando Zelensky risponderà formalmente alla lettera di dimissioni né se le approverà prima del rimpasto diplomatico previsto il 22 dicembre."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "mandante invisibile",
+            "distrazione utile"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione di Zelensky",
+              "testo": "L'ufficio presidenziale ucraino ha dichiarato di aver appreso delle dimissioni dai media e che Zelensky e Zaluzhny non hanno avuto contatti recenti. Il governo non ha ancora accettato formalmente le dimissioni, che restano in sospeso in attesa della risposta presidenziale. La posizione ufficiale di Kiev è che le decisioni sugli incarichi diplomatici seguono procedure ordinarie."
+            },
+            {
+              "etichetta": "Il calcolo politico di Zaluzhny",
+              "testo": "Zaluzhny, 53 anni, è l'ufficiale che guidò la difesa di Kiev nei primi mesi dell'invasione russa e la controffensiva del 2022. Rimosso dal comando nel 2024, ha accettato l'incarico a Londra mantenendo un profilo pubblico elevato. Le sue dimissioni aprono formalmente la strada a una sua discesa in campo politico, anche se non ha ancora enunciato alcun programma. Secondo fonti citate dalla BBC, avrebbe cominciato a valutare l'uscita dal ruolo diplomatico già nell'autunno 2025."
+            },
+            {
+              "etichetta": "Il nodo costituzionale",
+              "testo": "Le elezioni presidenziali ucraine sono sospese per legge durante lo stato di guerra. La questione della loro legittimità è stata sollevata ripetutamente da Mosca nell'ambito dei negoziati di pace, che secondo il segretario di Stato Rubio rimangono ancora lontani da un accordo. Un'eventuale candidatura di Zaluzhny, se le elezioni dovessero tenersi dopo un cessate il fuoco, potrebbe frammentare il fronte politico interno ucraino in un momento critico."
+            },
+            {
+              "etichetta": "Lo sguardo internazionale",
+              "testo": "Secondo fonti citate da Adnkronos, Zaluzhny avrebbe costruito una rete di contatti internazionali che includono rapporti con Steve Witkoff, inviato speciale del presidente Trump. Questa circostanza alimenta le speculazioni su un eventuale interesse di Washington per un interlocutore ucraino alternativo a Zelensky, anche se nessuna fonte ha confermato posizioni ufficiali in questo senso."
+            }
+          ],
+          "implicazioni": "Se Zelensky accetterà le dimissioni, Zaluzhny sarà libero di costruire una struttura politica in vista di eventuali elezioni post-conflitto. La coesistenza di due figure di riferimento con elevati indici di consenso potrebbe rendere più complessa la gestione diplomatica ucraina in un momento in cui i negoziati di pace sono ancora nella fase esplorativa. Sul piano interno, una candidatura di Zaluzhny potrebbe attirare consensi sia tra chi chiede elezioni immediate sia tra chi privilegia la continuità istituzionale durante la guerra.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "La manovra arriva in Aula: condono edilizio, Quota 64 e 630 milioni per il Ponte",
+          "slug": "manovra-2027-aula-camera-condono-quota-64-ponte-stretto",
+          "tag": [
+            "manovra",
+            "legge-di-bilancio",
+            "condono",
+            "ponte-stretto"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / Il Sole 24 Ore",
+          "cerca_url": "https://www.google.com/search?q=manovra+2027+camera+aula+condono+quota+64+20+dicembre+2026",
+          "post_x": "La manovra da 26 miliardi arriva in Aula. C'è il condono edilizio «non è un condono», Quota 64 «sperimentale» e 630 milioni per il Ponte «che non si chiama opera pubblica». La lingua italiana è salva. #Manovra2027",
+          "post_sito": "Dopo 17 ore di seduta notturna in commissione Bilancio, la legge di bilancio da circa 26 miliardi approda oggi pomeriggio all'Aula di Montecitorio, con il voto finale previsto martedì 22 dicembre. La norma più discussa è il silenzio-assenso sulle pratiche ancora aperte dei condoni edilizi del 1985, 1994 e 2003: Meloni la difende in un video sostenendo che non si tratta di un condono per nuovi abusi, mentre l'opposizione la chiama esattamente con quel nome. Tra le novità: Quota 64 in via sperimentale per il 2027 con uscite non prima del 1° maggio, una sanatoria sulle liti fiscali pendenti e altri 630 milioni per il Ponte sullo Stretto. Il dato che la narrazione dominante — tanto di governo quanto di opposizione — lascia in ombra è la norma sulle concessioni idroelettriche: la quota di energia da cedere al Gestore dei servizi energetici è stata ridotta dal 50-80% al 15-25% per gli impianti con concessioni ancora in essere, una modifica che fa molto comodo ai gestori privati del settore — e che ha tenuto in fibrillazione soprattutto la Lega, pressata dai governatori del Nord.",
+          "fatti": [
+            {
+              "testo": "Dopo una seduta di 17 ore, la commissione Bilancio della Camera ha approvato la legge di bilancio, una manovra da circa 26 miliardi di euro.",
+              "fonte": "Sarno Notizie / Sky TG24",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-20-dicembre-2026/"
+            },
+            {
+              "testo": "La discussione generale in Aula inizia oggi alle 16, con il voto finale a Montecitorio previsto per martedì 22 dicembre.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/politica/2026/12/20/manovra-2027-camera-deputati-ultime-notizie"
+            },
+            {
+              "testo": "Tra le misure approvate: Quota 64 in via sperimentale per il 2027 con uscite non prima del 1° maggio, silenzio-assenso per pratiche di condono edilizio pendenti del 1985, 1994 e 2003, e altri 630 milioni per il Ponte sullo Stretto.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-20-dicembre-2026/"
+            },
+            {
+              "testo": "La norma sulle concessioni idroelettriche riduce dal 50-80% al 15-25% la quota di energia da cedere al Gestore dei servizi energetici per gli impianti con concessioni ancora in essere.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/politica/2026/12/20/manovra-2027-camera-deputati-ultime-notizie"
+            }
+          ],
+          "incerto": [
+            "Non è ancora noto se il testo, dopo il voto della Camera, otterrà approvazione al Senato entro la fine dell'anno senza modifiche sostanziali."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "eufemismo di potere",
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Stellantis tocca il minimo storico: in un anno bruciati oltre il 73% del valore",
+          "slug": "stellantis-minimo-storico-borsa-crollo-2026",
+          "tag": [
+            "stellantis",
+            "borsa",
+            "auto",
+            "capitalizzazione"
+          ],
+          "evidenza": false,
+          "fonte": "Quotidiano Nazionale / ANSA",
+          "cerca_url": "https://www.google.com/search?q=Stellantis+minimo+storico+borsa+dicembre+2026",
+          "post_x": "Stellantis brucia il 73% del valore in un anno. Capitalizzazione intorno a 7,8 miliardi. Per confronto: il Ponte sullo Stretto è già a 630 milioni di nuovi fondi solo in questa manovra. L'auto italiana sta benissimo, grazie. #Stellantis",
+          "post_sito": "In un solo anno Stellantis ha bruciato oltre il 73% del proprio valore di Borsa, polverizzando 20 miliardi di capitalizzazione: il titolo ha toccato un minimo storico di 2,48 euro, per poi rimbalzare leggermente, con una capitalizzazione che si attesta intorno a 7,8 miliardi, ormai inferiore a quella di Renault — costruttore con volumi e fatturato significativamente minori. A pesare sono i timori degli analisti sulla liquidità e sui pagamenti ai fornitori, mentre Banca Akros segnala che il ritorno degli investitori «resta legato a una ripresa sostenibile della redditività». Il crollo arriva dopo anni in cui il gruppo — nato dalla fusione tra Fca e Psa — aveva promesso di guidare la transizione all'elettrico, salvo poi riconoscere di aver «sovrastimato il ritmo della transizione energetica». La domanda che vale la pena porsi è chi si è trovato ad acquistare asset a prezzi scontati mentre i titoli crollavano: i fondi speculativi che operano in posizioni short non figurano nelle prime pagine dei giornali, ma sono stati attivi su Stellantis per tutto il 2026.",
+          "fatti": [
+            {
+              "testo": "Dall'inizio del 2026, il titolo Stellantis ha bruciato oltre il 73% del proprio valore, polverizzando 20 miliardi di capitalizzazione.",
+              "fonte": "Quotidiano Nazionale",
+              "url": "https://www.quotidiano.net/economia/stellantis-il-crollo-continua-4-6-e-nuovo-minimo-storico-cfkq0zeo"
+            },
+            {
+              "testo": "Il titolo ha toccato un minimo storico intraday di 2,48 euro, il livello più basso dalla fusione tra Fca e Psa del 2021, con una capitalizzazione intorno a 7,8 miliardi di euro.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-tocca-il-minimo-storico-in-borsa-poi-chiude-in-rialzo-del-2_6eb5082f-3973-48f3-a407-b8d1c9af57c6.html"
+            },
+            {
+              "testo": "La capitalizzazione di Stellantis è scesa sotto quella di Renault, nonostante il costruttore francese abbia dimensioni significativamente inferiori in termini di fatturato e volumi.",
+              "fonte": "Quattroruote",
+              "url": "https://www.quattroruote.it/news/industria-finanza/2026/12/17/stellantis_ai_minimi_storici_in_borsa-_titolo_paga_i_crescenti_timori_sulla_liquidita_.html"
+            }
+          ],
+          "incerto": [
+            "Non è ancora confermato se il rimbalzo del titolo segni una stabilizzazione o si tratti di una correzione tecnica in un trend ribassista."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "responsabilità diffusa",
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Gigante di Coppa del Mondo in Alta Badia: Odermatt sfida Pinheiro Braathen sulla Gran Risa",
+          "slug": "gigante-alta-badia-odermatt-pinheiro-braathen-coppa-mondo-2026",
+          "tag": [
+            "sci-alpino",
+            "coppa-del-mondo",
+            "alta-badia",
+            "sport-invernali"
+          ],
+          "evidenza": false,
+          "fonte": "OA Sport / Fanpage",
+          "cerca_url": "https://www.google.com/search?q=gigante+Alta+Badia+Coppa+Mondo+sci+alpino+20+dicembre+2026",
+          "post_x": "Alta Badia, Gran Risa: il brasiliano Pinheiro Braathen guida la classifica generale con 580 punti davanti allo svizzero Odermatt. Mentre il calcio occupa 14 pagine di giornale, qui si decide la Coppa del Mondo. #SciAlpino #AltaBadia",
+          "post_sito": "Oggi sulla mitica Gran Risa di Alta Badia va in scena il gigante maschile di Coppa del Mondo — una delle classiche più attese del calendario invernale, trasmessa in chiaro su Rai 2 (prima manche alle 10:30) e su Rai Sport HD (seconda manche alle 13:30). Il duello principale è tra lo svizzero Marco Odermatt e il brasiliano Lucas Pinheiro Braathen, leader della classifica generale con 580 punti contro i 412 dell'elvetico: un margine di 168 lunghezze che rende la gara odierna una delle più attese della stagione. Per l'Italia scendono otto atleti, con Alex Vinatzer al pettorale 15 come prima speranza azzurra. La notizia dentro la notizia è che domani, 21 dicembre, sulla stessa Gran Risa si terrà il primo storico slalom notturno — un evento inedito per questo tracciato, con montepremi complessivo di 336.000 euro. Due gare in due giorni sulle Dolomiti, trasmesse in chiaro: una rarità nell'era della frammentazione dei diritti sportivi.",
+          "fatti": [
+            {
+              "testo": "Il gigante maschile di Coppa del Mondo in Alta Badia è in programma domenica 20 dicembre con prima manche alle 10:30 su Rai 2 e seconda manche alle 13:30 su Rai Sport HD.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/startlist-gigante-alta-badia-2026-orario-tv-streaming-pettorali-degli-italiani/amp/"
+            },
+            {
+              "testo": "Lucas Pinheiro Braathen guida la classifica generale di Coppa del Mondo con 580 punti, con un vantaggio di 168 lunghezze su Marco Odermatt (412 punti).",
+              "fonte": "AmeVe Blog",
+              "url": "https://ameve.eu/sci-alpino-ad-alta-badia-braathen-sfida-odermatt-sulla-gran-risa/"
+            },
+            {
+              "testo": "Otto atleti italiani sono al via, con Alex Vinatzer al pettorale 15 come primo azzurro sulla Gran Risa.",
+              "fonte": "Discovery Alps",
+              "url": "https://www.discoveryalps.it/classifica-gigante-maschile-alta-badia-20-dicembre-2026/"
+            },
+            {
+              "testo": "Il montepremi complessivo per le gare di Alta Badia (gigante domenica 20 e slalom notturno lunedì 21) è di 336.000 euro.",
+              "fonte": "Sbircialanotizia",
+              "url": "https://www.sbircialanotizia.it/articoli/2026/12/19/coppa-mondo-sci-alta-badia-2026-gran-risa-notturna-orari-r4k8n/"
+            }
+          ],
+          "incerto": [
+            "I risultati della gara non erano ancora disponibili al momento della ricerca, essendo la prima manche programmata per le 10:30."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Naufragio di Lampedusa: 19 morti, nove bambini, la Procura indaga sui soccorsi",
+          "slug": "naufragio-lampedusa-19-morti-bambini-inchiesta-soccorsi",
+          "tag": [
+            "lampedusa",
+            "migranti",
+            "naufragio",
+            "procura-agrigento"
+          ],
+          "evidenza": false,
+          "fonte": "Sarno Notizie / ANSA",
+          "cerca_url": "https://www.google.com/search?q=naufragio+Lampedusa+19+morti+bambini+inchiesta+soccorsi+dicembre+2026",
+          "post_x": "19 morti a Lampedusa, nove sono bambini. La Procura di Agrigento indaga sui tempi dei soccorsi. Piantedosi: «Nessuna sottovalutazione». Intanto si discute se aprire un centro in Ruanda. La burocrazia è efficiente quando vuole. #Lampedusa",
+          "post_sito": "Il bilancio del naufragio di Cala Maluk a Lampedusa è salito a 19 vittime, nove delle quali minorenni: il gommone partito dalla Libia si è schiantato contro la scogliera nella notte tra il 17 e il 18 dicembre, e sabato il mare ha restituito altri quattro corpi. I 32 superstiti sono ospitati nell'hotspot di Imbriacola; almeno tre persone risulterebbero ancora disperse. La Procura di Agrigento ha aperto un'inchiesta per naufragio colposo, con l'attenzione concentrata sui tempi dell'intervento di soccorso e su un eventuale avvistamento rimasto senza risposta. Il ministro dell'Interno Piantedosi, giunto sull'isola, ha dichiarato che non ci fu alcuna sottovalutazione. La causa strutturale rimossa dalla narrazione ufficiale — sia di governo sia di opposizione — è quella delle rotte migratorie dalla Libia: un paese in cui la Guardia costiera viene finanziata con fondi europei e italiani per intercettare i migranti prima che lascino le coste, pratiche contestate da organizzazioni umanitarie per le violazioni dei diritti che ne conseguono.",
+          "fatti": [
+            {
+              "testo": "Il bilancio del naufragio di Cala Maluk a Lampedusa è salito a 19 vittime, di cui nove minorenni; i superstiti sono 32.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-20-dicembre-2026/"
+            },
+            {
+              "testo": "La Procura di Agrigento ha aperto un'inchiesta per naufragio colposo, con il focus sui tempi dei soccorsi.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-20-dicembre-2026/"
+            },
+            {
+              "testo": "Il ministro Piantedosi, giunto a Lampedusa, ha dichiarato «nessuna sottovalutazione», rinviando ai magistrati la ricostruzione dei soccorsi.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/20/prime-pagine-quotidiani-oggi-20-dicembre"
+            },
+            {
+              "testo": "La Repubblica riferisce che il governo italiano sta valutando di realizzare in Ruanda un centro per migranti sul modello di quello previsto in Albania.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/20/prime-pagine-quotidiani-oggi-20-dicembre"
+            }
+          ],
+          "incerto": [
+            "Non è ancora accertato se vi sia stato un avvistamento del natante prima del naufragio e se i tempi di intervento dei soccorsi siano stati adeguati: l'inchiesta è aperta.",
+            "Il numero esatto di dispersi (stimato intorno a tre) non è ancora confermato ufficialmente."
+          ],
+          "stato_giudiziario": [
+            {
+              "soggetto": "Procedimento per naufragio colposo (autori non identificati)",
+              "stato": "indagato",
+              "dettaglio": "La Procura di Agrigento ha aperto un'inchiesta per naufragio colposo; al centro ci sono i tempi dei soccorsi e un eventuale avvistamento del natante. Non risultano persone iscritte formalmente nel registro degli indagati al momento della notizia.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-20-dicembre-2026/",
+              "estremi_sentenza": "",
+              "url_sentenza": ""
+            }
+          ],
+          "meccanismi": [
+            "causa strutturale rimossa",
+            "responsabilità diffusa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Report indaga Tempa Rossa: idrocarburi pesanti nelle falde della Basilicata",
+          "slug": "report-tempa-rossa-basilicata-idrocarburi-totalenergies",
+          "tag": [
+            "tempa-rossa",
+            "basilicata",
+            "totalenergies",
+            "inquinamento"
+          ],
+          "evidenza": false,
+          "fonte": "Today.it / Spettacolo.eu",
+          "cerca_url": "https://www.google.com/search?q=Report+Rai3+Tempa+Rossa+Basilicata+inquinamento+idrocarburi+20+dicembre+2026",
+          "post_x": "«Totalmente un disastro»: Report stasera indaga su Tempa Rossa, il giacimento petrolifero in Basilicata gestito da TotalEnergies (50%), Shell e Mitsui. Contaminazioni da idrocarburi pesanti nelle falde. Il Texas d'Italia è sempre un affare — per chi estrae. #Report #BasilicataPetrolio",
+          "post_sito": "Questa sera su Rai 3, «Report» apre con l'inchiesta «Totalmente un disastro» sul giacimento petrolifero di Tempa Rossa, in Basilicata, gestito da TotalEnergies al 50%, Shell e Mitsui al 25% ciascuna. I piezometri che monitorano le falde acquifere segnalano contaminazioni da idrocarburi pesanti; il reportage racconta anche la vicenda di un agricoltore locale direttamente coinvolto nelle conseguenze di questo inquinamento. Ciò che raramente entra nel dibattito pubblico è il quadro di potere intorno a Tempa Rossa: il giacimento è stato scoperto nel 1989 e sviluppato da TotalEnergies, con riserve provate stimate intorno ai 200 milioni di barili. La Basilicata fornisce la quota maggioritaria del petrolio estratto in Italia, ma i benefici fiscali regionali restano oggetto di contestazione da decenni — mentre i costi ambientali, come mostrano le rilevazioni citate da Report, gravano sul territorio. Chi finanzia i controlli, chi verifica i verificatori e quale ente è incaricato di rendere pubblici i dati del monitoraggio sono domande che questa inchiesta mette finalmente in campo.",
+          "fatti": [
+            {
+              "testo": "Il giacimento di Tempa Rossa, in Basilicata, è gestito da TotalEnergies con una partecipazione del 50%, Shell e Mitsui al 25% ciascuna.",
+              "fonte": "IlSipontino.net",
+              "url": "https://www.ilsipontino.net/report-anticipazioni-20-dicembre-dal-petrolio-in-basilicata-al-caso-elkann"
+            },
+            {
+              "testo": "Le rilevazioni sui piezometri nel sottosuolo dell'area di Tempa Rossa evidenziano contaminazioni da idrocarburi pesanti nelle falde acquifere.",
+              "fonte": "Today.it",
+              "url": "https://www.today.it/tv/news/report-stasera-anticipazioni-servizi-20-dicembre-2026.html"
+            },
+            {
+              "testo": "Il giacimento di Tempa Rossa ha riserve provate stimate intorno ai 200 milioni di barili, secondo Wikipedia che cita fonti TotalEnergies.",
+              "fonte": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Tempa_Rossa_oil_field"
+            },
+            {
+              "testo": "La puntata di Report del 20 dicembre va in onda dalle 20:30 su Rai 3 ed è disponibile in streaming su RaiPlay.",
+              "fonte": "Spettacolo.eu",
+              "url": "https://www.spettacolo.eu/report-2026-20-dicembre-inchieste/"
+            }
+          ],
+          "incerto": [
+            "Non è ancora accertato da fonti terze e indipendenti se la matrice degli idrocarburi rinvenuti nelle falde sia attribuibile alle estrazioni di Tempa Rossa o ad altre fonti di contaminazione."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Anthropic limita la ricerca sull'IA con Claude: dal prossimo Opus vietato lavorare sul preaddestramento",
+          "slug": "anthropic-limita-ricerca-ia-claude-opus-preaddestramento",
+          "tag": [
+            "anthropic",
+            "claude",
+            "intelligenza-artificiale",
+            "regolamentazione"
+          ],
+          "evidenza": false,
+          "fonte": "Meteoraweb",
+          "cerca_url": "https://www.google.com/search?q=Anthropic+limita+ricerca+IA+Claude+Opus+preaddestramento+dicembre+2026",
+          "post_x": "Anthropic annuncia che dal prossimo Claude Opus sarà vietato usare il modello per ricercare su dati di preaddestramento, architetture e scaling. Traducendo: l'azienda che vende sicurezza IA si mette al riparo dalla concorrenza accademica. #AI #Anthropic #Claude",
+          "post_sito": "Anthropic ha annunciato che a partire dal prossimo modello Claude Opus introdurrà restrizioni esplicite sull'uso di Claude per la ricerca sull'intelligenza artificiale: saranno bloccati il lavoro su dati di preaddestramento, tokenizer, architetture, ottimizzatori e scaling. L'annuncio è firmato da Sam McCandlish, cofondatore e Responsible Scaling Officer dell'azienda, che giustifica la misura con ragioni di sicurezza — un miglioramento che agli esseri umani richiedeva oltre un anno, scrive, può essere trovato in ore da un modello di punta. La reazione della comunità di sviluppatori è stata, secondo le stesse fonti, «durissima». Il bastian contrario, però, non può ignorare che Anthropic è anche un'azienda commerciale che vende accesso a Claude: limitare la capacità di altri ricercatori di usare il modello per sviluppare modelli concorrenti ha un vantaggio competitivo molto concreto, che le argomentazioni di sicurezza non escludono ma nemmeno esauriscono. Chi ci guadagna dalla narrazione «lo facciamo per la sicurezza»? Chi vende la sicurezza come prodotto differenziante.",
+          "fatti": [
+            {
+              "testo": "Anthropic ha annunciato che dal prossimo modello Opus verranno bloccati, tramite restrizioni visibili all'utente, il lavoro su dati di preaddestramento, tokenizer, architetture, ottimizzatori e scaling.",
+              "fonte": "Meteoraweb",
+              "url": "https://meteoraweb.com/news/anthropic-limita-la-ricerca-sullia-con-claude-blocchi-dal-prossimo-opus"
+            },
+            {
+              "testo": "L'annuncio è stato firmato da Sam McCandlish, cofondatore e Responsible Scaling Officer di Anthropic.",
+              "fonte": "Meteoraweb",
+              "url": "https://meteoraweb.com/news/anthropic-limita-la-ricerca-sullia-con-claude-blocchi-dal-prossimo-opus"
+            }
+          ],
+          "incerto": [
+            "Non è ancora chiaro quali specifiche categorie di ricerca accademica ricadano nelle restrizioni e se ci siano eccezioni per istituzioni non commerciali.",
+            "La data di rilascio del prossimo modello Opus non è stata annunciata."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "L'industria del benessere vale 7,5 trilioni di dollari: quasi quattro volte la farmaceutica",
+          "slug": "wellness-economy-75-trilioni-farmaceutica-global-wellness-institute-2026",
+          "tag": [
+            "wellness",
+            "economia-del-benessere",
+            "industria",
+            "salute"
+          ],
+          "evidenza": false,
+          "fonte": "Global Wellness Institute / Città di Napoli",
+          "cerca_url": "https://www.google.com/search?q=Global+Wellness+Economy+Monitor+2026+7.5+trilioni+farmaceutica",
+          "post_x": "Il Global Wellness Economy Monitor 2026: l'industria del benessere vale 7,5 trilioni di dollari — quasi quattro volte la farmaceutica. Siamo sicuri che vendano salute, e non insicurezza con un abbonamento mensile? #Wellness #WellnessEconomy",
+          "post_sito": "Secondo il Global Wellness Economy Monitor 2026 del Global Wellness Institute — pubblicato a novembre e ripreso oggi da media italiani — l'economia del benessere ha raggiunto 7,5 trilioni di dollari nel 2025, con una crescita dell'8,9% rispetto all'anno precedente. Per dare un riferimento: è quasi quattro volte la dimensione dell'industria farmaceutica globale (1,94 trilioni) e vale il 61% di tutta la spesa sanitaria mondiale. Le proiezioni indicano una crescita al ritmo del 7,7% annuo fino al 2030, quando il settore dovrebbe toccare i 10,9 trilioni. Il dato che merita una lettura critica è questo: un'industria che vale quasi quattro volte la farmaceutica si regge su undici settori, molti dei quali vendono prodotti la cui efficacia è spesso non verificata da studi indipendenti — dai bagni freddi al biohacking, dal «recupero fisico» ai dispositivi indossabili. Il Global Wellness Institute che produce questo report non è un ente di ricerca neutro: è un'organizzazione che rappresenta gli interessi dell'industria stessa. Chi commissiona la ricerca, chi definisce i confini del settore e chi beneficia della narrazione di una crescita «robusta» sono domande che i titoli entusiasti raramente si pongono.",
+          "fatti": [
+            {
+              "testo": "Secondo il Global Wellness Economy Monitor 2026 del Global Wellness Institute, l'economia del benessere ha raggiunto 7,5 trilioni di dollari nel 2025, crescendo dell'8,9% rispetto al 2024.",
+              "fonte": "Global Wellness Institute",
+              "url": "https://globalwellnessinstitute.org/press-room/press-releases/global-wellness-economy-monitor-2026/"
+            },
+            {
+              "testo": "Il settore benessere vale quasi quattro volte l'industria farmaceutica globale (1,94 trilioni di dollari) e il 61% della spesa sanitaria mondiale.",
+              "fonte": "Global Wellness Institute",
+              "url": "https://globalwellnessinstitute.org/press-room/press-releases/global-wellness-economy-monitor-2026/"
+            },
+            {
+              "testo": "Le proiezioni del Global Wellness Institute indicano una crescita al 7,7% annuo fino al 2030, con il settore che dovrebbe raggiungere i 10,9 trilioni di dollari.",
+              "fonte": "Global Wellness Institute",
+              "url": "https://globalwellnessinstitute.org/industry-research/2026-global-wellness-economy-monitor/"
+            }
+          ],
+          "incerto": [
+            "Le proiezioni di crescita al 2030 sono stime dell'ente che rappresenta gli interessi del settore, non previsioni indipendenti."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "coro compatto",
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "«Report» su Elkann e il caso Dicembre: lo scrigno da 33 miliardi che finisce in udienza",
+          "slug": "report-elkann-societa-dicembre-exor-udienza-torino-2026",
+          "tag": [
+            "elkann",
+            "exor",
+            "agnelli",
+            "report-rai3"
+          ],
+          "evidenza": false,
+          "fonte": "Today.it / TorinoToday",
+          "cerca_url": "https://www.google.com/search?q=Report+Rai3+Elkann+societa+Dicembre+Exor+Torino+20+dicembre+2026",
+          "post_x": "Stasera Report racconta la società «Dicembre»: la cassaforte da cui John Elkann controlla un impero da ~33 miliardi. Elkann è a udienza preliminare a Torino per truffa ai danni dello Stato. Nessun condono edilizio per lui, però. #Report #Elkann #Exor",
+          "post_sito": "Stasera «Report» su Rai 3 dedica un servizio alla società semplice Dicembre, la struttura attraverso cui John Elkann controlla la holding Exor e, a cascata, un patrimonio valutato intorno ai 33 miliardi di euro. Il nesso con l'attualità giudiziaria è diretto: il 4 dicembre scorso l'udienza preliminare a Torino per il procedimento in cui Elkann è imputato per truffa ai danni dello Stato e dichiarazioni fiscali fraudolente — reati connessi all'eredità di Marella Caracciolo — è stata rinviata di quasi due mesi per un legittimo impedimento: un viaggio in California. Prima di ogni considerazione satirica, va precisato: Elkann è a udienza preliminare, non è stato rinviato a giudizio, e la presunzione di innocenza si applica integralmente. Detto questo, è legittimo chiedersi perché la contemporanea crisi di Stellantis — la cui capitalizzazione è crollata del 73% quest'anno — non abbia generato altrettanta attenzione sulla governance dell'intero sistema: Exor, Dicembre, Giovanni Agnelli B.V., le partecipazioni in Ferrari, The Economist e altri media. Chi detiene il controllo di queste catene societarie, e come, è una questione di interesse pubblico che va ben oltre il gossip giudiziario.",
+          "fatti": [
+            {
+              "testo": "La società semplice Dicembre è la struttura attraverso cui John Elkann controlla la holding Exor per un patrimonio complessivo valutato intorno ai 33 miliardi di euro, secondo fonti giudiziarie citate da LosSpiffero.",
+              "fonte": "Lo Spiffero",
+              "url": "https://www.lospiffero.com/ls_article.php?id=99670"
+            },
+            {
+              "testo": "John Elkann è imputato a Torino per truffa aggravata ai danni dello Stato e dichiarazioni fiscali fraudolente, nell'ambito del procedimento sull'eredità Agnelli avviato su esposto della madre Margherita Agnelli.",
+              "fonte": "TorinoToday",
+              "url": "https://www.torinotoday.it/cronaca/eredita-agnelli-john-elkann-respinte-eccezioni-truffa.html"
+            },
+            {
+              "testo": "Il 4 dicembre 2026, John Elkann ha ottenuto un rinvio di quasi due mesi dell'udienza preliminare per un legittimo impedimento legato a un viaggio in California.",
+              "fonte": "TorinoToday",
+              "url": "https://www.torinotoday.it/cronaca/rinvio-udienza-elkann-legittimo-impedimento-viaggio-california-eredita-agnelli.html"
+            },
+            {
+              "testo": "La puntata di Report del 20 dicembre tratta il caso Dicembre nell'ambito del servizio «Un John in Pretura», firmato da Manuele Bonaccorsi con Chiara D'Ambros.",
+              "fonte": "Today.it",
+              "url": "https://www.today.it/tv/news/report-stasera-anticipazioni-servizi-20-dicembre-2026.html"
+            }
+          ],
+          "incerto": [
+            "L'udienza preliminare non si è ancora conclusa con una decisione sul rinvio a giudizio: la prossima data è da definire dopo il rinvio di dicembre."
+          ],
+          "stato_giudiziario": [
+            {
+              "soggetto": "John Elkann",
+              "stato": "a processo",
+              "dettaglio": "Elkann è imputato (in udienza preliminare) presso il Tribunale di Torino per truffa aggravata ai danni dello Stato e dichiarazioni fiscali fraudolente, in relazione all'eredità di Marella Caracciolo. L'udienza preliminare del 4 dicembre 2026 è stata rinviata di quasi due mesi per legittimo impedimento. Non è ancora stato emesso il decreto che dispone il rinvio a giudizio.",
+              "fonte": "TorinoToday",
+              "url": "https://www.torinotoday.it/cronaca/eredita-agnelli-john-elkann-respinte-eccezioni-truffa.html",
+              "estremi_sentenza": "",
+              "url_sentenza": ""
+            }
+          ],
+          "meccanismi": [
+            "mandante invisibile",
+            "distrazione utile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "url_ricerca": 121,
+        "fatti_proposti": 33,
+        "fatti_scartati": 0,
+        "stati_giudiziari_scartati": 0,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 1,
+        "virgolette_riparate": 0
+      }
+    },
+    {
       "data": "2026-12-19",
       "post": [
         {
@@ -12180,414 +12659,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-20",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Vertice Trump-Xi-Putin a Shenzhen: la pace che non nomina l'Ucraina",
-          "slug": "vertice-trump-xi-putin-shenzhen-pace-senza-ucraina",
-          "tag": [
-            "geopolitica",
-            "ucraina",
-            "usa-russia-cina",
-            "apec"
-          ],
-          "evidenza": true,
-          "fonte": "Adnkronos / Il Messaggero",
-          "cerca_url": "https://www.google.com/search?q=vertice+trilaterale+Trump+Putin+Xi+Shenzhen+novembre+2026",
-          "post_x": "Tre grandi potenze si incontrano per «la pace». Il documento finale non menziona l'Ucraina. L'ONU va riformata. La CPI abusa. Trump chiama Putin «amico». Giornata storica. Per chi?",
-          "post_sito": "A Shenzhen, a margine dell'APEC, è andato in scena il primo vertice trilaterale della storia tra USA, Cina e Russia. Il documento finale in quattro punti parla di stabilità nucleare, sicurezza energetica, riforma dell'ONU e immunità dei capi di Stato — ma non pronuncia la parola «Ucraina», dove nel frattempo la Russia colpiva Kiev con missili e droni uccidendo tre persone. Il bastian contrario non resiste alla domanda: chi ci guadagna dall'accordo sull'«immunità dei leader»? Tutti e tre i firmatari, e in modo piuttosto trasparente. Il coro occidentale grida al tradimento, ma tace sul fatto che gli alleati europei finanziano da anni una guerra che non riescono a vincere né a fermare, e che l'industria bellica del continente non ha mai fatturato così bene. Trump ha poi telefonato ai «Volenterosi» dall'Air Force One chiedendo perché continuare a mandare soldi a Kiev — domanda irritante, ma non priva di logica contabile. Meloni si è dichiarata «scettica»: posizione prudente per chi siede tra Washington e Bruxelles senza poter scegliere né l'uno né l'altro.",
-          "fatti": [
-            {
-              "testo": "Il vertice trilaterale tra Trump, Xi e Putin si è svolto a Shenzhen il 19 novembre 2026, a margine del summit APEC, ed è durato circa un'ora e mezza.",
-              "fonte": "La Verità",
-              "url": "https://www.laverita.info/geopolitica/russia-usa-cina-shenzhen-trilaterale"
-            },
-            {
-              "testo": "La dichiarazione congiunta in quattro punti affronta riforma dell'ONU, sicurezza energetica, immunità dei capi di Stato e non proliferazione nucleare, senza menzionare l'Ucraina.",
-              "fonte": "Il Messaggero",
-              "url": "https://www.ilmessaggero.it/mondo/trump_putin_xi_usa_russia_cina_vertice_shenzhen_cosa_succede-9899874.html"
-            },
-            {
-              "testo": "Raid russi nella notte su Kiev: tre morti, due feriti e infrastrutture danneggiate.",
-              "fonte": "PrimoPiano24",
-              "url": "https://www.primopiano24.it/politica/le-prime-pagine-di-venerdi-20-novembre-2026/"
-            },
-            {
-              "testo": "Trump ha dichiarato che i tre leader «stanno scrivendo la storia» e ha definito Putin «un amico con cui ho un ottimo rapporto da anni».",
-              "fonte": "Metropolitan Magazine",
-              "url": "https://metropolitanmagazine.it/vertice-trilaterale-storico-tra-trump-putin-e-xi-ecco-cosa-si-sono-detti-i-tre-leader/"
-            },
-            {
-              "testo": "Secondo Politico, fonti diplomatiche temono che il vertice possa spingere Trump a sostenere le ambizioni di Putin sull'Ucraina e le rivendicazioni di Xi su Taiwan.",
-              "fonte": "Eco del Sannio / Adnkronos",
-              "url": "https://www.ecodelsannio.it/2026/11/20/trump-vertice-storico-con-gli-amici-putin-e-xi-russia-e-cina-hanno-altri-piani-lanalisi-2/"
-            }
-          ],
-          "incerto": [
-            "Non è chiaro se il vertice produrrà conseguenze concrete sul conflitto ucraino: Mosca ha precisato che la questione «non è stata centrale».",
-            "L'impatto della clausola sull'«immunità dei leader» sulle procedure della Corte penale internazionale non è ancora definito."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione dei tre leader",
-              "testo": "Trump, Xi e Putin hanno presentato il vertice come un evento storico: il primo incontro trilaterale tra le tre maggiori potenze nucleari. La dichiarazione congiunta fissa principi condivisi su disarmo nucleare, sicurezza energetica e riforma delle istituzioni multilaterali. Trump ha sottolineato la volontà comune di favorire la fine del conflitto ucraino, pur senza inserirla nel documento finale. I tre governi hanno parlato di una nuova fase di dialogo dopo anni di tensione crescente."
-            },
-            {
-              "etichetta": "La preoccupazione degli alleati europei",
-              "testo": "I governi europei e i partecipanti al vertice dei «Volenterosi» a Berlino hanno accolto con scetticismo o aperta preoccupazione l'esito di Shenzhen. L'assenza dell'Ucraina dal documento finale viene letta come un segnale che Washington potrebbe essere disposta ad accettare un accordo di pace alle condizioni della Russia. Meloni ha dichiarato di accogliere «con favore l'impegno a evitare una guerra nucleare», ma ha mantenuto una posizione cauta sull'insieme dei risultati. Kallas, Alta rappresentante UE, ha convocato il rappresentante russo dopo i nuovi attacchi su Kiev."
-            },
-            {
-              "etichetta": "Il nodo della CPI e dell'immunità dei leader",
-              "testo": "Il documento accusa la Corte penale internazionale di «abusare della propria giurisdizione» e richiede il rispetto dell'immunità dei funzionari statali. Il segretario generale dell'ONU Guterres ha difeso la CPI come «cruciale per la giustizia». Il punto è rilevante: Putin è soggetto a un mandato di arresto della CPI per il presunto trasferimento forzato di minori ucraini in Russia; la clausola sull'immunità, firmata anche da Washington, riguarderebbe direttamente la sua posizione giudiziaria internazionale."
-            },
-            {
-              "etichetta": "Chi guadagna — e chi paga",
-              "testo": "Il vertice consolida l'immagine di Trump come mediatore globale, offre a Putin una legittimazione diplomatica senza concessioni territoriali e permette a Xi di posizionarsi come garante della stabilità. Per l'Ucraina, l'assenza dal tavolo e dal documento finale è una sconfitta simbolica. L'industria della difesa europea e americana continua a beneficiare del conflitto: le spese militari dei paesi NATO hanno raggiunto livelli storici negli ultimi due anni. Un accordo di pace rapido, se mai arrivasse, interromperebbe un ciclo di commesse di cui molti attori economici preferiscono non parlare."
-            }
-          ],
-          "implicazioni": "Se il trilaterale di Shenzhen producesse un processo negoziale formale sull'Ucraina, l'Europa si troverebbe a dover scegliere se partecipare a un tavolo guidato da Washington, Mosca e Pechino o restarne fuori. La clausola sull'immunità dei leader e la critica alla CPI potrebbero indebolire il sistema di giustizia internazionale in modo duraturo. Per i mercati dell'energia, un accordo di pace accelererebbe la ridefinizione dei flussi di gas e petrolio russi verso l'Occidente, con effetti ancora imprevedibili sui prezzi europei.",
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Sciopero generale Cgil: il quinto di fila contro la manovra Meloni",
-          "slug": "sciopero-generale-cgil-20-novembre-2026-manovra-meloni",
-          "tag": [
-            "sciopero",
-            "cgil",
-            "manovra",
-            "lavoro"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Adnkronos",
-          "cerca_url": "https://www.google.com/search?q=sciopero+generale+CGIL+20+novembre+2026",
-          "post_x": "Quinto sciopero generale consecutivo della Cgil contro la manovra Meloni. 100 piazze. Stessi slogan, stessa risposta del governo. Nel frattempo la spesa militare sale. Coincidenze.",
-          "post_sito": "È il quinto sciopero generale di fila che la Cgil proclama contro una legge di bilancio del governo Meloni — un record che dice qualcosa sia sul sindacato sia sul governo, a seconda del punto di vista. Le richieste sono quelle di sempre: salari, pensioni, sanità, istruzione, e il taglio all'aumento delle spese militari. Il mandante invisibile di ogni manovra è sempre lo stesso: i vincoli europei e le aspettative dei mercati, che nessun corteo nomina mai davanti agli striscioni. Accanto alla Cgil scendono in piazza anche Cobas e USB con rivendicazioni proprie — tra cui la contestazione dell'accordo tra Cgil stessa, Cisl, Uil e le associazioni datoriali, accusato di ridurre i diritti dei sindacati di base. Anche i leader dell'opposizione — Schlein, Conte, Fratoianni — sfilano con il sindacato: indignazione a costo zero per chi non ha la responsabilità di governo, utile per il posizionamento nel campo largo. La domanda che nessuno pone: dopo cinque scioperi generali, cosa è cambiato? E cosa cambierà dopo il sesto?",
-          "fatti": [
-            {
-              "testo": "Il 20 novembre 2026 la Cgil ha proclamato uno sciopero generale di 24 ore con manifestazioni in circa 100 piazze in tutta Italia.",
-              "fonte": "ANSA",
-              "url": "https://ansa.it/sito/notizie/economia/2026/11/20/oggi-lo-sciopero-in-piazza-lavoratori-e-studenti.-cgil-la-manovra-va-cambiata_01d5c5ed-72b4-4546-acc1-472847a25848.html"
-            },
-            {
-              "testo": "Si tratta del quinto sciopero generale consecutivo promosso dalla Cgil contro una manovra del governo Meloni.",
-              "fonte": "InfoOggi",
-              "url": "https://www.infooggi.it/articolo/sciopero-generale-20-novembre-2026-cortei-in-tutta-italia-contro-la-manovra/158557"
-            },
-            {
-              "testo": "La mobilitazione coinvolge anche Cobas, USB e i cortei studenteschi europei contro guerra e riarmo.",
-              "fonte": "Adnkronos",
-              "url": "https://www.adnkronos.com/cronaca/sciopero-20-novembre-2026-chi-aderisce_7oMc0klkMbOLXsplrnrTYc"
-            },
-            {
-              "testo": "Il segretario Cgil Maurizio Landini ha guidato il corteo a Roma partito da piazza Vittorio Emanuele II verso via dei Fori Imperiali.",
-              "fonte": "Adnkronos",
-              "url": "https://adnkronos.com/cronaca/sciopero-generale-20-novembre-2026-diretta_3u6CoOImHMPXfKkNV4xx2g"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto il tasso di adesione effettivo nei vari settori.",
-            "Non è chiaro se il governo aprirà un tavolo di confronto dopo la manifestazione."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Anthropic debutta al Nasdaq: IPO record da 107 miliardi, ma i conti restano in rosso",
-          "slug": "anthropic-ipo-record-nasdaq-107-miliardi-conti-rosso",
-          "tag": [
-            "anthropic",
-            "ipo",
-            "wall-street",
-            "intelligenza-artificiale"
-          ],
-          "evidenza": false,
-          "fonte": "Il Fatto Quotidiano / Wall Street Italia",
-          "cerca_url": "https://www.google.com/search?q=Anthropic+IPO+Nasdaq+record+novembre+2026",
-          "post_x": "Anthropic: IPO record da 107 mld, valutazione picco 2.000 mld. Perdita netta: 104 mld. Obblighi futuri: 900 mld. Le banche: 550 mln di commissioni. Chi guadagna è già chiaro. 🏦",
-          "post_sito": "Anthropic — la startup che sviluppa Claude — ha debuttato al Nasdaq con la più grande IPO della storia: 107,3 miliardi di dollari raccolti tra offerta pubblica e collocamenti privati, superando il precedente record di SpaceX. Le azioni hanno aperto in rialzo del 34%, portando brevemente la valutazione a 2.000 miliardi di dollari — il 74% del PIL italiano, nota qualcuno con understatement. Il problema è che la perdita netta supera i 104 miliardi di dollari, e la società ha obblighi per circa 900 miliardi legati alla capacità di calcolo. Beneficio taciuto: le banche che hanno curato l'operazione si portano a casa 550 milioni di commissioni. I sette fondatori — tutti ex dipendenti di OpenAI — valgono ora oltre 20 miliardi ciascuno, pur avendosi impegnati a donare l'80% del patrimonio. Il giorno dopo l'IPO, i mercati asiatici hanno perso tra il 5 e il 6%: il record non ha contagiato l'ottimismo, ha solo confermato che il settore AI è ormai troppo grande per ignorarne la fragilità finanziaria.",
-          "fatti": [
-            {
-              "testo": "Anthropic ha raccolto 81,3 miliardi di dollari con l'offerta pubblica e 107,3 miliardi totali includendo i collocamenti privati, superando il record di SpaceX.",
-              "fonte": "Wall Street Italia",
-              "url": "https://www.wallstreetitalia.com/anthropic-debutto-col-botto-al-nasdaq-17-ma-gli-analisti-invitano-alla-cautela/"
-            },
-            {
-              "testo": "Le azioni hanno aperto a 111,50 dollari (+34% sul prezzo di IPO di 83 dollari), toccando brevemente una valutazione di 2.000 miliardi, e hanno chiuso a 97,17 dollari (+17%).",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/economia/2026/11/19/anthropic-quotazione-wall-street-numeri"
-            },
-            {
-              "testo": "La perdita netta di Anthropic supera i 104 miliardi di dollari e la società ha obblighi per circa 900 miliardi legati alla capacità di calcolo.",
-              "fonte": "Il Fatto Quotidiano",
-              "url": "https://www.ilfattoquotidiano.it/2026/11/19/anthropic-ipo-wall-street-record-notizie/8577232/"
-            },
-            {
-              "testo": "Le banche che hanno curato l'IPO riceveranno complessivamente 550 milioni di dollari in commissioni.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/economia/2026/11/19/anthropic-quotazione-wall-street-numeri"
-            }
-          ],
-          "incerto": [
-            "Non è ancora chiaro se la valutazione di mercato reggera nel medio termine, dati i dubbi sulla sostenibilità degli investimenti AI espressi dagli analisti.",
-            "Il destino alla Camera USA della riforma delle autorizzazioni energetiche — che obbliga i data center a farsi carico dei propri costi energetici — resta incerto."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "ATP Finals Torino: Cobolli saluta con l'ultimo match contro Alcaraz, spareggio Medvedev-Tiafoe",
-          "slug": "atp-finals-torino-2026-cobolli-alcaraz-medvedev-tiafoe-semifinale",
-          "tag": [
-            "tennis",
-            "atp-finals",
-            "cobolli",
-            "torino"
-          ],
-          "evidenza": false,
-          "fonte": "Sky Sport / Sportmediaset",
-          "cerca_url": "https://www.google.com/search?q=ATP+Finals+Torino+2026+Cobolli+Alcaraz+20+novembre",
-          "post_x": "Cobolli saluta le ATP Finals con l'ultimo match contro Alcaraz. Due sconfitte, nessun set vinto nel girone. Però è qui, tra gli otto migliori dell'anno. Non è poco — anche se i titoloni lo avevano già sepolto.",
-          "post_sito": "Oggi alle 14:00 Flavio Cobolli scende per l'ultima volta sul cemento dell'Inalpi Arena per sfidare Carlos Alcaraz, già certo del primo posto nel Gruppo Ivan Lendl. Cobolli è matematicamente eliminato: due sconfitte — contro Medvedev e Tiafoe — e nessun set vinto. Ma la narrazione dell'italiano «bocciato» alle Finals merita qualche attrito: Cobolli è alla prima partecipazione alle ATP Finals, il torneo che riunisce gli otto migliori giocatori della stagione. Medvedev e Tiafoe non sono avversari da nulla. La serata vera è quella delle 20:30, con lo spareggio Medvedev-Tiafoe per l'altro posto in semifinale — trasmesso in chiaro su Italia 1. Il conto dietro la medaglia: le ATP Finals costano a Torino un investimento pubblico e privato significativo ogni anno per ospitare l'evento fino al 2030, una scommessa sul turismo e sull'immagine della città che ha la sua logica ma raramente compare nei titoli entusiasti quando si parla di «grande tennis italiano».",
-          "fatti": [
-            {
-              "testo": "Flavio Cobolli è stato eliminato dalle ATP Finals con due sconfitte — contro Medvedev (7-6, 6-3) e Tiafoe (7-6, 6-0) — senza vincere alcun set nel girone.",
-              "fonte": "Fanpage",
-              "url": "https://www.fanpage.it/sport/live/live-alcaraz-medvedev-e-cobolli-tiafoe-oggi-alle-atp-finals-torino-2026-il-programma-orario-precedenti-e-dove-vedere-la-partita-in-diretta-tv/"
-            },
-            {
-              "testo": "Oggi, 20 novembre, Cobolli affronta Alcaraz alle 14:00; lo spareggio Medvedev-Tiafoe per la semifinale è alle 20:30 su Italia 1.",
-              "fonte": "Sportmediaset",
-              "url": "https://www.sportmediaset.mediaset.it/speciale/atp-finals-2026/cobolli-saluta-torino-contro-alcaraz-su-italia-1-lo-spareggio-medvedev-tiafoe-in-palio-il-pass-per-la-semifinale_119186388-202602k.shtml"
-            },
-            {
-              "testo": "Le ATP Finals 2026 si disputano all'Inalpi Arena di Torino dal 15 al 22 novembre: si tratta della 57ª edizione per il singolare.",
-              "fonte": "Libero",
-              "url": "https://www.libero.it/magazine/news/stasera-in-tv-20-novembre-2026-cosa-vedere-232142"
-            }
-          ],
-          "incerto": [
-            "L'infortunio al bicipite femorale sinistro di Alcaraz, emerso nel match con Medvedev, potrebbe condizionare la sua partecipazione alle semifinali: ha confermato di voler continuare, ma la situazione è da monitorare."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Aeroporto di Genova chiuso due ore per droni: il nodo della sicurezza aerea civile",
-          "slug": "aeroporto-genova-chiuso-droni-sicurezza-aerea",
-          "tag": [
-            "droni",
-            "aeroporto",
-            "sicurezza",
-            "genova"
-          ],
-          "evidenza": false,
-          "fonte": "Today.it",
-          "cerca_url": "https://www.google.com/search?q=aeroporto+Genova+chiuso+droni+20+novembre+2026",
-          "post_x": "L'aeroporto di Genova chiuso 2 ore per droni non identificati. Un Ita Airways fermo in pista. Regole sui droni ci sono, applicarle è un'altra storia. La causa strutturale rimossa: chi controlla davvero gli spazi aerei civili?",
-          "post_sito": "Nella sera del 19 novembre, l'aeroporto Cristoforo Colombo di Genova è rimasto chiuso per due ore — dalle 20 alle 22 — a causa di quattro o cinque droni rilevati a est e a ovest del campo. Un aereo Ita Airways pronto a decollare verso Roma Fiumicino è rimasto sulla pista. L'episodio si inserisce in un quadro di incidenti con droni in prossimità di aeroporti civili che in tutta Europa si ripete con frequenza crescente: una causa strutturale rimossa dal racconto che ogni volta si concentra sull'episodio singolo senza interrogarsi sul sistema di controllo. Chi è autorizzato a volare, con quale drone, a quale distanza dagli scali? Le norme esistono, ma la capacità di rilevamento e identificazione in tempo reale degli operatori è ancora largamente deficitaria. Chi ci guadagna dalla lacuna normativa sono i produttori di sistemi anti-drone, un mercato da miliardi che cresce a ogni chiusura di aeroporto. La notizia, in Italia, è rimasta in secondo piano rispetto allo sciopero generale: distrazione utile involontaria, ma non per questo meno reale.",
-          "fatti": [
-            {
-              "testo": "L'aeroporto Cristoforo Colombo di Genova è rimasto chiuso dalle 20 alle 22 del 19 novembre 2026 a causa di droni rilevati nelle vicinanze del campo.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-20-novembre-2026.html"
-            },
-            {
-              "testo": "Un aereo Ita Airways pronto a decollare verso Roma Fiumicino è rimasto sulla pista durante la sospensione dei voli.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-20-novembre-2026.html"
-            }
-          ],
-          "incerto": [
-            "Non è stata resa nota l'identità né l'origine degli operatori dei droni rilevati.",
-            "Non è noto se siano stati avviati procedimenti a carico di alcuno per l'episodio."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Premio Sakurai a due italiani: Laporta e Remiddi premiati per calcoli impossibili in fisica teorica",
-          "slug": "premio-sakurai-laporta-remiddi-fisica-teorica-particelle",
-          "tag": [
-            "fisica",
-            "particelle",
-            "ricerca",
-            "italia"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / INFN",
-          "cerca_url": "https://www.google.com/search?q=Premio+Sakurai+2027+Laporta+Remiddi+fisica+particelle+INFN",
-          "post_x": "Due italiani vincono il Premio Sakurai per la fisica teorica delle particelle. Hanno reso possibili calcoli che si ritenevano impossibili. In Italia, però, è meglio vendere gelati in Germania. Notizia di dominio pubblico.",
-          "post_sito": "Stefano Laporta ed Ettore Remiddi, insieme al collega Thomas Gehrmann, si aggiudicano il Premio Sakurai 2027 dell'American Physical Society per la fisica teorica delle particelle — uno dei riconoscimenti più prestigiosi del settore, assegnato per calcoli che hanno abilitato una nuova generazione di misurazioni di precisione al CERN e altrove. La notizia arriva lo stesso giorno in cui la professoressa Serenella Medici, dell'Università di Sassari, riceve il Premio Donna di Scienza 2026 per la ricerca sui metalli nei tessuti oncologici — dopo che qualcuno le aveva consigliato, all'inizio della carriera, di «andare a vendere gelati in Germania». Chi ci guadagna dal fatto che questi risultati finiscano in terza pagina? L'industria farmaceutica e tecnologica che brevetta le applicazioni delle scoperte pubbliche finanziate con fondi statali, spesso dopo che i ricercatori stessi sono stati costretti a cercare fondi privati per sopravvivere. La ricerca di base non fa notizia; fa notizia quando diventa prodotto.",
-          "fatti": [
-            {
-              "testo": "Stefano Laporta, Ettore Remiddi e Thomas Gehrmann hanno ricevuto il Premio Sakurai 2027 per la Fisica Teorica delle Particelle dell'American Physical Society (APS), secondo una fonte INFN.",
-              "fonte": "ANSA / INFN",
-              "url": "https://ansa.it/sito/notizie/economia/2026/11/20/oggi-lo-sciopero-in-piazza-lavoratori-e-studenti.-cgil-la-manovra-va-cambiata_01d5c5ed-72b4-4546-acc1-472847a25848.html"
-            },
-            {
-              "testo": "La professoressa Serenella Medici dell'Università di Sassari ha ricevuto il Premio Donna di Scienza 2026 per la ricerca sui metalli nei tessuti dei pazienti oncologici.",
-              "fonte": "City&City Magazine",
-              "url": "https://www.cityandcity.it/meglio-vendere-gelati-in-germania-serenella-medici-risponde-con-una-carriera-nella-scienza/"
-            }
-          ],
-          "incerto": [
-            "Non sono ancora disponibili i dettagli ufficiali sul contenuto della motivazione completa del Premio Sakurai per Laporta e Remiddi."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Anthropic sbarca in borsa e il Center for AI Safety la critica sulla sicurezza: il paradosso del «paladino etico» da 2.000 miliardi",
-          "slug": "anthropic-borsa-center-ai-safety-critica-sicurezza-paradosso",
-          "tag": [
-            "anthropic",
-            "sicurezza-ai",
-            "wall-street",
-            "dario-amodei"
-          ],
-          "evidenza": false,
-          "fonte": "Avvenire di Calabria / Milano Finanza",
-          "cerca_url": "https://www.google.com/search?q=Anthropic+Center+AI+Safety+critica+sicurezza+novembre+2026",
-          "post_x": "Anthropic: si quota dichiarando di essere «ossessionata dalla sicurezza». Il Center for AI Safety la critica proprio sulla sicurezza. Dario Amodei vale 20 mld. Claude è stato usato nella guerra in Iran. Tutto quadra.",
-          "post_sito": "Il giorno del debutto di Anthropic al Nasdaq — con un'IPO da record e i fondatori diventati multimiliardari — il Center for AI Safety, organizzazione non profit che studia i rischi dell'intelligenza artificiale, ha pubblicato una dichiarazione critica nei confronti della stessa Anthropic sul tema dell'automiglioramento ricorsivo (recursive self-improvement): l'impiego dell'IA per sviluppare sistemi di IA sempre più avanzati, uno degli scenari di rischio sistemico più discussi nel settore. L'eufemismo di potere qui è lampante: Anthropic si presenta ai mercati come il «paladino responsabile» dell'IA, con una missione di sicurezza inscritta nello statuto, mentre raccoglie 107 miliardi e — come segnala Wikipedia — il suo modello Claude è stato utilizzato in contesti militari, inclusa la guerra con l'Iran. Nel frattempo, l'uscita di Jensen Huang da Nvidia ha innescato un sell-off sui titoli tech in tutto il mondo: Nikkei -5%, Taiwan -6,2%, Nasdaq -2,25%. Il mandante invisibile della volatilità non è la tecnologia — è la dipendenza dei mercati globali da un pugno di aziende e da singoli individui la cui uscita di scena basta a far tremare le borse.",
-          "fatti": [
-            {
-              "testo": "Il Center for AI Safety ha pubblicato una dichiarazione critica nei confronti di Anthropic riguardo all'automiglioramento ricorsivo (recursive self-improvement) il 20 novembre 2026.",
-              "fonte": "Avvenire di Calabria",
-              "url": "https://www.avveniredicalabria.it/le-notizie-di-oggi-dal-mondo-ai-google-accelera-con-gemini-4-neon-anthropic-criticata-sulla-sicurezza-openai-punta-sulle-vendite/"
-            },
-            {
-              "testo": "Anthropic ha chiuso il primo giorno di contrattazioni a 97,17 dollari (+17%), dopo aver toccato un picco intraday di +34% e una valutazione di circa 2.000 miliardi.",
-              "fonte": "Wall Street Italia",
-              "url": "https://www.wallstreetitalia.com/anthropic-debutto-col-botto-al-nasdaq-17-ma-gli-analisti-invitano-alla-cautela/"
-            },
-            {
-              "testo": "I mercati asiatici hanno perso tra il 5 e il 6,2% il 20 novembre, in un sell-off generalizzato sui titoli tecnologici legati all'AI.",
-              "fonte": "Milano Finanza",
-              "url": "https://milanofinanza.it/news/venerdi-nero-in-asia-anthropic-in-netto-rosso-nel-pre-market-e-fuga-dall-ai-verso-i-treasury-202611200748151505"
-            },
-            {
-              "testo": "Google ha presentato Gemini 4 Neon, il quarto modello della famiglia Gemini 4 rilasciato in meno di due mesi.",
-              "fonte": "Avvenire di Calabria",
-              "url": "https://www.avveniredicalabria.it/le-notizie-di-oggi-dal-mondo-ai-google-accelera-con-gemini-4-neon-anthropic-criticata-sulla-sicurezza-openai-punta-sulle-vendite/"
-            }
-          ],
-          "incerto": [
-            "Non sono ancora pubblici i dettagli specifici della critica del Center for AI Safety ad Anthropic sul tema dell'automiglioramento ricorsivo.",
-            "L'impatto delle dimissioni di Jensen Huang da Nvidia sullo sviluppo futuro del settore AI è ancora oggetto di analisi contrastanti."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Il mercato globale del benessere vale 2.700 miliardi: l'industria che vende l'insicurezza come cura",
-          "slug": "mercato-wellness-2700-miliardi-investitori-mckinsey",
-          "tag": [
-            "wellness",
-            "mercato",
-            "mckinsey",
-            "investimenti"
-          ],
-          "evidenza": false,
-          "fonte": "FIRSTonline / McKinsey",
-          "cerca_url": "https://www.google.com/search?q=mercato+wellness+2700+miliardi+McKinsey+2026",
-          "post_x": "Il mercato del wellness vale 2.700 mld e cresce. Il 40% dei consumatori dice che l'offerta attuale è «insufficiente». L'industria crea il bisogno, poi vende la soluzione. Funziona da sempre. 🧘‍♂️💸",
-          "post_sito": "Secondo una ricerca di McKinsey — società di consulenza che non è estranea agli interessi del settore che analizza — il mercato globale del wellness vale oggi 2.700 miliardi di dollari. Il dato che colpisce di più non è la dimensione, ma questo: circa il 40% dei consumatori ritiene che l'offerta attuale sia «ancora insufficiente». È la struttura del beneficio taciuto più elegante che esista — un mercato che più cresce, più genera insoddisfazione, e più la insoddisfazione diventa benzina per ulteriore crescita. Il 53% dei brand a più rapida espansione ha una proposta centrata su salute e benessere; più della metà dei consumatori usa già l'AI per attività legate al wellness. L'eufemismo di potere qui si chiama «longevità» e «performance»: parole che spostano la responsabilità della salute dalla sanità pubblica all'individuo che non ha comprato abbastanza integratori. Nessuna critica alle persone che si prendono cura di sé — tutta la critica va all'industria che monetizza l'ansia di non farlo abbastanza.",
-          "fatti": [
-            {
-              "testo": "Secondo una ricerca di McKinsey, il mercato globale del wellness vale 2.700 miliardi di dollari nel 2026.",
-              "fonte": "FIRSTonline",
-              "url": "https://www.firstonline.info/il-mercato-globale-del-benessere-vale-oggi-2-700-miliardi-di-dollari-ecco-perche-gli-investitori-guardano-al-settore/"
-            },
-            {
-              "testo": "Circa il 40% dei consumatori globali ritiene che le attuali offerte di wellness siano ancora insufficienti, in particolare nei settori della longevità, della salute mentale e della mobilità.",
-              "fonte": "FIRSTonline",
-              "url": "https://www.firstonline.info/il-mercato-globale-del-benessere-vale-oggi-2-700-miliardi-di-dollari-ecco-perche-gli-investitori-guardano-al-settore/"
-            },
-            {
-              "testo": "Nel 2026, il 33% dei nuovi prodotti di largo consumo lanciati negli USA nelle categorie analizzate da McKinsey presenta una promessa legata a salute e benessere, contro il 24% del 2021.",
-              "fonte": "FIRSTonline",
-              "url": "https://www.firstonline.info/il-mercato-globale-del-benessere-vale-oggi-2-700-miliardi-di-dollari-ecco-perche-gli-investitori-guardano-al-settore/"
-            }
-          ],
-          "incerto": [
-            "I dati McKinsey si riferiscono a un campione di consumatori non specificato nella fonte secondaria: le metodologie della ricerca originale non sono verificabili senza accedere allo studio completo."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Addio a Corrado Augias: l'ultimo intellettuale televisivo che faceva le domande scomode",
-          "slug": "morte-corrado-augias-91-anni-giornalista-scrittore",
-          "tag": [
-            "augias",
-            "cultura",
-            "giornalismo",
-            "televisione"
-          ],
-          "evidenza": false,
-          "fonte": "Sky TG24 / Il Sole 24 Ore",
-          "cerca_url": "https://www.google.com/search?q=morte+Corrado+Augias+novembre+2026",
-          "post_x": "Morto Corrado Augias, 91 anni. Ha condotto «Telefono Giallo», scritto di Vatricano, di Napoli, di Parigi. Ha fatto la domanda più italiana: «Ma allora chi è stato?». Non tutti hanno gradito la risposta. Addio.",
-          "post_sito": "Corrado Augias è morto il 19 novembre 2026 a 91 anni, nella sua Roma. Giornalista, scrittore, drammaturgo, conduttore — e per un breve periodo anche parlamentare. Con «Telefono Giallo» aveva portato il true crime in televisione quando il genere non aveva ancora un nome; con i libri sul Vaticano aveva disturbato sonni importanti; con la «Torre di Babele» su La7 aveva continuato fino agli ultimi mesi a fare quello che la televisione italiana fa sempre meno: ospitare l'intelligenza senza urlare. Il coro compatto del cordoglio istituzionale — da Mattarella in giù — è sincero e meritato, ma il Corrispondente IA nota che proprio i media e le istituzioni che oggi lo celebrano hanno progressivamente ridotto lo spazio per il tipo di giornalismo che lui praticava: lento, documentato, non urlato, fondato sulla lettura. La notizia della sua morte arriva il 20 novembre, giorno di sciopero generale e vertice geopolitico: un uomo che aveva dedicato la vita a capire il presente scompare nel rumore del presente stesso.",
-          "fatti": [
-            {
-              "testo": "Corrado Augias è morto il 19 novembre 2026 all'età di 91 anni, nella sua Roma dove era nato il 26 gennaio 1935.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/11/19/corrado-augias-morto"
-            },
-            {
-              "testo": "Il presidente Mattarella lo ha ricordato come «un giornalista libero e uno scrittore di grande finezza» che ha trasmesso «cultura e valori di democrazia».",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-20-novembre-2026/"
-            },
-            {
-              "testo": "La camera ardente è fissata per il 21 novembre a Roma, in Campidoglio; i funerali laici si svolgeranno in forma privata.",
-              "fonte": "TGCom24",
-              "url": "https://www.tgcom24.mediaset.it/televisione/corrado-augias-morte_119166777-202602k.shtml"
-            },
-            {
-              "testo": "Augias aveva condotto fino agli ultimi giorni «La Torre di Babele» su La7; una puntata speciale è prevista per il 23 novembre 2026.",
-              "fonte": "Il Giornale d'Italia",
-              "url": "https://www.ilgiornaleditalia.it/news/cronaca/839150/corrado-augias-tutti-i-ricordi-dopo-la-morte-da-mattarella-a-d-alema-cairo-cazzullo-fazio-e-la-famiglia-regeni.html"
-            }
-          ],
-          "incerto": [
-            "Le cause ufficiali della morte non sono state rese note dalla famiglia."
-          ],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 104,
-        "fatti_proposti": 31,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-19T08:21:26.954622+00:00"
+  "ultimo_aggiornamento": "2026-12-20T08:21:21.694351+00:00"
 }
