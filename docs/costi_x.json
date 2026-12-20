@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-20",
+      "slug": "naufragio-lampedusa-19-morti-bambini-inchiesta-soccorsi",
+      "categoria": "Cronaca",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-20",
       "slug": "gigante-alta-badia-odermatt-pinheiro-braathen-coppa-mondo-2026",
       "categoria": "Sport",
       "evidenza": false,
