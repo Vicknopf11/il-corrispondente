@@ -1,14 +1,13 @@
 {
-  "generato": "2026-12-19T18:32:50.717582+00:00",
+  "generato": "2026-12-20T06:32:58.535163+00:00",
   "item": [
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Impresa sulla neve per Gianfranco Paglia: 21 chilometri di sci di fondo in tre ore",
-      "link": "https://www.gazzetta.it/Paralimpici/14-12-2026/gianfranco-paglia-21-km-di-sci-di-fondo-in-3-ore-ad-armentarola-per-no-limits.shtml",
-      "fonte": "Gazzetta — Paralimpici",
-      "data_evento": "2026-12-14",
-      "paralimpico": true
+      "titolo": "LIVE Sport Invernali, domenica 20 dicembre in DIRETTA: si parte con lo slittino",
+      "link": "https://www.oasport.it/2026/12/live-sport-invernali-domenica-20-dicembre-in-diretta-attesa-per-i-due-giganti/",
+      "fonte": "OA Sport — Sport invernali",
+      "data_evento": "2026-12-20"
     },
     {
       "sottocategoria": "Acqua",
@@ -35,26 +34,26 @@
       "data_evento": "2026-12-19"
     },
     {
-      "sottocategoria": "Combattimento",
-      "tipo": "notizia",
-      "titolo": "Judo, Irene Pedrotti sfiora l’impresa e ottiene un buon piazzamento al Master di Dushanbe",
-      "link": "https://www.oasport.it/2026/12/judo-irene-pedrotti-sfiora-limpresa-e-ottiene-un-buon-piazzamento-al-master-di-dushanbe/",
-      "fonte": "OA Sport — Judo",
-      "data_evento": "2026-12-19"
-    },
-    {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Rugby, vittorie esterne per Rovigo e Valorugby nella settima giornata della Serie A élite",
-      "link": "https://www.oasport.it/2026/12/rugby-vittorie-esterne-per-rovigo-e-valorugby-nella-settima-giornata-della-serie-a-elite/",
-      "fonte": "OA Sport — Rugby",
-      "data_evento": "2026-12-19"
+      "titolo": "LIVE Perugia-Zawiercie, Mondiale per club volley 2026 in DIRETTA: la finale più attesa per il titolo iridato!",
+      "link": "https://www.oasport.it/2026/12/live-perugia-zawiercie-mondiale-per-club-volley-2026-in-diretta-la-rivincita-della-finale-di-champions-vale-liride/",
+      "fonte": "OA Sport — Pallavolo",
+      "data_evento": "2026-12-20"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "'Giro d'Onore 2026', il ciclismo celebra i suoi campioni",
-      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/19/giro-donore-2026-il-ciclismo-celebra-i-suoi-campioni_31a6e74a-0e4f-43ab-b7fe-4bd2ade90501.html",
+      "titolo": "Pogacar in bici sale a più di 30 all'ora e supera i limiti: fermato dalla polizia (ma fa lo stesso il record sul Coll de Rates)",
+      "link": "https://www.gazzetta.it/Ciclismo/19-12-2026/pogacar-va-velocissimo-la-polizia-lo-ferma-lui-batte-comunque-il-record-sul-coll-de-rate.shtml",
+      "fonte": "Gazzetta — Ciclismo",
+      "data_evento": "2026-12-19"
+    },
+    {
+      "sottocategoria": "Combattimento",
+      "tipo": "notizia",
+      "titolo": "Juventus: Spalletti, 'a volte abbassiamo livello, non deve mai bastarci quanto fatto'",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/juventus-spalletti-a-volte-abbassiamo-livello-non-deve-mai-bastarci-quanto_d66a5222-5115-4404-b6be-630d4ab76434.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-19"
     },
