@@ -1,36 +1,28 @@
 {
-  "generato": "2026-12-20T12:32:47.201607+00:00",
+  "generato": "2026-12-20T18:34:52.820439+00:00",
   "item": [
     {
-      "sottocategoria": "Mente e nicchia",
+      "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "L'anno d'oro delle bocce azzurre: tra raffa, pétanque e volo è una pioggia di medaglie",
-      "link": "https://www.gazzetta.it/bocce/17-12-2026/bocce-2026-d-oro-per-l-italia-tra-raffa-petanque-e-volo-pioggia-di-medaglie.shtml",
-      "fonte": "Gazzetta — Bocce",
-      "data_evento": "2026-12-17"
+      "titolo": "Final Four di Coppa Italia, la Pro Recco insegue la ventesima",
+      "link": "https://www.gazzetta.it/Nuoto/20-12-2026/pallanuoto-final-four-di-coppa-italia-la-pro-recco-insegue-la-ventesima.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-20"
     },
     {
-      "sottocategoria": "Altri olimpici",
+      "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Arrampicata sportiva: Beatrice Colli si ferma, costretta a un’operazione",
-      "link": "https://www.oasport.it/2026/12/arrampicata-sportiva-beatrice-colli-si-ferma-azzurra-costretta-a-unoperazione-alla-vigilia-del-2027/",
-      "fonte": "OA Sport — Arrampicata",
-      "data_evento": "2026-12-15"
+      "titolo": "Follia a Latina! Squalificato per colpi irregolari, il pugile Rizzieri dà una testata all'arbitro",
+      "link": "https://www.gazzetta.it/Sport-Vari/20-12-2026/boxe-testata-arbitro-rizzieri-barrovecchio.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-20"
     },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Alta Badia, Braathen davanti a Meillard di un centesimo nella prima manche. Vinatzer e Borsotti a 1\"52",
-      "link": "https://www.gazzetta.it/Sport-Invernali/Sci-Alpino/Coppa-Mondo-Sci/20-12-2026/gigante-alta-badia-risultati-braathen-meillard-vinatzer-hirscher.shtml",
+      "titolo": "Chapeau Azzolin. Dopo una settimana: \"Ho inforcato nello slalom di casa, toglietemi il podio\". Tolto!",
+      "link": "https://www.gazzetta.it/Sport-Invernali/Sci-Alpino/Coppa-Mondo-Sci/20-12-2026/sci-azzolin-ho-inforcato-toglietemi-il-podio-in-slalom-tolto.shtml",
       "fonte": "Gazzetta — Sport Invernali",
-      "data_evento": "2026-12-20"
-    },
-    {
-      "sottocategoria": "Acqua",
-      "tipo": "notizia",
-      "titolo": "Surf: impresa Fioravanti, vince alle Hawaii battendo il fuoriclasse Medina",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/20/surf-impresa-fioravanti-vince-alle-hawaii-battendo-il-fuoriclasse-medina_322a8ddd-1954-4367-ab09-029b4fd4b80c.html",
-      "fonte": "ANSA Sport",
       "data_evento": "2026-12-20"
     },
     {
@@ -44,25 +36,33 @@
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Tennis come il golf: Nadal propone un nuovo tipo di ranking Atp. Ma chi sarebbe in vetta?",
-      "link": "https://video.gazzetta.it/video-tennis-come-il-golf-nadal-propone-un-nuovo-ranking-ma-chi-sarebbe-in-vetta/375234a0-df4b-4f85-8635-858546bbbxlk",
-      "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-20"
+      "titolo": "Squash, trionfo per l’Egitto ai Mondiali a squadre",
+      "link": "https://www.oasport.it/2026/12/squash-trionfo-per-legitto-ai-mondiali-a-squadre/",
+      "fonte": "OA Sport — Squash",
+      "data_evento": "2026-12-19"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Basket: Flagg fa volare Dallas, segna 48 punti per festeggiare i 20 anni",
-      "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/20/basket-flagg-fa-volare-dallas-segna-48-punti-per-festeggiare-i-20-anni_54c72f05-5dfe-467c-ba7f-420c4a8e5ee3.html",
+      "titolo": "Basket: ufficiale, Scariolo nuovo coach dell'Hapoel Tel Aviv",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/20/basket-ufficiale-scariolo-nuovo-coach-dellhapoel-tel-aviv_04f68ae8-2d4d-45cb-bee2-9ceedcd1d2de.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-20"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Ciclismo, Chiara Consonni e Martina Fidanza tra i premiati con il “Giro d’Onore” dalla FCI",
-      "link": "https://www.oasport.it/2026/12/ciclismo-chiara-consonni-e-martina-fidanza-tra-i-premiati-con-il-giro-donore-dalla-fci/",
-      "fonte": "OA Sport — Ciclismo su pista",
+      "titolo": "Atletica: Fiorini seconda nella mezza maratona di marcia a Dublino",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/20/atletica-fiorini-seconda-nella-mezza-maratona-di-marcia-a-dublino_9602468b-064a-4e7e-a9cd-7bbc48b5dde2.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-20"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Napoli, scatto Funny Gio: è di nuovo regina delle Royal Mares",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/20-153429616/napoli_scatto_funny_gio_di_nuovo_regina_delle_royal_mares/",
+      "fonte": "Corriere dello Sport — Altri sport",
       "data_evento": "2026-12-20"
     }
   ]
