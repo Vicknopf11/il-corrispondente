@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-20",
+      "slug": "zaluzhny-dimissioni-ambasciatore-londra-sfida-zelensky",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-19",
       "slug": "avengers-doomsday-box-office-record-dicembre-2026",
       "categoria": "Cultura",
