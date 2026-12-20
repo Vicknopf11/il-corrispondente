@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-20",
+      "slug": "report-elkann-societa-dicembre-exor-udienza-torino-2026",
+      "categoria": "Cultura",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-20",
       "slug": "wellness-economy-75-trilioni-farmaceutica-global-wellness-institute-2026",
       "categoria": "Wellness",
       "evidenza": false,
