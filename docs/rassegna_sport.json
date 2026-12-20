@@ -1,21 +1,37 @@
 {
-  "generato": "2026-12-20T06:32:58.535163+00:00",
+  "generato": "2026-12-20T12:32:47.201607+00:00",
   "item": [
+    {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "L'anno d'oro delle bocce azzurre: tra raffa, pétanque e volo è una pioggia di medaglie",
+      "link": "https://www.gazzetta.it/bocce/17-12-2026/bocce-2026-d-oro-per-l-italia-tra-raffa-petanque-e-volo-pioggia-di-medaglie.shtml",
+      "fonte": "Gazzetta — Bocce",
+      "data_evento": "2026-12-17"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Arrampicata sportiva: Beatrice Colli si ferma, costretta a un’operazione",
+      "link": "https://www.oasport.it/2026/12/arrampicata-sportiva-beatrice-colli-si-ferma-azzurra-costretta-a-unoperazione-alla-vigilia-del-2027/",
+      "fonte": "OA Sport — Arrampicata",
+      "data_evento": "2026-12-15"
+    },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "LIVE Sport Invernali, domenica 20 dicembre in DIRETTA: si parte con lo slittino",
-      "link": "https://www.oasport.it/2026/12/live-sport-invernali-domenica-20-dicembre-in-diretta-attesa-per-i-due-giganti/",
-      "fonte": "OA Sport — Sport invernali",
+      "titolo": "Alta Badia, Braathen davanti a Meillard di un centesimo nella prima manche. Vinatzer e Borsotti a 1\"52",
+      "link": "https://www.gazzetta.it/Sport-Invernali/Sci-Alpino/Coppa-Mondo-Sci/20-12-2026/gigante-alta-badia-risultati-braathen-meillard-vinatzer-hirscher.shtml",
+      "fonte": "Gazzetta — Sport Invernali",
       "data_evento": "2026-12-20"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "World Cup pallanuoto: il Setterosa saluta battendo l'Ungheria ai rigori",
-      "link": "https://www.gazzetta.it/Nuoto/19-12-2026/world-cup-di-pallanuoto-il-setterosa-saluta-battendo-l-ungheria-ai-rigori.shtml",
-      "fonte": "Gazzetta — Nuoto e Pallanuoto",
-      "data_evento": "2026-12-19"
+      "titolo": "Surf: impresa Fioravanti, vince alle Hawaii battendo il fuoriclasse Medina",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/20/surf-impresa-fioravanti-vince-alle-hawaii-battendo-il-fuoriclasse-medina_322a8ddd-1954-4367-ab09-029b4fd4b80c.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-20"
     },
     {
       "sottocategoria": "Ginnastica",
@@ -28,42 +44,26 @@
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Sinner, chi si rivede. Jannik tifoso a San Siro, e finalmente è senza stampelle",
-      "link": "https://www.gazzetta.it/Tennis/ATP/19-12-2026/sinner-a-san-siro-senza-stampelle.shtml",
+      "titolo": "Tennis come il golf: Nadal propone un nuovo tipo di ranking Atp. Ma chi sarebbe in vetta?",
+      "link": "https://video.gazzetta.it/video-tennis-come-il-golf-nadal-propone-un-nuovo-ranking-ma-chi-sarebbe-in-vetta/375234a0-df4b-4f85-8635-858546bbbxlk",
       "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-19"
+      "data_evento": "2026-12-20"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "LIVE Perugia-Zawiercie, Mondiale per club volley 2026 in DIRETTA: la finale più attesa per il titolo iridato!",
-      "link": "https://www.oasport.it/2026/12/live-perugia-zawiercie-mondiale-per-club-volley-2026-in-diretta-la-rivincita-della-finale-di-champions-vale-liride/",
-      "fonte": "OA Sport — Pallavolo",
+      "titolo": "Basket: Flagg fa volare Dallas, segna 48 punti per festeggiare i 20 anni",
+      "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/20/basket-flagg-fa-volare-dallas-segna-48-punti-per-festeggiare-i-20-anni_54c72f05-5dfe-467c-ba7f-420c4a8e5ee3.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-20"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Pogacar in bici sale a più di 30 all'ora e supera i limiti: fermato dalla polizia (ma fa lo stesso il record sul Coll de Rates)",
-      "link": "https://www.gazzetta.it/Ciclismo/19-12-2026/pogacar-va-velocissimo-la-polizia-lo-ferma-lui-batte-comunque-il-record-sul-coll-de-rate.shtml",
-      "fonte": "Gazzetta — Ciclismo",
-      "data_evento": "2026-12-19"
-    },
-    {
-      "sottocategoria": "Combattimento",
-      "tipo": "notizia",
-      "titolo": "Juventus: Spalletti, 'a volte abbassiamo livello, non deve mai bastarci quanto fatto'",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/juventus-spalletti-a-volte-abbassiamo-livello-non-deve-mai-bastarci-quanto_d66a5222-5115-4404-b6be-630d4ab76434.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-19"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Napoli, quattro corone d’inverno nei gran premi di fine anno",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/19-153399876/napoli_quattro_corone_dinverno_nei_gran_premi_di_fine_anno/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-19"
+      "titolo": "Ciclismo, Chiara Consonni e Martina Fidanza tra i premiati con il “Giro d’Onore” dalla FCI",
+      "link": "https://www.oasport.it/2026/12/ciclismo-chiara-consonni-e-martina-fidanza-tra-i-premiati-con-il-giro-donore-dalla-fci/",
+      "fonte": "OA Sport — Ciclismo su pista",
+      "data_evento": "2026-12-20"
     }
   ]
 }
