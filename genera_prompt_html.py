@@ -144,11 +144,9 @@ def sostituisci_prompt_box(pagina: str, label: str, contenuto_html: str) -> str:
 def main():
     import genera  # importa SYSTEM_PROMPT e PROMPT_UTENTE_TEMPLATE dal codice reale
 
-    categorie_str = "\n".join(f"- {c}" for c in genera.CATEGORIE)
-    prompt_utente = genera.PROMPT_UTENTE_TEMPLATE.format(
-        categorie_str=categorie_str,
-        data_oggi_it="[la data di oggi, scritta per esteso]",  # il codice la inserisce ogni giorno
-    )
+    # Il prompt utente della prima delle richieste giornaliere, con una nota
+    # sulle altre (la data il codice la inserisce ogni giorno).
+    prompt_utente = genera.prompt_utente_per_pagina()
 
     html_sistema = testo_a_html(genera.SYSTEM_PROMPT.strip())
     html_utente = testo_a_html(prompt_utente.strip())

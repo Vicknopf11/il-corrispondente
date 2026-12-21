@@ -29,6 +29,22 @@ CATEGORIE = [
     "Wellness",
     "Cultura",
 ]
+# Generazione in tre richieste separate, una per gruppo di sezioni, fatte in
+# fila. Ogni categoria compare tante volte quante notizie le spettano (per
+# avere due notizie di Economia basterà scrivere "Economia" due volte).
+# L'apertura (evidenza + formato completo) la sceglie solo il gruppo con
+# "evidenza": True: negli ultimi 30 giorni 28 aperture su 30 erano politica.
+# L'ordine dei gruppi è anche l'ordine delle richieste; l'ordine finale dei
+# post (e quindi della coda di X) resta quello di CATEGORIE.
+GRUPPI = [
+    {"nome": "Attualità", "categorie": ["Politica Internazionale", "Politica Nazionale", "Economia"],
+     "evidenza": True},
+    {"nome": "Società e scienza", "categorie": ["Cronaca", "Scienza", "AI"],
+     "evidenza": False},
+    {"nome": "Vita e cultura", "categorie": ["Wellness", "Cultura", "Sport"],
+     "evidenza": False},
+]
+MAX_TOKENS_PER_RICHIESTA = 16000  # oggi l'intera edizione da 9 ne usa circa 13.000
 MAX_ARCHIVIO_GIORNI = 30
 COSTI_FILE = "docs/costi_categoria.json"
 MAX_COSTI_GIORNI = 180  # storico più lungo di posts.json: serve per osservare trend nel tempo
@@ -39,6 +55,10 @@ MAX_COSTI_GIORNI = 180  # storico più lungo di posts.json: serve per osservare 
 PREZZO_INPUT_PER_MILIONE_USD = 3.0
 PREZZO_OUTPUT_PER_MILIONE_USD = 15.0
 PREZZO_WEB_SEARCH_PER_RICERCA_USD = 0.01  # $10 ogni 1.000 ricerche
+# Cache del prompt (verificati il 18/12/2026 sulla stessa pagina): il prompt di
+# sistema è uguale nelle tre richieste, dalla seconda in poi si rilegge dalla cache.
+PREZZO_CACHE_SCRITTURA_PER_MILIONE_USD = 3.75  # scrittura, durata 5 minuti
+PREZZO_CACHE_LETTURA_PER_MILIONE_USD = 0.30
 POSTS_FILE = "docs/posts.json"
 FEED_FILE = "docs/feed.xml"
 CODA_FILE = "coda_x.json"
@@ -634,7 +654,7 @@ PROMPT_UTENTE_TEMPLATE = """Oggi è {data_oggi_it}.
 
 Cerca la notizia più significativa di oggi per ognuna di queste categorie:
 {categorie_str}
-
+{gia_scelte}
 Per ogni notizia applica la filosofia editoriale del Corrispondente IA:
 - Privilegia l'angolazione controcorrente rispetto all'opinione dominante
 - Cerca sempre chi ci guadagna — economicamente E politicamente, con cifre concrete
@@ -666,17 +686,7 @@ Per ogni notizia genera anche:
 - tag: array di 2-4 parole chiave in minuscolo che descrivono il tema
   (es. ["sanità", "privatizzazioni", "regione lombardia"])
 
-Inoltre, tra tutte le notizie di questa edizione (di TUTTE le categorie), scegline
-UNA sola — quella editorialmente più rilevante o dirompente della giornata tra
-quelle che hanno davvero più angolazioni legittime da presentare — e marcala con
-"evidenza": true. Tutte le altre notizie devono avere "evidenza": false. Questa è
-l'apertura della prima pagina: scegli in base a impatto, novità e centralità nel
-dibattito pubblico, non necessariamente la prima categoria della lista.
-
-La notizia in evidenza riceve SEMPRE il trattamento editoriale multi-prospettiva
-(vedi sezione SVOLTA EDITORIALE nelle istruzioni di sistema): marcala con
-"editoriale": true e compila "prospettive" e "implicazioni". Su tutte le altre
-notizie "editoriale" è false.
+{blocco_evidenza}
 
 Per ogni notizia compila anche questi due campi, in registro neutro e senza ironia:
 - "fatti": da 2 a 5 oggetti {{"testo": "...", "fonte": "...", "url": "..."}}. Ogni
@@ -740,12 +750,70 @@ Formato esatto:
 
 I campi "editoriale", "prospettive" e "implicazioni" vanno presenti (anche se
 vuoti/false) su ogni post, ma popolati con contenuto reale solo sulla notizia in
-evidenza (vedi sezione SVOLTA EDITORIALE più sopra) — una per edizione. I campi
+evidenza, se in questa richiesta c'è (vedi sezione SVOLTA EDITORIALE). I campi
 "fatti", "incerto", "stato_giudiziario" e "meccanismi" vanno presenti su ogni post."""
 # L'elenco degli stati entra nel testo qui, una volta sola: chi chiama .format()
 # (genera.py e genera_prompt_html.py) non deve passarlo.
 PROMPT_UTENTE_TEMPLATE = PROMPT_UTENTE_TEMPLATE.replace(
     "{stati_giudiziari}", ", ".join(f"«{s}»" for s in STATI_GIUDIZIARI))
+
+BLOCCO_EVIDENZA_SI = """Inoltre, tra le notizie di questa richiesta scegline UNA sola — quella
+editorialmente più rilevante o dirompente della giornata tra quelle che hanno
+davvero più angolazioni legittime da presentare — e marcala con
+"evidenza": true. Tutte le altre notizie devono avere "evidenza": false. Questa è
+l'apertura della prima pagina: scegli in base a impatto, novità e centralità nel
+dibattito pubblico, non necessariamente la prima categoria della lista.
+
+La notizia in evidenza riceve SEMPRE il trattamento editoriale multi-prospettiva
+(vedi sezione SVOLTA EDITORIALE nelle istruzioni di sistema): marcala con
+"editoriale": true e compila "prospettive" e "implicazioni". Su tutte le altre
+notizie "editoriale" è false."""
+
+BLOCCO_EVIDENZA_NO = """L'apertura della prima pagina viene scelta in un'altra richiesta: in questa
+tutte le notizie hanno "evidenza": false e "editoriale": false, con
+"prospettive" vuoto e "implicazioni" vuoto."""
+
+
+def elenco_categorie(categorie: list) -> str:
+    """«- Economia» oppure «- Economia (2 notizie, su vicende diverse)»."""
+    righe, viste = [], []
+    for c in categorie:
+        if c in viste:
+            continue
+        viste.append(c)
+        n = categorie.count(c)
+        righe.append(f"- {c}" if n == 1 else f"- {c} ({n} notizie, su vicende diverse)")
+    return "\n".join(righe)
+
+
+def testo_gia_scelte(gia_scelte: list) -> str:
+    if not gia_scelte:
+        return ""
+    righe = "\n".join(f"- {p.get('titolo', '')} ({p.get('categoria', '')})" for p in gia_scelte)
+    return ("\nNotizie già scelte oggi per le altre sezioni: non riprenderle e non "
+            "scrivere sulla stessa vicenda.\n" + righe + "\n")
+
+
+def componi_prompt_utente(gruppo: dict, data_oggi_it: str, gia_scelte: list) -> str:
+    return PROMPT_UTENTE_TEMPLATE.format(
+        data_oggi_it=data_oggi_it,
+        categorie_str=elenco_categorie(gruppo["categorie"]),
+        gia_scelte=testo_gia_scelte(gia_scelte),
+        blocco_evidenza=BLOCCO_EVIDENZA_SI if gruppo.get("evidenza") else BLOCCO_EVIDENZA_NO,
+    )
+
+
+def prompt_utente_per_pagina() -> str:
+    """Il prompt utente come lo mostra la pagina pubblica prompt.html: quello
+    della prima richiesta (Attualità), più una nota sulle altre due."""
+    nota = ("[La generazione avviene in " + str(len(GRUPPI)) + " richieste in fila, "
+            "una per gruppo di sezioni: "
+            + "; ".join(f"{g['nome']}: {', '.join(dict.fromkeys(g['categorie']))}" for g in GRUPPI)
+            + ". Qui sotto il prompt della prima. Nelle successive cambiano le categorie, "
+            "si aggiunge l'elenco delle notizie già scelte (da non ripetere) e l'apertura "
+            "non viene scelta.]\n\n")
+    return nota + componi_prompt_utente(
+        GRUPPI[0], "[la data di oggi, scritta per esteso]", [])
 
 
 def estrai_json(testo: str) -> str:
@@ -849,59 +917,97 @@ def ripara_virgolette_interne(testo: str) -> tuple:
     return "".join(out), riparate
 
 
-def logga_costo(response, edizione: dict) -> None:
+def _usa(usage, campo) -> int:
+    return int(getattr(usage, campo, 0) or 0) if usage is not None else 0
+
+
+def costo_richiesta(response) -> dict:
+    """Token, ricerche e costo misurati di UNA richiesta (dai campi usage)."""
+    usage = getattr(response, "usage", None)
+    stu = getattr(usage, "server_tool_use", None) if usage is not None else None
+    v = {
+        "input_tokens": _usa(usage, "input_tokens"),
+        "cache_scrittura_tokens": _usa(usage, "cache_creation_input_tokens"),
+        "cache_lettura_tokens": _usa(usage, "cache_read_input_tokens"),
+        "output_tokens": _usa(usage, "output_tokens"),
+        "web_search_richieste": int(getattr(stu, "web_search_requests", 0) or 0) if stu else 0,
+        "stop_reason": getattr(response, "stop_reason", None),
+    }
+    v["lettura_usd"] = (v["input_tokens"] / 1_000_000 * PREZZO_INPUT_PER_MILIONE_USD
+                        + v["cache_scrittura_tokens"] / 1_000_000 * PREZZO_CACHE_SCRITTURA_PER_MILIONE_USD
+                        + v["cache_lettura_tokens"] / 1_000_000 * PREZZO_CACHE_LETTURA_PER_MILIONE_USD)
+    v["scrittura_usd"] = v["output_tokens"] / 1_000_000 * PREZZO_OUTPUT_PER_MILIONE_USD
+    v["ricerche_usd"] = v["web_search_richieste"] * PREZZO_WEB_SEARCH_PER_RICERCA_USD
+    v["costo_usd"] = v["lettura_usd"] + v["scrittura_usd"] + v["ricerche_usd"]
+    return v
+
+
+def _lunghezza_post(p: dict) -> int:
+    pezzi = [p.get("post_sito", ""), p.get("post_x", ""), p.get("implicazioni", "") or "",
+             json.dumps(p.get("prospettive", []), ensure_ascii=False)]
+    return sum(len(x) for x in pezzi)
+
+
+def logga_costo(richieste: list, edizione: dict) -> None:
     """Logga token/uso-web-search della generazione odierna in
     docs/costi_categoria.json (append-only, storico limitato a
     MAX_COSTI_GIORNI). Non deve mai bloccare la pipeline: qualsiasi
-    errore qui viene segnalato ma non solleva eccezione."""
+    errore qui viene segnalato ma non solleva eccezione.
+
+    richieste: elenco di {"gruppo": nome, "response": risposta API, "post": [post del gruppo]}
+    per ogni richiesta andata a buon fine (anche più tentativi dello stesso gruppo
+    non compaiono: i tentativi falliti sono contati a parte in "tentativi_falliti")."""
     try:
-        usage = response.usage
-        input_tokens = usage.input_tokens
-        output_tokens = usage.output_tokens
-        web_search_richieste = (
-            usage.server_tool_use.web_search_requests
-            if usage.server_tool_use else 0
-        )
+        misure = []
+        for r in richieste:
+            m = costo_richiesta(r["response"])
+            m["gruppo"] = r["gruppo"]
+            m["post"] = r["post"]
+            misure.append(m)
 
-        # Ripartizione per categoria: STIMATA, non misurata — proporzionale
-        # alla lunghezza del testo generato per ciascun post (post_sito +
-        # post_x + eventuali prospettive/implicazioni), perché un'unica
-        # chiamata API produce l'intera edizione in un colpo solo e
-        # l'API non riporta un costo separato per porzione di risposta.
-        lunghezze = {}
-        for p in edizione.get("post", []):
-            cat = p.get("categoria", "sconosciuta")
-            pezzi = [
-                p.get("post_sito", ""),
-                p.get("post_x", ""),
-                p.get("implicazioni", "") or "",
-                json.dumps(p.get("prospettive", []), ensure_ascii=False),
-            ]
-            lunghezze[cat] = lunghezze.get(cat, 0) + sum(len(x) for x in pezzi)
-        totale_lunghezza = sum(lunghezze.values()) or 1
+        def somma(campo):
+            return sum(m[campo] for m in misure)
 
-        breakdown = {
-            cat: {
-                "frazione_stimata": round(l / totale_lunghezza, 4),
-                "output_tokens_stimati": round(output_tokens * l / totale_lunghezza),
-            }
-            for cat, l in lunghezze.items()
-        }
+        cache_scrittura = somma("cache_scrittura_tokens")
+        cache_lettura = somma("cache_lettura_tokens")
+        # "input_tokens" resta il totale dei token letti (con e senza cache),
+        # come lo mostra la pagina /costi; il costo tiene conto della cache.
+        input_tokens = somma("input_tokens") + cache_scrittura + cache_lettura
+        output_tokens = somma("output_tokens")
+        web_search_richieste = somma("web_search_richieste")
 
-        costo_usd = None
-        if PREZZO_INPUT_PER_MILIONE_USD is not None and PREZZO_OUTPUT_PER_MILIONE_USD is not None:
-            costo_usd = round(
-                input_tokens / 1_000_000 * PREZZO_INPUT_PER_MILIONE_USD
-                + output_tokens / 1_000_000 * PREZZO_OUTPUT_PER_MILIONE_USD
-                + web_search_richieste * PREZZO_WEB_SEARCH_PER_RICERCA_USD,
-                4,
-            )
+        # Ripartizione per categoria: il costo di ogni richiesta è MISURATO;
+        # dentro la richiesta si divide in proporzione alla lunghezza dei testi
+        # (stima: l'API non dà il costo delle singole notizie).
+        breakdown = {}
+        totale_out = output_tokens or 1
+        for m in misure:
+            lunghezze = {}
+            for p in m["post"]:
+                cat = p.get("categoria", "sconosciuta")
+                lunghezze[cat] = lunghezze.get(cat, 0) + _lunghezza_post(p)
+            tot = sum(lunghezze.values()) or 1
+            for cat, l in lunghezze.items():
+                voce_cat = breakdown.setdefault(cat, {"frazione_stimata": 0.0,
+                                                      "output_tokens_stimati": 0,
+                                                      "costo_stimato_usd": 0.0})
+                voce_cat["output_tokens_stimati"] += round(m["output_tokens"] * l / tot)
+                voce_cat["costo_stimato_usd"] += m["costo_usd"] * l / tot
+        for voce_cat in breakdown.values():
+            voce_cat["frazione_stimata"] = round(voce_cat["output_tokens_stimati"] / totale_out, 4)
+            voce_cat["costo_stimato_usd"] = round(voce_cat["costo_stimato_usd"], 4)
 
         dettaglio = {
-            "lettura": round(input_tokens / 1_000_000 * PREZZO_INPUT_PER_MILIONE_USD, 4),
-            "scrittura": round(output_tokens / 1_000_000 * PREZZO_OUTPUT_PER_MILIONE_USD, 4),
-            "ricerche": round(web_search_richieste * PREZZO_WEB_SEARCH_PER_RICERCA_USD, 4),
+            "lettura": round(somma("lettura_usd"), 4),
+            "scrittura": round(somma("scrittura_usd"), 4),
+            "ricerche": round(somma("ricerche_usd"), 4),
         }
+        costo_usd = round(somma("costo_usd"), 4)
+
+        # Una sola voce "stop_reason" per la giornata: end_turn se tutte le
+        # richieste si sono chiuse normalmente, altrimenti la prima anomala.
+        anomale = [m["stop_reason"] for m in misure if m["stop_reason"] != "end_turn"]
+        stop_reason = anomale[0] if anomale else ("end_turn" if misure else None)
 
         # Cambio BCE (dollari per un euro) usato dalla pagina /costi per
         # mostrare gli importi in euro; se non disponibile resta None.
@@ -913,11 +1019,23 @@ def logga_costo(response, edizione: dict) -> None:
             "input_tokens": input_tokens,
             "output_tokens": output_tokens,
             "web_search_richieste": web_search_richieste,
-            "stop_reason": response.stop_reason,
+            "cache_scrittura_tokens": cache_scrittura,
+            "cache_lettura_tokens": cache_lettura,
+            "stop_reason": stop_reason,
             "costo_stimato_usd": costo_usd,
             "costo_dettaglio_usd": dettaglio,
             "cambio_usd_per_eur": cambio,
             "cambio_data": cambio_data,
+            "richieste": [
+                {"gruppo": m["gruppo"], "post": len(m["post"]),
+                 "input_tokens": m["input_tokens"] + m["cache_scrittura_tokens"] + m["cache_lettura_tokens"],
+                 "cache_lettura_tokens": m["cache_lettura_tokens"],
+                 "output_tokens": m["output_tokens"],
+                 "web_search_richieste": m["web_search_richieste"],
+                 "stop_reason": m["stop_reason"],
+                 "costo_usd": round(m["costo_usd"], 4)}
+                for m in misure
+            ],
             "breakdown_per_categoria_stimato": breakdown,
         }
 
@@ -936,8 +1054,12 @@ def logga_costo(response, edizione: dict) -> None:
         with open(COSTI_FILE, "w", encoding="utf-8") as f:
             json.dump(log, f, ensure_ascii=False, indent=2)
 
-        print(f"✓ Costi loggati — {input_tokens} input / {output_tokens} output token, "
-              f"{web_search_richieste} ricerche web")
+        print(f"✓ Costi loggati — {len(misure)} richieste, {input_tokens} token letti "
+              f"(di cui {cache_lettura} dalla cache) / {output_tokens} scritti, "
+              f"{web_search_richieste} ricerche web, {costo_usd} $")
+        for m in misure:
+            print(f"   {m['gruppo']}: {len(m['post'])} post, {m['output_tokens']} token scritti, "
+                  f"{m['web_search_richieste']} ricerche, {round(m['costo_usd'], 4)} $")
     except Exception as e:
         print(f"⚠ Logging costi fallito (non bloccante): {e}")
 
@@ -1000,9 +1122,12 @@ def _attr(oggetto, nome):
     return getattr(oggetto, nome, None)
 
 
-def raccogli_url_ricerca(response) -> set:
+def raccogli_url_ricerca(risposte) -> set:
     """Indirizzi (normalizzati) delle pagine che la ricerca web ha restituito
-    in questa generazione, più quelli citati nei blocchi di testo."""
+    in questa generazione, più quelli citati nei blocchi di testo. Accetta una
+    risposta o l'elenco delle risposte delle varie richieste."""
+    if not isinstance(risposte, (list, tuple)):
+        risposte = [risposte]
     trovati = set()
 
     def aggiungi(u):
@@ -1010,7 +1135,8 @@ def raccogli_url_ricerca(response) -> set:
         if n:
             trovati.add(n)
 
-    for blocco in (_attr(response, "content") or []):
+    blocchi = [b for r in risposte for b in (_attr(r, "content") or [])]
+    for blocco in blocchi:
         if _attr(blocco, "type") == "web_search_tool_result":
             risultati = _attr(blocco, "content")
             if isinstance(risultati, list):
@@ -1099,11 +1225,11 @@ def corregge_giorni_settimana(edizione: dict) -> list:
     return correzioni
 
 
-def applica_controlli(edizione: dict, response) -> None:
+def applica_controlli(edizione: dict, risposte) -> None:
     """Controlli deterministici dopo la generazione; il riepilogo finisce in
     edizione['controlli'] (salvato in posts.json) e nel log della run."""
-    controlli = {}
-    ammessi = raccogli_url_ricerca(response)
+    controlli = dict(edizione.get("controlli") or {})
+    ammessi = raccogli_url_ricerca(risposte)
     controlli["url_ricerca"] = len(ammessi)
     if ammessi:
         controlli.update(verifica_fatti(edizione, ammessi))
@@ -1156,28 +1282,60 @@ def edizione_di_oggi_presente() -> bool:
     return any(e.get("data") == oggi and e.get("post") for e in archivio.get("edizioni", []))
 
 
-def genera_post() -> dict:
-    client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"], max_retries=5)
-    categorie_str = "\n".join(f"- {c}" for c in CATEGORIE)
-    oggi = oggi_roma()
-    prompt = PROMPT_UTENTE_TEMPLATE.format(
-        categorie_str=categorie_str, data_oggi_it=data_italiana(oggi))
+def scegli_post_del_gruppo(posts: list, gruppo: dict) -> list:
+    """Tiene solo i post delle categorie del gruppo, al massimo quanti ne
+    spettano a ciascuna; nei gruppi senza apertura azzera evidenza e formato
+    completo (l'apertura la sceglie un solo gruppo)."""
+    quote = {c: gruppo["categorie"].count(c) for c in gruppo["categorie"]}
+    tenuti, scartati = [], []
+    for p in posts:
+        if not isinstance(p, dict):
+            continue
+        cat = p.get("categoria")
+        if quote.get(cat, 0) > 0:
+            quote[cat] -= 1
+            tenuti.append(p)
+        else:
+            scartati.append(cat)
+    if scartati:
+        print(f"⚠ {gruppo['nome']}: scartati {len(scartati)} post fuori dalle sezioni del "
+              f"gruppo o in più del previsto ({', '.join(str(c) for c in scartati)})")
+    mancanti = [c for c, n in quote.items() if n > 0]
+    if mancanti:
+        print(f"⚠ {gruppo['nome']}: mancano notizie per {', '.join(mancanti)}")
+    if not gruppo.get("evidenza"):
+        for p in tenuti:
+            p["evidenza"] = False
+            p["editoriale"] = False
+            p.pop("prospettive", None)
+            p.pop("implicazioni", None)
+    return tenuti
 
+
+def genera_gruppo(client, gruppo: dict, oggi: date, gia_scelte: list):
+    """Una richiesta al modello per un gruppo di sezioni, con i suoi tentativi.
+    Restituisce (post del gruppo, risposta, virgolette riparate); solleva
+    un'eccezione se il gruppo non riesce."""
+    prompt = componi_prompt_utente(gruppo, data_italiana(oggi), gia_scelte)
+    system = [{"type": "text", "text": SYSTEM_PROMPT,
+               # Il prompt di sistema è identico nelle tre richieste: dalla
+               # seconda in poi si rilegge dalla cache, a un decimo del prezzo.
+               "cache_control": {"type": "ephemeral"}}]
     ultimo_errore = None
     for tentativo in range(1, TENTATIVI_GENERAZIONE + 1):
+        etichetta = f"{gruppo['nome']}, tentativo {tentativo}/{TENTATIVI_GENERAZIONE}"
         try:
             response = client.messages.create(
                 model="claude-sonnet-4-6",
-                max_tokens=20000,
-                system=SYSTEM_PROMPT,
+                max_tokens=MAX_TOKENS_PER_RICHIESTA,
+                system=system,
                 messages=[{"role": "user", "content": prompt}],
                 tools=[{"type": "web_search_20250305", "name": "web_search"}],
             )
         except anthropic.APIError as e:
             # Sovraccarico, timeout, errore di rete: si riprova dopo una pausa.
             ultimo_errore = e
-            print(f"⚠ Tentativo {tentativo}/{TENTATIVI_GENERAZIONE}: errore dell'API "
-                  f"({type(e).__name__}: {e})")
+            print(f"⚠ {etichetta}: errore dell'API ({type(e).__name__}: {e})")
             if tentativo < TENTATIVI_GENERAZIONE:
                 time.sleep(PAUSA_TRA_TENTATIVI_SEC)
             continue
@@ -1189,56 +1347,94 @@ def genera_post() -> dict:
         if response.stop_reason == "max_tokens":
             # Non è un errore casuale: ritentare non serve.
             raise ValueError(
-                "Risposta troncata da max_tokens (aumentalo ulteriormente in "
-                f"genera_post()). Testo ricevuto finora:\n{testo}"
+                f"{gruppo['nome']}: risposta troncata da max_tokens (aumenta "
+                f"MAX_TOKENS_PER_RICHIESTA). Testo ricevuto finora:\n{testo}"
             )
 
         virgolette_riparate = 0
         try:
             json_testo = estrai_json(testo)
-            edizione = json.loads(json_testo, object_pairs_hook=_nessuna_chiave_doppia)
+            parziale = json.loads(json_testo, object_pairs_hook=_nessuna_chiave_doppia)
         except (json.JSONDecodeError, ValueError) as e:
-            # Prima di buttare una generazione da circa un dollaro, si prova a
-            # proteggere le virgolette dritte scritte dentro i testi.
-            edizione = None
+            # Prima di buttare una generazione, si prova a proteggere le
+            # virgolette dritte scritte dentro i testi.
+            parziale = None
             if "{" in testo:
                 try:
                     riparato, virgolette_riparate = ripara_virgolette_interne(testo[testo.find("{"):])
                     if virgolette_riparate:
-                        edizione = json.loads(
+                        parziale = json.loads(
                             estrai_json(riparato), object_pairs_hook=_nessuna_chiave_doppia)
-                        print(f"⚠ JSON riparato: {virgolette_riparate} virgolette dritte "
-                              f"dentro i testi sono state protette.")
+                        print(f"⚠ {gruppo['nome']}: JSON riparato, {virgolette_riparate} "
+                              f"virgolette dritte dentro i testi sono state protette.")
                 except (json.JSONDecodeError, ValueError):
-                    edizione = None
-            if edizione is None:
+                    parziale = None
+            if parziale is None:
                 ultimo_errore = e
-                print(f"⚠ Tentativo {tentativo}/{TENTATIVI_GENERAZIONE}: JSON non "
-                      f"valido ({e}). Risposta grezza:\n{testo}")
+                print(f"⚠ {etichetta}: JSON non valido ({e}). Risposta grezza:\n{testo}")
                 continue
 
-        # La data la stabilisce il codice: se il modello ne ha scritta un'altra,
-        # si segnala e vale quella di oggi.
-        if edizione.get("data") != oggi.isoformat():
-            print(f"⚠ Data scritta dal modello ({edizione.get('data')}) diversa da quella "
-                  f"di oggi ({oggi.isoformat()}): uso quella di oggi.")
-        edizione["data"] = oggi.isoformat()
-
-        edizione_valida = valida_edizione(edizione)
-        try:
-            applica_controlli(edizione_valida, response)
-            edizione_valida.setdefault("controlli", {})["virgolette_riparate"] = virgolette_riparate
-        except Exception as e:
-            # Un difetto nei controlli non deve mai costare l'edizione del giorno.
-            print(f"⚠ Controlli non applicati ({type(e).__name__}: {e}): l'edizione prosegue.")
-            edizione_valida["controlli"] = {"errore": f"{type(e).__name__}: {e}"}
-        logga_costo(response, edizione_valida)
-        return edizione_valida
+        posts = parziale.get("post") if isinstance(parziale, dict) else None
+        posts = scegli_post_del_gruppo(posts if isinstance(posts, list) else [], gruppo)
+        if not posts:
+            ultimo_errore = ValueError("nessun post valido nella risposta")
+            print(f"⚠ {etichetta}: nessun post valido nella risposta.")
+            continue
+        print(f"✓ {gruppo['nome']}: {len(posts)} post")
+        return posts, response, virgolette_riparate
 
     raise ValueError(
-        f"Generazione non riuscita dopo {TENTATIVI_GENERAZIONE} tentativi "
-        f"(ultimo errore: {ultimo_errore})"
+        f"{gruppo['nome']}: generazione non riuscita dopo {TENTATIVI_GENERAZIONE} "
+        f"tentativi (ultimo errore: {ultimo_errore})"
     ) from ultimo_errore
+
+
+def ordina_come_categorie(posts: list) -> list:
+    """Ordine finale dei post (e della coda di X): quello di CATEGORIE, a
+    parità di categoria quello in cui sono arrivati."""
+    posizione = {c: i for i, c in enumerate(CATEGORIE)}
+    return sorted(posts, key=lambda p: posizione.get(p.get("categoria"), len(CATEGORIE)))
+
+
+def genera_post() -> dict:
+    client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"], max_retries=5)
+    oggi = oggi_roma()
+
+    richieste, falliti, gia_scelte = [], [], []
+    virgolette_riparate = 0
+    for gruppo in GRUPPI:
+        try:
+            posts, response, riparate = genera_gruppo(client, gruppo, oggi, gia_scelte)
+        except Exception as e:
+            # Un gruppo che non riesce non deve costare l'edizione intera:
+            # escono le sezioni degli altri gruppi.
+            print(f"⚠ Gruppo «{gruppo['nome']}» saltato: {type(e).__name__}: {e}")
+            falliti.append(gruppo["nome"])
+            continue
+        richieste.append({"gruppo": gruppo["nome"], "response": response, "post": posts})
+        gia_scelte.extend(posts)
+        virgolette_riparate += riparate
+
+    if not richieste:
+        raise ValueError("Generazione non riuscita: nessun gruppo di sezioni è andato a buon fine.")
+
+    # La data la stabilisce il codice, mai il modello.
+    edizione = {"data": oggi.isoformat(), "post": ordina_come_categorie(gia_scelte)}
+    edizione_valida = valida_edizione(edizione)
+    base_controlli = {"richieste": len(richieste), "gruppi_saltati": falliti,
+                      "virgolette_riparate": virgolette_riparate}
+    edizione_valida["controlli"] = dict(base_controlli)
+    try:
+        applica_controlli(edizione_valida, [r["response"] for r in richieste])
+    except Exception as e:
+        # Un difetto nei controlli non deve mai costare l'edizione del giorno.
+        print(f"⚠ Controlli non applicati ({type(e).__name__}: {e}): l'edizione prosegue.")
+        edizione_valida["controlli"] = dict(base_controlli, errore=f"{type(e).__name__}: {e}")
+    if falliti:
+        print(f"⚠ Edizione incompleta: gruppi saltati {', '.join(falliti)}")
+    logga_costo(richieste, edizione_valida)
+    return edizione_valida
+
 
 def crea_coda_x(edizione: dict) -> None:
     """Crea la coda dei tweet del giorno, da pubblicare uno alla volta
