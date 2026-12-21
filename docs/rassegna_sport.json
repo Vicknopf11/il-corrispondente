@@ -1,68 +1,68 @@
 {
-  "generato": "2026-12-21T12:33:00.175291+00:00",
+  "generato": "2026-12-21T18:32:44.812280+00:00",
   "item": [
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "L'anno d'oro delle bocce azzurre: tra raffa, pétanque e volo è una pioggia di medaglie",
-      "link": "https://www.gazzetta.it/bocce/17-12-2026/bocce-2026-d-oro-per-l-italia-tra-raffa-petanque-e-volo-pioggia-di-medaglie.shtml",
-      "fonte": "Gazzetta — Bocce",
-      "data_evento": "2026-12-17"
-    },
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Giuseppe Minissale eletto Presidente della Federazione Italiana Pesistica, nomina quasi unanime",
-      "link": "https://www.oasport.it/2026/12/giuseppe-minissale-eletto-presidente-della-federazione-italiana-pesistica-nomina-quasi-unanime/",
-      "fonte": "OA Sport — Sollevamento pesi",
-      "data_evento": "2026-12-20"
-    },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "La Sciorba ospita la Final Four di Coppa Italia: sarà ancora Pro Recco-AN Brescia a decidere il titolo?",
-      "link": "https://www.oasport.it/2026/12/la-sciorba-ospita-la-final-four-di-coppa-italia-sara-ancora-pro-recco-an-brescia-a-decidere-il-titolo/",
+      "titolo": "LIVE AN Brescia-RN Savona 0-0, Coppa Italia pallanuoto 2026 in DIRETTA: tra poco il via del primo quarto!",
+      "link": "https://www.oasport.it/2026/12/live-an-brescia-rn-savona-coppa-italia-pallanuoto-2026-in-diretta-seconda-semifinale-aperta/",
       "fonte": "OA Sport — Pallanuoto",
       "data_evento": "2026-12-21"
     },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Follia a Latina! Squalificato per colpi irregolari, il pugile Rizzieri dà una testata all'arbitro",
-      "link": "https://www.gazzetta.it/Sport-Vari/20-12-2026/boxe-testata-arbitro-rizzieri-barrovecchio.shtml",
-      "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-12-20"
+      "titolo": "Testata all'arbitro, stangata per Rizzieri: tre anni e mezzo di squalifica",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/pugilato/2026/12/21-153462616/testata_all_arbitro_la_fpi_non_ci_sta_il_caso_rizzieri_alla_procura_federale/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-21"
     },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Short track, Elisa Confortola e Thomas Nadalini fanno incetta di titoli ai Campionati Italiani. Assente Sighel",
-      "link": "https://www.oasport.it/2026/12/short-track-elisa-confortola-e-thomas-nadalini-fanno-incetta-di-titoli-ai-campionati-italiani-assente-sighel/",
-      "fonte": "OA Sport — Sport invernali",
+      "titolo": "Dopo Shaun White? C'è Barbieri. Il nuovo fenomeno Usa dello snowboard ha il cuore made in Milano",
+      "link": "https://www.gazzetta.it/Sport-Invernali/21-12-2026/snowboard-barbieri-nuova-stella-usa-figlio-di-milanesi.shtml",
+      "fonte": "Gazzetta — Sport Invernali",
       "data_evento": "2026-12-21"
     },
     {
       "sottocategoria": "Ginnastica",
       "tipo": "notizia",
-      "titolo": "Bonicelli e la paralisi dopo l'incidente: \"In ospedale io e gli angeli di Crans Montana. All'inizio ero arrabbiato, poi...\"",
-      "link": "https://www.gazzetta.it/Sport-Vari/17-12-2026/lorenzo-bonicelli-intervista-ho-trasformato-la-rabbia-in-forza-voglio-i-giochi.shtml",
-      "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-12-17"
-    },
-    {
-      "sottocategoria": "Racchette e precisione",
-      "tipo": "notizia",
-      "titolo": "Tennis: le finali di BJ King Cup dal 2027 saranno negli Usa",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/21/tennis-le-finali-di-bj-king-cup-dal-2027-saranno-negli-usa_8866dbcf-7790-448b-ac89-187f0e8e5b9c.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-21"
+      "titolo": "Francesca Cupisti è la nuova DT delle Farfalle: inizia una nuova era, supervisionerà tutta la ginnastica ritmica",
+      "link": "https://www.oasport.it/2026/12/francesca-cupisti-e-la-nuova-dt-delle-farfalle-inizia-una-nuova-era-supervisionera-tutta-la-ginnastica-ritmica/",
+      "fonte": "OA Sport — Ginnastica",
+      "data_evento": "2026-12-19"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Pallavolo: Perugia inarrestabile, quarto titolo mondiale",
-      "link": "https://www.ansa.it/sito/notizie/sport/pallavolo/2026/12/20/pallavolo-perugia-inarrestabile-quarto-titolo-mondiale_6762bcc5-0328-4bdd-b3dd-19adb5f30ca5.html",
+      "titolo": "Ma avete visto come gioca Flagg? Oggi compie 20 anni. E ha numeri migliori di LeBron",
+      "link": "https://www.gazzetta.it/Nba/21-12-2026/cooper-flagg-fa-20-anni-ragiona-da-uomo-squadra-e-ha-fatto-meglio-di-lebron.shtml",
+      "fonte": "Gazzetta — Basket",
+      "data_evento": "2026-12-21"
+    },
+    {
+      "sottocategoria": "Atletica",
+      "tipo": "notizia",
+      "titolo": "Tirreno-Adriatico 2027, presentato il percorso: Vingegaard e Ganna tra i big al via",
+      "link": "https://www.gazzetta.it/Ciclismo/corse-a-tappe/altre/21-12-2026/tirreno-adriatico-2027-percorso-big-protagonisti.shtml",
+      "fonte": "Gazzetta — Ciclismo",
+      "data_evento": "2026-12-21"
+    },
+    {
+      "sottocategoria": "Racchette e precisione",
+      "tipo": "notizia",
+      "titolo": "Djokovic cambia ancora coach, il serbo si separa da Troicki",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/21/djokovic-cambia-ancora-coach-il-serbo-si-separa-da-troicki_5a2b5e29-401d-401c-82e0-5b9fce050c4a.html",
       "fonte": "ANSA Sport",
+      "data_evento": "2026-12-21"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Napoli, scatto Funny Gio: è di nuovo regina delle Royal Mares",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/20-153429616/napoli_scatto_funny_gio_di_nuovo_regina_delle_royal_mares/",
+      "fonte": "Corriere dello Sport — Altri sport",
       "data_evento": "2026-12-20"
     }
   ]
