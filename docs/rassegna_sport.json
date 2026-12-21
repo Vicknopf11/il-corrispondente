@@ -1,6 +1,22 @@
 {
-  "generato": "2026-12-21T06:33:04.360001+00:00",
+  "generato": "2026-12-21T12:33:00.175291+00:00",
   "item": [
+    {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "L'anno d'oro delle bocce azzurre: tra raffa, pétanque e volo è una pioggia di medaglie",
+      "link": "https://www.gazzetta.it/bocce/17-12-2026/bocce-2026-d-oro-per-l-italia-tra-raffa-petanque-e-volo-pioggia-di-medaglie.shtml",
+      "fonte": "Gazzetta — Bocce",
+      "data_evento": "2026-12-17"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Giuseppe Minissale eletto Presidente della Federazione Italiana Pesistica, nomina quasi unanime",
+      "link": "https://www.oasport.it/2026/12/giuseppe-minissale-eletto-presidente-della-federazione-italiana-pesistica-nomina-quasi-unanime/",
+      "fonte": "OA Sport — Sollevamento pesi",
+      "data_evento": "2026-12-20"
+    },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
@@ -20,49 +36,33 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "LIVE Sci alpino, Slalom Alta Badia 2026 in DIRETTA: Pinheiro Braathen prova l’allungo, azzurri per stupire",
-      "link": "https://www.oasport.it/2026/12/live-sci-alpino-slalom-alta-badia-2026-in-diretta-azzurri-per-dare-un-segnale-nella-prima-notturna-sulla-gran-risa/",
+      "titolo": "Short track, Elisa Confortola e Thomas Nadalini fanno incetta di titoli ai Campionati Italiani. Assente Sighel",
+      "link": "https://www.oasport.it/2026/12/short-track-elisa-confortola-e-thomas-nadalini-fanno-incetta-di-titoli-ai-campionati-italiani-assente-sighel/",
       "fonte": "OA Sport — Sport invernali",
       "data_evento": "2026-12-21"
     },
     {
       "sottocategoria": "Ginnastica",
       "tipo": "notizia",
-      "titolo": "Francesca Cupisti è la nuova DT delle Farfalle: inizia una nuova era, supervisionerà tutta la ginnastica ritmica",
-      "link": "https://www.oasport.it/2026/12/francesca-cupisti-e-la-nuova-dt-delle-farfalle-inizia-una-nuova-era-supervisionera-tutta-la-ginnastica-ritmica/",
-      "fonte": "OA Sport — Ginnastica",
-      "data_evento": "2026-12-19"
+      "titolo": "Bonicelli e la paralisi dopo l'incidente: \"In ospedale io e gli angeli di Crans Montana. All'inizio ero arrabbiato, poi...\"",
+      "link": "https://www.gazzetta.it/Sport-Vari/17-12-2026/lorenzo-bonicelli-intervista-ho-trasformato-la-rabbia-in-forza-voglio-i-giochi.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-17"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "La prima Davis 50 anni fa, ma quanto guadagnava Panatta quando giocava?",
-      "link": "https://www.gazzetta.it/Tennis/Coppa-Davis/20-12-2026/quanto-guadagnava-panatta-quando-giocava-cifre-coppa-davis.shtml",
-      "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-20"
+      "titolo": "Tennis: le finali di BJ King Cup dal 2027 saranno negli Usa",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/21/tennis-le-finali-di-bj-king-cup-dal-2027-saranno-negli-usa_8866dbcf-7790-448b-ac89-187f0e8e5b9c.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-21"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Virtus inarrestabile! Sbancata Reggio Emilia e fuga al primo posto: gli highlights",
-      "link": "https://video.gazzetta.it/video-reggio-emilia-virtus-bologna-78-107-highlights-che-show-di-frazier/c8d08da6-ebb0-4c33-824b-3d84622edxlk",
-      "fonte": "Gazzetta — Basket",
-      "data_evento": "2026-12-21"
-    },
-    {
-      "sottocategoria": "Atletica",
-      "tipo": "notizia",
-      "titolo": "Atletica: Fiorini seconda nella mezza maratona di marcia a Dublino",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/20/atletica-fiorini-seconda-nella-mezza-maratona-di-marcia-a-dublino_9602468b-064a-4e7e-a9cd-7bbc48b5dde2.html",
+      "titolo": "Pallavolo: Perugia inarrestabile, quarto titolo mondiale",
+      "link": "https://www.ansa.it/sito/notizie/sport/pallavolo/2026/12/20/pallavolo-perugia-inarrestabile-quarto-titolo-mondiale_6762bcc5-0328-4bdd-b3dd-19adb5f30ca5.html",
       "fonte": "ANSA Sport",
-      "data_evento": "2026-12-20"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Napoli, scatto Funny Gio: è di nuovo regina delle Royal Mares",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/20-153429616/napoli_scatto_funny_gio_di_nuovo_regina_delle_royal_mares/",
-      "fonte": "Corriere dello Sport — Altri sport",
       "data_evento": "2026-12-20"
     }
   ]
