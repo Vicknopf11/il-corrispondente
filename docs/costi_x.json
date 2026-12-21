@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-21",
+      "slug": "manovra-fiducia-camera-condono-campania-mancette",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-21",
       "slug": "ucraina-attacca-ponte-kerch-crimea-isolata",
       "categoria": "Politica Internazionale",
       "evidenza": true,
