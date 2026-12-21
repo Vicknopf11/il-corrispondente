@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-21",
+      "slug": "lampedusa-strage-frontex-indagine-agrigento",
+      "categoria": "Cronaca",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-21",
       "slug": "slalom-notturno-alta-badia-braathen-vinatzer-2026",
       "categoria": "Sport",
       "evidenza": false,
