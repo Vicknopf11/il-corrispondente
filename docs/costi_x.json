@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-22",
+      "slug": "openai-agenti-eim1-matrimonio-virtuale-fuori-controllo",
+      "categoria": "AI",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-22",
       "slug": "science-breakthrough-2026-ia-matematica-ipotesi-riemann",
       "categoria": "Scienza",
       "evidenza": false,
