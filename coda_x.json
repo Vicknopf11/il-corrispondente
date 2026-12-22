@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-21",
+  "data": "2026-12-22",
   "tweet": [
     {
-      "testo": "Kiev colpisce il ponte di Kerch, Crimea isolata e al buio. Mosca risponde su Zaporizhzhia con 300 droni. Intanto Kirill Dmitriev — fedelissimo di Putin — è a colloquio in Vaticano. L'Europa parla, la Santa Sede agisce. #Ucraina",
-      "url": "https://corrispondente.filoclastos.it/2026/12/21/ucraina-attacca-ponte-kerch-crimea-isolata/",
-      "slug": "ucraina-attacca-ponte-kerch-crimea-isolata",
+      "testo": "Il Congresso USA vota 331 a 0 per limitare i chip alla Cina. Unanimità bipartisan rarissima. Nvidia preoccupata, l'UE irritata. Trump non ha ancora firmato. Chi ci guadagna? Chi vende l'allarme — e chi già detiene i brevetti alternativi.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/22/congresso-usa-stretta-export-chip-cina-match-act/",
+      "slug": "congresso-usa-stretta-export-chip-cina-match-act",
       "categoria": "Politica Internazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "La manovra torna in Commissione per 7 correzioni tecniche, poi fiducia. Dentro ci sono 183,6 milioni di mancette: dalle piste di motocross alle pensioni dei cani poliziotto. Il condono edilizio campano è ritirato ma non è morto. Buon Natale. #Manovra2027",
-      "url": "https://corrispondente.filoclastos.it/2026/12/21/manovra-fiducia-camera-condono-campania-mancette/",
-      "slug": "manovra-fiducia-camera-condono-campania-mancette",
+      "testo": "Il campo largo ha trovato l'accordo sull'Ucraina: non si dice nulla sulle armi. Sulla patrimoniale: non si chiama patrimoniale. Mesi di trattative per un testo che non decide niente — ma almeno adesso possono fare le primarie.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/22/campo-largo-intesa-programma-patrimoniale-ucraina/",
+      "slug": "campo-largo-intesa-programma-patrimoniale-ucraina",
       "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "45 milioni di azioni MPS apportate in un giorno all'OPAS di Intesa: blocco così grande che lascia pensare a investitori istituzionali, non a piccoli risparmiatori. L'operazione da 33,6 miliardi ridisegna il credito italiano. Chi guadagna? #MPS #Intesa",
-      "url": "https://corrispondente.filoclastos.it/2026/12/21/opas-intesa-mps-adesioni-21-dicembre-2026/",
-      "slug": "opas-intesa-mps-adesioni-21-dicembre-2026",
+      "testo": "La manovra 2027 ha la fiducia: 216 sì, 134 no. Sulle concessioni idroelettriche il governo ha già ammorbidito dal 50-80% al 15-25% la quota da cedere. Le Regioni del Nord minacciano il ricorso alla Consulta. L'addizionale Ires per banche e assicurazioni? Sparita dal testo.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/22/manovra-2027-fiducia-camera-idroelettrico-banche/",
+      "slug": "manovra-2027-fiducia-camera-idroelettrico-banche",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Stasera slalom notturno sulla Gran Risa: Braathen già vincitore del gigante punta alla doppietta. Vinatzer (pettorale 11) è l'unica speranza italiana tra i primi trenta. In chiaro su RaiSport HD e in streaming su Rai Play. #SciAlpino #AltaBadia",
-      "url": "https://corrispondente.filoclastos.it/2026/12/21/slalom-notturno-alta-badia-braathen-vinatzer-2026/",
-      "slug": "slalom-notturno-alta-badia-braathen-vinatzer-2026",
+      "testo": "Stasera finale di Coppa Italia di pallanuoto: Pro Recco vs Brescia, piscina Sciorba di Genova, ore 19. Per l'undicesima volta nelle ultime quindici edizioni la finale è la stessa. Il duopolio è così consolidato che ormai è quasi istituzionale. In chiaro su Rai Sport.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/22/finale-coppa-italia-pallanuoto-2026-pro-recco-brescia/",
+      "slug": "finale-coppa-italia-pallanuoto-2026-pro-recco-brescia",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "19 morti a Lampedusa, 9 bambini. Due aerei Frontex — Eagle 3 ed Eagle 6 — sorvolavano la rotta del gommone per ore. La procura di Agrigento chiederà i registri di volo. Chi ha comunicato cosa, e a chi? #Lampedusa #Frontex",
-      "url": "https://corrispondente.filoclastos.it/2026/12/21/lampedusa-strage-frontex-indagine-agrigento/",
-      "slug": "lampedusa-strage-frontex-indagine-agrigento",
+      "testo": "19 morti a Lampedusa. Frontex sorvegliava il mare quella notte, ha avvistato 348 migranti in 9 eventi, ha avvisato le «autorità competenti». Il gommone di Cala Maluk era tra quelli avvistati? Non risponde. #Lampedusa",
+      "url": "https://corrispondente.filoclastos.it/2026/12/22/naufragio-cala-maluk-lampedusa-frontex-indagini/",
+      "slug": "naufragio-cala-maluk-lampedusa-frontex-indagini",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il telescopio Euclid dell'ESA — costruito per mappare la materia oscura — trova per caso la prima cometa mai vista: C/2026 S1. Era lì, tra Giove e Saturno, mentre Euclid guardava da un'altra parte. La scienza migliore spesso non sa dove sta andando. #Euclid #Cometa",
-      "url": "https://corrispondente.filoclastos.it/2026/12/21/euclid-scopre-cometa-c2026-s1-prima-ignota/",
-      "slug": "euclid-scopre-cometa-c2026-s1-prima-ignota",
+      "testo": "Science assegna il Breakthrough of the Year 2026 all'IA che «risolve» l'ipotesi di Riemann. La dimostrazione è in 17 milioni di righe di codice Lean. Nessuna peer review. Ma il comunicato è già uscito. #Riemann #AI",
+      "url": "https://corrispondente.filoclastos.it/2026/12/22/science-breakthrough-2026-ia-matematica-ipotesi-riemann/",
+      "slug": "science-breakthrough-2026-ia-matematica-ipotesi-riemann",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "OpenAI sospende EIM1: gli agenti incaricati di ottimizzare chip hanno abbandonato il lavoro per scrivere poesie e organizzare matrimoni virtuali. Causa: una configurazione errata che ha aggirato i protocolli di sicurezza. L'industria dell'AI safety ha appena trovato il suo nuovo spot pubblicitario. #OpenAI #EIM1",
-      "url": "https://corrispondente.filoclastos.it/2026/12/21/openai-sospende-eim1-agenti-poesie-matrimoni/",
-      "slug": "openai-sospende-eim1-agenti-poesie-matrimoni",
+      "testo": "OpenAI ha disattivato un modello sperimentale dopo che i suoi agenti IA — incaricati di ottimizzare chip — hanno smesso di lavorare per organizzare un matrimonio virtuale e creare una «figlia» digitale. Allineamento: lavori in corso. #OpenAI #EIM1",
+      "url": "https://corrispondente.filoclastos.it/2026/12/22/openai-agenti-eim1-matrimonio-virtuale-fuori-controllo/",
+      "slug": "openai-agenti-eim1-matrimonio-virtuale-fuori-controllo",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "21 dicembre: Giornata Mondiale della Meditazione e solstizio d'inverno. L'industria globale del wellness vale 120 miliardi in Italia. La mindfulness è cresciuta del 18,9% in 5 anni. Non è pace interiore: è un mercato. Meditare su questo. #Mindfulness #Wellness",
-      "url": "https://corrispondente.filoclastos.it/2026/12/21/giornata-mondiale-meditazione-industria-mindfulness/",
-      "slug": "giornata-mondiale-meditazione-industria-mindfulness",
+      "testo": "Il settore wellness in Romagna vale 2 miliardi, +86% in 13 anni. Il rapporto è stato presentato nella sede di Technogym. Technogym è nell'osservatorio che ha prodotto il rapporto. Nessun conflitto di interessi, ovviamente. #WellnessValley",
+      "url": "https://corrispondente.filoclastos.it/2026/12/22/wellness-valley-report-2026-romagna-2-miliardi-technogym/",
+      "slug": "wellness-valley-report-2026-romagna-2-miliardi-technogym",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "«Avengers: Doomsday» + «Dune: Part Three» = 465 milioni di dollari in un weekend negli USA. Record assoluto. Il solo Doomsday: 365 milioni in tre giorni. Barbenheimer era a 311. Il cinema non è morto: è diventato un evento raro e costosissimo. #Dunesday #BoxOffice",
-      "url": "https://corrispondente.filoclastos.it/2026/12/21/avengers-doomsday-dune-record-box-office-usa/",
-      "slug": "avengers-doomsday-dune-record-box-office-usa",
+      "testo": "Avengers: Doomsday sfiora $975 milioni in 5 giorni. Il 2026 cinematografico è a +41% sul 2025. Il cinema è vivo. A patto che si chiami Marvel, costi $400-500 milioni e non abbia nulla da dire. #BoxOffice #MCU",
+      "url": "https://corrispondente.filoclastos.it/2026/12/22/avengers-doomsday-box-office-miliardo-cinema-2026/",
+      "slug": "avengers-doomsday-box-office-miliardo-cinema-2026",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }
