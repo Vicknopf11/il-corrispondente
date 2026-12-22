@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-22",
+      "slug": "congresso-usa-stretta-export-chip-cina-match-act",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-21",
       "slug": "avengers-doomsday-dune-record-box-office-usa",
       "categoria": "Cultura",
