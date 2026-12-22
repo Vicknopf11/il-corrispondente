@@ -1,27 +1,11 @@
 {
-  "generato": "2026-12-22T12:32:57.937272+00:00",
+  "generato": "2026-12-22T18:32:40.146165+00:00",
   "item": [
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "L'anno d'oro delle bocce azzurre: tra raffa, pétanque e volo è una pioggia di medaglie",
-      "link": "https://www.gazzetta.it/bocce/17-12-2026/bocce-2026-d-oro-per-l-italia-tra-raffa-petanque-e-volo-pioggia-di-medaglie.shtml",
-      "fonte": "Gazzetta — Bocce",
-      "data_evento": "2026-12-17"
-    },
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Giuseppe Minissale eletto Presidente della Federazione Italiana Pesistica, nomina quasi unanime",
-      "link": "https://www.oasport.it/2026/12/giuseppe-minissale-eletto-presidente-della-federazione-italiana-pesistica-nomina-quasi-unanime/",
-      "fonte": "OA Sport — Sollevamento pesi",
-      "data_evento": "2026-12-20"
-    },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Pro Recco-AN Brescia assegna la Coppa Italia: la Sciorba si illumina per il quarto Classico stagionale",
-      "link": "https://www.oasport.it/2026/12/pro-recco-an-brescia-assegna-la-coppa-italia-la-sciorba-si-illumina-per-il-quarto-classico-stagionale/",
+      "titolo": "LIVE Pro Recco-Brescia 5-2, Coppa Italia 2026 in DIRETTA: scatenato Zalanki!",
+      "link": "https://www.oasport.it/2026/12/live-pro-recco-brescia-coppa-italia-2026-in-diretta-va-in-scena-la-finale-piu-attesa/",
       "fonte": "OA Sport — Pallanuoto",
       "data_evento": "2026-12-22"
     },
@@ -36,16 +20,16 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Sci alpino, i convocati dell’Italia per lo slalom di Madonna di Campiglio. Vinatzer ritroverà il feeling?",
-      "link": "https://www.oasport.it/2026/12/sci-alpino-i-convocati-dellitalia-per-lo-slalom-di-madonna-di-campiglio-vinatzer-ritrovera-il-feeling/",
-      "fonte": "OA Sport — Sport invernali",
+      "titolo": "Franzoni testimonial del nuovo sponsor Fisi: firmato l'accordo fino al 2028 con Lilly",
+      "link": "https://www.gazzetta.it/Sport-Invernali/Sci-Alpino/22-12-2026/giovanni-franzoni-fisi-nuovo-sponsor-lilly-prevenzione-salute.shtml",
+      "fonte": "Gazzetta — Sport Invernali",
       "data_evento": "2026-12-22"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "La seconda vita di Pietrini: \"A Bergamo sto bene anche con la testa. Con le altre big ce la giochiamo\"",
-      "link": "https://www.gazzetta.it/Volley/22-12-2026/volley-elena-pietrini-a-bergamo-sto-bene-anche-con-la-testa-possiamo-crescere-ancora.shtml",
+      "titolo": "Il volley femminile sbarca su TikTok: Logan Eggleston trasmetterà in diretta Chieri-Novara",
+      "link": "https://www.gazzetta.it/Volley/22-12-2026/volley-chieri-novara-in-diretta-su-tiktok-eggleston-prima-giocatrice-broadcaster.shtml",
       "fonte": "Gazzetta — Volley",
       "data_evento": "2026-12-22"
     },
@@ -60,10 +44,26 @@
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Il calendario 2027 della Premier Padel si arricchisce, 25 tornei in 16 Paesi",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/22/il-calendario-2027-della-premier-padel-si-arricchisce-25-tornei-in-16-paesi_e09481bc-42ca-49a5-ab98-41dd81dd9cd8.html",
+      "titolo": "Tennis: Six Kings Slam ufficializza Musetti, ma sui social fa rovescio a due mani",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/22/tennis-six-kings-slam-ufficializza-musetti-ma-sui-social-fa-rovescio-a-due_6e7c9085-72f6-4612-9f94-fa8a36b2414b.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-22"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Napoli, scatto Funny Gio: è di nuovo regina delle Royal Mares",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/20-153429616/napoli_scatto_funny_gio_di_nuovo_regina_delle_royal_mares/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-20"
+    },
+    {
+      "sottocategoria": "Ginnastica",
+      "tipo": "notizia",
+      "titolo": "Francesca Cupisti è la nuova DT delle Farfalle: inizia una nuova era, supervisionerà tutta la ginnastica ritmica",
+      "link": "https://www.oasport.it/2026/12/francesca-cupisti-e-la-nuova-dt-delle-farfalle-inizia-una-nuova-era-supervisionera-tutta-la-ginnastica-ritmica/",
+      "fonte": "OA Sport — Ginnastica",
+      "data_evento": "2026-12-19"
     }
   ]
 }
