@@ -194,7 +194,21 @@ def costruisci_pagina(post: dict, data_str: str, anno: str, mese: str, giorno: s
     nuovo_formato = isinstance(post.get("fatti"), list)
     meta_html = f'<div class="post-data">{esc(data_leggibile)}</div>'
     lettura_html = f'<div class="post-testo">{esc(testo)}</div>'
-    fatti_html = incerto_html = generato_html = correlati_html = stato_html = ""
+    fatti_html = incerto_html = generato_html = correlati_html = stato_html = nesso_html = ""
+    # Paese seguito (dal 22/12/2026): occhiello «Sezione · Paese» e, se c'è un
+    # legame documentato, il riquadro «Cosa c'entra l'Italia» dopo i fatti.
+    paese = post.get("paese") if isinstance(post.get("paese"), str) else ""
+    etichetta_sezione = f"{cat} · {paese}" if paese else cat
+    nesso = post.get("nesso_italia")
+    if paese and isinstance(nesso, dict) and nesso.get("testo"):
+        url_n = str(nesso.get("url") or "")
+        link_n = (f' <a class="fonte-link" href="{esc(url_n)}" target="_blank" rel="noopener">'
+                  f'{esc(nesso.get("fonte") or "fonte")} &#8599;</a>'
+                  if url_n.startswith(("http://", "https://")) else "")
+        nesso_html = f"""<section class="blocco nesso-italia">
+      <h2>Cosa c'entra l'Italia</h2>
+      <p>{esc(nesso["testo"])}{link_n}</p>
+    </section>"""
     # Stato del procedimento (dal 18/12/2026): in cima alla pagina, prima di
     # tutto il resto, per le notizie su indagini e processi.
     stati = [v for v in (post.get("stato_giudiziario") or [])
@@ -548,6 +562,8 @@ def costruisci_pagina(post: dict, data_str: str, anno: str, mese: str, giorno: s
     .blocco.stato-procedimento {{ border-left: 4px solid #c0392b; background: #fbf8f2; padding: 0.9rem 1.2rem; }}
     .blocco.stato-procedimento ul {{ padding-left: 1.1rem; margin: 0.4rem 0; }}
     .blocco.stato-procedimento li {{ margin-bottom: 0.4rem; line-height: 1.5; }}
+    .blocco.nesso-italia {{ border-left: 4px solid #2c3e50; background: #f4f6f8; padding: 0.9rem 1.2rem; }}
+    .blocco.nesso-italia p {{ margin: 0.4rem 0 0; line-height: 1.5; }}
     .estremi-sentenza {{ display: block; font-size: 0.9em; color: #555; margin-top: 0.15rem; }}
     .stato-giud {{ text-transform: uppercase; font-size: 0.82em; letter-spacing: 0.04em; font-weight: 600; }}
     .blocco.incerto ul {{ padding-left: 1.1rem; }}
@@ -596,11 +612,12 @@ def costruisci_pagina(post: dict, data_str: str, anno: str, mese: str, giorno: s
 
 <main>
   <article class="{cat_slug}">
-    <div class="categoria-label {cat_slug}">{esc(cat)}</div>
+    <div class="categoria-label {cat_slug}">{esc(etichetta_sezione)}</div>
     <h1 class="post-titolo">{esc(titolo)}</h1>
     {meta_html}
     {stato_html}
     {fatti_html}
+    {nesso_html}
     {lettura_html}
     {editoriale_html}
     {incerto_html}
@@ -947,7 +964,7 @@ def main():
                 print(f"  ⚠ Pagina '{slug}': formato nuovo non riuscito ({type(e).__name__}: {e}) "
                       f"— uso il formato semplice")
                 semplice = {k: v for k, v in post.items()
-                            if k not in ("fatti", "incerto", "stato_giudiziario")}
+                            if k not in ("fatti", "incerto", "stato_giudiziario", "nesso_italia")}
                 html = costruisci_pagina(semplice, data_str, anno, mese, giorno, og_image_url=og_url)
             with open(path, "w", encoding="utf-8") as f:
                 f.write(html)

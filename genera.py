@@ -36,14 +36,33 @@ CATEGORIE = [
 # "evidenza": True: negli ultimi 30 giorni 28 aperture su 30 erano politica.
 # L'ordine dei gruppi è anche l'ordine delle richieste; l'ordine finale dei
 # post (e quindi della coda di X) resta quello di CATEGORIE.
+# Paesi seguiti ogni giorno con un articolo fisso (dal 22/12/2026: Germania).
+# L'articolo sta nella sua sezione (qui Politica Internazionale, che quindi
+# compare due volte nel gruppo) ed è riconosciuto dal campo "paese".
+PAESI_SEGUITI = {
+    "Germania": {
+        "categoria": "Politica Internazionale",
+        # Per riconoscere l'articolo se il modello dimentica il campo "paese".
+        "parole": r"german|tedesc|berlin|bundestag|bundesrat|bundesbank|cancelliere merz|\bmerz\b|\bafd\b|\bspd\b|\bcdu\b",
+        "fonti": ("servizio pubblico: Tagesschau (ARD) o Deutschlandfunk; quotidiani e "
+                  "settimanali di orientamento diverso: Süddeutsche Zeitung, Der Spiegel o taz da "
+                  "una parte, Frankfurter Allgemeine Zeitung o Die Welt dall'altra; Handelsblatt "
+                  "per l'economia. Fonti primarie per dati e atti: Destatis, Bundestag, governo "
+                  "federale (bundesregierung.de), Bundesbank"),
+    },
+}
+
 GRUPPI = [
-    {"nome": "Attualità", "categorie": ["Politica Internazionale", "Politica Nazionale", "Economia"],
+    {"nome": "Attualità",
+     "categorie": ["Politica Internazionale", "Politica Internazionale", "Politica Nazionale", "Economia"],
+     "paesi": ["Germania"],
      "evidenza": True},
     {"nome": "Società e scienza", "categorie": ["Cronaca", "Scienza", "AI"],
      "evidenza": False},
     {"nome": "Vita e cultura", "categorie": ["Wellness", "Cultura", "Sport"],
      "evidenza": False},
 ]
+GIORNI_STORICO = 7  # titoli dei giorni precedenti mostrati a ogni richiesta, contro le ripetizioni
 MAX_TOKENS_PER_RICHIESTA = 16000  # oggi l'intera edizione da 9 ne usa circa 13.000
 MAX_ARCHIVIO_GIORNI = 30
 COSTI_FILE = "docs/costi_categoria.json"
@@ -234,6 +253,19 @@ SYSTEM_PROMPT = """Sei Il Corrispondente IA, un commentatore ironico generato da
    politico e organizzazioni mafiose che ha attraversato la Repubblica: è un
    contesto storico reale, non un'illazione, e va citato quando la notizia
    lo richiede.
+
+   ETICHETTE POLITICHE (vale per tutti i partiti, le persone e i paesi)
+   Non definire con la tua voce un partito, un movimento o una persona con
+   un'etichetta di giudizio (estremista, populista, radicale, moderato,
+   filo-…, «da vietare»). Un'etichetta si riporta solo attribuita a chi la
+   usa, con la fonte (un tribunale, un'autorità, un avversario politico, un
+   istituto di ricerca) e, se è contestata, con lo stato della contestazione.
+   Si giudicano le dichiarazioni e gli atti, non le appartenenze: una
+   dichiarazione estremista si riporta con le parole esatte e la fonte, e si
+   critica per quello che dice. Il dibattito su un eventuale divieto di un
+   partito è una notizia: si riportano le ragioni di chi lo chiede e di chi
+   lo respinge, non è una tesi del Corrispondente. Stesso metro a destra e a
+   sinistra, in Italia e all'estero.
 
 4. RISPETTO UNIVERSALE
    La satira graffia le idee e i comportamenti, mai le persone in quanto esseri umani.
@@ -580,6 +612,19 @@ def valida_edizione(edizione: dict) -> dict:
                               "url_sentenza": url_sentenza if sito_sentenze_ammesso(url_sentenza) else ""})
         p["stato_giudiziario"] = stati[:MAX_STATI_GIUDIZIARI]
 
+        # Paese seguito e legame con l'Italia: solo paesi dell'elenco, solo
+        # oggetti completi; il link si verifica dopo, come per i fatti.
+        if p.get("paese") not in PAESI_SEGUITI:
+            p.pop("paese", None)
+        nesso = p.get("nesso_italia")
+        if (isinstance(nesso, dict) and isinstance(nesso.get("testo"), str)
+                and nesso["testo"].strip() and p.get("paese")):
+            p["nesso_italia"] = {"testo": nesso["testo"].strip(),
+                                 "fonte": str(nesso.get("fonte") or "").strip(),
+                                 "url": str(nesso.get("url") or "").strip()}
+        else:
+            p.pop("nesso_italia", None)
+
         # Redattore assegnato dal codice in base alla categoria — mai dal
         # modello. Byline interna, non pubblicata come tale sul sito.
         info = REDATTORI.get(p.get("categoria"))
@@ -654,7 +699,7 @@ PROMPT_UTENTE_TEMPLATE = """Oggi è {data_oggi_it}.
 
 Cerca la notizia più significativa di oggi per ognuna di queste categorie:
 {categorie_str}
-{gia_scelte}
+{gia_scelte}{storico}
 Per ogni notizia applica la filosofia editoriale del Corrispondente IA:
 - Privilegia l'angolazione controcorrente rispetto all'opinione dominante
 - Cerca sempre chi ci guadagna — economicamente E politicamente, con cifre concrete
@@ -674,7 +719,7 @@ cosiddetti minori (atletica, nuoto, ciclismo, pallavolo, basket, sport invernali
 sport paralimpici, e altri) vanno trattati con la stessa dignità, non solo quando
 c'è una medaglia olimpica di mezzo — scegli la notizia sportiva più significativa
 del giorno, non necessariamente calcistica.
-
+{blocco_paesi}
 Per ogni categoria genera DUE versioni satiriche:
 - post_x: versione breve per X/Twitter, max 280 caratteri
 - post_sito: versione lunga 3-5 frasi con contesto, chi ci guadagna, cosa viene taciuto
@@ -774,16 +819,49 @@ tutte le notizie hanno "evidenza": false e "editoriale": false, con
 "prospettive" vuoto e "implicazioni" vuoto."""
 
 
-def elenco_categorie(categorie: list) -> str:
-    """«- Economia» oppure «- Economia (2 notizie, su vicende diverse)»."""
+def elenco_categorie(categorie: list, paesi: list = ()) -> str:
+    """«- Economia», «- Economia (2 notizie, su vicende diverse)» oppure, con un
+    paese seguito, «- Politica Internazionale (2 notizie: una sulla Germania…)»."""
     righe, viste = [], []
     for c in categorie:
         if c in viste:
             continue
         viste.append(c)
         n = categorie.count(c)
-        righe.append(f"- {c}" if n == 1 else f"- {c} ({n} notizie, su vicende diverse)")
+        fissi = [p for p in paesi if PAESI_SEGUITI.get(p, {}).get("categoria") == c]
+        if fissi:
+            altre = n - len(fissi)
+            parti = [f"una dedicata al paese seguito, {p}: vedi PAESE SEGUITO più sotto" for p in fissi]
+            if altre > 0:
+                parti.append(f"{'una' if altre == 1 else altre} su altri paesi")
+            righe.append(f"- {c} ({n} notizie: {', '.join(parti)})")
+        else:
+            righe.append(f"- {c}" if n == 1 else f"- {c} ({n} notizie, su vicende diverse)")
     return "\n".join(righe)
+
+
+def testo_paesi(paesi: list) -> str:
+    blocchi = []
+    for nome in paesi:
+        info = PAESI_SEGUITI[nome]
+        blocchi.append(f"""
+PAESE SEGUITO: {nome.upper()}
+Ogni giorno una notizia di {info["categoria"]} è dedicata a questo paese: politica,
+economia, società, rapporti con l'Europa e con l'Italia. Marcala con
+"paese": "{nome}"; le altre notizie hanno "paese": "".
+- Scegli un fatto degli ultimi due giorni. Su una vicenda già raccontata nei
+  giorni scorsi torna solo se c'è un fatto nuovo.
+- Fonti: {info["fonti"]}. Usa almeno due testate diverse, possibilmente di
+  orientamento diverso; per cifre e atti ufficiali, la fonte primaria. Le
+  citazioni in lingua originale si traducono in italiano.
+- "nesso_italia": un oggetto con "testo", "fonte" e "url": UN fatto documentato
+  che lega questa notizia all'Italia (scambi commerciali, imprese italiane,
+  comunità italiana, decisioni europee che ci riguardano, energia, migrazioni),
+  con l'indirizzo esatto della pagina, come per i fatti. Se un legame
+  documentato non c'è, lascia "testo" vuoto: non inventare un ponte con l'Italia.
+- Vale con particolare attenzione la regola ETICHETTE POLITICHE.
+""")
+    return "".join(blocchi)
 
 
 def testo_gia_scelte(gia_scelte: list) -> str:
@@ -794,11 +872,51 @@ def testo_gia_scelte(gia_scelte: list) -> str:
             "scrivere sulla stessa vicenda.\n" + righe + "\n")
 
 
-def componi_prompt_utente(gruppo: dict, data_oggi_it: str, gia_scelte: list) -> str:
+def storico_titoli(gruppo: dict, oggi: date, archivio: dict = None) -> list:
+    """Titoli degli articoli delle sezioni del gruppo (e dei suoi paesi seguiti)
+    usciti negli ultimi GIORNI_STORICO giorni, oggi escluso, dal più recente."""
+    if archivio is None:
+        try:
+            with open(POSTS_FILE, encoding="utf-8") as f:
+                archivio = json.load(f)
+        except (OSError, ValueError):
+            return []
+    categorie = set(gruppo["categorie"])
+    righe = []
+    for e in archivio.get("edizioni", []):
+        try:
+            d = date.fromisoformat(e.get("data", ""))
+        except ValueError:
+            continue
+        if not (0 < (oggi - d).days <= GIORNI_STORICO):
+            continue
+        for p in e.get("post", []):
+            if p.get("categoria") in categorie and p.get("titolo"):
+                etichetta = p["categoria"] + (f" · {p['paese']}" if p.get("paese") else "")
+                righe.append((d, f"- {d.day}/{d.month}: {p['titolo']} ({etichetta})"))
+    righe.sort(key=lambda r: r[0], reverse=True)
+    return [r[1] for r in righe]
+
+
+def testo_storico(righe: list) -> str:
+    if not righe:
+        return ""
+    return ("\nArticoli già pubblicati per queste sezioni negli ultimi " + str(GIORNI_STORICO)
+            + " giorni:\n" + "\n".join(righe) + "\n"
+            "Su una di queste vicende torni solo se c'è un fatto nuovo e rilevante (una "
+            "decisione, un dato, un atto ufficiale), e il fatto nuovo deve stare nel titolo. "
+            "Un rapporto, un film, un evento già raccontato non diventa nuovo perché altre "
+            "testate ne riparlano: in quel caso scegli un'altra notizia.\n")
+
+
+def componi_prompt_utente(gruppo: dict, data_oggi_it: str, gia_scelte: list,
+                          storico: list = ()) -> str:
     return PROMPT_UTENTE_TEMPLATE.format(
         data_oggi_it=data_oggi_it,
-        categorie_str=elenco_categorie(gruppo["categorie"]),
+        categorie_str=elenco_categorie(gruppo["categorie"], gruppo.get("paesi", [])),
         gia_scelte=testo_gia_scelte(gia_scelte),
+        storico=testo_storico(list(storico)),
+        blocco_paesi=testo_paesi(gruppo.get("paesi", [])),
         blocco_evidenza=BLOCCO_EVIDENZA_SI if gruppo.get("evidenza") else BLOCCO_EVIDENZA_NO,
     )
 
@@ -811,9 +929,11 @@ def prompt_utente_per_pagina() -> str:
             + "; ".join(f"{g['nome']}: {', '.join(dict.fromkeys(g['categorie']))}" for g in GRUPPI)
             + ". Qui sotto il prompt della prima. Nelle successive cambiano le categorie, "
             "si aggiunge l'elenco delle notizie già scelte (da non ripetere) e l'apertura "
-            "non viene scelta.]\n\n")
+            "non viene scelta. Ogni richiesta riceve anche i titoli dei suoi articoli degli "
+            "ultimi " + str(GIORNI_STORICO) + " giorni, qui sotto indicati con [elenco].]\n\n")
     return nota + componi_prompt_utente(
-        GRUPPI[0], "[la data di oggi, scritta per esteso]", [])
+        GRUPPI[0], "[la data di oggi, scritta per esteso]", [],
+        ["- [elenco dei titoli degli ultimi giorni, con data e sezione]"])
 
 
 def estrai_json(testo: str) -> str:
@@ -955,8 +1075,8 @@ def logga_costo(richieste: list, edizione: dict) -> None:
     errore qui viene segnalato ma non solleva eccezione.
 
     richieste: elenco di {"gruppo": nome, "response": risposta API, "post": [post del gruppo]}
-    per ogni richiesta andata a buon fine (anche più tentativi dello stesso gruppo
-    non compaiono: i tentativi falliti sono contati a parte in "tentativi_falliti")."""
+    per ogni richiesta andata a buon fine. I tentativi falliti non vengono
+    contati: il loro costo non compare qui."""
     try:
         misure = []
         for r in richieste:
@@ -1150,7 +1270,7 @@ def raccogli_url_ricerca(risposte) -> set:
 def verifica_fatti(edizione: dict, ammessi: set) -> dict:
     """Tiene solo i fatti il cui indirizzo è tra quelli restituiti dalla ricerca.
     Un fatto senza fonte verificata non entra nella sezione dei fatti."""
-    proposti = scartati = stati_scartati = 0
+    proposti = scartati = stati_scartati = nessi_scartati = 0
     for p in edizione.get("post", []):
         buoni = []
         for f in p.get("fatti", []):
@@ -1170,8 +1290,13 @@ def verifica_fatti(edizione: dict, ammessi: set) -> dict:
                 v["url_sentenza"] = ""
         stati_scartati += len(stati) - len(tenuti)
         p["stato_giudiziario"] = tenuti
+        nesso = p.get("nesso_italia")
+        if nesso and normalizza_url(nesso.get("url")) not in ammessi:
+            p.pop("nesso_italia")
+            nessi_scartati += 1
     return {"fatti_proposti": proposti, "fatti_scartati": scartati,
-            "stati_giudiziari_scartati": stati_scartati}
+            "stati_giudiziari_scartati": stati_scartati,
+            "nessi_italia_scartati": nessi_scartati}
 
 
 def _testi_dell_edizione(edizione: dict):
@@ -1190,6 +1315,9 @@ def _testi_dell_edizione(edizione: dict):
         if isinstance(incerto, list):
             for i in range(len(incerto)):
                 yield incerto, i
+        nesso = p.get("nesso_italia")
+        if isinstance(nesso, dict) and isinstance(nesso.get("testo"), str):
+            yield nesso, "testo"
 
 
 def corregge_giorni_settimana(edizione: dict) -> list:
@@ -1250,12 +1378,47 @@ def applica_controlli(edizione: dict, risposte) -> None:
     controlli["etichette_nel_testo"] = etichette
     if etichette:
         print(f"⚠ Nomi di meccanismi ancora nei testi: {etichette}")
+    # Etichette politiche: solo contate, per la verifica mensile (il codice non
+    # sa distinguere un'etichetta attribuita da una scritta con la nostra voce).
+    controlli["etichette_politiche"] = sum(
+        len(RE_ETICHETTE_POLITICHE.findall(contenitore[chiave]))
+        for contenitore, chiave in _testi_dell_edizione(edizione))
+    controlli["paesi_seguiti"] = controlla_paesi_seguiti(edizione)
     edizione["controlli"] = controlli
     print(f"✓ Controlli: {controlli.get('fatti_proposti', 0)} fatti proposti, "
           f"{controlli.get('fatti_scartati', 0)} scartati (fonte non verificata), "
           f"{len(corretti)} giorni della settimana corretti")
     for c in corretti:
         print("   ", c)
+
+
+RE_ETICHETTE_POLITICHE = re.compile(
+    r"\b(estremist[aie]|estrema (?:destra|sinistra)|ultradestra|ultrasinistra|populist[aie]|"
+    r"radical[ei]|sovranist[aie]|neofascist[aie]|neonazist[aie]|ultranazionalist[aie]|"
+    r"filorus[so][oia]?|filoputinian[oia]|filo-?putin\w*)\b", re.IGNORECASE)
+
+
+def _dominio(url) -> str:
+    host = (urlsplit(str(url or "")).hostname or "").lower()
+    return host[4:] if host.startswith("www.") else host
+
+
+def controlla_paesi_seguiti(edizione: dict) -> list:
+    """Per ogni paese seguito: c'è l'articolo? da quante testate diverse
+    vengono i fatti verificati? c'è il legame con l'Italia?"""
+    esito = []
+    for nome in PAESI_SEGUITI:
+        p = next((x for x in edizione.get("post", []) if x.get("paese") == nome), None)
+        if p is None:
+            esito.append({"paese": nome, "presente": False})
+            print(f"⚠ Paese seguito {nome}: oggi nessun articolo.")
+            continue
+        domini = {_dominio(f.get("url")) for f in p.get("fatti", []) if _dominio(f.get("url"))}
+        esito.append({"paese": nome, "presente": True, "slug": p.get("slug"),
+                      "testate_diverse": len(domini), "nesso_italia": "nesso_italia" in p})
+        if len(domini) < 2:
+            print(f"⚠ Paese seguito {nome}: fatti da {len(domini)} testata/e soltanto.")
+    return esito
 
 
 def oggi_roma() -> date:
@@ -1303,6 +1466,27 @@ def scegli_post_del_gruppo(posts: list, gruppo: dict) -> list:
     mancanti = [c for c, n in quote.items() if n > 0]
     if mancanti:
         print(f"⚠ {gruppo['nome']}: mancano notizie per {', '.join(mancanti)}")
+    for nome in gruppo.get("paesi", []):
+        info = PAESI_SEGUITI[nome]
+        della_sezione = [p for p in tenuti if p.get("categoria") == info["categoria"]]
+        # Si preferisce l'articolo marcato dal modello che parla davvero del
+        # paese; poi quello che ne parla anche se non marcato; per ultimo
+        # quello solo marcato.
+        regex = re.compile(info["parole"], re.IGNORECASE)
+        parla = [p for p in della_sezione
+                 if regex.search(f"{p.get('titolo', '')} {p.get('post_sito', '')}")]
+        segnati = [p for p in della_sezione if p.get("paese") == nome]
+        marcati = ([p for p in segnati if p in parla] or parla or segnati)
+        for p in della_sezione:
+            p["paese"] = ""
+        if marcati:
+            marcati[0]["paese"] = nome
+        else:
+            print(f"⚠ {gruppo['nome']}: nessuna notizia sulla {nome}.")
+    for p in tenuti:
+        if not p.get("paese"):
+            p.pop("paese", None)
+            p.pop("nesso_italia", None)
     if not gruppo.get("evidenza"):
         for p in tenuti:
             p["evidenza"] = False
@@ -1316,7 +1500,8 @@ def genera_gruppo(client, gruppo: dict, oggi: date, gia_scelte: list):
     """Una richiesta al modello per un gruppo di sezioni, con i suoi tentativi.
     Restituisce (post del gruppo, risposta, virgolette riparate); solleva
     un'eccezione se il gruppo non riesce."""
-    prompt = componi_prompt_utente(gruppo, data_italiana(oggi), gia_scelte)
+    prompt = componi_prompt_utente(gruppo, data_italiana(oggi), gia_scelte,
+                                   storico_titoli(gruppo, oggi))
     system = [{"type": "text", "text": SYSTEM_PROMPT,
                # Il prompt di sistema è identico nelle tre richieste: dalla
                # seconda in poi si rilegge dalla cache, a un decimo del prezzo.
