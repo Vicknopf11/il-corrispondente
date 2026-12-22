@@ -1,6 +1,22 @@
 {
-  "generato": "2026-12-22T06:32:30.751589+00:00",
+  "generato": "2026-12-22T12:32:57.937272+00:00",
   "item": [
+    {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "L'anno d'oro delle bocce azzurre: tra raffa, pétanque e volo è una pioggia di medaglie",
+      "link": "https://www.gazzetta.it/bocce/17-12-2026/bocce-2026-d-oro-per-l-italia-tra-raffa-petanque-e-volo-pioggia-di-medaglie.shtml",
+      "fonte": "Gazzetta — Bocce",
+      "data_evento": "2026-12-17"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Giuseppe Minissale eletto Presidente della Federazione Italiana Pesistica, nomina quasi unanime",
+      "link": "https://www.oasport.it/2026/12/giuseppe-minissale-eletto-presidente-della-federazione-italiana-pesistica-nomina-quasi-unanime/",
+      "fonte": "OA Sport — Sollevamento pesi",
+      "data_evento": "2026-12-20"
+    },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
@@ -12,58 +28,42 @@
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Testata all'arbitro, stangata per Rizzieri: tre anni e mezzo di squalifica",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/pugilato/2026/12/21-153462616/testata_all_arbitro_la_fpi_non_ci_sta_il_caso_rizzieri_alla_procura_federale/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-21"
+      "titolo": "Scherma: sanzioni UE alla Russia, la Francia perde la Cdm di fioretto",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/22/scherma-sanzioni-ue-alla-russia-la-francia-perde-la-cdm-di-fioretto_eb678bb1-2ad4-4e65-be03-6cee9ce323cf.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-22"
     },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Sci alpino, Colturi favorita a Courchevel. Aicher e Rast pronte e dare battaglia, le azzurre vogliono stupire",
-      "link": "https://www.oasport.it/2026/12/sci-alpino-colturi-favorita-a-courchevel-aicher-e-rast-pronte-e-dare-battaglia-le-azzurre-vogliono-stupire/",
+      "titolo": "Sci alpino, i convocati dell’Italia per lo slalom di Madonna di Campiglio. Vinatzer ritroverà il feeling?",
+      "link": "https://www.oasport.it/2026/12/sci-alpino-i-convocati-dellitalia-per-lo-slalom-di-madonna-di-campiglio-vinatzer-ritrovera-il-feeling/",
       "fonte": "OA Sport — Sport invernali",
       "data_evento": "2026-12-22"
     },
     {
-      "sottocategoria": "Ginnastica",
-      "tipo": "notizia",
-      "titolo": "Francesca Cupisti è la nuova DT delle Farfalle: inizia una nuova era, supervisionerà tutta la ginnastica ritmica",
-      "link": "https://www.oasport.it/2026/12/francesca-cupisti-e-la-nuova-dt-delle-farfalle-inizia-una-nuova-era-supervisionera-tutta-la-ginnastica-ritmica/",
-      "fonte": "OA Sport — Ginnastica",
-      "data_evento": "2026-12-19"
-    },
-    {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Obradovic con Ginobili, Parker e Carmelo Anthony: i nuovi entrati del 2027 nella Hall of Fame Fiba",
-      "link": "https://www.gazzetta.it/Basket/Estero/22-12-2026/basket-nella-hall-of-fame-fiba-2027-entrano-obradovic-ginobili-parker-carmelo-anthony.shtml",
-      "fonte": "Gazzetta — Basket",
+      "titolo": "La seconda vita di Pietrini: \"A Bergamo sto bene anche con la testa. Con le altre big ce la giochiamo\"",
+      "link": "https://www.gazzetta.it/Volley/22-12-2026/volley-elena-pietrini-a-bergamo-sto-bene-anche-con-la-testa-possiamo-crescere-ancora.shtml",
+      "fonte": "Gazzetta — Volley",
       "data_evento": "2026-12-22"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Tirreno-Adriatico 2027, presentato il percorso: Vingegaard e Ganna tra i big al via",
-      "link": "https://www.gazzetta.it/Ciclismo/corse-a-tappe/altre/21-12-2026/tirreno-adriatico-2027-percorso-big-protagonisti.shtml",
+      "titolo": "Paolo Simoncelli vende la squadra dedicata al figlio Marco: \"Dovrà continuare a respirarsi aria di Sic\"",
+      "link": "https://www.gazzetta.it/Moto/moto-GP/22-12-2026/la-squadra-di-simoncelli-venduta-agli-australiani-la-sic58-passa-ad-amt-nel-2027.shtml",
       "fonte": "Gazzetta — Ciclismo",
-      "data_evento": "2026-12-21"
+      "data_evento": "2026-12-22"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Foro Italico, via al nuovo progetto da 330 milioni: rinasce lo Stadio dei Marmi tra sport e innovazione",
-      "link": "https://www.gazzetta.it/Tennis/21-12-2026/via-al-nuovo-progetto-del-foro-italico-da-330-milioni.shtml",
-      "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-21"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Napoli, scatto Funny Gio: è di nuovo regina delle Royal Mares",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/20-153429616/napoli_scatto_funny_gio_di_nuovo_regina_delle_royal_mares/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-20"
+      "titolo": "Il calendario 2027 della Premier Padel si arricchisce, 25 tornei in 16 Paesi",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/22/il-calendario-2027-della-premier-padel-si-arricchisce-25-tornei-in-16-paesi_e09481bc-42ca-49a5-ab98-41dd81dd9cd8.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-22"
     }
   ]
 }
