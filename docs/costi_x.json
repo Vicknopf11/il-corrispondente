@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-23",
+      "slug": "covid-grave-spike-anticorpi-biotecnopolo-siena-science",
+      "categoria": "Scienza",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-23",
       "slug": "campi-flegrei-sciame-sismico-magnitudo-4-natale-2026",
       "categoria": "Cronaca",
       "evidenza": false,
