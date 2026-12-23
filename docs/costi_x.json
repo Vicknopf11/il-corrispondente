@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-23",
+      "slug": "3tre-madonna-campiglio-slalom-23-dicembre-2026",
+      "categoria": "Sport",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-23",
       "slug": "manovra-2027-senato-imprese-familiari-crescita-difficolta",
       "categoria": "Economia",
       "evidenza": false,
