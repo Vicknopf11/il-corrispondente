@@ -1,53 +1,53 @@
 {
-  "generato": "2026-12-23T06:32:49.130812+00:00",
+  "generato": "2026-12-23T12:32:37.792162+00:00",
   "item": [
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Arrampicata sportiva, un 2026 in ascesa per l’Italia. Ma preoccupa un settore che era di riferimento",
+      "link": "https://www.oasport.it/2026/12/arrampicata-sportiva-un-2026-in-ascesa-per-litalia-ma-preoccupa-un-settore-che-era-di-riferimento/",
+      "fonte": "OA Sport — Arrampicata",
+      "data_evento": "2026-12-22"
+    },
+    {
+      "sottocategoria": "Racchette e precisione",
+      "tipo": "notizia",
+      "titolo": "Da Sport e Salute 300 milioni alle federazioni: meno al calcio, boom per tennis e padel con +10%",
+      "link": "https://www.gazzetta.it/Sport-Vari/23-12-2026/contributi-federazioni-2027-boom-per-tennis-e-padel.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-23"
+    },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Coppa Italia, festa Pro Recco: Brescia battuto, decisivo l'intervento del Var",
-      "link": "https://www.gazzetta.it/Nuoto/22-12-2026/pallanuoto-in-coppa-italia-e-festa-pro-recco-brescia-battuto-col-var.shtml",
+      "titolo": "Fioravanti, il re delle Hawaii: \"Io, il Vale dell'onda. Sognavo questa vittoria da sempre\"",
+      "link": "https://www.gazzetta.it/Sport-Vari/23-12-2026/fioravanti-hawaii-pipeline-valentino-rossi-surf.shtml",
       "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-12-22"
+      "data_evento": "2026-12-23"
     },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Scherma: sanzioni UE alla Russia, la Francia perde la Cdm di fioretto",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/22/scherma-sanzioni-ue-alla-russia-la-francia-perde-la-cdm-di-fioretto_eb678bb1-2ad4-4e65-be03-6cee9ce323cf.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-22"
+      "titolo": "Judo, l’Italia si conferma su buoni livelli nel 2026. Gennaro Pirelli la grande novità, ma si fatica nelle categorie giovanili",
+      "link": "https://www.oasport.it/2026/12/judo-litalia-si-conferma-su-buoni-livelli-nel-2026-gennaro-pirelli-la-grande-novita-ma-si-fatica-nelle-categorie-giovanili/",
+      "fonte": "OA Sport — Judo",
+      "data_evento": "2026-12-23"
     },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "LIVE Sci alpino, Slalom Madonna di Campiglio 2026 in DIRETTA: show sulla mitica 3Tre, Pinheiro Braathen per il riscatto",
-      "link": "https://www.oasport.it/2026/12/live-sci-alpino-slalom-madonna-di-campiglio-2026-in-diretta-show-sulla-mitica-3tre/",
-      "fonte": "OA Sport — Sport invernali",
+      "titolo": "Brignone annuncia il suo ritorno in pista: a Cortina l'ultima gara prima dell'addio",
+      "link": "https://video.gazzetta.it/video-brignone-annuncia-l-ultima-gara-in-carriera-ecco-quando-e-dove-dira-addio-allo-sci/e8f8888e-1bdf-4740-83d6-7f2fce1bexlk",
+      "fonte": "Gazzetta — Sport Invernali",
       "data_evento": "2026-12-23"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Virtus Bologna-Real Madrid highlights Eurolega: Diarra mostruoso, Procida non basta",
-      "link": "https://video.gazzetta.it/video-virtus-bologna-real-madrid-highlights-eurolega-diarra-mostruoso-procida-non-basta/1e75f0d5-48c2-4f14-82af-c19de6bc3xlk",
-      "fonte": "Gazzetta — Basket",
+      "titolo": "Serena Ortolani diventa allenatrice di Imola. Binario doppio in Serie A2",
+      "link": "https://www.oasport.it/2026/12/serena-ortolani-diventa-allenatrice-di-imola-binario-doppio-in-serie-a2/",
+      "fonte": "OA Sport — Pallavolo",
       "data_evento": "2026-12-23"
-    },
-    {
-      "sottocategoria": "Atletica",
-      "tipo": "notizia",
-      "titolo": "Il 2026 di Marcell Jacobs: esplosività ritrovata con Camossi, ma l’infortunio sul più bello",
-      "link": "https://www.oasport.it/2026/12/il-2026-di-marcell-jacobs-esplosivita-ritrovata-con-camossi-ma-linfortunio-sul-piu-bello/",
-      "fonte": "OA Sport — Atletica",
-      "data_evento": "2026-12-23"
-    },
-    {
-      "sottocategoria": "Racchette e precisione",
-      "tipo": "notizia",
-      "titolo": "Djokovic cambia l'allenatore: una nuova strada per puntare al 25° Slam",
-      "link": "https://www.gazzetta.it/Tennis/ATP/22-12-2026/djokovic-cambia-l-allenatore-prima-di-melbourne-e-addio-a-trojcki.shtml",
-      "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-22"
     },
     {
       "sottocategoria": "Equitazione e ippica",
@@ -56,14 +56,6 @@
       "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/20-153429616/napoli_scatto_funny_gio_di_nuovo_regina_delle_royal_mares/",
       "fonte": "Corriere dello Sport — Altri sport",
       "data_evento": "2026-12-20"
-    },
-    {
-      "sottocategoria": "Ginnastica",
-      "tipo": "notizia",
-      "titolo": "Ginnastica artistica, un 2026 da montagne russe per l’Italia. Preoccupa la cronicità di alcune infortunate di lusso",
-      "link": "https://www.oasport.it/2026/12/ginnastica-artistica-un-2026-da-montagne-russe-per-litalia-preoccupa-la-cronicita-di-alcune-infortunate-di-lusso/",
-      "fonte": "OA Sport — Ginnastica",
-      "data_evento": "2026-12-23"
     }
   ]
 }
