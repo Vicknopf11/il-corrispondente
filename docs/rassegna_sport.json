@@ -1,14 +1,6 @@
 {
-  "generato": "2026-12-23T12:32:37.792162+00:00",
+  "generato": "2026-12-23T18:32:38.753596+00:00",
   "item": [
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Arrampicata sportiva, un 2026 in ascesa per l’Italia. Ma preoccupa un settore che era di riferimento",
-      "link": "https://www.oasport.it/2026/12/arrampicata-sportiva-un-2026-in-ascesa-per-litalia-ma-preoccupa-un-settore-che-era-di-riferimento/",
-      "fonte": "OA Sport — Arrampicata",
-      "data_evento": "2026-12-22"
-    },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
@@ -36,17 +28,25 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Brignone annuncia il suo ritorno in pista: a Cortina l'ultima gara prima dell'addio",
-      "link": "https://video.gazzetta.it/video-brignone-annuncia-l-ultima-gara-in-carriera-ecco-quando-e-dove-dira-addio-allo-sci/e8f8888e-1bdf-4740-83d6-7f2fce1bexlk",
+      "titolo": "Ghiaccio, campionati italiani di pattinaggio di figura: Grassl e Gutmann, conferme d’autore",
+      "link": "https://www.gazzetta.it/Sport-Invernali/23-12-2026/campionati-italiani-di-pattinaggio-di-figura-grassl-e-gutmann-conferme-d-autore.shtml",
       "fonte": "Gazzetta — Sport Invernali",
       "data_evento": "2026-12-23"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Serena Ortolani diventa allenatrice di Imola. Binario doppio in Serie A2",
-      "link": "https://www.oasport.it/2026/12/serena-ortolani-diventa-allenatrice-di-imola-binario-doppio-in-serie-a2/",
-      "fonte": "OA Sport — Pallavolo",
+      "titolo": "Basket: Della Valle 'ho avuto problemi psichiatrici, i medici mi hanno salvato'",
+      "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/23/basket-della-valle-ho-avuto-problemi-psichiatrici-i-medici-mi-hanno-salvato_43c32f36-1633-4889-8328-2d6f18a9023b.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-23"
+    },
+    {
+      "sottocategoria": "Atletica",
+      "tipo": "notizia",
+      "titolo": "Battocletti a caccia della storia: a Bolzano può centrare un'impresa mai riuscita a nessuna",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/atletica/2026/12/23-153498095/battocletti_a_caccia_della_storia_a_bolzano_pu_centrare_un_impresa_mai_riuscita_a_nessuna/",
+      "fonte": "Corriere dello Sport — Altri sport",
       "data_evento": "2026-12-23"
     },
     {
@@ -56,6 +56,14 @@
       "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/20-153429616/napoli_scatto_funny_gio_di_nuovo_regina_delle_royal_mares/",
       "fonte": "Corriere dello Sport — Altri sport",
       "data_evento": "2026-12-20"
+    },
+    {
+      "sottocategoria": "Ginnastica",
+      "tipo": "notizia",
+      "titolo": "Ginnastica ritmica, Italia aggrappata a Sofia Raffaeli. Farfalle smarrite tra cambi tecnici e progettualità discutibile",
+      "link": "https://www.oasport.it/2026/12/ginnastica-ritmica-italia-aggrappata-a-sofia-raffaeli-farfalle-smarrite-tra-cambi-tecnici-e-progettualita-discutibile/",
+      "fonte": "OA Sport — Ginnastica",
+      "data_evento": "2026-12-23"
     }
   ]
 }
