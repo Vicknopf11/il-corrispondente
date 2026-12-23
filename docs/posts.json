@@ -1,6 +1,548 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-23",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "paese": "Germania",
+          "titolo": "Merz dice no alla commissione per il bando AfD e accusa il partito di «pulizia etnica» in Sassonia-Anhalt",
+          "slug": "merz-no-commissione-bando-afd-pulizia-etnica-sassonia-anhalt",
+          "tag": [
+            "germania",
+            "afd",
+            "migrazione",
+            "merz"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano / Agenzia Nova",
+          "cerca_url": "https://www.google.com/search?q=Merz+bando+AfD+commissione+Sassonia-Anhalt+remigrazione+2026",
+          "post_x": "AfD apre l'«ufficio per la remigrazione» in Sassonia-Anhalt. Merz lo chiama «pulizia etnica» e poi blocca la commissione federale per vietare il partito. Stile: si condanna e poi si lascia fare. #Germania",
+          "post_sito": "Il governatore dell'AfD in Sassonia-Anhalt, Ulrich Siegmund, ha annunciato un «ufficio per la remigrazione» per spingere i migranti a lasciare il paese. Il cancelliere Friedrich Merz ha risposto con una parola durissima — «pulizia etnica» — e poi, il giorno stesso, ha bloccato l'istituzione di una commissione federale-statale che avrebbe potuto valutare il percorso per vietare il partito. Due mosse che si elidono a vicenda: la condanna verbale più sonora possibile, seguita dal gesto che protegge il bersaglio da conseguenze legali concrete. Vale la pena ricordare che in Sassonia-Anhalt, secondo quanto riferisce il sito Contropiano, il neogovernatore AfD ha raggiunto la maggioranza parlamentare anche grazie al voto segreto di alcuni deputati della CDU di Merz. Chi ci guadagna dal fatto che il dibattito resti nelle parole e non arrivi mai a un giudice costituzionale? Il risposta, per ora, è AfD.",
+          "fatti": [
+            {
+              "testo": "Il nuovo governatore dell'AfD in Sassonia-Anhalt, Ulrich Siegmund, ha annunciato il 15 dicembre l'apertura di un «ufficio per la remigrazione» nella cancelleria regionale per incentivare o forzare i migranti a lasciare il paese.",
+              "fonte": "New Arab / Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/22/merz-bando-afd-bundesrat-contrario-notizie/8610311/"
+            },
+            {
+              "testo": "Il cancelliere Friedrich Merz ha dichiarato il 22 dicembre che «l'espulsione degli stranieri in base alla loro origine e al colore della pelle non è altro che pulizia etnica», riferendosi al piano di Sassonia-Anhalt.",
+              "fonte": "Agenzia Nova",
+              "url": "https://www.agenzianova.com/news/germania-merz-non-ci-sara-alcun-gruppo-di-lavoro-per-esaminare-la-messa-al-bando-di-afd/"
+            },
+            {
+              "testo": "Merz ha respinto la decisione del Bundesrat di istituire una commissione federale-statale per valutare il bando di AfD: «Non ci sarà alcun gruppo di lavoro tra i Länder e il governo federale», ha dichiarato nel podcast «Machtwechsel».",
+              "fonte": "Agenzia Nova",
+              "url": "https://www.agenzianova.com/news/germania-merz-non-ci-sara-alcun-gruppo-di-lavoro-per-esaminare-la-messa-al-bando-di-afd/"
+            },
+            {
+              "testo": "L'AfD ha ottenuto il 43,8% dei voti alle elezioni regionali in Sassonia-Anhalt del 2026, formando per la prima volta nella storia un governo regionale in Germania.",
+              "fonte": "Wikipedia / Der Spiegel",
+              "url": "https://en.wikipedia.org/wiki/AfD_Saxony-Anhalt"
+            }
+          ],
+          "incerto": [
+            "L'AfD nega di voler espellere lavoratori qualificati e stranieri in regola, e contesta la definizione di «pulizia etnica» applicata al proprio programma.",
+            "Non è noto se altri Länder procederanno autonomamente con una richiesta di bando alla Corte costituzionale federale, come suggerisce Merz sia loro facoltà."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "indignazione a costo zero"
+          ],
+          "editoriale": false,
+          "nesso_italia": {
+            "testo": "La Germania è il primo partner commerciale dell'Italia: nel primo semestre del 2026 l'interscambio ha raggiunto oltre 85 miliardi di euro (+4,1% rispetto allo stesso periodo del 2025), con export italiano verso la Germania cresciuto dell'1,8%. Le politiche di remigrazione e la tensione politica interna tedesca potrebbero incidere sulla stabilità degli investimenti e sui flussi bilaterali.",
+            "fonte": "Ambasciata italiana a Berlino / ItaliaOggi",
+            "url": "https://ambberlino.esteri.it/it/italia-e-germania/diplomazia-economica/"
+          },
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Trump incontra Eisenkot a Mar-a-Lago: nessun piano immediato sull'Iran, ma nodo aperto degli aiuti militari da 3,8 miliardi",
+          "slug": "trump-eisenkot-mar-a-lago-iran-aiuti-militari",
+          "tag": [
+            "usa",
+            "israele",
+            "iran",
+            "medio-oriente"
+          ],
+          "evidenza": true,
+          "fonte": "ANSA / Dire.it / Jerusalem Post",
+          "cerca_url": "https://www.google.com/search?q=Trump+Eisenkot+Mar-a-Lago+Iran+aiuti+militari+dicembre+2026",
+          "post_x": "Trump ed Eisenkot a Mar-a-Lago: «Nessun piano immediato per l'Iran». Traduzione: piano sì, ma non adesso. Intanto i 3,8 miliardi/anno di aiuti militari Usa a Israele restano in sospeso. Auguri di buone feste. #Iran #Israele",
+          "post_sito": "Il primo faccia a faccia tra Donald Trump e il nuovo premier israeliano Gadi Eisenkot, tenutosi a Mar-a-Lago il 22 dicembre, si è concluso senza accordi concreti su Iran, Gaza e aiuti militari — ovvero sui tre dossier aperti. Trump ha escluso un «piano immediato» contro l'Iran, parola che, come nota il Diario del Web, «non annuncia un cessate il fuoco, né un negoziato». I due hanno concordato di istituire un gruppo di lavoro strategico congiunto per prevenire che Teheran sviluppi armi chimiche e nucleari, aggiungendo un obiettivo nuovo rispetto al solo dossier nucleare. Il nodo più delicato resta quello degli aiuti militari: 3,8 miliardi di dollari l'anno, in scadenza nel 2028, che Trump ha lasciato in sospeso citando un accordo «già concordato con il precedente premier». Chi ci guadagna dall'ambiguità? La risposta è, come quasi sempre in Medio Oriente, chi vende armamenti: il mantenimento di una tensione controllata è il migliore dei mercati per l'industria della difesa di entrambi i paesi, senza che nessuna delle due parti debba dichiararsi apertamente in guerra. Sullo sfondo: Eisenkot ha attaccato il suo predecessore Netanyahu, e Trump ha detto di ritenere che le proteste israeliane «si placheranno» — un commento sulla politica interna di un paese alleato che rivela quanto Mar-a-Lago sia ormai, a tutti gli effetti, una cancelleria informale.",
+          "fatti": [
+            {
+              "testo": "Il primo incontro di persona tra Trump ed Eisenkot si è svolto a Mar-a-Lago il 22 dicembre 2026, a meno di due settimane dall'insediamento del premier israeliano.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html"
+            },
+            {
+              "testo": "Trump ha dichiarato di non avere un «piano immediato» per nuove azioni militari contro l'Iran; Eisenkot ha aggiunto che i due paesi hanno aggiunto un obiettivo di prevenzione sulle armi chimiche iraniane oltre a quello nucleare.",
+              "fonte": "Jerusalem Post",
+              "url": "https://www.jpost.com/israel-news/article-919071"
+            },
+            {
+              "testo": "Il summit non ha prodotto annunci concreti su Gaza, Iran e aiuti militari americani, che ammontano a 3,8 miliardi di dollari l'anno nell'accordo in scadenza nel 2028.",
+              "fonte": "ANSA / Juorno.it",
+              "url": "https://www.juorno.it/trump-eisenkot-incontro-iran-gaza-aiuti-militari-israele/"
+            },
+            {
+              "testo": "I due leader hanno concordato di istituire un gruppo di lavoro strategico congiunto per coordinare le iniziative contro la minaccia iraniana.",
+              "fonte": "Dire.it",
+              "url": "https://www.dire.it/23-12-2026/1302296-trump-accoglie-eisenkot-sulliran-nessun-piano-immediato/"
+            }
+          ],
+          "incerto": [
+            "Non è confermata una decisione definitiva sulla continuità o sospensione degli aiuti militari Usa a Israele per i 3,8 miliardi annui.",
+            "Le dichiarazioni di Trump non specificano se e quando verranno intraprese azioni future contro l'Iran: la parola chiave «immediato» non esclude piani futuri."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione diplomatica",
+              "testo": "Il summit ha permesso a Eisenkot di stabilire un primo contatto diretto con Trump a meno di due settimane dal suo insediamento. I due leader hanno concordato di aumentare il coordinamento sulla minaccia iraniana, estendendo l'obiettivo condiviso dal solo programma nucleare anche alle armi chimiche. Il fatto che il summit si sia tenuto rapidamente è stato interpretato da Eisenkot come un segnale di continuità nel sostegno americano."
+            },
+            {
+              "etichetta": "Il nodo degli aiuti",
+              "testo": "Prima del vertice, Trump aveva lasciato intendere pubblicamente che gli aiuti militari annuali da 3,8 miliardi di dollari erano stati concordati con il precedente governo di Netanyahu e che la loro continuità non era scontata. Eisenkot ha come obiettivo politico garantire che Washington mantenga il sostegno fino alla scadenza del 2028. Nessuna intesa formale è stata annunciata su questo punto al termine del summit."
+            },
+            {
+              "etichetta": "La prospettiva iraniana",
+              "testo": "Tehran ha risposto indirettamente: i Pasdaran hanno dichiarato che gli Usa riceveranno «una risposta decisiva e dura» per la morte di quattro cittadini iraniani in un attacco americano in Iraq avvenuto nei giorni precedenti. L'ONU ha segnalato progressi in colloqui separati per garantire il transito commerciale nello Stretto di Hormuz, ma non ha annunciato accordi conclusi."
+            },
+            {
+              "etichetta": "La dimensione interna israeliana",
+              "testo": "Eisenkot, nel briefing con i giornalisti dopo il summit, ha attaccato il suo predecessore Netanyahu e ha riferito che Trump era interessato alla situazione politica interna israeliana, alle proteste di piazza e al trattamento dei cittadini arabi. Trump ha detto di ritenere che le proteste «si placheranno»: una dichiarazione sulla politica interna di un paese alleato che riflette la natura informale dei rapporti tra i due leader."
+            }
+          ],
+          "implicazioni": "Il summit ha stabilito un canale di comunicazione diretto tra i due leader, ma ha lasciato aperti i tre dossier più urgenti: Iran, Gaza e aiuti militari. La formazione del gruppo di lavoro congiunto sull'Iran istituzionalizza la consultazione bilaterale, ma non impegna nessuna delle due parti a un'azione concreta. Se gli aiuti militari non venissero confermati, Israele si troverebbe a rinegoziare l'accordo in un momento di tensione regionale elevata. Sul fronte iraniano, l'assenza di un piano immediato riduce il rischio di escalation nel breve periodo, ma non cambia la postura strategica di nessuna delle parti.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Ministero della Cultura nel caos: Giuli rimuove il terzo capo di gabinetto, nove funzionari lasciano tra tensioni con FdI",
+          "slug": "giuli-ministero-cultura-caos-dimissioni-capo-gabinetto-fdi",
+          "tag": [
+            "cultura",
+            "giuli",
+            "fratelli-d-italia",
+            "governo-meloni"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Fanpage / Il Foglio",
+          "cerca_url": "https://www.google.com/search?q=Giuli+ministero+cultura+dimissioni+capo+gabinetto+Gemignani+FdI+2026",
+          "post_x": "Al ministero della Cultura: terzo capo di gabinetto rimosso, nove funzionari in fuga, indagine per peculato sull'auto blu. Giuli assicura: «Nessun caos». Tecnicamente corretto: è qualcosa di peggio. #Governo",
+          "post_sito": "Il ministro della Cultura Alessandro Giuli ha rimosso Valentina Gemignani — terzo capo di gabinetto silurato da quando ha preso il posto di Gennaro Sangiuliano nel settembre 2024 — ufficialmente per l'uso improprio dell'auto blu di servizio. Nel giro di poche ore si sono dimessi anche il vicecapo di gabinetto, la direttrice generale di gabinetto e altri sette funzionari, portando a undici il totale delle uscite di dirigenti dall'insediamento di Giuli. La Procura di Roma ha aperto un'inchiesta per peculato sull'uso dell'auto blu. Sullo sfondo c'è però uno scontro politico più strutturale: Giuli si è opposto al condono edilizio in Campania voluto da Fratelli d'Italia, trovando un'intesa alternativa con Salvini, e il partito della premier ora cerca di ripiazzare propri uomini nei ruoli chiave del Collegio Romano. Gemignani, peraltro, era moglie di Basilio Catanoso, ex deputato ed ex presidente di Azione Giovani prima di Giorgia Meloni: lo strappo proietta ombre anche dentro FdI. Chi tiene il filo? Dietro ogni auto blu c'è sempre un parcheggio di potere.",
+          "fatti": [
+            {
+              "testo": "Il ministro Giuli ha rimosso il 21 dicembre il capo di gabinetto Valentina Gemignani, citando un uso improprio dell'auto blu; è il terzo capo di gabinetto rimosso dal suo insediamento nel settembre 2024.",
+              "fonte": "Il Foglio",
+              "url": "https://www.ilfoglio.it/politica/2026/12/21/news/giuli-licenzia-il-terzo-capo-di-gabinetto-al-ministero-della-cultura--417318"
+            },
+            {
+              "testo": "Dopo la rimozione di Gemignani si sono dimessi anche il vicecapo di gabinetto Valerio Sarcone e la direttrice generale di gabinetto Caterina Bova, seguiti da altri funzionari: undici uscite di dirigenti totali dall'insediamento di Giuli.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/22/lascia-anche-la-direttrice-generale-di-gabinetto-del-ministero-della-cultura_e1253f16-987c-43a2-ba44-43ea7846d34a.html"
+            },
+            {
+              "testo": "La Procura di Roma ha aperto un'inchiesta per peculato sull'uso dell'auto blu assegnata al Ministero della Cultura.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/22/lascia-anche-la-direttrice-generale-di-gabinetto-del-ministero-della-cultura_e1253f16-987c-43a2-ba44-43ea7846d34a.html"
+            },
+            {
+              "testo": "Lo scontro con FdI riguarda anche il condono edilizio in Campania: Giuli vi si è opposto grazie a un'intesa con Salvini, e nel partito circola uno studio che attribuisce al condono 300.000 voti in più.",
+              "fonte": "Headtopics / Il Giornale d'Italia",
+              "url": "https://it.headtopics.com/news/condono-edilizio-cade-il-decreto-campania-giuli-rimuove-90965980"
+            }
+          ],
+          "incerto": [
+            "Non è ancora nominato il quarto capo di gabinetto; secondo alcune fonti il favorito sarebbe Donato Luciano, tecnico di orientamento centrista.",
+            "Le opposizioni chiedono che Giuli riferisca in Parlamento; non è noto se il ministro accetterà di farlo né la tempistica di un'eventuale audizione."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "mandante invisibile",
+            "villain di comodo"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Manovra 2027 al Senato: 27 miliardi approvati a Montecitorio, ma solo una impresa familiare su quattro prevede crescita nel 2027",
+          "slug": "manovra-2027-senato-imprese-familiari-crescita-difficolta",
+          "tag": [
+            "manovra",
+            "imprese",
+            "legge-di-bilancio",
+            "economia-italiana"
+          ],
+          "evidenza": false,
+          "fonte": "Il Sole 24 Ore / Fanpage / ANSA",
+          "cerca_url": "https://www.google.com/search?q=manovra+2027+senato+imprese+familiari+difficolta+dicembre+2026",
+          "post_x": "Manovra da 27 miliardi approvata alla Camera, ora al Senato. Il Sole 24 Ore: solo 1 impresa familiare su 4 prevede crescita nel 2027, le altre soffrono energia e burocrazia. La legge di bilancio e la realtà viaggiano su binari diversi. #Economia",
+          "post_sito": "La Camera ha approvato la manovra 2027 con 210 voti a favore e 139 contrari il 22 dicembre, e il testo è stato trasmesso al Senato, che dovrebbe votarlo entro il 29 dicembre per rispettare la scadenza del 31. Il provvedimento vale circa 27 miliardi di euro secondo Il Sole 24 Ore. Eppure, nella stessa giornata in cui i giornali celebrano il via libera parlamentare, il quotidiano economico di Confindustria riporta che solo una impresa familiare su quattro prevede una crescita nel 2027: le altre indicano costi energetici e burocrazia come principali zavorre. È il classico contrasto che la narrativa parlamentare sistematicamente produce: la manovra viene raccontata come soluzione, mentre le imprese che dovrebbero giovarsene la leggono come contesto invariato. Vale la pena notare che il testo arriva al Senato senza possibilità reale di modifica — i tempi tecnici tra Natale e Capodanno lo escludono — il che significa che nessun senatore potrà davvero incidere sul merito: il voto del 29 dicembre sarà una ratifica. La distinzione tra approvazione parlamentare e legge, che molti media hanno trascurato, è invece rilevante: la manovra diventa definitiva solo con il sì del Senato.",
+          "fatti": [
+            {
+              "testo": "La Camera ha approvato la legge di bilancio 2027 il 22 dicembre con 210 voti favorevoli e 139 contrari; il testo è stato trasmesso al Senato per la seconda lettura.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_7628a628-a411-49a4-b9f7-d0d14a3a1d38.html"
+            },
+            {
+              "testo": "Il valore finale della manovra è indicato intorno ai 27 miliardi di euro secondo Il Sole 24 Ore; secondo Business.it le stime parlano di circa 26 miliardi.",
+              "fonte": "Il Sole 24 Ore / Business.it",
+              "url": "https://www.umbriajournaltv.it/rassegna-stampa-23-dicembre-2026-manovra-camera/"
+            },
+            {
+              "testo": "Il Sole 24 Ore riporta che le prospettive per il 2027 peggiorano per le imprese: solo una azienda familiare su quattro prevede una crescita, con costi energetici e burocrazia come principali ostacoli.",
+              "fonte": "Il Sole 24 Ore (cit. in Il Meridiano)",
+              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/29719-la-rassegna-stampa-del-meridiano-mercoledi-23-dicembre-economia-e-sport-083002.html"
+            }
+          ],
+          "incerto": [
+            "I tempi strettissimi tra il 27 e il 29 dicembre rendono improbabili modifiche sostanziali al testo in Senato, ma non è formalmente esclusa alcuna variazione in caso di imprevisti politici.",
+            "Il dato sulle imprese familiari non prevede crescita è citato dal Meridiano su Il Sole 24 Ore: non è stato possibile verificare la fonte primaria di questa rilevazione."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "3Tre di Madonna di Campiglio: la gara più glamour del Circo Bianco va in scena sul Canalone Miramonti",
+          "slug": "3tre-madonna-campiglio-slalom-23-dicembre-2026",
+          "tag": [
+            "sci-alpino",
+            "coppa-del-mondo",
+            "madonna-di-campiglio",
+            "slalom"
+          ],
+          "evidenza": false,
+          "fonte": "OA Sport / Fanpage",
+          "cerca_url": "https://www.google.com/search?q=slalom+Madonna+Campiglio+3Tre+23+dicembre+2026",
+          "post_x": "La 3Tre di Madonna di Campiglio: due manche in notturna, Red Bull come sponsor dell'afterparty, e sette azzurri al cancelletto. Vinatzer parte con il pettorale 8. Gratis su RaiSport e RaiPlay. #scialpino #3Tre",
+          "post_sito": "Oggi, 23 dicembre 2026, va in scena la 73ª edizione della 3Tre: lo slalom notturno sul Canalone Miramonti di Madonna di Campiglio, uno degli appuntamenti più attesi del Circo Bianco. Prima manche alle 17:45, seconda alle 21:00, entrambe trasmesse gratuitamente su RaiSport HD e RaiPlay — con Eurosport, DAZN e Discovery Plus per chi preferisce pagare per guardare la stessa neve. Sette azzurri al via: il più atteso è Alex Vinatzer, nono nella classifica generale di Coppa del Mondo con 179 punti, che si presenta con il pettorale 8 su una pista dove un italiano non vince dal 2003 — più di vent'anni fa, quando Giorgio Rocca la fece sua. In classifica di specialità comanda il brasiliano Lucas Pinheiro Braathen (236 punti), davanti al francese Clément Noël (184), vincitore dell'edizione precedente e campione olimpico in carica: se vincesse anche stasera, raggiungerebbe Marc Girardelli al quinto posto nella storia dei successi in slalom. Il nodo commerciale è sempre lì: la 3Tre è anche un evento di lifestyle — afterparty con DJ, villaggio in Piazza Sissi, marchi di lusso — e la stazione sciistica di Madonna di Campiglio vale molto di più di una gara di Coppa del Mondo.",
+          "fatti": [
+            {
+              "testo": "Il 23 dicembre 2026 si disputa la 73ª edizione della 3Tre di Madonna di Campiglio, con prima manche alle 17:45 e seconda alle 21:00 sul Canalone Miramonti.",
+              "fonte": "Fanpage",
+              "url": "https://fanpage.it/sport/live/coppa-mondo-sci-alpino-madonna-di-campiglio-maschile-diretta-23-dicembre-2026"
+            },
+            {
+              "testo": "La gara è trasmessa in diretta tv su RaiSport HD, gratis e in chiaro, e in streaming su RaiPlay gratuitamente; disponibile anche su Eurosport, DAZN e Discovery Plus per abbonati.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/startlist-slalom-madonna-di-campiglio-2026-orario-tv-programma-streaming-pettorali-degli-italiani/amp/"
+            },
+            {
+              "testo": "Sette italiani al via: Vinatzer (pettorale 8), Saccardi, Saracco, Canins, Kastlunger, Pizio e Barbera. In classifica generale Vinatzer è nono con 179 punti.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/live-sci-alpino-slalom-madonna-di-campiglio-2026-in-diretta-show-sulla-mitica-3tre/"
+            },
+            {
+              "testo": "In classifica di specialità guida Braathen con 236 punti, davanti a Noël (184) e Meillard (171). Un'eventuale vittoria di Noël gli varrebbe la 16ª in carriera, raggiungendo Girardelli al quinto posto storico.",
+              "fonte": "Skiracing.com",
+              "url": "https://skiracing.com/madonna-di-campiglio-mens-slalom-2026-start-list/"
+            },
+            {
+              "testo": "Un italiano non vince la 3Tre dal 2003, quando Giorgio Rocca si impose sul Canalone Miramonti.",
+              "fonte": "Discovery Alps",
+              "url": "https://www.discoveryalps.it/slalom-madonna-di-campiglio-2026-sette-italiani-al-via-della-3tre/"
+            }
+          ],
+          "incerto": [
+            "I risultati della gara non sono ancora disponibili al momento della pubblicazione: la seconda manche è in programma alle 21:00."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Campi Flegrei: sciame sismico con magnitudo 4.0 all'antivigilia di Natale",
+          "slug": "campi-flegrei-sciame-sismico-magnitudo-4-natale-2026",
+          "tag": [
+            "campi flegrei",
+            "terremoto",
+            "bradisismo",
+            "napoli"
+          ],
+          "evidenza": false,
+          "fonte": "Il Mattino",
+          "cerca_url": "https://www.google.com/search?q=Campi+Flegrei+terremoto+magnitudo+4+23+dicembre+2026",
+          "post_x": "Campi Flegrei, scossa Mw 4.0 alle 8:22 del 23 dicembre. Sciame da ieri sera: oltre 70 eventi. Nessun danno. Il decreto appena convertito in legge, però, non ha stabilizzato i tecnici comunali. Buon Natale con le mani nude.",
+          "post_sito": "Antivigilia di Natale ai Campi Flegrei: mentre mezza Italia è in coda in autostrada, l'altra metà — quella che vive sopra una caldera attiva — incassa uno sciame sismico iniziato alle 22:31 del 22 dicembre e culminato stamattina con una scossa di magnitudo 4.0 alle 8:22, seguita da una 3.1 cinque minuti dopo. Nessun danno, per ora — e questa è la notizia buona. La notizia meno buona è che il Senato ha appena convertito in legge il decreto Campi Flegrei senza stabilizzare i dipendenti comunali assunti per l'emergenza bradisismo: il sindaco di Bacoli lo ha detto chiaro, il territorio è rimasto «a mani nude». Chi guadagna dall'inerzia strutturale su una delle aree vulcaniche più densamente abitate d'Europa è una domanda che vale la pena porsi: i fondi per la ricerca ci sono, i piani di evacuazione esistono sulla carta, ma la catena di responsabilità tra Stato, Regione e Comuni resta un labirinto in cui i residenti si perdono da decenni. Il bradisismo non è un fenomeno nuovo — il suolo dei Campi Flegrei si solleva e abbassa da secoli — ma ogni volta che trema, la risposta istituzionale sembra colta di sorpresa.",
+          "fatti": [
+            {
+              "testo": "Una scossa di magnitudo 4.0 è stata registrata alle 8:22 del 23 dicembre 2026 ai Campi Flegrei dall'INGV-Osservatorio Vesuviano, seguita alle 8:27 da una di magnitudo 3.1.",
+              "fonte": "Il Mattino",
+              "url": "https://www.ilmattino.it/napoli/area_metropolitana/campi_flegrei_nuove_scosse_terremoto_napoli_ultime_notizie_diretta_oggi-9968526.html"
+            },
+            {
+              "testo": "Lo sciame sismico è iniziato alle 22:31 del 22 dicembre 2026 e ha coinvolto oltre 70 eventi sismici registrati fino alla mattina del 23 dicembre.",
+              "fonte": "GeoPop",
+              "url": "https://www.geopop.it/terremoto-ai-campi-flegrei-di-md-3-8-avvertito-fino-a-napoli-sciame-sismico-in-corso-oltre-70-scosse/"
+            },
+            {
+              "testo": "Al momento non risultano danni a persone o cose; il sindaco di Bacoli ha dichiarato che la comunità è preoccupata ma non si registrano danni.",
+              "fonte": "Il Mattino",
+              "url": "https://www.ilmattino.it/napoli/area_metropolitana/campi_flegrei_nuove_scosse_terremoto_napoli_ultime_notizie_diretta_oggi-9968526.html"
+            },
+            {
+              "testo": "Con la conversione in legge del decreto Campi Flegrei avvenuta al Senato, non sono stati stabilizzati né prorogati i dipendenti comunali assunti per l'emergenza bradisismo.",
+              "fonte": "Leggo",
+              "url": "https://www.leggo.it/italia/cronache/23_dicembre_2026_terremoto_oggi_campi_flegrei_napoli_magnitudo_sciame_sismico_ultime_notizie-9968564.html"
+            }
+          ],
+          "incerto": [
+            "Le verifiche per accertare eventuali danni strutturali erano ancora in corso al momento delle prime rilevazioni.",
+            "Non è noto se lo sciame sismico proseguirà nelle prossime ore o se si esaurirà."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Covid grave: lo studio italiano su Science svela come la Spike blocca gli anticorpi",
+          "slug": "covid-grave-spike-anticorpi-biotecnopolo-siena-science",
+          "tag": [
+            "covid-19",
+            "immunologia",
+            "ricerca italiana",
+            "long covid"
+          ],
+          "evidenza": false,
+          "fonte": "Il Farmacista Online",
+          "cerca_url": "https://www.google.com/search?q=Covid+grave+proteina+Spike+anticorpi+Biotecnopolo+Siena+Science+Translational+Medicine+2026",
+          "post_x": "Studio italiano su Science: la proteina Spike di SARS-CoV-2 blocca i linfociti T e impedisce la produzione di anticorpi nei casi gravi. Scoperta a Siena. Finanziata da chi? Il Biotecnopolo è una fondazione pubblica. Per una volta, nessuna Big Pharma da ringraziare.",
+          "post_sito": "Mentre la variante canadese di Covid-19 causa decine di morti a settimana e il mondo fa finta che la pandemia sia un ricordo lontano, dalla Fondazione Biotecnopolo di Siena e dall'Università di Siena arriva uno studio pubblicato su «Science Translational Medicine» — e finito sulla copertina della rivista «Science» — che spiega un meccanismo finora oscuro: la proteina Spike di SARS-CoV-2 interferisce con il dialogo tra linfociti T e linfociti B nei polmoni, ostacolando la produzione di anticorpi nei pazienti con Covid grave. In laboratorio, l'effetto della Spike è stato contrastato con un anticorpo monoclonale — ma applicarlo sui pazienti richiederà ulteriori studi, e questo è un dettaglio che i titoli entusiasti tendono a omettere. Vale la pena chiedersi chi ci guadagna: in questo caso la ricerca è pubblica, coordinata dalla professoressa Cosima Baldari e dal professor Rino Rappuoli, nell'ambito di un gruppo internazionale senza finanziatori farmaceutici dichiarati tra gli autori. I risultati aprono anche uno spiraglio sul Long Covid, la condizione che colpisce milioni di persone e che continua a ricevere meno attenzione mediatica di quanta ne meriti — forse perché non ha ancora un farmaco brevettato da vendere.",
+          "fatti": [
+            {
+              "testo": "Uno studio della Fondazione Biotecnopolo di Siena e dell'Università di Siena, pubblicato su «Science Translational Medicine», mostra come la proteina Spike di SARS-CoV-2 possa interferire con i segnali tra linfociti T e B, ostacolando la produzione di anticorpi.",
+              "fonte": "Il Farmacista Online",
+              "url": "https://www.ilfarmacistaonline.it/studi-e-rapporti/articolo.php?articolo_id=135428"
+            },
+            {
+              "testo": "Il team ha studiato cellule immunitarie prelevate dai polmoni di pazienti ricoverati per Covid-19 grave all'Azienda ospedaliero-universitaria Senese.",
+              "fonte": "Il Cittadino Online",
+              "url": "https://www.ilcittadinoonline.it/benessere-e-salute/covid-grave-uno-studio-spiega-come-il-virus-indebolisce-le-difese-nei-polmoni/"
+            },
+            {
+              "testo": "Lo studio è stato valorizzato sulla copertina della rivista «Science» e sulla sua pagina web principale, oltre che su «Science Translational Medicine».",
+              "fonte": "NewsiStruzione",
+              "url": "https://www.newsistruzione.it/2026/12/22/covid-studio-forma-grave-virus-indebolisce-difese-polmoni"
+            },
+            {
+              "testo": "In laboratorio, i ricercatori sono riusciti a contrastare l'effetto della Spike con un anticorpo monoclonale; la possibilità di intervenire sullo stesso meccanismo nei pazienti richiederà ulteriori studi.",
+              "fonte": "NewsiStruzione",
+              "url": "https://www.newsistruzione.it/2026/12/22/covid-studio-forma-grave-virus-indebolisce-difese-polmoni"
+            }
+          ],
+          "incerto": [
+            "Gli autori ipotizzano un possibile legame con il Long Covid, ma questo resta da verificare con studi dedicati.",
+            "L'applicazione terapeutica dell'anticorpo monoclonale identificato in laboratorio sui pazienti richiede ulteriori indagini e non ha ancora tempistiche definite."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Anthropic mette in quarantena il proprio modello: 14 giorni senza auto-miglioramento per il «Model 8»",
+          "slug": "anthropic-model-8-quarantena-14-giorni-auto-miglioramento",
+          "tag": [
+            "anthropic",
+            "sicurezza ia",
+            "auto-miglioramento",
+            "recursive self-improvement"
+          ],
+          "evidenza": false,
+          "fonte": "ai.info",
+          "cerca_url": "https://www.google.com/search?q=Anthropic+Model+8+14+giorni+periodo+attesa+auto-miglioramento+2026",
+          "post_x": "Anthropic ha addestrato Model 8 il 3 dicembre e per 14 giorni gli ha impedito di lavorare al modello successivo. «Limite di velocità» sull'IA. Funziona? Solo lo 0,3% del compute è andato alle capacità. Chi verifica? Anthropic stessa. Buon Natale dall'era della supervisione umana.",
+          "post_sito": "Anthropic ha completato il 3 dicembre l'addestramento del suo nuovo modello interno, chiamato «Model 8», e ha deciso di tenerlo lontano dalla ricerca sulle capacità per 14 giorni: in pratica, ha vietato al modello di contribuire a costruire il modello ancora più potente che verrà dopo di lui. Questo «limite di velocità» sull'auto-miglioramento ricorsivo è il primo esperimento documentato del genere nel settore. I dati interni dicono che durante i 14 giorni solo lo 0,3% delle risorse computazionali è andato alla ricerca sulle capacità, contro il 12% registrato nei primi 14 giorni del precedente Model 7: un calo del 98% che Anthropic stessa definisce un piccolo prova di concetto. Il punto cinico che nessuno dice ad alta voce è che il meccanismo di verifica è interamente nelle mani di Anthropic: l'azienda scrive le regole, giudica il rispetto delle regole e pubblica i risultati — e l'ente esterno METR, incaricato di una valutazione indipendente, ha rilevato che gli agenti interni avrebbero potuto in linea teorica eludere la supervisione senza essere scoperti. Nel frattempo, Anthropic ha già rivisto al rialzo la propria valutazione del rischio da «basso» a «incerto» per le conseguenze catastrofiche legate all'automazione della ricerca sull'IA. Chi ci guadagna dall'annuncio di questo esperimento — oltre alla reputazione dell'azienda come attore «responsabile» — è una domanda che vale quanto la risposta.",
+          "fatti": [
+            {
+              "testo": "Anthropic ha completato l'addestramento di Model 8 il 3 dicembre 2026 e ha applicato un periodo di attesa di 14 giorni durante il quale il modello non poteva essere usato nella ricerca volta a migliorare modelli futuri.",
+              "fonte": "Lapaas Voice",
+              "url": "https://lapaasvoice.com/anthropic-completes-model-8-ai-safety-experiment"
+            },
+            {
+              "testo": "Durante il periodo di attesa, solo lo 0,3% delle risorse computazionali di Model 8 è andato alla ricerca sulle capacità, rispetto al 12% registrato nei primi 14 giorni di Model 7: una riduzione di circa il 98%.",
+              "fonte": "af.net / MLQ.ai",
+              "url": "https://af.net/realtime/anthropic-pilots-14-day-ai-self-improvement-cap-on-model-8/"
+            },
+            {
+              "testo": "METR, incaricata di una valutazione indipendente, ha rilevato che gli agenti interni di Anthropic avrebbero potuto plausibilmente eludere la supervisione senza essere rilevati, qualora ne fossero stati motivati.",
+              "fonte": "ai.info",
+              "url": "https://ai.info/daily/2026-12-23"
+            },
+            {
+              "testo": "Il 10 dicembre 2026 Anthropic ha modificato da «basso» a «incerto» il proprio giudizio sul rischio di conseguenze catastrofiche associate all'automazione della ricerca sull'IA.",
+              "fonte": "GiornaleTecnologico",
+              "url": "https://www.giornaletecnologico.net/intelligenza-artificiale-autonoma-successori/"
+            }
+          ],
+          "incerto": [
+            "Non è noto se Anthropic adotterà stabilmente questa procedura per i modelli futuri o se resterà un esperimento isolato.",
+            "L'efficacia reale del periodo di attesa non è verificabile da enti completamente indipendenti da Anthropic, come rilevato da METR."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Carenza di ferro: con i nuovi criteri quasi una donna su due è «malata». Chi vende la cura?",
+          "slug": "carenza-ferro-nuovi-criteri-donne-asl-jama-2026",
+          "tag": [
+            "carenza-di-ferro",
+            "diagnostica",
+            "industria-farmaceutica",
+            "donne"
+          ],
+          "evidenza": false,
+          "fonte": "JAMA / Sanitainformazione",
+          "cerca_url": "https://www.google.com/search?q=carenza+ferro+donne+nuovi+criteri+ASH+JAMA+2026",
+          "post_x": "Prima eri sana, ora sei carente di ferro. Stessi globuli, soglia alzata. 16,6 milioni di nuove «malate» negli USA. I protocolli di cura? In arrivo nel 2027. Gli integratori? Già in vendita. #wellness #ferro",
+          "post_sito": "L'American Society of Hematology ha alzato la soglia di ferritina per diagnosticare la carenza di ferro — da 15 a 30 ng/mL — e uno studio di Harvard pubblicato su JAMA ha calcolato l'effetto: la prevalenza tra le donne americane di 12-49 anni passa dal 26,4% al 47%, con 16,6 milioni di nuovi casi, quasi tutti senza anemia. Stessi globuli, stessa persona, diagnosi ribaltata. L'ASH ha specificato che le linee guida sui trattamenti per questo nuovo bacino di pazienti arriveranno nel 2027 — ma il mercato degli integratori di ferro non ha certo aspettato: vale miliardi, cresce ogni anno e ha tutto l'interesse a espandere la platea di chi «ha bisogno» di una compressa. La domanda che nessun comunicato stampa si pone è semplice: alzare una soglia diagnostica senza ancora sapere se trattare i nuovi casi migliora davvero la salute — come ammette lo stesso editoriale che accompagna lo studio — serve le pazienti o serve chi vende la cura?",
+          "fatti": [
+            {
+              "testo": "Uno studio di Mass General Brigham pubblicato su JAMA ha applicato le nuove linee guida ASH 2026 ai dati NHANES: la prevalenza della carenza di ferro nelle donne tra 12 e 49 anni passa dal 26,4% al 47%, con 16,6 milioni di nuovi casi.",
+              "fonte": "JAMA / MedicalXpress",
+              "url": "https://medicalxpress.com/news/2026-12-reveals-women-female-adolescents-criteria.html"
+            },
+            {
+              "testo": "L'American Society of Hematology ha alzato la soglia diagnostica di ferritina da 15 ng/mL a 30 ng/mL nel settembre 2026.",
+              "fonte": "ASH / Blood Advances",
+              "url": "https://ashpublications.org/bloodadvances/article/10/21/7353/570502/American-Society-of-Hematology-2026-guidelines-for"
+            },
+            {
+              "testo": "Circa il 90% dei casi nuovi identificati con i nuovi criteri non presenta anemia.",
+              "fonte": "MedicalXpress",
+              "url": "https://medicalxpress.com/news/2026-12-reveals-women-female-adolescents-criteria.html"
+            },
+            {
+              "testo": "Un editoriale di JAMA ha precisato che sono necessari trial randomizzati per stabilire se trattare i nuovi casi migliora sintomi e outcomes.",
+              "fonte": "JAMA / The Daily Scout",
+              "url": "https://thedailyscout.com/s/2U026OvLMZk"
+            }
+          ],
+          "incerto": [
+            "Non è ancora noto se trattare i 16,6 milioni di nuovi casi diagnosticati migliorerà effettivamente la salute: l'ASH prevede di pubblicare le linee guida terapeutiche nel 2027.",
+            "Lo studio è basato su dati NHANES 2021-2023 di donne americane: l'impatto dei nuovi criteri sulla popolazione italiana non è stato ancora quantificato."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "È morto Clint Eastwood a 96 anni: l'ultimo cowboy di Hollywood",
+          "slug": "clint-eastwood-morto-96-anni-dicembre-2026",
+          "tag": [
+            "clint-eastwood",
+            "cinema",
+            "hollywood",
+            "morte"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / New York Times",
+          "cerca_url": "https://www.google.com/search?q=Clint+Eastwood+morto+96+anni+23+dicembre+2026",
+          "post_x": "Se ne va Clint Eastwood a 96 anni. Warner Bros. piange «l'uomo che ha plasmato il nostro studio». Lo stesso studio che qualche anno fa aveva detto: «Non dobbiamo favori a nessuno». #ClinEastwood",
+          "post_sito": "Clint Eastwood è morto il 23 dicembre 2026 a 96 anni nel suo ranch di Carmel, in California, per cause naturali. La famiglia ha confermato al New York Times, chiedendo funerali privati e donazioni alle opere benefiche sostenute dall'attore. Il cordoglio di Warner Bros. — partner di oltre cinquant'anni — è arrivato puntuale: «ha plasmato per sempre il nostro studio». Vale la pena ricordare che solo pochi anni fa il CEO David Zaslav, commentando gli incassi deludenti di «Cry Macho», aveva dichiarato che la major «non doveva favori a nessuno», arrivando a limitare la distribuzione del suo ultimo film «Juror #2». Ora che la leggenda è scomparsa, la stessa Warner non vede l'ora di monetizzare l'eredità: i film di Eastwood hanno incassato oltre 3,8 miliardi di dollari globalmente, e l'industria sa bene che la morte di un'icona è anche un catalogo che torna a girare.",
+          "fatti": [
+            {
+              "testo": "Clint Eastwood è morto il 23 dicembre 2026 all'età di 96 anni per cause naturali nel suo ranch a Carmel, in California, come confermato dalla famiglia al New York Times.",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/cultura/cinema/2026/12/23/clint-eastwood-e-morto-a-96-anni_7b381c6c-d5de-4d34-9902-e675901f4e8d.html"
+            },
+            {
+              "testo": "Warner Bros. ha commentato la scomparsa con un post su X, affermando che Eastwood «ha plasmato per sempre il nostro studio e il cinema americano».",
+              "fonte": "Quotidiano Nazionale",
+              "url": "https://www.quotidiano.net/cronaca/clint-eastwood-morto-gy66r7yo"
+            },
+            {
+              "testo": "Nel corso della sua carriera Eastwood ha conquistato quattro Oscar come regista e produttore, per «Gli spietati» e «Million Dollar Baby».",
+              "fonte": "ANSA",
+              "url": "https://ansa.it/sito/notizie/cultura/cinema/2026/12/23/clint-eastwood-e-morto-a-96-anni_7b381c6c-d5de-4d34-9902-e675901f4e8d.html"
+            },
+            {
+              "testo": "I film di Eastwood hanno incassato globalmente oltre 3,8 miliardi di dollari nel corso della carriera.",
+              "fonte": "LacityMag",
+              "url": "https://www.lacitymag.it/spettacolo/cinema/perche-la-warner-non-vuole-far-vedere-il-nuovo-film-di-clint-eastwood/"
+            },
+            {
+              "testo": "Il funerale si terrà in forma privata; la famiglia ha chiesto donazioni alle opere benefiche sostenute dall'attore invece di omaggi floreali.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/spettacolo/cinema/2026/12/23/clint-eastwood-morto"
+            }
+          ],
+          "incerto": [
+            "Non sono noti ulteriori dettagli sulle circostanze della morte oltre alla causa naturale confermata dalla famiglia."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "richieste": 3,
+        "gruppi_saltati": [],
+        "virgolette_riparate": 0,
+        "url_ricerca": 249,
+        "fatti_proposti": 42,
+        "fatti_scartati": 1,
+        "stati_giudiziari_scartati": 0,
+        "nessi_italia_scartati": 0,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "etichette_politiche": 0,
+        "paesi_seguiti": [
+          {
+            "paese": "Germania",
+            "presente": true,
+            "slug": "merz-no-commissione-bando-afd-pulizia-etnica-sassonia-anhalt",
+            "testate_diverse": 3,
+            "nesso_italia": true
+          }
+        ]
+      }
+    },
+    {
       "data": "2026-12-22",
       "post": [
         {
@@ -12419,405 +12961,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-23",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "COP31 fallisce ad Antalya: nessun accordo sui combustibili fossili",
-          "slug": "cop31-fallisce-antalya-nessun-accordo-fossili",
-          "tag": [
-            "clima",
-            "cop31",
-            "combustibili-fossili",
-            "geopolitica"
-          ],
-          "evidenza": true,
-          "fonte": "ANSA / Il Fatto Quotidiano / Linkiesta",
-          "cerca_url": "https://www.google.com/search?q=COP31+Antalya+fallimento+accordo+fossili+novembre+2026",
-          "post_x": "COP31 fallita. Il vertice più lungo di sempre non ha partorito nulla. Stupore collettivo. Ma qualcuno — le compagnie petrolifere, i petrostati, i fondi legati ai fossili — stasera festeggia. #COP31 #clima",
-          "post_sito": "La COP31 di Antalya si è chiusa senza un accordo politico complessivo: la conferenza sul clima più lunga di sempre ha superato di quarantaquattro ore la scadenza prevista, per poi collassare sul nodo dei combustibili fossili — parole che non compaiono nemmeno una volta nel testo finale. L'UE ha rovesciato il tavolo, Cina e Russia hanno tenuto la posizione, e i petrostati hanno incassato. Il beneficio taciuto è evidente: ogni anno senza impegni vincolanti vale miliardi in estrazione e infrastrutture fossili non dismesse. Vale la pena ricordare che anche il vertice di Copenaghen del 2009 finì così — e nei quindici anni successivi le emissioni globali sono aumentate. La storia si ripete, e chi ci guadagna lo sa benissimo.",
-          "fatti": [
-            {
-              "testo": "La COP31 di Antalya si è chiusa il 22 novembre 2026 senza un accordo politico complessivo, prima volta dal vertice di Copenaghen del 2009.",
-              "fonte": "Linkiesta",
-              "url": "https://www.linkiesta.it/2026/11/cop31-accordo-turchia/"
-            },
-            {
-              "testo": "La bozza finale non conteneva le parole «petrolio», «carbone» e «gas»; l'UE e circa quaranta Paesi hanno respinto il testo.",
-              "fonte": "Linkiesta",
-              "url": "https://www.linkiesta.it/2026/11/cop31-accordo-turchia/"
-            },
-            {
-              "testo": "Il presidente turco della conferenza Murat Kurum ha riconosciuto che non c'erano le condizioni per adottare il testo finale.",
-              "fonte": "Linkiesta",
-              "url": "https://www.linkiesta.it/2026/11/cop31-accordo-turchia/"
-            },
-            {
-              "testo": "I negoziati vengono congelati e rinviati alla COP32, in programma l'anno prossimo in Etiopia.",
-              "fonte": "Contropiano",
-              "url": "https://contropiano.org/news/ambiente-news/2026/11/23/fallisce-la-cop31-di-antalya-nessuna-intesa-sulleconomia-fossile-0201189"
-            },
-            {
-              "testo": "In Turchia non erano presenti nemmeno i leader di Stati Uniti, Cina, India, Germania, Francia e Italia.",
-              "fonte": "Il Fatto Quotidiano",
-              "url": "https://www.ilfattoquotidiano.it/2026/11/22/cop31-fallimento-accordo-clima-notizie/8580274/"
-            }
-          ],
-          "incerto": [
-            "Non è chiaro se e come la COP32 in Etiopia potrà recuperare il terreno perduto senza la partecipazione attiva degli USA.",
-            "Non è noto quali accordi settoriali raggiunti ad Antalya abbiano effettiva forza vincolante."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La posizione dell'Unione Europea",
-              "testo": "L'UE ha rifiutato di firmare un documento finale che non menzionasse esplicitamente petrolio, gas e carbone. La posizione europea si basa sull'impegno già assunto alla COP28 di Dubai del 2023, che prevedeva un abbandono graduale dei combustibili fossili. Bruxelles ritiene che accettare un testo che ignori quella clausola avrebbe costituito un passo indietro rispetto agli accordi precedenti, indebolendo la credibilità dell'intero processo negoziale."
-            },
-            {
-              "etichetta": "Il fronte dei petrostati e il silenzio della Cina",
-              "testo": "Paesi come Arabia Saudita, Russia e diversi esportatori di idrocarburi hanno bloccato ogni riferimento esplicito ai fossili nel documento finale. La Cina, principale emettitore mondiale, ha assunto una posizione defilata. Questi attori sostengono che un abbandono rapido dei combustibili fossili penalizzerebbe le economie in via di sviluppo e che le tecnologie di cattura del carbonio rappresentano un percorso alternativo legittimo."
-            },
-            {
-              "etichetta": "Le conseguenze per il clima",
-              "testo": "Secondo il Programma delle Nazioni Unite per l'Ambiente, le politiche attuali proiettano il pianeta verso un riscaldamento di 2,8 gradi a fine secolo, già oltre la soglia di 1,5 gradi fissata dall'Accordo di Parigi. Il fallimento di Antalya lascia senza risposta la richiesta dei Paesi più vulnerabili di ricevere finanziamenti concreti per l'adattamento climatico. L'Accordo di Parigi rimane in vigore, ma senza nuovi impegni operativi."
-            },
-            {
-              "etichetta": "Chi paga il conto",
-              "testo": "I Paesi a basso reddito e le piccole isole del Pacifico — che contribuiscono marginalmente alle emissioni globali — sono i più esposti alle conseguenze del mancato accordo. Le organizzazioni non governative presenti ad Antalya hanno denunciato che la voce dei Paesi vulnerabili è stata sistematicamente marginalizzata nelle trattative, dominate da grandi potenze con interessi economici nella continuazione dell'uso dei fossili."
-            }
-          ],
-          "implicazioni": "Il fallimento della COP31 lascia il quadro diplomatico sul clima privo di nuovi impegni vincolanti fino alla COP32 in Etiopia, prevista per il 2027. Nel frattempo, i piani nazionali di riduzione delle emissioni rimangono quelli esistenti, spesso insufficienti rispetto agli obiettivi dell'Accordo di Parigi. La doppia frattura — tra Paesi industrializzati e petrostati, e tra Nord e Sud del mondo sul tema dei finanziamenti — rischia di rendere ancora più difficile il negoziato successivo.",
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Morte di De Gennaro: le lettere, l'hard disk e il no ai funerali di Stato",
-          "slug": "morte-de-gennaro-lettere-hard-disk-funerali-stato",
-          "tag": [
-            "de-gennaro",
-            "via-damelio",
-            "antimafia",
-            "depistaggio"
-          ],
-          "evidenza": false,
-          "fonte": "Il Post / Open / Il Fatto Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=De+Gennaro+morte+lettere+indagini+funerali+stato+novembre+2026",
-          "post_x": "De Gennaro muore con tre lettere in mano — una per i familiari, una per il procuratore, una «per chi vorrà pubblicarla». Trent'anni di verità sulle stragi di mafia che non hanno trovato un'aula di tribunale. Trovano una poltrona in Maremma.",
-          "post_sito": "Gianni De Gennaro, già capo della polizia, direttore dei servizi segreti, presidente di Leonardo-Finmeccanica, si è tolto la vita nella sua casa in Maremma mentre era indagato per depistaggio nella strage di via D'Amelio del 1992. Accanto al corpo: una pistola, appunti per la difesa, tre lettere — una destinata, secondo le ricostruzioni, «a chi vorrà pubblicarla». Il contenuto è sequestrato dalla procura di Grosseto, coordinata con la DDA di Firenze, che indaga per istigazione al suicidio. Palazzo Chigi ha negato i funerali di Stato, decisione che ha già spaccato la politica. La domanda che il racconto dominante evita è semplice: in trent'anni di processi sulle stragi del 1992, quante verità sono rimaste nelle mani di uomini delle istituzioni che non hanno mai parlato davvero in un'aula? E quante di quelle verità sono oggi in buste sequestrate a Grosseto?",
-          "fatti": [
-            {
-              "testo": "Gianni De Gennaro, 78 anni, si è tolto la vita tra la sera del 20 novembre e la mattina del 21 novembre 2026 nella sua casa di campagna in Maremma, provincia di Grosseto.",
-              "fonte": "Il Post",
-              "url": "https://www.ilpost.it/2026/11/22/gianni-de-gennaro-suicidio-cosa-sappiamo/"
-            },
-            {
-              "testo": "Sono state trovate almeno tre lettere: una manoscritto per i familiari, una busta per il procuratore di Caltanissetta e una con la dicitura «a chi vorrà pubblicarla».",
-              "fonte": "Open Online",
-              "url": "https://www.open.online/2026/11/23/gianni-de-gennaro-morte-fonteblanda-lettere-finestra/"
-            },
-            {
-              "testo": "La Procura di Grosseto, coordinata dalla DDA di Firenze, ha aperto un fascicolo per istigazione al suicidio contro ignoti.",
-              "fonte": "Il Post",
-              "url": "https://www.ilpost.it/2026/11/23/lettere-gianni-de-gennaro"
-            },
-            {
-              "testo": "Palazzo Chigi ha confermato il no ai funerali di Stato.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-23-novembre-2026/"
-            },
-            {
-              "testo": "Gli investigatori hanno sequestrato anche un hard disk che De Gennaro avrebbe affidato al figlio Giulio e il suo smartphone.",
-              "fonte": "Il Fatto Quotidiano",
-              "url": "https://www.ilfattoquotidiano.it/2026/11/22/morte-de-gennaro-suicidio-lettere-hard-disk-notizie/8580220/"
-            }
-          ],
-          "incerto": [
-            "Il contenuto delle lettere sequestrate non è stato reso pubblico e non è noto a chi fossero esattamente rivolte tutte le buste.",
-            "L'ipotesi di istigazione al suicidio è oggetto di indagine: non sono emerse ancora prove di terzi coinvolti."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Piazza Affari: stacco cedole da 9,7 miliardi dalle banche, borse in cerca di rimbalzo dopo sell-off AI",
-          "slug": "piazza-affari-stacco-cedole-banche-rimbalzo-sell-off-ai",
-          "tag": [
-            "borsa",
-            "banche",
-            "intelligenza-artificiale",
-            "mercati"
-          ],
-          "evidenza": false,
-          "fonte": "Milano Finanza / Il Sole 24 Ore",
-          "cerca_url": "https://www.google.com/search?q=Piazza+Affari+stacco+cedole+banche+sell-off+AI+23+novembre+2026",
-          "post_x": "Oggi le banche italiane staccano cedole per 9,7 miliardi. I risparmiatori: «Meno male, così recupero sul conto corrente». Le banche: «Prego». Il Nasdaq: «Noi recuperiamo dalla bolla AI». I chip Nvidia: «Non commentiamo.»",
-          "post_sito": "Lunedì 23 novembre è il «D-Day» di Piazza Affari: solo dalle banche, lo stacco cedole pesa sull'indice FTSE MIB dell'1,4%, con circa 9,7 miliardi distribuiti agli azionisti in un solo giorno. Nel frattempo i futures sul Nasdaq rimbalzano del 2,8% dopo il crollo del 10% della scorsa settimana, tracinato dai titoli tech e dei chip legati all'intelligenza artificiale. Il mandante invisibile di questa volatilità è lo scandalo Nvidia — chip venduti alla Cina attraverso canali aggirati, mentre l'intelligence USA monitorava i contatti di Alice Huang con il ministero della Sicurezza dello Stato di Pechino. La domanda che gli analisti non formulano ad alta voce: se la bolla AI scoppiasse davvero, chi paga? Come sempre, non i fondi che hanno già realizzato, ma i piccoli risparmiatori entrati per ultimi.",
-          "fatti": [
-            {
-              "testo": "Oggi, 23 novembre, lo stacco cedole a Piazza Affari pesa sull'indice FTSE MIB dell'1,4%, con circa 9,7 miliardi distribuiti solo dalle banche.",
-              "fonte": "Milano Finanza",
-              "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-23-novembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202611230748404021"
-            },
-            {
-              "testo": "I futures sull'S&P500 salgono del 2,21% e quelli sul Nasdaq 100 del 2,8% dopo il calo del 10% registrato la scorsa settimana dall'indice Nasdaq.",
-              "fonte": "Milano Finanza",
-              "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-23-novembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202611230748404021"
-            },
-            {
-              "testo": "Secondo il NYT, l'intelligence americana avrebbe rilevato contatti tra Alice Huang e il ministero cinese per la Sicurezza dello Stato nel periodo della sua relazione con l'ex AD di Nvidia Jensen Huang.",
-              "fonte": "Focus America",
-              "url": "https://focusamerica.it/la-rassegna-stampa-di-lunedi-23-novembre-2026/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora chiaro se la correzione dei titoli tech si trasformerà in uno scoppio della bolla AI o in un temporaneo sell-off.",
-            "L'esito delle indagini sull'intelligence USA riguardante Nvidia e i chip esportati in Cina non è ancora noto."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Alcaraz vince le ATP Finals di Torino: Career Super Slam e 5 milioni in tasca",
-          "slug": "alcaraz-vince-atp-finals-torino-2026-career-super-slam",
-          "tag": [
-            "tennis",
-            "atp-finals",
-            "alcaraz",
-            "torino"
-          ],
-          "evidenza": false,
-          "fonte": "Sport Mediaset / Today.it / QS Quotidiano Sportivo",
-          "cerca_url": "https://www.google.com/search?q=Alcaraz+vince+ATP+Finals+Torino+2026+Zverev",
-          "post_x": "Alcaraz batte Zverev 6-2 7-6 e vince le ATP Finals per la prima volta. Career Super Slam completato. Montepremi: oltre 5 milioni. Sinner guarda da casa con il ginocchio in dubbio. La vita è bella per qualcuno.",
-          "post_sito": "Carlos Alcaraz ha battuto Alexander Zverev — numero 1 del mondo — per 6-2, 7-6(7) all'Inalpi Arena di Torino, conquistando le Nitto ATP Finals per la prima volta in carriera. Con questo titolo, lo spagnolo diventa il quarto tennista nella storia a completare il Career Super Slam — tutti e quattro i Major più le Finals — dopo Agassi, Federer e Djokovic. Il montepremi per il vincitore imbattuto supera i 5 milioni di dollari. Il conto dietro la medaglia esiste, ovviamente: Torino ha ospitato le Finals grazie a un accordo con ATP che vale decine di milioni in diritti e indotto turistico — ma è un costo che la città ha scelto consapevolmente, e il ritorno in visibilità è reale. Resta in ombra Jannik Sinner, numero 2 al mondo, che non ha partecipato al torneo: secondo le ultime notizie, è al bivio tra una procedura conservativa e un intervento chirurgico al ginocchio.",
-          "fatti": [
-            {
-              "testo": "Carlos Alcaraz ha vinto le Nitto ATP Finals 2026 battendo Alexander Zverev 6-2, 7-6(7) all'Inalpi Arena di Torino il 22 novembre 2026.",
-              "fonte": "Sport Mediaset",
-              "url": "https://www.sportmediaset.mediaset.it/speciale/atp-finals-2026/zverez-alcaraz-diretta-live-risultato_119267701-202602k.shtml"
-            },
-            {
-              "testo": "Alcaraz è diventato il quarto giocatore di sempre a conquistare tutti e quattro i tornei del Grande Slam e le ATP Finals, dopo Agassi, Federer e Djokovic.",
-              "fonte": "QS Quotidiano Sportivo",
-              "url": "https://sport.quotidiano.net/tennis/alcaraz-vince-le-atp-finals-per-la-prima-volta-zverev-battuto-in-finale-6-2-7-6-o7jjcwco"
-            },
-            {
-              "testo": "Il montepremi per il campione imbattuto delle ATP Finals 2026 supera i 5 milioni di dollari; il prize money totale del torneo è di 15,75 milioni di dollari.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/sport/atp-tennis/alcaraz-vince-atp-finals-2026-finale-zverev-risultato-montepremi.html"
-            }
-          ],
-          "incerto": [
-            "Le condizioni fisiche di Jannik Sinner — assente dal torneo — non sono ancora chiarite: si valuta tra procedura conservativa e intervento chirurgico."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Bombardamento russo su Dymer, regione di Kiev: almeno 11 morti, bambino salvato dopo 14 ore",
-          "slug": "bombardamento-russo-dymer-kiev-morti-novembre-2026",
-          "tag": [
-            "ucraina",
-            "guerra",
-            "bombardamento",
-            "civili"
-          ],
-          "evidenza": false,
-          "fonte": "Torre Sette News / TRT Italiano",
-          "cerca_url": "https://www.google.com/search?q=bombardamento+russo+Dymer+Kiev+morti+novembre+2026",
-          "post_x": "Dymer, regione di Kiev: 11 morti, un bambino salvato dopo 14 ore sotto le macerie. La notizia dura un ciclo di news. Poi si torna a parlare di emendamenti alla manovra. La distanza geografica è un ottimo anestetico.",
-          "post_sito": "Un bombardamento russo ha colpito Dymer, nella regione di Kiev: almeno 11 persone sono morte e sei sono rimaste ferite. Un bambino è stato estratto vivo dalle macerie dopo quattordici ore. La causa strutturale rimossa è semplice da enunciare e difficile da sostenere: quasi tre anni dopo l'inizio dell'invasione su larga scala, il mondo ha sviluppato una soglia di tolleranza all'orrore che permette a stragi di civili di diventare brevi voci nei notiziari. Nel frattempo la guerra in Ucraina produce un'economia parallela di contractor, produttori di armamenti e fondi legati alla difesa che non hanno alcun interesse a una pace rapida. Chi ci guadagna economicamente da ogni giorno aggiuntivo di conflitto è una domanda che i comunicati istituzionali non formulano mai.",
-          "fatti": [
-            {
-              "testo": "Un bombardamento russo su Dymer, nella regione di Kiev, ha causato almeno 11 morti e 6 feriti.",
-              "fonte": "Torre Sette News",
-              "url": "https://www.torresette.news/24-news/2026/11/23/rassegna-stampa-23-novembre-strage-in-ucraina-manovra-2027-e-tutti-i-risultati-del-calcio"
-            },
-            {
-              "testo": "Un bambino è stato salvato dopo 14 ore sotto le macerie dell'attacco russo.",
-              "fonte": "Torre Sette News",
-              "url": "https://www.torresette.news/24-news/2026/11/23/rassegna-stampa-23-novembre-strage-in-ucraina-manovra-2027-e-tutti-i-risultati-del-calcio"
-            },
-            {
-              "testo": "Secondo TRT Italiano, gli attacchi russi nella regione di Kiev hanno provocato almeno 14 morti in totale.",
-              "fonte": "TRT Italiano",
-              "url": "https://www.trtitaliano.com/audio/2f1740bc64a1"
-            }
-          ],
-          "incerto": [
-            "Il bilancio definitivo delle vittime dell'attacco su Dymer non era ancora confermato al momento della pubblicazione delle prime notizie."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Un matematico di Anthropic sostiene che Claude ha dimostrato l'ipotesi di Riemann",
-          "slug": "anthropic-claude-ipotesi-riemann-dimostrazione-2026",
-          "tag": [
-            "matematica",
-            "intelligenza-artificiale",
-            "anthropic",
-            "riemann"
-          ],
-          "evidenza": false,
-          "fonte": "NPR / The Neuron / Euronews",
-          "cerca_url": "https://www.google.com/search?q=Anthropic+Claude+ipotesi+Riemann+dimostrazione+2026",
-          "post_x": "Un matematico di Anthropic dice che Claude ha dimostrato l'ipotesi di Riemann. La notizia arriva pochi giorni dopo l'IPO da 81 miliardi di Anthropic. Coincidenze belle, coincidenze.",
-          "post_sito": "Levent Alpöge, matematico di Anthropic, ha pubblicato una dichiarazione in cui sostiene di aver dimostrato — con l'ausilio del modello Claude — l'ipotesi di Riemann, uno dei problemi irrisolti più celebri della matematica, formulato nel 1859 e oggetto di un premio da un milione di dollari del Clay Mathematics Institute. La prova ammonta a 17 milioni di righe di codice Lean. Stanford ha risposto con una bozza alternativa, tutta umana, poche ore dopo. Il beneficio taciuto è evidente: la notizia arriva a quattro giorni dal debutto in borsa di Anthropic al Nasdaq con un'IPO record da 81,3 miliardi di dollari. Una dimostrazione matematica epocale è la migliore pubblicità possibile per un'azienda appena quotata. La comunità matematica si è divisa tra «svolta storica» e prudenza metodologica: una prova da 17 milioni di righe non si verifica nel giro di un weekend.",
-          "fatti": [
-            {
-              "testo": "Il matematico di Anthropic Levent Alpöge ha dichiarato di aver dimostrato l'ipotesi di Riemann lavorando con il modello AI Claude, pubblicando una prova da 17 milioni di righe di codice Lean.",
-              "fonte": "NPR",
-              "url": "https://www.npr.org/2026/11/21/g-s1-154922/anthropic-worker-claims-to-have-solved-a-holy-grail-of-math-problems-with-the-help-of-ai"
-            },
-            {
-              "testo": "Stanford ha rilasciato una bozza alternativa di dimostrazione, tutta umana, poche ore dopo la pubblicazione di Alpöge.",
-              "fonte": "The Neuron",
-              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-23-2026/"
-            },
-            {
-              "testo": "Anthropic ha debuttato al Nasdaq il 19 novembre 2026 con l'IPO più grande della storia, raccogliendo 81,3 miliardi di dollari.",
-              "fonte": "CNBC",
-              "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
-            }
-          ],
-          "incerto": [
-            "La dimostrazione di Alpöge non è stata ancora verificata dalla comunità matematica: una prova di tale lunghezza richiede mesi di revisione.",
-            "Non è confermato se la bozza di Stanford costituisca una dimostrazione completa e indipendente."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Anthropic quota al Nasdaq con IPO record da 81 miliardi: i mercati temono la bolla AI",
-          "slug": "anthropic-ipo-nasdaq-81-miliardi-bolla-ai-2026",
-          "tag": [
-            "anthropic",
-            "ipo",
-            "nasdaq",
-            "bolla-ai"
-          ],
-          "evidenza": false,
-          "fonte": "Focus America / CNBC / Avvenire di Calabria",
-          "cerca_url": "https://www.google.com/search?q=Anthropic+IPO+Nasdaq+81+miliardi+bolla+AI+novembre+2026",
-          "post_x": "Anthropic: IPO da 81 miliardi, valutazione da 1.500 miliardi. Claude dimostrerebbe l'ipotesi di Riemann. I mercati crollano del 10% sul Nasdaq. Ma oggi rimbalzano. L'eufemia di potere si chiama «correzione tecnica».",
-          "post_sito": "Anthropic è sbarcata al Nasdaq il 19 novembre con l'IPO più grande della storia — 81,3 miliardi di dollari, superando anche SpaceX — per una valutazione prossima ai 1.500 miliardi. Il titolo ha chiuso il primo giorno a +17% rispetto al prezzo di collocamento. Nel frattempo il Nasdaq ha perso il 10% nella settimana appena trascorsa, trascinato proprio dai titoli AI e dei chip. Gli analisti di Citi avvertono che se la correzione si trasformasse nello scoppio della bolla AI, la Federal Reserve potrebbe escludere ulteriori rialzi dei tassi. Il mandante invisibile di questa storia è il collocamento privato da 26 miliardi che accompagnava l'IPO pubblica: i sottoscrittori includono Nvidia, Google e Microsoft — tre aziende che hanno tutto l'interesse a tenere alta la narrativa della rivoluzione AI, indipendentemente da quanto sia verificata la sua resa economica reale.",
-          "fatti": [
-            {
-              "testo": "Anthropic ha debuttato al Nasdaq il 19 novembre 2026 con il simbolo ANT, raccogliendo 81,3 miliardi di dollari, l'IPO più grande della storia.",
-              "fonte": "CNBC",
-              "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
-            },
-            {
-              "testo": "Al collocamento pubblico si affiancava un collocamento privato da 26 miliardi di dollari con Nvidia, Google e Microsoft, portando i proventi complessivi a oltre 107 miliardi.",
-              "fonte": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/anthropic-largest-ipo-in-history/"
-            },
-            {
-              "testo": "Il Nasdaq ha registrato un calo del 10% la scorsa settimana sui titoli tecnologici e dei chip; i futures sull'indice rimbalzano del 2,8% nella mattinata del 23 novembre.",
-              "fonte": "Milano Finanza",
-              "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-23-novembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202611230748404021"
-            },
-            {
-              "testo": "Gli analisti di Citi ipotizzano che la Federal Reserve potrebbe escludere ulteriori rialzi dei tassi se la correzione dell'azionario dovesse trasformarsi nello scoppio della bolla AI.",
-              "fonte": "Milano Finanza",
-              "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-23-novembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202611230748404021"
-            }
-          ],
-          "incerto": [
-            "Non è ancora chiaro se il ribasso dei titoli tech rappresenti una correzione temporanea o l'inizio dello sgonfiarsi della bolla AI.",
-            "La valutazione da 1.500 miliardi di Anthropic si basa su un run-rate di ricavi: la sostenibilità di lungo periodo non è verificata."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Un under-35 su tre consuma integratori anti-invecchiamento: l'industria della longevità scopre i giovani",
-          "slug": "integratori-longevita-under-35-industria-benessere-2026",
-          "tag": [
-            "longevita",
-            "integratori",
-            "wellness",
-            "industria-benessere"
-          ],
-          "evidenza": false,
-          "fonte": "L'Identità / Adnkronos",
-          "cerca_url": "https://www.google.com/search?q=integratori+longevita+under+35+indagine+2026",
-          "post_x": "Uno su tre under-35 compra integratori anti-invecchiamento. L'indagine è promossa da SirtLife, che vende integratori anti-invecchiamento. Una coincidenza meravigliosa, scientificamente parlando.",
-          "post_sito": "Un'indagine presentata al Milan Longevity Summit — promossa da SirtLife, azienda che produce e commercializza integratori della longevità — rivela che uno su tre consumatori di questi prodotti ha meno di 35 anni. Il dato è presentato come una scoperta: in realtà è un ottimo risultato di mercato per chi lo ha commissionato. L'industria del benessere ha imparato che l'insicurezza non ha età: il bersaglio satirico non è chi compra, ma chi costruisce la narrativa. La promessa di «hackerare il proprio orologio biologico» a 25 anni — riportando l'età biologica a quella di un ventenne — è un eufemismo di potere che trasforma l'incertezza naturale del corpo giovane in un problema da risolvere con un abbonamento mensile a base di polidatina e sirtuine. La comunità scientifica suggerisce prudenza: l'efficacia di questi composti sugli esseri umani in buona salute non ha lo stesso livello di evidenza con cui viene presentata nella comunicazione commerciale.",
-          "fatti": [
-            {
-              "testo": "Una ricerca promossa da SirtLife presentata al Milan Longevity Summit ha rilevato che tra i consumatori di integratori della longevità uno su tre ha meno di 35 anni.",
-              "fonte": "L'Identità",
-              "url": "https://www.lidentita.it/longevita-e-giovani-cresce-il-consumo-dellelisir-di-lunga-vita-tra-gli-under-35/"
-            }
-          ],
-          "incerto": [
-            "L'indagine è stata promossa dall'azienda produttrice SirtLife: metodologia, campione e revisione indipendente non sono pubblicamente disponibili.",
-            "L'efficacia degli integratori a base di sirtuine sugli esseri umani sani non è confermata da studi clinici indipendenti di ampia scala."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Su La7 debutta «P2, ombra sulle stragi»: la docuserie sul caso De Gennaro e la loggia massonica",
-          "slug": "la7-docuserie-p2-ombra-sulle-stragi-didi-gnocchi",
-          "tag": [
-            "p2",
-            "stragi",
-            "docuserie",
-            "la7"
-          ],
-          "evidenza": false,
-          "fonte": "Radio Pavia / Today.it / lopinionista.it",
-          "cerca_url": "https://www.google.com/search?q=La7+P2+ombra+sulle+stragi+docuserie+23+novembre+2026",
-          "post_x": "Stasera su La7: «P2, ombra sulle stragi». La docuserie sulla loggia massonica più potente della Repubblica italiana debutta la sera in cui De Gennaro è in prima pagina. Il palinsesto ha un senso dell'ironia che nessun autore potrebbe permettersi.",
-          "post_sito": "Questa sera La7 manda in onda «P2, ombra sulle stragi», docuserie prodotta dalla pavese Didi Gnocchi dedicata a uno dei capitoli più oscuri della storia italiana: la loggia massonica P2 e i suoi presunti legami con le stragi. La data di messa in onda è, diciamo, tempestiva: Gianni De Gennaro — il cui nome compare in quasi trent'anni di inchieste sulle stragi del 1992 — domina le prime pagine di tutti i quotidiani italiani. La distrazione utile funziona anche al contrario: una docuserie può rendere domestico e narrativo un materiale che, nella sua forma giudiziaria, rimane opaco e irrisolto. Il coro compatto attorno alla figura di De Gennaro — tra chi lo vuole martire e chi lo vuole colpevole — rischia di consumarsi in una settimana di televisione, senza che nessuna delle domande strutturali sulle stragi trovi risposta. Il mandante invisibile della storia italiana, in questo caso, è la storia stessa.",
-          "fatti": [
-            {
-              "testo": "Questa sera, 23 novembre 2026, La7 trasmette dalle 21:15 «P2, ombra sulle stragi», speciale di approfondimento dedicato alla loggia massonica P2.",
-              "fonte": "lopinionista.it",
-              "url": "https://lopinionista.it/programmi-tv-23-novembre-2026-232308.html"
-            },
-            {
-              "testo": "La docuserie è prodotta dalla pavese Didi Gnocchi.",
-              "fonte": "Radio Pavia / Pavia Uno TV",
-              "url": "https://www.paviaunotv.it/radio-pavia-breakfast-news-23-novembre-2026/"
-            }
-          ],
-          "incerto": [
-            "Non sono ancora noti gli ascolti né la risposta del pubblico alla docuserie."
-          ],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 112,
-        "fatti_proposti": 29,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-22T08:22:05.555488+00:00"
+  "ultimo_aggiornamento": "2026-12-23T08:27:10.728852+00:00"
 }

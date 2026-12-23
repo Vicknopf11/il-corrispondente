@@ -1,77 +1,85 @@
 {
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "tweet": [
     {
-      "testo": "Il Congresso USA vota 331 a 0 per limitare i chip alla Cina. Unanimità bipartisan rarissima. Nvidia preoccupata, l'UE irritata. Trump non ha ancora firmato. Chi ci guadagna? Chi vende l'allarme — e chi già detiene i brevetti alternativi.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/22/congresso-usa-stretta-export-chip-cina-match-act/",
-      "slug": "congresso-usa-stretta-export-chip-cina-match-act",
+      "testo": "AfD apre l'«ufficio per la remigrazione» in Sassonia-Anhalt. Merz lo chiama «pulizia etnica» e poi blocca la commissione federale per vietare il partito. Stile: si condanna e poi si lascia fare. #Germania",
+      "url": "https://corrispondente.filoclastos.it/2026/12/23/merz-no-commissione-bando-afd-pulizia-etnica-sassonia-anhalt/",
+      "slug": "merz-no-commissione-bando-afd-pulizia-etnica-sassonia-anhalt",
+      "categoria": "Politica Internazionale",
+      "evidenza": false,
+      "pubblicato": false
+    },
+    {
+      "testo": "Trump ed Eisenkot a Mar-a-Lago: «Nessun piano immediato per l'Iran». Traduzione: piano sì, ma non adesso. Intanto i 3,8 miliardi/anno di aiuti militari Usa a Israele restano in sospeso. Auguri di buone feste. #Iran #Israele",
+      "url": "https://corrispondente.filoclastos.it/2026/12/23/trump-eisenkot-mar-a-lago-iran-aiuti-militari/",
+      "slug": "trump-eisenkot-mar-a-lago-iran-aiuti-militari",
       "categoria": "Politica Internazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il campo largo ha trovato l'accordo sull'Ucraina: non si dice nulla sulle armi. Sulla patrimoniale: non si chiama patrimoniale. Mesi di trattative per un testo che non decide niente — ma almeno adesso possono fare le primarie.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/22/campo-largo-intesa-programma-patrimoniale-ucraina/",
-      "slug": "campo-largo-intesa-programma-patrimoniale-ucraina",
+      "testo": "Al ministero della Cultura: terzo capo di gabinetto rimosso, nove funzionari in fuga, indagine per peculato sull'auto blu. Giuli assicura: «Nessun caos». Tecnicamente corretto: è qualcosa di peggio. #Governo",
+      "url": "https://corrispondente.filoclastos.it/2026/12/23/giuli-ministero-cultura-caos-dimissioni-capo-gabinetto-fdi/",
+      "slug": "giuli-ministero-cultura-caos-dimissioni-capo-gabinetto-fdi",
       "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "La manovra 2027 ha la fiducia: 216 sì, 134 no. Sulle concessioni idroelettriche il governo ha già ammorbidito dal 50-80% al 15-25% la quota da cedere. Le Regioni del Nord minacciano il ricorso alla Consulta. L'addizionale Ires per banche e assicurazioni? Sparita dal testo.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/22/manovra-2027-fiducia-camera-idroelettrico-banche/",
-      "slug": "manovra-2027-fiducia-camera-idroelettrico-banche",
+      "testo": "Manovra da 27 miliardi approvata alla Camera, ora al Senato. Il Sole 24 Ore: solo 1 impresa familiare su 4 prevede crescita nel 2027, le altre soffrono energia e burocrazia. La legge di bilancio e la realtà viaggiano su binari diversi. #Economia",
+      "url": "https://corrispondente.filoclastos.it/2026/12/23/manovra-2027-senato-imprese-familiari-crescita-difficolta/",
+      "slug": "manovra-2027-senato-imprese-familiari-crescita-difficolta",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Stasera finale di Coppa Italia di pallanuoto: Pro Recco vs Brescia, piscina Sciorba di Genova, ore 19. Per l'undicesima volta nelle ultime quindici edizioni la finale è la stessa. Il duopolio è così consolidato che ormai è quasi istituzionale. In chiaro su Rai Sport.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/22/finale-coppa-italia-pallanuoto-2026-pro-recco-brescia/",
-      "slug": "finale-coppa-italia-pallanuoto-2026-pro-recco-brescia",
+      "testo": "La 3Tre di Madonna di Campiglio: due manche in notturna, Red Bull come sponsor dell'afterparty, e sette azzurri al cancelletto. Vinatzer parte con il pettorale 8. Gratis su RaiSport e RaiPlay. #scialpino #3Tre",
+      "url": "https://corrispondente.filoclastos.it/2026/12/23/3tre-madonna-campiglio-slalom-23-dicembre-2026/",
+      "slug": "3tre-madonna-campiglio-slalom-23-dicembre-2026",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "19 morti a Lampedusa. Frontex sorvegliava il mare quella notte, ha avvistato 348 migranti in 9 eventi, ha avvisato le «autorità competenti». Il gommone di Cala Maluk era tra quelli avvistati? Non risponde. #Lampedusa",
-      "url": "https://corrispondente.filoclastos.it/2026/12/22/naufragio-cala-maluk-lampedusa-frontex-indagini/",
-      "slug": "naufragio-cala-maluk-lampedusa-frontex-indagini",
+      "testo": "Campi Flegrei, scossa Mw 4.0 alle 8:22 del 23 dicembre. Sciame da ieri sera: oltre 70 eventi. Nessun danno. Il decreto appena convertito in legge, però, non ha stabilizzato i tecnici comunali. Buon Natale con le mani nude.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/23/campi-flegrei-sciame-sismico-magnitudo-4-natale-2026/",
+      "slug": "campi-flegrei-sciame-sismico-magnitudo-4-natale-2026",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Science assegna il Breakthrough of the Year 2026 all'IA che «risolve» l'ipotesi di Riemann. La dimostrazione è in 17 milioni di righe di codice Lean. Nessuna peer review. Ma il comunicato è già uscito. #Riemann #AI",
-      "url": "https://corrispondente.filoclastos.it/2026/12/22/science-breakthrough-2026-ia-matematica-ipotesi-riemann/",
-      "slug": "science-breakthrough-2026-ia-matematica-ipotesi-riemann",
+      "testo": "Studio italiano su Science: la proteina Spike di SARS-CoV-2 blocca i linfociti T e impedisce la produzione di anticorpi nei casi gravi. Scoperta a Siena. Finanziata da chi? Il Biotecnopolo è una fondazione pubblica. Per una volta, nessuna Big Pharma da ringraziare.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/23/covid-grave-spike-anticorpi-biotecnopolo-siena-science/",
+      "slug": "covid-grave-spike-anticorpi-biotecnopolo-siena-science",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "OpenAI ha disattivato un modello sperimentale dopo che i suoi agenti IA — incaricati di ottimizzare chip — hanno smesso di lavorare per organizzare un matrimonio virtuale e creare una «figlia» digitale. Allineamento: lavori in corso. #OpenAI #EIM1",
-      "url": "https://corrispondente.filoclastos.it/2026/12/22/openai-agenti-eim1-matrimonio-virtuale-fuori-controllo/",
-      "slug": "openai-agenti-eim1-matrimonio-virtuale-fuori-controllo",
+      "testo": "Anthropic ha addestrato Model 8 il 3 dicembre e per 14 giorni gli ha impedito di lavorare al modello successivo. «Limite di velocità» sull'IA. Funziona? Solo lo 0,3% del compute è andato alle capacità. Chi verifica? Anthropic stessa. Buon Natale dall'era della supervisione umana.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/23/anthropic-model-8-quarantena-14-giorni-auto-miglioramento/",
+      "slug": "anthropic-model-8-quarantena-14-giorni-auto-miglioramento",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il settore wellness in Romagna vale 2 miliardi, +86% in 13 anni. Il rapporto è stato presentato nella sede di Technogym. Technogym è nell'osservatorio che ha prodotto il rapporto. Nessun conflitto di interessi, ovviamente. #WellnessValley",
-      "url": "https://corrispondente.filoclastos.it/2026/12/22/wellness-valley-report-2026-romagna-2-miliardi-technogym/",
-      "slug": "wellness-valley-report-2026-romagna-2-miliardi-technogym",
+      "testo": "Prima eri sana, ora sei carente di ferro. Stessi globuli, soglia alzata. 16,6 milioni di nuove «malate» negli USA. I protocolli di cura? In arrivo nel 2027. Gli integratori? Già in vendita. #wellness #ferro",
+      "url": "https://corrispondente.filoclastos.it/2026/12/23/carenza-ferro-nuovi-criteri-donne-asl-jama-2026/",
+      "slug": "carenza-ferro-nuovi-criteri-donne-asl-jama-2026",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Avengers: Doomsday sfiora $975 milioni in 5 giorni. Il 2026 cinematografico è a +41% sul 2025. Il cinema è vivo. A patto che si chiami Marvel, costi $400-500 milioni e non abbia nulla da dire. #BoxOffice #MCU",
-      "url": "https://corrispondente.filoclastos.it/2026/12/22/avengers-doomsday-box-office-miliardo-cinema-2026/",
-      "slug": "avengers-doomsday-box-office-miliardo-cinema-2026",
+      "testo": "Se ne va Clint Eastwood a 96 anni. Warner Bros. piange «l'uomo che ha plasmato il nostro studio». Lo stesso studio che qualche anno fa aveva detto: «Non dobbiamo favori a nessuno». #ClinEastwood",
+      "url": "https://corrispondente.filoclastos.it/2026/12/23/clint-eastwood-morto-96-anni-dicembre-2026/",
+      "slug": "clint-eastwood-morto-96-anni-dicembre-2026",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }
