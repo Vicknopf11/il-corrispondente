@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-24",
+      "slug": "duplice-femminicidio-la-spezia-pescara-el-haouzi",
+      "categoria": "Cronaca",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-24",
       "slug": "olimpia-milano-ottava-vittoria-eurolega-record-bolmaro-infortunio",
       "categoria": "Sport",
       "evidenza": false,
