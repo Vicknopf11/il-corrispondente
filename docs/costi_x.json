@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-24",
+      "slug": "cina-legge-nazionale-ia-dicembre-2026",
+      "categoria": "AI",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-24",
       "slug": "superluna-natale-24-dicembre-2026",
       "categoria": "Scienza",
       "evidenza": false,
