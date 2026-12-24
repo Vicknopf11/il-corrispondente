@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-24",
+      "slug": "ucraina-tregua-natale-19-morti-raid-russi-dicembre-2026",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
+      "data": "2026-12-24",
       "slug": "dublino-migranti-germania-trasferimenti-italia-2026",
       "categoria": "Politica Internazionale",
       "evidenza": false,
