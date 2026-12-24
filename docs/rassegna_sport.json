@@ -1,6 +1,14 @@
 {
-  "generato": "2026-12-23T18:32:38.753596+00:00",
+  "generato": "2026-12-24T06:32:57.264796+00:00",
   "item": [
+    {
+      "sottocategoria": "Combattimento",
+      "tipo": "notizia",
+      "titolo": "Zingari, cazzotti e una vecchia felpa di Totti: \"Ghiaccio\", per tutti i Rocky del Quarticciolo",
+      "link": "https://www.gazzetta.it/Sport-Vari/23-12-2026/ghiaccio-film-boxe.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-23"
+    },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
@@ -18,19 +26,11 @@
       "data_evento": "2026-12-23"
     },
     {
-      "sottocategoria": "Combattimento",
-      "tipo": "notizia",
-      "titolo": "Judo, l’Italia si conferma su buoni livelli nel 2026. Gennaro Pirelli la grande novità, ma si fatica nelle categorie giovanili",
-      "link": "https://www.oasport.it/2026/12/judo-litalia-si-conferma-su-buoni-livelli-nel-2026-gennaro-pirelli-la-grande-novita-ma-si-fatica-nelle-categorie-giovanili/",
-      "fonte": "OA Sport — Judo",
-      "data_evento": "2026-12-23"
-    },
-    {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Ghiaccio, campionati italiani di pattinaggio di figura: Grassl e Gutmann, conferme d’autore",
-      "link": "https://www.gazzetta.it/Sport-Invernali/23-12-2026/campionati-italiani-di-pattinaggio-di-figura-grassl-e-gutmann-conferme-d-autore.shtml",
-      "fonte": "Gazzetta — Sport Invernali",
+      "titolo": "Sci: due azzurri nella 2/a manche slalom Campiglio, sorpresa Pizio",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/23/sci-due-azzurri-nella-2a-manche-slalom-campiglio-sorpresa-pizio_f3a44a54-95cd-4c9f-a633-a5e02d377bc8.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-23"
     },
     {
@@ -60,8 +60,8 @@
     {
       "sottocategoria": "Ginnastica",
       "tipo": "notizia",
-      "titolo": "Ginnastica ritmica, Italia aggrappata a Sofia Raffaeli. Farfalle smarrite tra cambi tecnici e progettualità discutibile",
-      "link": "https://www.oasport.it/2026/12/ginnastica-ritmica-italia-aggrappata-a-sofia-raffaeli-farfalle-smarrite-tra-cambi-tecnici-e-progettualita-discutibile/",
+      "titolo": "Alice D’Amato finisce di nuovo sotto i ferri: “Chi colleziona stagioni e chi operazioni”",
+      "link": "https://www.oasport.it/2026/12/alice-damato-finisce-di-nuovo-sotto-i-ferri-chi-colleziona-stagioni-e-chi-operazioni/",
       "fonte": "OA Sport — Ginnastica",
       "data_evento": "2026-12-23"
     }
