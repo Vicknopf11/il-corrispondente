@@ -1,6 +1,568 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-24",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "paese": "Germania",
+          "titolo": "Berlino rispedisce i dublinanti, Roma li lascia allo sbando: il Patto Ue sui migranti diventa un boomerang per Meloni",
+          "slug": "dublino-migranti-germania-trasferimenti-italia-2026",
+          "tag": [
+            "migranti",
+            "dublino",
+            "germania",
+            "italia"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano",
+          "cerca_url": "https://www.google.com/search?q=casi+Dublino+Germania+trasferimenti+migranti+Italia+dicembre+2026",
+          "post_x": "La Germania rispedisce i migranti in Italia dopo 4 anni. Roma ne ha accolti ~100mila quest'anno, Berlino «un numero nettamente inferiore». Il governo che ha vinto promettendo blocco navale ora riceve i dublinanti per posta. 🎄",
+          "post_sito": "Dopo quattro anni di stop, la Germania ha ripreso a trasferire in Italia i richiedenti asilo di sua competenza secondo il Patto europeo su migrazione e asilo, in vigore dal 12 giugno 2026. I primi due — un siriano e un somalo — sono arrivati a Fiumicino senza preavviso, hanno trascorso quattro giorni in aeroporto e sono stati poi smistati verso un centro ad Agrigento, che li avrebbe mandati via. Il cancelliere Merz aveva annunciato il 30 novembre a Palazzo Chigi davanti a Meloni di voler «aumentare sistematicamente i numeri». Domanda legittima: chi ci guadagna dal fatto che l'attenzione resti sui barconi anziché sulle clausole europee che Merz ora usa come clava? E un'altra: se la strategia italiana — lasciare i trasferiti in condizioni precarie — fosse davvero quella di convincere i tribunali tedeschi che l'Italia è «a rischio di trattamenti inumani», chi avrebbe perso davvero la partita sull'immigrazione?",
+          "fatti": [
+            {
+              "testo": "Dopo quattro anni di stop, la Germania ha avviato i primi trasferimenti di dublinanti verso l'Italia in applicazione del nuovo Patto europeo su migrazione e asilo, entrato in vigore il 12 giugno 2026.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/24/casi-dublino-migranti-germania-italia-notizie/8611713/"
+            },
+            {
+              "testo": "I due primi migranti trasferiti — un siriano e un somalo — hanno trascorso quattro giorni a Fiumicino, poi sono stati indirizzati a un centro di accoglienza ad Agrigento che li avrebbe mandati via, secondo l'associazione tedesca Matteo, Chiesa ed asilo.",
+              "fonte": "La Notizia",
+              "url": "https://lanotiziagiornale.it/migranti-la-germania-rispedisce-in-italia-i-primi-due-dublinanti-le-ong-mandati-via-dal-centro-disperati-e-senza-soldi-e-potrebbero-essere-solo-gli-apripista/"
+            },
+            {
+              "testo": "Il cancelliere Friedrich Merz aveva dichiarato il 30 novembre 2026 a Palazzo Chigi, in conferenza stampa con Meloni, di voler «aumentare sistematicamente i numeri» dei trasferimenti.",
+              "fonte": "TuttoNotizie",
+              "url": "https://tuttonotizie.eu/politica/merz-meloni-trasferimenti-dublinanti-richiedenti-asilo-italia/"
+            },
+            {
+              "testo": "Nel primo semestre 2026 la Germania ha inviato all'Italia 1.757 richieste di riammissione; nel 2025 i trasferimenti effettivi erano stati 1.",
+              "fonte": "Il Politico Web",
+              "url": "https://www.ilpoliticoweb.it/richiedenti-asilo-dublino-italia-germania/"
+            },
+            {
+              "testo": "L'associazione tedesca «matteo» denuncia che quest'anno la Germania ha accolto «un numero di rifugiati nettamente inferiore rispetto all'Italia», che ne avrebbe ricevuti circa centomila.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/24/casi-dublino-migranti-germania-italia-notizie/8611713/"
+            }
+          ],
+          "incerto": [
+            "Non è confermato ufficialmente quanti trasferimenti la Germania preveda di effettuare nei prossimi mesi.",
+            "Il Viminale non ha risposto alle domande di ARD/Tagesschau sullo stato dei trasferimenti."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "doppio standard"
+          ],
+          "editoriale": false,
+          "nesso_italia": {
+            "testo": "L'Italia è direttamente coinvolta come paese di primo ingresso: in base al nuovo Patto europeo su migrazione e asilo (reg. UE 2024/1351, in vigore dal 12 giugno 2026), la Germania ha ripreso a inviare richiedenti asilo registrati per la prima volta in Italia. Il ministro dell'Interno bavarese Herrmann ha confermato trasferimenti «in singoli casi», mentre la Commissione europea ha formalmente chiesto all'Italia ulteriori progressi il 6 novembre 2026.",
+            "fonte": "Il Politico Web / Tagesschau",
+            "url": "https://www.ilpoliticoweb.it/richiedenti-asilo-dublino-italia-germania/"
+          },
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Tregua di Natale in Ucraina: almeno 19 morti nei raid russi prima del cessate il fuoco di 48 ore",
+          "slug": "ucraina-tregua-natale-19-morti-raid-russi-dicembre-2026",
+          "tag": [
+            "ucraina",
+            "russia",
+            "tregua",
+            "guerra"
+          ],
+          "evidenza": true,
+          "fonte": "ANSA / Reuters / Internazionale",
+          "cerca_url": "https://www.google.com/search?q=tregua+natale+Ucraina+raid+russi+morti+24+dicembre+2026",
+          "post_x": "Sei ondate di attacchi, 70+ missili, 240+ droni, almeno 19 morti. Poi scatta la tregua di Natale. Trump l'ha annunciata su Truth come una sua conquista personale. Il cessate il fuoco più costoso della stagione. 🕊️",
+          "post_sito": "La Russia ha colpito Kiev, Zaporizhzhia e la regione di Dnipro con sei ondate di attacchi — oltre 70 missili e 240 droni — nelle ore immediatamente precedenti all'entrata in vigore della tregua di Natale di 48 ore, concordata su iniziativa di Trump. Il bilancio è di almeno 19-20 morti, tra cui una madre e le sue figlie di 11 e 13 anni a Zaporizhzhia; a Kiev un drone ha centrato la sede del Comitato internazionale della Croce Rossa. Il cessate il fuoco è scattato alle 00.01 di Mosca del 24 dicembre (22.01 italiane del 23). La tregua è la prima di tre previste per le festività — seguiranno Capodanno e il Natale ortodosso russo, con scadenza all'8 gennaio. Chi guadagna dalla pausa? Chi vende armi non ha interesse a una tregua duratura; chi vende gas e greggio neppure. L'industria della difesa europea — che si è ritrovata a essere il principale fornitore di Kiev dopo il ritiro degli aiuti americani diretti — chiude un 2026 da record. La tregua, intanto, è già violata da accuse incrociate: schema già visto a Pasqua.",
+          "fatti": [
+            {
+              "testo": "Almeno 19-20 morti in Ucraina nelle ore precedenti alla tregua di Natale, secondo le autorità ucraine; i raid russi hanno colpito Kiev, Zaporizhzhia e la regione di Dnipro con sei ondate, oltre 70 missili e 240 droni.",
+              "fonte": "Sarno Notizie / ANSA",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-24-dicembre-2026/"
+            },
+            {
+              "testo": "La tregua di 48 ore è scattata alle 00.01 ora di Mosca del 24 dicembre 2026 (22.01 ora italiana del 23 dicembre), come concordato; è la prima di tre tregue festive previste.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/scatta-la-tregua-di-natale-di-48-ore.-prima-missili-e-sangue-in-ucraina.-il-papa-sente_82994d48-e6a9-429e-b652-5c7d024d4189.html"
+            },
+            {
+              "testo": "Trump ha annunciato la tregua su Truth scrivendo «è in vigore ora e durerà fino al 26 dicembre»; lo Zelensky ha informato Papa Leone XIV degli «accordi per lo scambio di prigionieri raggiunti grazie alla mediazione americana».",
+              "fonte": "AGI",
+              "url": "https://www.agi.it/estero/news/2026-12-24/scatta-tregua-natale-ucraina-40605048/"
+            },
+            {
+              "testo": "A Zaporizhzhia un raid russo ha ucciso una donna di 34 anni e le sue figlie di 11 e 13 anni; a Kiev un drone ha colpito la sede del Comitato internazionale della Croce Rossa.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-24-dicembre-2026/"
+            }
+          ],
+          "incerto": [
+            "Non è confermato se la tregua sia stata rispettata su entrambi i fronti nelle prime ore: Russia e Ucraina si sono già accusate reciprocamente di violazioni in occasione della tregua pasquale di aprile 2026.",
+            "Non è noto se le tregue per Capodanno e il Natale ortodosso si trasformeranno in negoziati più strutturati."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione diplomatica",
+              "testo": "La tregua natalizia è presentata dai governi americano, russo e ucraino come un primo segnale di disponibilità al dialogo. Trump l'ha rivendicata come una propria mediazione; Zelensky ha parlato di «accordi per lo scambio di prigionieri» raggiunti grazie agli Stati Uniti. Per la Santa Sede, Papa Leone XIV ha chiamato personalmente Zelensky esprimendo solidarietà e speranza in uno «stop definitivo alle armi». Sul piano formale, le tre tregue di 48 ore — Natale, Capodanno, Natale ortodosso — sono un precedente inedito nella fase attuale del conflitto."
+            },
+            {
+              "etichetta": "Il costo umano delle ore prima",
+              "testo": "Nelle 36 ore precedenti all'entrata in vigore della tregua, la Russia ha lanciato sei ondate di attacchi con oltre 70 missili e 240 droni, causando almeno 19-20 morti secondo le autorità ucraine. Tra le vittime accertate una madre e le sue due figlie di 11 e 13 anni a Zaporizhzhia. Un drone ha colpito la sede del Comitato internazionale della Croce Rossa a Kiev. Questo schema — escalation immediamente prima di una pausa concordata — era già stato osservato durante la tregua pasquale di aprile 2026, terminata con accuse incrociate di violazioni."
+            },
+            {
+              "etichetta": "Il nodo militare: chi fornisce cosa",
+              "testo": "Con il ritiro degli aiuti militari diretti degli Stati Uniti — Trump non ha chiesto al Congresso nuovi stanziamenti — le fabbriche europee di componentistica per droni e munizioni sono diventate l'anello critico dell'approvvigionamento ucraino. La stessa settimana in cui scatta la tregua, la Germania ha arrestato due cittadini lettoni sorpresi con materiale incendiario vicino a un impianto del Baden-Württemberg che produce parti per droni assemblati in Ucraina. Le agenzie di intelligence occidentali segnalano un aumento di sabotaggi contro aziende della difesa legate a Kiev nel secondo semestre del 2026."
+            },
+            {
+              "etichetta": "La tregua secondo Mosca",
+              "testo": "Il Ministero della Difesa russo ha fissato formalmente la durata della prima tregua dal 24 al 26 dicembre. Mosca non ha commentato pubblicamente le accuse ucraine sui raid nelle ore precedenti. In occasione della tregua pasquale, la Russia aveva denunciato violazioni da parte ucraina; Kiev aveva replicato simmetricamente. Non esiste un meccanismo di verifica indipendente concordato tra le parti."
+            }
+          ],
+          "implicazioni": "Se le tre tregue festive reggessero senza gravi violazioni accertate, potrebbero diventare un precedente utile per negoziati più strutturati nel 2027, anche in vista di una possibile conferenza di pace che gli Stati Uniti continuano a evocare senza fissare una data. Se al contrario venissero violate — come già accaduto a Pasqua — l'effetto sarebbe opposto: legittimare la narrativa di entrambe le parti secondo cui l'altro fronte non è affidabile. Sul piano europeo, la dipendenza ucraina dalle forniture continentali di armi aumenta la pressione politica sui governi che — come quello italiano — sono divisi internamente sulla questione degli aiuti militari.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "FdI prepara le liste elettorali: Lollobrigida tiene il dossier, tremano i parlamentari senza voti",
+          "slug": "fdi-liste-elettorali-lollobrigida-candidature-election-day-2026",
+          "tag": [
+            "fdi",
+            "lollobrigida",
+            "elezioni",
+            "liste-bloccate"
+          ],
+          "evidenza": false,
+          "fonte": "Domani",
+          "cerca_url": "https://www.google.com/search?q=FdI+liste+elezioni+Lollobrigida+candidature+Meloni+dicembre+2026",
+          "post_x": "Dentro FdI le liste per le prossime elezioni sono in mano a Lollobrigida. Con il «Melonellum» a liste bloccate, chi non ha voti personali dipende da chi gestisce l'ordine dei nomi. Il potere più antico: decidere chi esiste.",
+          "post_sito": "Con le elezioni politiche che potrebbero arrivare già nel 2027, Fratelli d'Italia ha avviato la costruzione delle liste. Il dossier candidature è affidato a Francesco Lollobrigida, Arianna Meloni e Giovanni Donzelli, secondo quanto scrive Domani. La nuova legge elettorale voluta dalla premier — liste bloccate, senza preferenza, con il capolista designato dal partito — trasforma il controllo delle liste nel potere più concreto che esiste in un partito: chi entra in lista e in quale posizione decide chi avrà un seggio. Nessuna rendita di posizione, scrivono le fonti interne: i parlamentari che non producono voti personali tremano. Vale la pena ricordare che Lollobrigida è stato il compagno della sorella della premier — separato dal 2024 — e resta tra i fedelissimi del cerchio stretto. Chi tira i fili delle candidature tira i fili del partito, e quindi del governo. Il tutto mentre il «codice Meloni» agita la base: non è solo una questione di regole, ma di chi sopravvive alla prossima tornata.",
+          "fatti": [
+            {
+              "testo": "Il dossier per la costruzione delle liste elettorali di FdI è affidato a Francesco Lollobrigida, Arianna Meloni e Giovanni Donzelli, con decisioni sui promossi e bocciati attese entro la Befana.",
+              "fonte": "Domani",
+              "url": "https://www.editorialedomani.it/politica/italia/election-day-regole-candidature-meloni-lollo-agitano-fratelli-ditalia-hkgv44n9"
+            },
+            {
+              "testo": "La nuova legge elettorale approvata dalla Camera prevede liste bloccate senza voto di preferenza: l'ordine di elezione dei candidati viene stabilito dai partiti al momento della presentazione delle liste.",
+              "fonte": "Famiglia Cristiana",
+              "url": "https://www.famigliacristiana.it/attualita/politica/camera-approva-melonellum-nuova-legge-elettorale-liste-bloccate-decidono-segreterie-vdi8bxyz"
+            },
+            {
+              "testo": "Il nodo dell'eventuale election day — con le elezioni politiche abbinate alle amministrative in grandi città come Roma, Milano e Napoli — non è ancora sciolto e rappresenta uno scenario meno favorevole per il centrodestra, secondo Domani.",
+              "fonte": "Domani",
+              "url": "https://www.editorialedomani.it/politica/italia/election-day-regole-candidature-meloni-lollo-agitano-fratelli-ditalia-hkgv44n9"
+            }
+          ],
+          "incerto": [
+            "Non è ancora fissata la data delle elezioni politiche né confermato se si terrà un election day con le amministrative.",
+            "La legge elettorale con liste bloccate è oggetto di possibili ricorsi alla Corte Costituzionale, il cui esito è incerto."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Manovra al Senato: cedolare secca al 21% per i negozi, approvata la legge caregiver con 330 milioni",
+          "slug": "manovra-2027-senato-cedolare-secca-negozi-caregiver",
+          "tag": [
+            "manovra-2027",
+            "cedolare-secca",
+            "caregiver",
+            "senato"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24 / Sarno Notizie",
+          "cerca_url": "https://www.google.com/search?q=manovra+2027+Senato+cedolare+secca+negozi+caregiver+24+dicembre+2026",
+          "post_x": "Manovra al Senato: cedolare secca al 21% per i negozi (10% a Roma, Milano, Napoli). Meloni: «Meno tasse, serranda alzata». Confesercenti esulta. Dati Confcommercio: in 13 anni spariti 156mila esercizi. Una tassa più bassa sul proprietario risolverà ciò che la crisi dei consumi e l'e-commerce non hanno risolto?",
+          "post_sito": "La legge di bilancio 2027 da oltre 26 miliardi è arrivata a Palazzo Madama per il voto definitivo, atteso il 29 dicembre dopo la fiducia. La novità più pubblicizzata dalla premier è la cedolare secca al 21% — ridotta al 10% nei capoluoghi metropolitani, tra cui Roma, Milano e Napoli — per gli affitti di locali commerciali fino a 200 metri quadrati, limitata ai contratti firmati nel 2027. Confesercenti ha parlato di «grande importanza politica». I dati Confcommercio raccontano però che in 13 anni sono spariti 156mila esercizi al dettaglio: un'aliquota fiscale più bassa per il proprietario non cambia strutturalmente la crisi della domanda, l'espansione dell'e-commerce o il costo dell'energia. In parallelo, il Senato ha approvato anche la legge sui caregiver familiari — 86 sì, 53 no — con uno stanziamento di 330 milioni, di cui 70 dalla manovra stessa: una misura attesa da anni, finanziata però a ranghi minimi rispetto alle stime sul numero di famiglie coinvolte. Il voto definitivo sulla manovra è atteso entro il 30 dicembre: i lavori riprenderanno il 27 in Commissione Bilancio.",
+          "fatti": [
+            {
+              "testo": "La manovra 2027 estende la cedolare secca al 21% ai negozi di categoria catastale C/1 fino a 200 metri quadrati per i contratti stipulati nel 2027; l'aliquota scende al 10% nei capoluoghi delle città metropolitane.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/economia/2026/12/24/affitti-cedolare-secca-2027"
+            },
+            {
+              "testo": "Il Senato ha approvato la legge sui caregiver familiari con 86 voti favorevoli e 53 contrari; lo stanziamento complessivo è di 330 milioni di euro, di cui 70 provenienti dalla manovra 2027.",
+              "fonte": "Sarno Notizie",
+              "url": "https://www.sarnonotizie.it/rassegna-stampa-24-dicembre-2026/"
+            },
+            {
+              "testo": "La Camera ha approvato la manovra con 210 voti a favore e 139 contrari; il testo è ora al Senato per il via libera definitivo, atteso il 29 dicembre dopo la fiducia.",
+              "fonte": "TGCom24",
+              "url": "https://www.tgcom24.mediaset.it/politica/manovra-2027-via-libera-camera-misure_120415868-202602k.shtml"
+            },
+            {
+              "testo": "Secondo i dati Confcommercio citati dalla stampa, nel corso di 13 anni sono scomparsi 156mila esercizi al dettaglio in Italia.",
+              "fonte": "HeadTopics / Corriere",
+              "url": "https://it.headtopics.com/news/manovra-2027-cedolare-secca-per-negozi-fondo-nuovi-nati-91000555"
+            }
+          ],
+          "incerto": [
+            "Non è ancora confermato se il Senato approverà il testo senza modifiche entro il 30 dicembre o se sarà necessario l'esercizio provvisorio.",
+            "Non è verificabile con i dati disponibili se la cedolare secca sui negozi si tradurrà in una riduzione effettiva dei canoni per i commercianti, come auspicato dal governo."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Olimpia Milano: ottava vittoria di fila in Eurolega, record storico. Paura per Bolmaro, uscito in barella",
+          "slug": "olimpia-milano-ottava-vittoria-eurolega-record-bolmaro-infortunio",
+          "tag": [
+            "basket",
+            "eurolega",
+            "olimpia-milano",
+            "bolmaro"
+          ],
+          "evidenza": false,
+          "fonte": "Eurosport / Sky Sport / OA Sport",
+          "cerca_url": "https://www.google.com/search?q=Olimpia+Milano+Paris+Basketball+Eurolega+ottava+vittoria+Bolmaro+infortunio",
+          "post_x": "L'Olimpia Milano batte Paris 103-94 e tocca l'ottava vittoria di fila in Eurolega: record di franchigia. Bolmaro esce in barella con trauma cranico ma cosciente. Il Forum applaude. Il Natale del basket italiano ha il sorriso storto. #Eurolega #OlimpiaMilano",
+          "post_sito": "Nella notte del 23 dicembre, al Forum di Assago gremito di 11.000 spettatori, l'Olimpia Milano ha battuto il Paris Basketball 103-94 firmando l'ottava vittoria consecutiva in Eurolega: record assoluto di franchigia, mai raggiunto in nessuna epoca. Moses Wright ha chiuso con 20 punti, Garrison Mathews con 19. La serata, però, porta il segno di Leandro Bolmaro: l'argentino-italiano, uno dei leader della squadra, è caduto rovinosamente sul parquet dopo una schiacciata in contropiede a metà del terzo quarto, perdendo conoscenza per alcuni istanti e uscendo in barella con il collare di sicurezza. La prima diagnosi parla di trauma cranico con momentanea perdita di coscienza; collo e spalle non hanno riportato danni gravi. L'Olimpia ha scritto su X «Pray for Leandro». Il record arriva in un campionato, l'Eurolega, che non era stato generoso con Milano negli anni recenti: otto vittorie di fila non cambiano i conti di una stagione iniziata a 1-10, ma aprono con prepotenza le porte al play-in. Chi ora conta i punti in classifica farebbe bene a tenere d'occhio anche le condizioni di salute del 26enne che quella striscia l'ha costruita — prima di cadere.",
+          "fatti": [
+            {
+              "testo": "L'Olimpia Milano ha battuto il Paris Basketball 103-94 all'Unipol Forum di Assago nella notte del 23 dicembre, centrando l'ottava vittoria consecutiva in Eurolega, record storico di franchigia.",
+              "fonte": "Eurosport",
+              "url": "https://www.eurosport.it/basket/eurolega/2026-2027/olimpia-milano-paris-basketball-103-94-ottava-vittoria-consecutiva-per-larmani-record-all-time.-ma-e-paura-per-linfortunio-di-leandro-bolmaro_sto23367332/story.shtml"
+            },
+            {
+              "testo": "Leandro Bolmaro è caduto dopo una schiacciata in contropiede a metà del terzo quarto, perdendo conoscenza per alcuni istanti; la prima diagnosi parla di trauma cranico con momentanea perdita di coscienza.",
+              "fonte": "Sky Sport",
+              "url": "https://sport.sky.it/basket/2026/12/23/leandro-bolmaro-infortunio-video"
+            },
+            {
+              "testo": "Secondo gli aggiornamenti riportati da OA Sport, collo e spalle di Bolmaro non hanno riportato danni gravi.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/live-olimpia-milano-paris-eurolega-basket-in-diretta-proseguire-la-striscia-per-credere-nella-post-season/"
+            },
+            {
+              "testo": "Al Forum erano presenti 11.000 spettatori; Moses Wright ha segnato 20 punti e Garrison Mathews 19.",
+              "fonte": "Sport Mediaset",
+              "url": "https://www.sportmediaset.mediaset.it/basket/eurolega-lolimpia-batte-anche-paris-e-l-ottava-vittoria-di-fila_120487157-202602k.shtml"
+            },
+            {
+              "testo": "Con il successo su Paris, l'Olimpia Milano chiude la prima metà della Regular Season di Eurolega con un record di 9 vittorie e 10 sconfitte.",
+              "fonte": "Sport Mediaset",
+              "url": "https://www.sportmediaset.mediaset.it/basket/eurolega-lolimpia-batte-anche-paris-e-l-ottava-vittoria-di-fila_120487157-202602k.shtml"
+            }
+          ],
+          "incerto": [
+            "Non sono stati ancora comunicati i tempi di recupero di Leandro Bolmaro dopo il trauma cranico riportato nella partita."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Duplice femminicidio tra La Spezia e Pescara: Mohamed El Haouzi uccide moglie e figlia, era già a processo",
+          "slug": "duplice-femminicidio-la-spezia-pescara-el-haouzi",
+          "tag": [
+            "femminicidio",
+            "violenza-domestica",
+            "codice-rosso",
+            "giustizia"
+          ],
+          "evidenza": false,
+          "fonte": "Il Post",
+          "cerca_url": "https://www.google.com/search?q=duplice+femminicidio+La+Spezia+Pescara+El+Haouzi+24+dicembre+2026",
+          "post_x": "Denunciato a febbraio, rinviato a giudizio il 21 dicembre, udienza fissata al 26 gennaio. Nessuna misura restrittiva. Il 22 e il 23 dicembre ha ucciso moglie e figlia. Il Codice Rosso funziona benissimo, in teoria. #femminicidio",
+          "post_sito": "Fra lunedì 22 e 24 dicembre, Mohamed El Haouzi, 49 anni, ha percorso seicento chilometri per uccidere prima la moglie Fatima Lmouden a Brugnato (La Spezia) e poi la figlia Fatiha, 22 anni, a Città Sant'Angelo (Pescara), fermato dai carabinieri ancora con il coltello in mano. Il sistema aveva registrato tutto: denuncia a febbraio per maltrattamenti, le due donne trasferite in strutture protette, richiesta di rinvio a giudizio consegnata tre giorni prima delle uccisioni, udienza preliminare già calendarizzata per il 26 gennaio 2027 al Tribunale della Spezia. Eppure nessun provvedimento restrittivo era mai stato emesso, perché — spiega la procuratrice Enrica Gabetta — si trattava di «maltrattamenti verbali, non di atti di violenza». La causa strutturale che il coro dell'indignazione di queste ore sistematicamente aggira è questa: il Codice Rosso esiste, le denunce vengono raccolte, i procedimenti vengono aperti, e poi la macchina giudiziaria avanza a ritmo di udienze calendarizzate mentre il rischio resta fuori, libero, con l'indirizzo del posto di lavoro della figlia nelle carte processuali. Chi ci guadagna dall'indignazione senza riforma? Chi gestisce il discorso pubblico sul femminicidio senza mai discutere di custodia cautelare, di sottorganico nei tribunali, di tempi processuali. Il dibattito si ripete identico dopo ogni caso, e ogni volta si chiude senza toccare nulla di strutturale.",
+          "fatti": [
+            {
+              "testo": "Fra lunedì 22 e 24 dicembre Mohamed El Haouzi, 49 anni, ha ucciso prima l'ex moglie Fatima Lmouden, 40 anni, a Brugnato (La Spezia) e poi la figlia Fatiha El Haouzi, 22 anni, a Città Sant'Angelo (Pescara); è stato arrestato dai carabinieri della Compagnia di Montesilvano in flagranza subito dopo il secondo omicidio.",
+              "fonte": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/24/femminicidio-la-spezia-pescara-madre-figlia/"
+            },
+            {
+              "testo": "A febbraio 2026 le due donne avevano denunciato El Haouzi per maltrattamenti, vessazioni, denigrazioni e minacce; dopo la denuncia erano state accolte in strutture protette.",
+              "fonte": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/24/femminicidio-la-spezia-pescara-madre-figlia/"
+            },
+            {
+              "testo": "Il 21 dicembre 2026 El Haouzi aveva ricevuto la richiesta di rinvio a giudizio per maltrattamenti; l'udienza preliminare era fissata per il 26 gennaio 2027 presso il Tribunale della Spezia.",
+              "fonte": "Open Online",
+              "url": "https://open.online/2026/12/24/citta-sant-angelo-mohamed-el-haouzi-omicidio-moglie-figlia"
+            },
+            {
+              "testo": "La procuratrice di La Spezia Enrica Gabetta ha dichiarato che «nei confronti del padre era stato aperto un fascicolo per maltrattamenti» ma si trattava di «maltrattamenti psicologici, non di atti di violenza, e non sono stati emessi provvedimenti restrittivi nei suoi confronti».",
+              "fonte": "TGCom24",
+              "url": "https://www.tgcom24.mediaset.it/cronaca/pescara-ragazza-uccisa-coltellate_120467990-202602k.shtml"
+            },
+            {
+              "testo": "Secondo il comunicato dei Carabinieri di La Spezia, il corpo di Fatima Lmouden è stato trovato a Brugnato dopo la confessione del marito; l'attività investigativa è coordinata dalle Procure di La Spezia e di Pescara.",
+              "fonte": "Agenzia giornalistica Opinione / Comunicato Carabinieri La Spezia",
+              "url": "https://www.agenziagiornalisticaopinione.it/opinionmix/carabinieri-la-spezia-arresto-di-una-persona-per-duplice-femminicidio/"
+            }
+          ],
+          "incerto": [
+            "Non è ancora stata stabilita la competenza territoriale definitiva fra le Procure di La Spezia e Pescara; le due istruttorie potrebbero confluire in un unico fascicolo a La Spezia.",
+            "Le autopsie su entrambe le vittime non erano ancora state effettuate al momento delle prime notizie del 24 dicembre."
+          ],
+          "stato_giudiziario": [
+            {
+              "soggetto": "Mohamed El Haouzi",
+              "stato": "rinviato a giudizio",
+              "dettaglio": "Rinviato a giudizio per maltrattamenti contro familiari e conviventi dal Tribunale della Spezia; udienza preliminare fissata al 26 gennaio 2027. Arrestato il 24 dicembre 2026 in flagranza per il duplice omicidio (art. 577 bis c.p.); nuovo procedimento in corso coordinato dalle Procure di La Spezia e Pescara. Per il principio di presunzione di innocenza la colpevolezza sarà accertata definitivamente solo con sentenza irrevocabile.",
+              "fonte": "Agenzia giornalistica Opinione / Comunicato Carabinieri La Spezia",
+              "url": "https://www.agenziagiornalisticaopinione.it/opinionmix/carabinieri-la-spezia-arresto-di-una-persona-per-duplice-femminicidio/",
+              "estremi_sentenza": "",
+              "url_sentenza": ""
+            }
+          ],
+          "meccanismi": [
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Superluna di Natale: il 24 dicembre la Luna piena più vicina alla Terra dal 2018",
+          "slug": "superluna-natale-24-dicembre-2026",
+          "tag": [
+            "astronomia",
+            "luna",
+            "superluna",
+            "plenilunio"
+          ],
+          "evidenza": false,
+          "fonte": "Futura Sciences / 3B Meteo",
+          "cerca_url": "https://www.google.com/search?q=superluna+vigilia+Natale+24+dicembre+2026+perigeo",
+          "post_x": "Stasera la Luna sarà più grande e luminosa di qualsiasi altra notte degli ultimi 8 anni. L'astronomia regala qualcosa di gratis, e nessuno ci ha messo una piattaforma davanti. Godersela: istruzioni per l'uso — alzare gli occhi. #Superluna",
+          "post_sito": "Nella notte tra il 23 e il 24 dicembre la Luna ha raggiunto il plenilunio alle 2:28, a circa 356.740 chilometri dalla Terra — distanza che non si registrava da otto anni, dal gennaio 2018. Poche ore dopo, intorno alle 9:30 della Vigilia, ha toccato il perigeo a 356.649 km. Rispetto a un plenilunio a distanza media dalla Terra il disco appare l'8% più grande e il 16% più luminoso; rispetto a un plenilunio all'apogeo il confronto sale al 14% e al 30%. Secondo l'astronomo Stefano Giovanardi dell'INAF, una configurazione simile coincidente con la Vigilia non si ripeterà prima del 2034. Va detto che il termine «superluna» non appartiene al lessico astronomico ufficiale — lo ricorda anche l'Unione Astrofili Italiani — ma è un'etichetta divulgativa coniata nel 1979 da un astrologo, Richard Nolle, e da allora adottata con entusiasmo dall'industria del contenuto digitale, che ogni anno trasforma qualche plenilunio in «evento irripetibile» per fare traffico. Questa volta, però, l'evento è oggettivamente raro: la coincidenza precisa tra Vigilia di Natale, plenilunio e perigeo così ravvicinato non si era vista dal 1787, secondo i calcoli di AstroPixels. Nessun abbonamento richiesto per vederla: basta guardarla sorgere verso le 17.",
+          "fatti": [
+            {
+              "testo": "Il plenilunio del 24 dicembre 2026 si è verificato alle 2:28 ora italiana, con la Luna a circa 356.740 chilometri dalla Terra, distanza che non si registrava da un plenilunio del gennaio 2018.",
+              "fonte": "3B Meteo",
+              "url": "https://www.3bmeteo.com/giornale-meteo/astronomia-arriva-superluna-natale-piu-grande-luminosa-ultimi-otto-anni-1000145027"
+            },
+            {
+              "testo": "Poche ore dopo il plenilunio, intorno alle 9:30 della Vigilia, la Luna ha raggiunto il perigeo portandosi a circa 356.649 chilometri dalla Terra.",
+              "fonte": "Il Mattino",
+              "url": "https://www.ilmattino.it/schede/superluna_natale_dicembre_quando_come_osservarla-9968741.html"
+            },
+            {
+              "testo": "Secondo l'astronomo Stefano Giovanardi dell'INAF, il diametro apparente della Luna sarà circa il 7% maggiore rispetto a quello di una Luna piena media, con una luminosità superiore di circa il 30%.",
+              "fonte": "Affaritaliani",
+              "url": "https://www.affaritaliani.it/roma/natale-2026-con-il-naso-allinsu-non-solo-per-ammirare-le-luminarie-e-grandi-abeti-arriva-la-superluna.html"
+            },
+            {
+              "testo": "Una configurazione simile (Vigilia di Natale, plenilunio, perigeo a meno di 356.800 km) non si ripeterà prima del 2034; consultando i dati di AstroPixels nessun plenilunio del 24 dicembre altrettanto vicino si trova fino al 2500.",
+              "fonte": "Travel Therapists / AstroPixels",
+              "url": "https://traveltherapists.it/superluna-natale-2026/"
+            }
+          ],
+          "incerto": [
+            "La denominazione «superluna» non ha una definizione astronomica ufficiale rigida: la soglia di distanza esatta che qualifica un plenilunio come tale varia a seconda delle convenzioni divulgative adottate."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "La Cina porta in parlamento la prima legge nazionale sull'IA: esame dal 28 al 31 dicembre",
+          "slug": "cina-legge-nazionale-ia-dicembre-2026",
+          "tag": [
+            "intelligenza-artificiale",
+            "cina",
+            "regolamentazione",
+            "governance-ia"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA",
+          "cerca_url": "https://www.google.com/search?q=Cina+legge+nazionale+intelligenza+artificiale+dicembre+2026",
+          "post_x": "La Cina porta in parlamento la prima legge unitaria sull'IA proprio mentre gli USA le tagliano l'accesso ai chip. Pechino regola ciò che non può comprare. Washington vende ciò che non vuole regolare. Il mercato globale dell'IA: un capolavoro di simmetria. #AI",
+          "post_sito": "Il Consiglio di Stato cinese ha presentato al Comitato permanente dell'Assemblea nazionale del popolo un progetto di legge nazionale sull'intelligenza artificiale, che sarà esaminato nella sessione di Pechino dal 28 al 31 dicembre. L'obiettivo dichiarato è costruire un quadro giuridico unitario per un settore finora disciplinato da una costellazione di norme settoriali su algoritmi, contenuti generati dall'IA e servizi di IA generativa. Il piano del governo per il 2026 individua quattro aree prioritarie: dati, capacità di calcolo, algoritmi e sicurezza delle catene di approvvigionamento. Il testo integrale non è ancora pubblico e i dettagli delle disposizioni non sono noti. Il tempismo è eloquente: il 21 dicembre il Senato degli Stati Uniti ha approvato una legge che restringe ulteriormente l'export di chip avanzati verso la Cina; Pechino risponde accelerando la regolamentazione interna di una tecnologia di cui vuole essere protagonista sovrana. Chi ci guadagna? Le grandi aziende tecnologiche cinesi — Baidu, Huawei, Alibaba — che con un quadro normativo unitario otterrebbero certezza giuridica sui loro modelli e, potenzialmente, una barriera all'ingresso per i concorrenti stranieri già penalizzati dall'embargo sui semiconduttori. La domanda che il coro europeista dell'AI Act preferisce non fare è se la Cina stia costruendo una governance dell'IA più coerente di quella occidentale — frammentata tra regolamenti europei, executive order americani e vuoti normativi nazionali — o stia semplicemente perfezionando il controllo statale su una tecnologia strategica. Le due cose non si escludono.",
+          "fatti": [
+            {
+              "testo": "Il progetto di legge nazionale cinese sull'intelligenza artificiale, presentato su proposta del Consiglio di Stato, sarà sottoposto all'esame del Comitato permanente dell'Assemblea nazionale del popolo nella sessione di Pechino dal 28 al 31 dicembre 2026.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/23/la-cina-verso-una-legge-nazionale-sullia-esame-dal-28-dicembre_336003b4-d8db-4908-9314-506e13b1146b.html"
+            },
+            {
+              "testo": "La normativa punta a definire un quadro giuridico complessivo per un settore finora disciplinato soprattutto da regolamenti specifici su algoritmi, contenuti generati dall'IA e servizi di IA generativa.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/23/la-cina-verso-una-legge-nazionale-sullia-esame-dal-28-dicembre_336003b4-d8db-4908-9314-506e13b1146b.html"
+            },
+            {
+              "testo": "Il piano legislativo del governo cinese per il 2026 prevede un'accelerazione della regolamentazione con attenzione particolare a dati, capacità di calcolo, algoritmi e sicurezza delle catene di approvvigionamento.",
+              "fonte": "SmartWorld",
+              "url": "https://www.smartworld.it/tecnologia/cina-prima-legge-nazionale-ia-dicembre-2026.html"
+            },
+            {
+              "testo": "Il testo della proposta non è ancora stato reso pubblico e non sono noti i dettagli delle disposizioni.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/23/la-cina-verso-una-legge-nazionale-sullia-esame-dal-28-dicembre_336003b4-d8db-4908-9314-506e13b1146b.html"
+            },
+            {
+              "testo": "Il 21 dicembre 2026 il Senato degli Stati Uniti ha approvato una legge volta a limitare l'ulteriore accesso della Cina alle tecnologie avanzate di intelligenza artificiale.",
+              "fonte": "CRI (Radio Internazionale Cinese)",
+              "url": "https://italian.cri.cn/2026/12/21/ARTI1797842610654603"
+            }
+          ],
+          "incerto": [
+            "Il testo integrale della proposta di legge non è ancora pubblico: i contenuti specifici delle disposizioni, le sanzioni previste e l'ambito di applicazione esatto rimangono sconosciuti.",
+            "Non è certo se la legge verrà approvata nella sessione di fine dicembre o rimandata a un'ulteriore revisione."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Natale salutare: il 46% degli italiani attento al cibo, e il detox di gennaio è già in produzione",
+          "slug": "natale-salutare-italiani-cibo-salute-detox-coldiretti-2026",
+          "tag": [
+            "wellness",
+            "alimentazione",
+            "natale",
+            "coldiretti"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / Coldiretti-Ixè",
+          "cerca_url": "https://www.google.com/search?q=Coldiretti+Ixe+Natale+2026+italiani+salute+cibo",
+          "post_x": "Il 46% degli italiani sarà più attento alla salute a tavola questo Natale. L'industria degli integratori detox di gennaio ringrazia calorosamente per la pubblicità gratuita. #Wellness #Natale2026",
+          "post_sito": "Secondo un'indagine Coldiretti/Ixè, il 46% degli italiani sarà quest'anno più attento al legame tra il cibo acquistato e la propria salute, e il 68% limiterà i cibi ultraformulati durante le feste. L'Istituto Superiore di Sanità ha persino pubblicato le «tre V del Natale» — Varietà, Vicinanza e Vita attiva — ispirate alla Dieta Mediterranea. Nobile. Peccato che la stessa Vigilia in cui gli italiani giurano fedeltà al cavolo nero e ai legumi, l'industria degli integratori «detox post-natalizi» — mercato che in Italia cresce del 6-7% annuo secondo dati di settore — stia già allestendo le vetrine di gennaio con tarassaco, cardo mariano e reset epatico a 29,90 euro. Coldiretti, nel frattempo, porta i suoi mercati contadini negli ospedali con l'iniziativa «Campagna Amica per la Salute»: un'operazione di marketing agricolo che si traveste da prevenzione sanitaria, con il dichiarato obiettivo di «valorizzare le produzioni italiane». Chi vende la consapevolezza e chi vende la cura del rimorso sono spesso la stessa filiera, solo con cartellini diversi.",
+          "fatti": [
+            {
+              "testo": "Secondo l'indagine Coldiretti/Ixè sul Natale 2026, il 46% degli italiani sarà più attento al legame tra il cibo acquistato e gli effetti sulla propria salute.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/14/coldiretti-1-italiano-su-2-piu-attento-alla-salute-a-tavola-durante-le-feste_8fdbffe1-c9a6-4881-aac3-9996baaacd5a.html"
+            },
+            {
+              "testo": "Il 68% degli italiani limiterà durante le festività natalizie il consumo di cibi ultraformulati, sempre secondo l'indagine Coldiretti/Ixè.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/14/coldiretti-1-italiano-su-2-piu-attento-alla-salute-a-tavola-durante-le-feste_8fdbffe1-c9a6-4881-aac3-9996baaacd5a.html"
+            },
+            {
+              "testo": "L'Istituto Superiore di Sanità ha pubblicato una linea guida sulla Dieta Mediterranea con le «tre V del Natale»: Varietà, Vicinanza e Vita attiva.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/11/varieta-alimentare-vicinanza-e-vita-attiva-per-restare-in-salute-durante-le-feste_64f95390-64b7-4fe2-8439-1ea919656cdf.html"
+            },
+            {
+              "testo": "Coldiretti ha lanciato l'iniziativa «Campagna Amica per la Salute», che porta edizioni natalizie di mercati contadini negli ospedali con prodotti della Dieta Mediterranea.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/14/coldiretti-1-italiano-su-2-piu-attento-alla-salute-a-tavola-durante-le-feste_8fdbffe1-c9a6-4881-aac3-9996baaacd5a.html"
+            }
+          ],
+          "incerto": [
+            "Non è verificabile se l'aumento di attenzione alla salute dichiarata nelle intenzioni si traduca poi in comportamenti effettivi durante le feste."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "«L'estranea» di Strippoli tra i 20 migliori film del 2026 per Variety: fuori dall'Oscar, dentro il mercato americano",
+          "slug": "lestranea-strippoli-variety-20-migliori-film-2026",
+          "tag": [
+            "cinema",
+            "strippoli",
+            "variety",
+            "oscar"
+          ],
+          "evidenza": false,
+          "fonte": "Variety / ANSA",
+          "cerca_url": "https://www.google.com/search?q=L%27estranea+Strippoli+Variety+20+migliori+film+internazionali+2026",
+          "post_x": "«L'estranea» di Strippoli: fuori dalla shortlist Oscar, dentro i 20 migliori film del 2026 per Variety. New Line Cinema ne fa già un remake. Il cinema italiano piace all'America — soprattutto quando può rivenderselo. #Cinema #Strippoli",
+          "post_sito": "La rivista americana Variety ha inserito «L'estranea» del 33enne regista pugliese Paolo Strippoli tra i 20 migliori film internazionali del 2026 — una selezione in ordine alfabetico, senza classifica, che include titoli di Pawel Pawlikowski e Andrey Zvyagintsev. Il film, horror psicologico con Jasmine Trinca e Valeria Bruni Tedeschi, era stato scelto dall'Italia per la corsa all'Oscar come miglior film internazionale, ma è rimasto fuori dalla shortlist dei 15 finalisti. Il paradosso è geometrico: l'industria hollywoodiana che assegna gli Oscar lo esclude dalla competizione, mentre la rivista di quella stessa industria lo consacra come uno dei capolavori dell'anno. Nick Vivarelli su Variety nota, non casualmente, che il film è «venduto in oltre 70 Paesi, inclusi gli Stati Uniti, dove la New Line Cinema ne sta sviluppando un remake». La consacrazione critica e il contratto per il remake viaggiano, come spesso accade, sullo stesso binario: il cinema italiano piace a Hollywood finché può essere riacquistato, rifatto e restituito al mercato globale con un cast diverso.",
+          "fatti": [
+            {
+              "testo": "Variety ha inserito «L'estranea» di Paolo Strippoli tra i 20 migliori film internazionali del 2026, in una lista in ordine alfabetico che include titoli di Pawlikowski e Zvyagintsev.",
+              "fonte": "Gazzetta del Mezzogiorno",
+              "url": "https://www.lagazzettadelmezzogiorno.it/news/ultima-ora/2260339/l-estranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety.html"
+            },
+            {
+              "testo": "«L'estranea» era stato scelto dall'Italia per la corsa all'Oscar come miglior film internazionale, ma è rimasto escluso dalla shortlist dei 15 finalisti.",
+              "fonte": "Libero",
+              "url": "https://www.libero.it/magazine/news/l-estranea-oscar-migliori-film-internazionali-2026-classifica-variety-237129"
+            },
+            {
+              "testo": "Il giornalista Nick Vivarelli su Variety descrive «L'estranea» come «un horror dallo stile ricercato, venduto in oltre 70 Paesi, inclusi gli Stati Uniti, dove la New Line Cinema ne sta sviluppando un remake».",
+              "fonte": "Alanews",
+              "url": "https://www.alanews.it/2026/12/22/spettacoli/estranea-strippoli-20-migliori-film-internazionali-2026-variety"
+            },
+            {
+              "testo": "Nella stessa selezione di Variety figura anche «La Gradiva» di Marine Atlan, coproduzione franco-italiana con Bibi Film.",
+              "fonte": "The Wom",
+              "url": "https://www.thewom.it/news/variety-e-i-20-film-internazionali-del-2026-dentro-lestranea-e-il-ritratto"
+            }
+          ],
+          "incerto": [
+            "Non è noto se e quando il remake americano di New Line Cinema entrerà effettivamente in produzione né a quali condizioni economiche sia stato ceduto il progetto."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "richieste": 3,
+        "gruppi_saltati": [],
+        "virgolette_riparate": 0,
+        "url_ricerca": 244,
+        "fatti_proposti": 43,
+        "fatti_scartati": 0,
+        "stati_giudiziari_scartati": 0,
+        "nessi_italia_scartati": 0,
+        "giorni_corretti": [
+          "«mercoledì 24 dicembre» → «24 dicembre» (il 2026-12-24 è giovedì)",
+          "«mercoledì 24 dicembre» → «24 dicembre» (il 2026-12-24 è giovedì)"
+        ],
+        "etichette_nel_testo": 0,
+        "etichette_politiche": 0,
+        "paesi_seguiti": [
+          {
+            "paese": "Germania",
+            "presente": true,
+            "slug": "dublino-migranti-germania-trasferimenti-italia-2026",
+            "testate_diverse": 4,
+            "nesso_italia": true
+          }
+        ]
+      }
+    },
+    {
       "data": "2026-12-23",
       "post": [
         {
@@ -12529,439 +13091,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-24",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Ucraina attacca navi russe in Libia: la guerra arriva nel Mediterraneo",
-          "slug": "ucraina-attacca-navi-russe-libia-mediterraneo",
-          "tag": [
-            "ucraina",
-            "libia",
-            "guerra",
-            "mediterraneo"
-          ],
-          "evidenza": false,
-          "fonte": "Il Gazzettino / Il Mattino",
-          "cerca_url": "https://www.google.com/search?q=Ucraina+attacca+navi+russe+Libia+Bengasi+novembre+2026",
-          "post_x": "Kiev bombarda navi russe a Bengasi e tutti parlano di «escalation». Nessuno parla di cosa ci facessero quelle navi in Libia. Risposta: lo stesso che ci facciamo noi da anni. #Ucraina #Libia",
-          "post_sito": "Le forze ucraine hanno colpito navi militari russe nel porto di Bengasi, portando il conflitto a duemila chilometri dal fronte originale. Il racconto dominante parla di «escalation ucraina» e di rischio per la stabilità mediterranea — ma tace su un dettaglio: la Russia è presente militarmente in Libia da anni, con basi, mercenari Wagner e accordi energetici con la Cirenaica, nel silenzio complice di mezza Europa. Chi ci guadagna dalla destabilizzazione libica? Le compagnie energetiche che lavorano con entrambe le fazioni, i trafficanti di armi che riforniscono tutti i lati e i governi che usano la Libia come valvola di sfogo per i flussi migratori. Il governo italiano, irritato dall'operazione ucraina, dovrebbe spiegare con quali interlocutori libici tratta — e se quell'interlocutore porta anche i gradi russi.",
-          "fatti": [
-            {
-              "testo": "L'Ucraina ha rivendicato un attacco contro navi russe nei pressi di Bengasi, in Libia, secondo quanto riportato da diversi quotidiani italiani il 24 novembre 2026.",
-              "fonte": "Il Mattino / Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/11/24/prime-pagine-quotidiani-oggi-24-novembre"
-            },
-            {
-              "testo": "Il Corriere della Sera riporta l'irritazione del governo italiano per un'operazione giudicata rischiosa per la stabilità della regione mediterranea.",
-              "fonte": "Radio Pavia / Corriere della Sera",
-              "url": "https://www.paviaunotv.it/radio-pavia-breakfast-news-24-novembre-2026/"
-            },
-            {
-              "testo": "Nella notte del 24 novembre un drone russo ha invaso lo spazio aereo polacco, mentre attacchi russi su Zaporizhzhia hanno causato 2 morti e oltre 30 feriti.",
-              "fonte": "Il Gazzettino",
-              "url": "https://www.ilgazzettino.it/esteri/guerra_ucraina_diretta-9909779.html"
-            },
-            {
-              "testo": "Zelensky ha dichiarato che, secondo l'intelligence ucraina, la Russia sta pianificando nuovi attacchi contro Kiev, esortando gli Stati Uniti a fornire sistemi di difesa aerea.",
-              "fonte": "Il Gazzettino",
-              "url": "https://www.ilgazzettino.it/esteri/guerra_ucraina_diretta-9909779.html"
-            }
-          ],
-          "incerto": [
-            "Non è confermata la portata dei danni alle navi russe a Bengasi né la reazione ufficiale libica.",
-            "Non è noto se l'operazione ucraina in Libia sia stata coordinata con alleati NATO o sia stata unilaterale."
-          ],
-          "editoriale": false,
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "De Gennaro: lettere, hard disk e due inchieste. L'Italia scopre cosa custodiva il capo della Polizia",
-          "slug": "de-gennaro-lettere-hard-disk-due-inchieste",
-          "tag": [
-            "de-gennaro",
-            "antimafia",
-            "via-d-amelio",
-            "suicidio"
-          ],
-          "evidenza": true,
-          "fonte": "TGCom24 / Sky TG24 / Giornale di Sicilia",
-          "cerca_url": "https://www.google.com/search?q=De+Gennaro+lettere+hard+disk+inchiesta+DDA+Firenze+novembre+2026",
-          "post_x": "De Gennaro lascia un hard disk sul tavolo — quello che i PM cercavano — come a dire: eccolo, non c'è nulla. Forse. Oppure c'è tutto. Due inchieste aperte, nessuna risposta. L'Italia è sempre stata così. #DeGennaro #ViadAmelio",
-          "post_sito": "Gianni De Gennaro, ex capo della Polizia e figura chiave della storia repubblicana, si è tolto la vita il 21 novembre nella sua tenuta in Maremma, lasciando in bella mostra l'hard disk che i carabinieri del ROS cercavano da settimane, quattro lettere indirizzate ai familiari, al procuratore di Caltanissetta, al custode della tenuta e «a chi vorrà pubblicarla». Nelle lettere, secondo quanto trapelato, ci sarebbe la sua versione sull'inchiesta per depistaggio nella strage di via d'Amelio — e il riferimento a ciò che «nemmeno la mafia aveva ottenuto». Ora si sdoppiano le indagini: la Procura di Grosseto procede per istigazione al suicidio, mentre la DDA di Firenze ha aperto un fascicolo per capire se le lettere contengano elementi sulle stragi. Il meccanismo che si intravede è classico: un uomo viene indagato, le perquisizioni lo stroncano prima di un processo, e il sistema che lo ha prodotto resta in piedi — senza colpevoli visibili, senza mandanti, senza contesto storico. De Gennaro era stato anche presidente di Finmeccanica e Leonardo, non solo poliziotto: i fili che teneva in mano andavano ben oltre via d'Amelio.",
-          "fatti": [
-            {
-              "testo": "Gianni De Gennaro si è tolto la vita il 21 novembre 2026 con un colpo di pistola nella sua tenuta di Querciolaia, a Montiano (Grosseto), con una Ruger 380 legalmente detenuta.",
-              "fonte": "Giornale di Sicilia",
-              "url": "https://gds.it/articoli/cronaca/2026/11/24/de-gennaro-doppia-inchiesta-sulla-morte-trovati-hard-disk-fbe24421-03d4-4656-b5be-4299cc4c2b17/"
-            },
-            {
-              "testo": "Nel casale sono stati trovati due hard disk e quattro lettere: una indirizzata al procuratore di Caltanissetta Salvatore De Luca, una ai familiari, una al custode e una «a chi vorrà pubblicarla».",
-              "fonte": "maremmaoggi.net",
-              "url": "https://www.maremmaoggi.net/morte-de-gennaro-hard-disk-lettere-indagini-grosseto/"
-            },
-            {
-              "testo": "La DDA di Firenze ha aperto un fascicolo senza indagati per verificare se le lettere contengano riferimenti alle stragi di mafia su cui ha indagato negli ultimi anni.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/11/24/gianni-de-gennaro-suicidio-news"
-            },
-            {
-              "testo": "Secondo TGCom24, nelle lettere De Gennaro afferma che l'unico risultato dell'inchiesta era stato «quello che nemmeno la mafia aveva ottenuto».",
-              "fonte": "TGCom24",
-              "url": "https://www.tgcom24.mediaset.it/cronaca/gianni-de-gennaro-hard-disk-lettere-suicidio_119349360-202602k.shtml"
-            },
-            {
-              "testo": "La Procura di Grosseto procede per istigazione al suicidio; gli investigatori avrebbero incontrato difficoltà nell'estrazione dei dati dagli hard disk.",
-              "fonte": "maremmaoggi.net",
-              "url": "https://www.maremmaoggi.net/morte-de-gennaro-hard-disk-lettere-indagini-grosseto/"
-            }
-          ],
-          "incerto": [
-            "Il contenuto esatto delle lettere resta riservato: non è noto cosa De Gennaro abbia scritto specificatamente sull'inchiesta di via d'Amelio.",
-            "Non è ancora noto se i dati degli hard disk siano stati estratti e cosa contengano."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione degli inquirenti",
-              "testo": "La Procura di Grosseto ha aperto un fascicolo per istigazione al suicidio, ipotesi che consente di verificare eventuali responsabilità di terzi nelle ultime settimane di vita di De Gennaro. I carabinieri del ROS avevano eseguito perquisizioni nella sua abitazione il 12 novembre, nell'ambito dell'inchiesta della Procura di Caltanissetta sul presunto depistaggio delle indagini sulla strage di via d'Amelio. La DDA di Firenze ha invece aperto un fascicolo separato, interessata a capire se le lettere contengano elementi utili alle inchieste sulle stragi di mafia. L'autopsia è attesa per stabilire con precisione le circostanze del decesso."
-            },
-            {
-              "etichetta": "La versione della difesa (postuma)",
-              "testo": "Secondo quanto trapelato dai contenuti delle lettere, De Gennaro si proclamava innocente e riteneva le indagini e le perquisizioni a suo carico uno strumento di pressione indebita. Nelle lettere avrebbe scritto che ciò che gli era stato fatto era quanto «nemmeno la mafia aveva ottenuto» — una frase che i suoi sostenitori leggono come la denuncia di una persecuzione giudiziaria, e che i critici interpretano come la prova di un sistema corporativo che protegge i propri vertici. L'ex capo della Polizia ha lasciato l'hard disk in bella mostra, con un messaggio scritto che ne spiegava il contenuto, in quello che appare come un gesto deliberato di trasparenza postuma."
-            },
-            {
-              "etichetta": "Il nodo storico: via d'Amelio e i depistaggi",
-              "testo": "La strage di via d'Amelio del 1992, in cui fu ucciso il giudice Paolo Borsellino con la sua scorta, è al centro da decenni di inchieste sui presunti depistaggi che avrebbero inquinato le indagini originarie. La Procura di Caltanissetta indaga da anni su funzionari dello Stato che avrebbero contribuito a quelle deviazioni. De Gennaro era indagato in questo contesto. La vicenda si inserisce in una storia italiana di confini sfumati tra istituzioni dello Stato, criminalità organizzata e servizi segreti, che ha attraversato tutta la storia repubblicana e su cui ancora pesano zone d'ombra."
-            },
-            {
-              "etichetta": "Il profilo istituzionale: oltre la Polizia",
-              "testo": "De Gennaro non era solo l'ex capo della Polizia: ha ricoperto ruoli di vertice in Finmeccanica (oggi Leonardo), la principale azienda italiana della difesa, e ha avuto incarichi di consulente per la sicurezza presso la Presidenza del Consiglio. La sua figura era dunque al crocevia tra sicurezza interna, industria della difesa e intelligence. Questa dimensione del suo profilo è rimasta largamente sullo sfondo nel racconto mediatico prevalente, che si è concentrato quasi esclusivamente sul filone giudiziario mafioso."
-            }
-          ],
-          "implicazioni": "L'apertura di due inchieste parallele — una ordinaria a Grosseto e una della DDA a Firenze — potrebbe riaprire filoni investigativi sulla strage di via d'Amelio e sui presunti depistaggi. Il contenuto degli hard disk e delle lettere, se reso pubblico, potrebbe avere conseguenze su procedimenti giudiziari in corso e sul dibattito politico sulle riforme della giustizia. La vicenda alimenta già tensioni tra chi chiede chiarezza sulla storia dei depistaggi e chi denuncia un uso politico della magistratura nei confronti delle istituzioni di sicurezza.",
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "OPAS Intesa-MPS: parte la sfida da 34,5 miliardi per il controllo del Monte",
-          "slug": "opas-intesa-mps-adesioni-34-miliardi",
-          "tag": [
-            "mps",
-            "intesa-sanpaolo",
-            "banche",
-            "finanza"
-          ],
-          "evidenza": false,
-          "fonte": "AGI / Milano Finanza",
-          "cerca_url": "https://www.google.com/search?q=OPAS+Intesa+Sanpaolo+MPS+adesioni+24+novembre+2026",
-          "post_x": "Oggi parte l'OPAS di Intesa su MPS da 34,5 miliardi. La banca più antica del mondo — 554 anni — passa sotto Ca' de Sass. Il MEF aderirà. Lo stesso MEF che l'ha salvata con i soldi pubblici. Cerchio chiuso. #MPS #Intesa",
-          "post_sito": "Dal 24 novembre gli azionisti di Monte dei Paschi di Siena possono aderire all'offerta pubblica di Intesa Sanpaolo: 1,25 euro e 1,664 azioni Intesa per ogni titolo MPS, per un'operazione che vale complessivamente circa 34,5 miliardi di euro. Il cda senese ha giudicato il corrispettivo «congruo», ma con grandi riserve: il premio del 15,3% sarebbe inferiore alla media del 30% nelle operazioni bancarie italiane comparabili. La domanda che il racconto finanziario non pone è semplice: chi ha salvato MPS con denaro pubblico per anni — lo Stato italiano, cioè i contribuenti — vedrà qualcosa di quel valore rientrare nelle casse pubbliche? La risposta è no: il MEF aderirà, incassando azioni Intesa, mentre l'integrazione potrebbe portare a quasi 7.000 uscite volontarie. Beneficio taciuto: Intesa acquisisce Mediobanca per via indiretta — MPS ne detiene l'86,35% — e quindi una quota di Generali. Non è un'operazione bancaria: è un riassetto dell'intera finanza italiana.",
-          "fatti": [
-            {
-              "testo": "Il periodo di adesione all'OPAS di Intesa Sanpaolo su MPS è aperto dal 24 novembre 2026 al 22 gennaio 2027; il corrispettivo è di 1,25 euro e 1,664 azioni Intesa per ogni azione MPS.",
-              "fonte": "AGI",
-              "url": "https://www.agi.it/economia/news/2026-11-22/intesa-sanpaolo-mps-opas-40143940/"
-            },
-            {
-              "testo": "Il valore complessivo dell'offerta è di circa 34,5 miliardi di euro; il cda di MPS ha giudicato il corrispettivo congruo ma ha sottolineato che il premio del 15,3% è inferiore alla media del 30% delle operazioni bancarie italiane comparabili.",
-              "fonte": "Canale 3",
-              "url": "https://www.canale3.tv/mps-domani-parte-lopas-di-intesa-rocca-salimbeni-avverte-sui-rischi-giani-rilancia-sulla-fondazione/"
-            },
-            {
-              "testo": "MPS detiene l'86,35% di Mediobanca: se l'OPAS riuscirà, Intesa dovrà lanciare un'OPA obbligatoria anche su Mediobanca, destinata a uscire dalla Borsa.",
-              "fonte": "AGI",
-              "url": "https://www.agi.it/economia/news/2026-11-22/intesa-sanpaolo-mps-opas-40143940/"
-            },
-            {
-              "testo": "Corrado Passera si è dimesso dal cda di MPS prima dell'approvazione dell'offerta.",
-              "fonte": "Forbes Italia",
-              "url": "https://forbes.it/2026/11/23/mps-opas-intesa-sanpaolo-corrado-passera-cda/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto se il MEF aderirà ufficialmente e in quale percentuale del capitale pubblico detenuto.",
-            "L'esito dell'OPA obbligatoria su Mediobanca e le sue conseguenze sulla quota Generali sono ancora da definire."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Mondiale di scacchi 2026: a Ginevra inizia il match più giovane della storia, Gukesh sfida Sindarov",
-          "slug": "mondiale-scacchi-2026-gukesh-sindarov-ginevra",
-          "tag": [
-            "scacchi",
-            "mondiale",
-            "gukesh",
-            "sindarov"
-          ],
-          "evidenza": false,
-          "fonte": "OA Sport / AGI",
-          "cerca_url": "https://www.google.com/search?q=Mondiale+scacchi+2026+Gukesh+Sindarov+Ginevra+prima+partita",
-          "post_x": "A Ginevra oggi inizia il Mondiale di scacchi più giovane della storia: Gukesh (India) contro Sindarov (Uzbekistan), entrambi 20 anni. 14 partite, 2,5 milioni di dollari in palio, nessuna diretta TV. Il calcio può stare tranquillo. #Scacchi #FIDE",
-          "post_sito": "Oggi pomeriggio a Ginevra, nella storica biblioteca Bodmer, si è giocata la prima partita del Campionato del Mondo di scacchi 2026 tra il campione in carica Gukesh Dommaraju (India, 20 anni) e lo sfidante Javokhir Sindarov (Uzbekistan, 20 anni) — il match iridato più giovane nella storia del titolo, che risale ufficialmente al 1886. In palio ci sono 2,5 milioni di dollari e un titolo che il match per la sua giovinezza rende già storico. Il bastian contrario lo nota: mentre il calcio occupa ogni canale satellitare con contratti miliardari, uno dei più grandi eventi sportivi intellettuali al mondo non ha diretta televisiva — si segue solo in streaming su YouTube e sui canali FIDE, gratis ma invisibile al grande pubblico. Sindarov arriva da favorito: ha vinto il Torneo dei Candidati 2026 con il punteggio record di 10/14, imbattuto. Gukesh, reduce da un 2026 irregolare, difende il titolo da posizione di underdog.",
-          "fatti": [
-            {
-              "testo": "La prima partita del Campionato del Mondo di scacchi 2026 tra Gukesh Dommaraju e Javokhir Sindarov si è disputata il 24 novembre 2026 a Ginevra, con inizio alle ore 15:00 italiane.",
-              "fonte": "OA Sport",
-              "url": "https://www.oasport.it/2026/11/live-gukesh-sindarov-mondiale-scacchi-2026-in-diretta-inizia-la-lunga-caccia-al-trono/"
-            },
-            {
-              "testo": "Il match è composto da 14 partite a cadenza classica più eventuali spareggi; il montepremi è di 2,5 milioni di dollari; non è prevista alcuna diretta televisiva.",
-              "fonte": "OA Sport",
-              "url": "https://www.oasport.it/2026/11/dove-vedere-in-tv-gukesh-sindarov-mondiale-scacchi-2026-programma-orari-streaming/"
-            },
-            {
-              "testo": "Sindarov ha vinto il Torneo dei Candidati 2026 con 10 punti su 14, il punteggio più alto mai registrato nel formato attuale a doppio girone.",
-              "fonte": "Wikipedia / Javokhir Sindarov",
-              "url": "https://en.wikipedia.org/wiki/Javokhir_Sindarov"
-            },
-            {
-              "testo": "Il match si tiene nella biblioteca Bodmer di Ginevra; è il primo Mondiale di scacchi nella Confederazione svizzera dal 2004 (Brissago, Kramnik-Leko).",
-              "fonte": "sport24h.it",
-              "url": "https://www.sport24h.it/mondiale-scacchi-gukesh-vs-sindarov-largo-ai-giovani-nel-segno-di-carlsen/"
-            }
-          ],
-          "incerto": [
-            "L'esito della prima partita non è noto al momento della pubblicazione."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Sinner si opera al ginocchio in Finlandia: stop di 3-4 mesi, Australian Open a rischio",
-          "slug": "sinner-operazione-ginocchio-finlandia-stop",
-          "tag": [
-            "sinner",
-            "tennis",
-            "infortunio",
-            "australian-open"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Sky Sport / Euronews",
-          "cerca_url": "https://www.google.com/search?q=Sinner+operazione+ginocchio+Finlandia+Lempainen+24+novembre+2026",
-          "post_x": "Sinner si opera oggi a Turku da Lempainen per la bandelletta ileotibiale. Stop stimato 3-4 mesi, Australian Open saltati. La vera notizia: il numero 1 al mondo aveva giocato per mesi con questo problema. Nessuno l'ha fermato prima. #Sinner #Tennis",
-          "post_sito": "Jannik Sinner è atterrato a Turku, in Finlandia, per sottoporsi oggi a un intervento chirurgico al ginocchio destro da parte del professor Lasse Lempainen, specialista internazionale nelle lesioni muscolo-tendinee. La patologia — sindrome della bandelletta ileotibiale — lo affligge dalla scorsa estate: il recupero conservativo non ha funzionato e si è scelto il bisturi. I tempi stimati sono di 3-4 mesi, con rientro in campo per la stagione sulla terra rossa e nessuna partecipazione agli Australian Open di gennaio. La domanda che nessuno fa ad alta voce è questa: il numero 1 al mondo ha continuato a giocare — e a vincere — per mesi con un infortunio che richiedeva l'intervento. Chi ha deciso di non operarlo prima? Il sistema-tennis, che vale miliardi tra tornei, diritti TV e sponsor, non si ferma mai volentieri per un atleta dolorante — nemmeno quando è il migliore al mondo.",
-          "fatti": [
-            {
-              "testo": "Jannik Sinner si è operato al ginocchio destro il 24 novembre 2026 a Turku, in Finlandia, dal professor Lasse Lempainen.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/sport/2026/11/23/sinner-ginocchio-operazione"
-            },
-            {
-              "testo": "La patologia è una tendinopatia esterna al ginocchio destro, nota come sindrome della bandelletta ileotibiale; i tempi di recupero stimati sono di 3-4 mesi.",
-              "fonte": "Euronews",
-              "url": "https://it.euronews.com/2026/11/23/sinner-si-opera-al-ginocchio-in-finlandia-stara-fermo-alcuni-mesi-forse-giochera-la-stagio"
-            },
-            {
-              "testo": "Secondo ANSA, Sinner ha raggiunto Turku con un volo privato partito da Bolzano.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/sport/2026/11/23/sinner-vola-in-finlandia-per-loperazione-al-ginocchio_1b338822-6ab2-4899-8735-1a254f285307.html"
-            },
-            {
-              "testo": "Lo stop comporterà quasi certamente la rinuncia agli Australian Open di gennaio 2027; il rientro è atteso per la stagione sulla terra rossa.",
-              "fonte": "Il Fatto Quotidiano",
-              "url": "https://www.ilfattoquotidiano.it/2026/11/23/sinner-operazione-chirurgica-ginocchio-finlandia-tempi-recupero-news-oggi/8581035/"
-            }
-          ],
-          "incerto": [
-            "I tempi esatti di recupero dipenderanno dal tipo di intervento e dalla risposta alla riabilitazione: lo stop di 3-4 mesi è una stima.",
-            "Non è confermata la partecipazione agli Internazionali di Roma come primo torneo dopo il rientro."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "BepiColombo in orbita attorno a Mercurio dopo 8 anni: missione ESA-JAXA riscrive la storia",
-          "slug": "bepicolombo-orbita-mercurio-esa-jaxa",
-          "tag": [
-            "bepicolombo",
-            "mercurio",
-            "spazio",
-            "esa"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / AstroSpace.it",
-          "cerca_url": "https://www.google.com/search?q=BepiColombo+orbita+Mercurio+novembre+2026",
-          "post_x": "BepiColombo è entrata in orbita attorno a Mercurio dopo 8 anni e 10,2 miliardi di km. Missione ESA-JAXA, budget ~1,65 miliardi di euro. Seconda sonda nella storia ad orbitare Mercurio. Prima che qualcuno dica che «i soldi servivano ad altro». #BepiColombo #Spazio",
-          "post_sito": "Il 21 novembre 2026 la sonda BepiColombo — missione congiunta ESA e JAXA, che porta il nome del matematico italiano Giuseppe Colombo — è entrata in orbita attorno a Mercurio dopo quasi otto anni di viaggio e 10,2 miliardi di chilometri percorsi. La manovra di frenata di 37 minuti è riuscita nonostante un'anomalia tecnica ai propulsori, che ha modificato leggermente i parametri orbitali: il periodo di rivoluzione è ora di circa 75 ore anziché le 58 previste, ma la sonda è stabile. La scienza vera inizierà nella primavera 2027, dopo la separazione dei due moduli a dicembre. BepiColombo è solo la seconda sonda nella storia ad orbitare Mercurio, dopo MESSENGER della NASA (2011-2015). Il coro mediatico ha giustamente celebrato il traguardo: ma vale la pena ricordare che questo tipo di missione — finanziata da enti pubblici europei e giapponesi — è esattamente il contrario del modello «chi ci guadagna»: produce conoscenza condivisa, non brevetti privati. Qualcosa che l'industria dell'AI da 7,5 miliardi per startup potrebbe non saper fare altrettanto bene.",
-          "fatti": [
-            {
-              "testo": "La sonda BepiColombo è entrata in orbita attorno a Mercurio la sera del 21 novembre 2026, quasi otto anni dopo il lancio avvenuto il 20 ottobre 2018 da Kourou.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/11/22/la-sonda-bepicolombo-e-arrivata-nellorbita-di-mercurio_f02289a1-3fd9-4cbe-bd6d-fbc3aace865b.html"
-            },
-            {
-              "testo": "La manovra di frenata è durata 37 minuti; un'anomalia tecnica ha modificato il periodo orbitale a circa 75 ore anziché le 58 previste, ma la sonda è stabile.",
-              "fonte": "La ConoScienza",
-              "url": "https://www.laconoscienza.it/bepicolombo-inserimento-in-orbita-con-imprevisto/"
-            },
-            {
-              "testo": "La separazione dei due moduli MPO (ESA) e Mio (JAXA) è prevista tra il 9 e il 10 dicembre 2026; le attività scientifiche inizieranno nella primavera 2027.",
-              "fonte": "aerospacecue.it",
-              "url": "https://www.aerospacecue.it/2026/11/22/bepicolombo-e-in-orbita-attorno-a-mercurio-dopo-otto-anni-di-viaggio/"
-            },
-            {
-              "testo": "BepiColombo è la seconda sonda nella storia a orbitare Mercurio, dopo MESSENGER della NASA rimasta in orbita dal 2011 al 2015.",
-              "fonte": "futuroprossimo.it",
-              "url": "https://www.futuroprossimo.it/2026/11/bepicolombo-entra-in-orbita-su-mercurio-dopo-8-anni-seconda-di-sempre/"
-            }
-          ],
-          "incerto": [
-            "I parametri precisi dell'orbita di cattura non erano ancora stati pubblicati dall'ESA al momento dei primi resoconti."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Amazon compra Decart AI per 7,5 miliardi: la guerra dei chip passa dall'hardware al software",
-          "slug": "amazon-acquisisce-decart-ai-75-miliardi",
-          "tag": [
-            "amazon",
-            "decart",
-            "intelligenza-artificiale",
-            "chip"
-          ],
-          "evidenza": false,
-          "fonte": "Bloomberg / TechCrunch / UPI",
-          "cerca_url": "https://www.google.com/search?q=Amazon+acquisisce+Decart+AI+7.5+miliardi+novembre+2026",
-          "post_x": "Amazon paga 7,5 miliardi per Decart, startup israeliana di 3 anni. Obiettivo: far girare l'AI sui chip Trainium invece che su quelli Nvidia. Nel frattempo Nvidia è tornata al +30% con il CEO salvato da Trump. Tutto torna. #Amazon #Nvidia #AI",
-          "post_sito": "Amazon ha annunciato l'acquisizione della tecnologia della startup israeliana Decart AI per circa 7,5 miliardi di dollari — una delle più grandi exit nella storia dell'high-tech israeliano, per una società fondata nel 2023. Decart ha sviluppato il «Decart Optimization Stack», un software che permette ai modelli di intelligenza artificiale di girare efficientemente su hardware diversi: Nvidia, Amazon Trainium e Google TPU. Amazon non compra i modelli AI di Decart, ma la tecnologia e il team — perché l'obiettivo è usare Decart per spingere i propri chip Trainium come alternativa commerciale ai GPU Nvidia, che finora restano il gold standard del settore. Il meccanismo è trasparente: mandante invisibile è il duopolio computazionale Nvidia-cloud che detta i costi dell'AI globale. Amazon vuole rompere la dipendenza dai chip del competitor appena reintegrato da Trump, e per farlo paga 7,5 miliardi per una startup senza ricavi pubblici. Anthropic aveva offerto 6 miliardi e si era ritirata. Chi ci guadagna oltre ad Amazon? I fondatori israeliani — e il piccolo ecosistema di venture capital che aveva investito nella startup a valutazione molto più bassa.",
-          "fatti": [
-            {
-              "testo": "Amazon ha annunciato il 23 novembre 2026 l'acquisizione della tecnologia di Decart AI per circa 7,5 miliardi di dollari, secondo Bloomberg, TechCrunch e UPI.",
-              "fonte": "UPI",
-              "url": "https://www.upi.com/Top_News/US/2026/11/23/amazon-acquires-decart-ai/8741795463074/"
-            },
-            {
-              "testo": "Decart è una startup israeliana fondata nel 2023 da Dean Leitersdorf, Orian Leitersdorf e Moshe Shalev; Amazon non acquista i modelli AI ma la tecnologia Decart Optimization Stack e il team.",
-              "fonte": "TechCrunch",
-              "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/"
-            },
-            {
-              "testo": "L'acquisizione serve ad Amazon per preparare la vendita commerciale dei propri chip Trainium come concorrenti ai GPU Nvidia; Decart aveva raccolto 300 milioni di dollari in un round da maggio 2026 a valutazione di 4 miliardi.",
-              "fonte": "JNS",
-              "url": "https://www.jns.org/news/israel-news/amazon-announces-acquisition-of-israeli-ai-startup-decart-for-7-5-billion"
-            },
-            {
-              "testo": "Anthropic aveva condotto trattative per l'acquisizione di Decart a circa 6 miliardi di dollari, ritirandosi a settembre 2026.",
-              "fonte": "PYMNTS",
-              "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-nears-7-5-billion-purchase-of-ai-startup-decart/"
-            }
-          ],
-          "incerto": [
-            "Amazon non ha dichiarato il prezzo ufficiale: i 7,5 miliardi sono cifra riportata da Bloomberg, Financial Times e altri, non confermata dalla società.",
-            "Non è noto cosa accadrà ai modelli AI di Decart e ai clienti esistenti della startup, tra cui eBay."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "CNR: uno studente su quattro trascorre oltre 4 ore al giorno sui social, 208mila «a rischio»",
-          "slug": "cnr-adolescenti-social-media-4-ore-rischio",
-          "tag": [
-            "social-media",
-            "adolescenti",
-            "cnr",
-            "salute-mentale"
-          ],
-          "evidenza": false,
-          "fonte": "CNR-IFC / Blitz Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=CNR+ESPAD+2026+adolescenti+social+media+ore+rischio",
-          "post_x": "CNR: il 27,4% degli studenti tra 15 e 19 anni passa più di 4 ore al giorno sui social anche nei giorni di scuola. L'11,5% supera le 6 ore. 208mila «a rischio». Le piattaforme: «Stiamo lavorando sulla sicurezza». Da 20 anni. #Adolescenti #SocialMedia",
-          "post_sito": "Lo studio ESPAD®Italia 2026 del CNR-IFC, condotto su oltre 19.000 studenti delle scuole superiori, fotografa un'Italia in cui il 27,4% dei ragazzi tra 15 e 19 anni — circa 679.000 persone — trascorre più di quattro ore al giorno sui social network durante una normale giornata scolastica, e l'11,5% supera le sei ore. Circa 208.000 adolescenti presentano già caratteristiche di utilizzo «a rischio», con un'incidenza quasi doppia nelle ragazze rispetto ai ragazzi. Il dibattito pubblico si concentra sul «vietare i cellulari a scuola» — soluzione che fa sentire i politici proattivi a costo zero — mentre nessuno nomina le aziende tecnologiche che progettano deliberatamente sistemi di engagement infinito, né le loro revenue pubblicitarie proporzionali al tempo trascorso da minori sulle piattaforme. Il bersaglio è sempre il telefono, mai chi lo ha costruito per essere irresistibile. Beneficio taciuto: Meta, TikTok e compagnia dichiarano ogni anno di lavorare sulla «sicurezza per i minori». Intanto i dati del CNR mostrano che dal 2014 al 2026 l'uso problematico è cresciuto dal 5,4% all'8,4%.",
-          "fatti": [
-            {
-              "testo": "Lo studio ESPAD®Italia 2026 del CNR-IFC, condotto su 19.065 studenti tra i 15 e i 19 anni, rileva che il 27,4% (circa 679.000 ragazzi) trascorre oltre 4 ore al giorno sui social in un normale giorno di scuola.",
-              "fonte": "Blitz Quotidiano",
-              "url": "https://www.blitzquotidiano.it/cronaca/social-oltre-200mila-adolescenti-a-rischio-uno-su-quattro-passa-online-piu-di-4-ore-al-giorno-3811310/"
-            },
-            {
-              "testo": "L'11,5% degli studenti supera le sei ore al giorno sui social; circa 208.000 adolescenti presentano un utilizzo a rischio, con incidenza quasi doppia tra le ragazze (10,9%) rispetto ai ragazzi (5,6%).",
-              "fonte": "Digitalvoice",
-              "url": "https://www.digitalvoice.it/social-media-un-adolescente-su-quattro-online-per-oltre-4-ore-al-giorno-uso-a-rischio-per-208mila-studenti-soprattutto-ragazze/"
-            },
-            {
-              "testo": "L'uso problematico dei social è cresciuto dal 5,4% del 2014 all'8,4% del 2026; il fenomeno riguarda soprattutto le ragazze e i più giovani.",
-              "fonte": "donnainaffari.it",
-              "url": "https://www.donnainaffari.it/2026/11/social-a-scuola-uso-dei-social-tra-gli-adolescenti/"
-            }
-          ],
-          "incerto": [
-            "I dati pubblicati sono anticipazioni preliminari dello studio ESPAD®Italia 2026: il rapporto completo non è ancora stato diffuso."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "«Se domani non torno»: il film su Giulia Cecchettin ancora in sala tre settimane dopo l'uscita",
-          "slug": "se-domani-non-torno-film-cecchettin-cinema",
-          "tag": [
-            "cinema",
-            "cecchettin",
-            "femminicidio",
-            "cultura"
-          ],
-          "evidenza": false,
-          "fonte": "Sky TG24 / Notorious Pictures",
-          "cerca_url": "https://www.google.com/search?q=Se+domani+non+torno+film+Cecchettin+cinema+novembre+2026",
-          "post_x": "«Se domani non torno», film su Giulia Cecchettin, è ancora in sala a tre settimane dall'uscita. Prodotto da Notorious Pictures con Mediaset e Sky. Il dolore di una famiglia trasformato in prodotto culturale — e questa volta con la benedizione della famiglia stessa. Questione aperta. #Cinema #Cecchettin",
-          "post_sito": "«Se domani non torno», diretto da Paola Randi e interpretato da Filippo Timi nei panni di Gino Cecchettin, è uscito il 5 novembre 2026 e continua a girare nelle sale italiane, presentato anche al Festival della Pace di Brescia in questa settimana. Il film è ispirato al libro «Cara Giulia» scritto dal padre di Giulia Cecchettin, ed è prodotto da Notorious Pictures in collaborazione con Mediaset e Sky Cinema — con il coinvolgimento esplicito della Fondazione Giulia Cecchettin. La domanda che il coro celebrativo non si pone è quella del meccanismo economico e culturale che trasforma una tragedia privata — il femminicidio di una giovane donna nel 2023 — in un prodotto cinematografico distribuito da una major con partner televisivi. Il film sceglie di non mostrare l'assassino, di non inscenare la violenza: una scelta etica precisa. Ma chi possiede la narrazione di una vittima? E chi — tra case di produzione, piattaforme e distributori — ci guadagna dalla sacrosanta necessità di raccontare? Gino Cecchettin ha scelto consapevolmente: ha scritto il libro e sostenuto il film. È una posizione legittima. Ma il meccanismo industriale che lo circonda merita uno sguardo.",
-          "fatti": [
-            {
-              "testo": "Il film «Se domani non torno» di Paola Randi è uscito nelle sale italiane il 5 novembre 2026, distribuito da Notorious Pictures.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/spettacolo/cinema/2026/11/03/se-domani-non-torno-film-giulia-cecchettin"
-            },
-            {
-              "testo": "Il film è ispirato al libro «Cara Giulia» di Gino Cecchettin e Marco Franzoso; è prodotto da Notorious Pictures in collaborazione con Mediaset, Sky Cinema e la Fondazione Giulia Cecchettin.",
-              "fonte": "Sorrisi e Canzoni TV",
-              "url": "https://www.sorrisi.com/cinema/film-in-uscita/se-domani-non-torno-giulia-cecchettin/"
-            },
-            {
-              "testo": "Il film è stato presentato in anteprima il 23 ottobre 2026 alla Festa del Cinema di Roma, nella sezione Alice nella Città.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/spettacolo/cinema/2026/11/03/se-domani-non-torno-film-giulia-cecchettin"
-            },
-            {
-              "testo": "Il film è ancora in programmazione nelle sale italiane a fine novembre 2026, come risulta dalla programmazione al Festival della Pace di Brescia del 24 novembre.",
-              "fonte": "QuiBrescia",
-              "url": "https://www.quibrescia.it/attualita/2026/11/24/festival-della-pace-martedi-quattro-appuntamenti-a-brescia-tra-geopolitica-della-tecnologia-diritti-e-cinema/852138/"
-            }
-          ],
-          "incerto": [
-            "Non sono disponibili dati di incasso o numero di spettatori aggiornati al 24 novembre 2026."
-          ],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 145,
-        "fatti_proposti": 36,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-23T08:27:10.728852+00:00"
+  "ultimo_aggiornamento": "2026-12-24T08:27:20.730442+00:00"
 }
