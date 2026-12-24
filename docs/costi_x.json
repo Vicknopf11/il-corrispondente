@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-24",
+      "slug": "olimpia-milano-ottava-vittoria-eurolega-record-bolmaro-infortunio",
+      "categoria": "Sport",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-24",
       "slug": "manovra-2027-senato-cedolare-secca-negozi-caregiver",
       "categoria": "Economia",
       "evidenza": false,
