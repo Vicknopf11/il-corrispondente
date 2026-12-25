@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-25",
+      "slug": "pietracatella-ricina-berlino-368-campioni-ignoti",
+      "categoria": "Cronaca",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-25",
       "slug": "paolini-swiatek-the-six-incheon-natale-2026",
       "categoria": "Sport",
       "evidenza": false,
