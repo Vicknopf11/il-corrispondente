@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-25",
+      "slug": "meloni-sarajevo-eufor-althea-pace-forza-natale-2026",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-25",
       "slug": "trump-cuba-azione-militare-pechino-risponde",
       "categoria": "Politica Internazionale",
       "evidenza": true,
