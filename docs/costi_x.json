@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-25",
+      "slug": "salute-milani-albanese-raffaele-natale-2026-cinema",
+      "categoria": "Cultura",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-25",
       "slug": "bmj-mode-salute-2026-peptidi-grasso-bovino-risonanze",
       "categoria": "Wellness",
       "evidenza": false,
