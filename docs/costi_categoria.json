@@ -1,6 +1,103 @@
 {
   "generazioni": [
     {
+      "data": "2026-12-25",
+      "modello": "claude-sonnet-4-6",
+      "input_tokens": 579487,
+      "output_tokens": 18201,
+      "web_search_richieste": 27,
+      "cache_scrittura_tokens": 209229,
+      "cache_lettura_tokens": 358932,
+      "stop_reason": "end_turn",
+      "costo_stimato_usd": 1.4693,
+      "costo_dettaglio_usd": {
+        "lettura": 0.9263,
+        "scrittura": 0.273,
+        "ricerche": 0.27
+      },
+      "cambio_usd_per_eur": 1.0695,
+      "cambio_data": "2026-12-24",
+      "richieste": [
+        {
+          "gruppo": "Attualità",
+          "post": 4,
+          "input_tokens": 305511,
+          "cache_lettura_tokens": 200749,
+          "output_tokens": 7906,
+          "web_search_richieste": 13,
+          "stop_reason": "end_turn",
+          "costo_usd": 0.6986
+        },
+        {
+          "gruppo": "Società e scienza",
+          "post": 3,
+          "input_tokens": 171653,
+          "cache_lettura_tokens": 106111,
+          "output_tokens": 5919,
+          "web_search_richieste": 8,
+          "stop_reason": "end_turn",
+          "costo_usd": 0.4437
+        },
+        {
+          "gruppo": "Vita e cultura",
+          "post": 3,
+          "input_tokens": 102323,
+          "cache_lettura_tokens": 52072,
+          "output_tokens": 4376,
+          "web_search_richieste": 6,
+          "stop_reason": "end_turn",
+          "costo_usd": 0.3269
+        }
+      ],
+      "breakdown_per_categoria_stimato": {
+        "Politica Internazionale": {
+          "frazione_stimata": 0.2874,
+          "output_tokens_stimati": 5231,
+          "costo_stimato_usd": 0.4622
+        },
+        "Politica Nazionale": {
+          "frazione_stimata": 0.0744,
+          "output_tokens_stimati": 1354,
+          "costo_stimato_usd": 0.1197
+        },
+        "Economia": {
+          "frazione_stimata": 0.0726,
+          "output_tokens_stimati": 1321,
+          "costo_stimato_usd": 0.1167
+        },
+        "Cronaca": {
+          "frazione_stimata": 0.0962,
+          "output_tokens_stimati": 1751,
+          "costo_stimato_usd": 0.1313
+        },
+        "Scienza": {
+          "frazione_stimata": 0.1064,
+          "output_tokens_stimati": 1936,
+          "costo_stimato_usd": 0.1451
+        },
+        "AI": {
+          "frazione_stimata": 0.1226,
+          "output_tokens_stimati": 2232,
+          "costo_stimato_usd": 0.1673
+        },
+        "Wellness": {
+          "frazione_stimata": 0.0824,
+          "output_tokens_stimati": 1499,
+          "costo_stimato_usd": 0.112
+        },
+        "Cultura": {
+          "frazione_stimata": 0.0788,
+          "output_tokens_stimati": 1435,
+          "costo_stimato_usd": 0.1072
+        },
+        "Sport": {
+          "frazione_stimata": 0.0792,
+          "output_tokens_stimati": 1442,
+          "costo_stimato_usd": 0.1078
+        }
+      }
+    },
+    {
       "data": "2026-12-24",
       "modello": "claude-sonnet-4-6",
       "input_tokens": 730836,
