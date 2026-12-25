@@ -1,22 +1,6 @@
 {
-  "generato": "2026-12-24T18:32:28.115146+00:00",
+  "generato": "2026-12-25T06:32:30.947180+00:00",
   "item": [
-    {
-      "sottocategoria": "Calcio femminile",
-      "tipo": "notizia",
-      "titolo": "Torna album 'Calciatrici', per terzo anno Panini dedica collezione al calcio femminile",
-      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/torna-album-calciatrici-per-terzo-anno-panini-dedica-collezione-al-calcio_faf1876a-8b5c-4fb4-8aba-efd0e2a519eb.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-24"
-    },
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "Scacchi: a Istanbul si celebra il rito dei Mondiali rapid e blitz. Carlsen c’è, il tris d’italiani pure",
-      "link": "https://www.oasport.it/2026/12/scacchi-a-istanbul-si-celebra-il-rito-dei-mondiali-rapid-e-blitz-carlsen-ce-il-tris-ditaliani-pure/",
-      "fonte": "OA Sport — Scacchi",
-      "data_evento": "2026-12-24"
-    },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
@@ -60,10 +44,26 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Salto con gli sci, è il momento della Tournèe dei 4 Trampolini. A chi l’Aquila d’Oro dell’edizione 75?",
-      "link": "https://www.oasport.it/2026/12/salto-con-gli-sci-e-il-momento-della-tournee-dei-4-trampolini-a-chi-laquila-doro-delledizione-75/",
+      "titolo": "Sci alpino, la classifica per nazioni di Coppa del Mondo: l’Italia tallona la coppia di testa",
+      "link": "https://www.oasport.it/2026/12/sci-alpino-la-classifica-per-nazioni-di-coppa-del-mondo-duello-svizzera-austria-italia-terza/",
       "fonte": "OA Sport — Sport invernali",
+      "data_evento": "2026-12-25"
+    },
+    {
+      "sottocategoria": "Calcio femminile",
+      "tipo": "notizia",
+      "titolo": "Torna album 'Calciatrici', per terzo anno Panini dedica collezione al calcio femminile",
+      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/torna-album-calciatrici-per-terzo-anno-panini-dedica-collezione-al-calcio_faf1876a-8b5c-4fb4-8aba-efd0e2a519eb.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-24"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Napoli, scatto Funny Gio: è di nuovo regina delle Royal Mares",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/20-153429616/napoli_scatto_funny_gio_di_nuovo_regina_delle_royal_mares/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-20"
     }
   ]
 }
