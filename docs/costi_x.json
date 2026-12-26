@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-26",
+      "slug": "ciclocross-gavere-2026-casasola-quinta-vittoria",
+      "categoria": "Sport",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-25",
       "slug": "salute-milani-albanese-raffaele-natale-2026-cinema",
       "categoria": "Cultura",
