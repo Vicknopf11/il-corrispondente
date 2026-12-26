@@ -1,6 +1,78 @@
 {
   "generazioni": [
     {
+      "data": "2026-12-26",
+      "modello": "claude-sonnet-4-6",
+      "input_tokens": 427438,
+      "output_tokens": 13911,
+      "web_search_richieste": 19,
+      "cache_scrittura_tokens": 137779,
+      "cache_lettura_tokens": 282801,
+      "stop_reason": "end_turn",
+      "costo_stimato_usd": 1.0208,
+      "costo_dettaglio_usd": {
+        "lettura": 0.6221,
+        "scrittura": 0.2087,
+        "ricerche": 0.19
+      },
+      "cambio_usd_per_eur": 1.0695,
+      "cambio_data": "2026-12-24",
+      "richieste": [
+        {
+          "gruppo": "Società e scienza",
+          "post": 3,
+          "input_tokens": 172933,
+          "cache_lettura_tokens": 105741,
+          "output_tokens": 4864,
+          "web_search_richieste": 9,
+          "stop_reason": "end_turn",
+          "costo_usd": 0.4441
+        },
+        {
+          "gruppo": "Vita e cultura",
+          "post": 3,
+          "input_tokens": 254505,
+          "cache_lettura_tokens": 177060,
+          "output_tokens": 9047,
+          "web_search_richieste": 10,
+          "stop_reason": "end_turn",
+          "costo_usd": 0.5766
+        }
+      ],
+      "breakdown_per_categoria_stimato": {
+        "Cronaca": {
+          "frazione_stimata": 0.106,
+          "output_tokens_stimati": 1474,
+          "costo_stimato_usd": 0.1346
+        },
+        "Scienza": {
+          "frazione_stimata": 0.1215,
+          "output_tokens_stimati": 1690,
+          "costo_stimato_usd": 0.1543
+        },
+        "AI": {
+          "frazione_stimata": 0.1222,
+          "output_tokens_stimati": 1700,
+          "costo_stimato_usd": 0.1552
+        },
+        "Wellness": {
+          "frazione_stimata": 0.2075,
+          "output_tokens_stimati": 2887,
+          "costo_stimato_usd": 0.184
+        },
+        "Cultura": {
+          "frazione_stimata": 0.2209,
+          "output_tokens_stimati": 3073,
+          "costo_stimato_usd": 0.1958
+        },
+        "Sport": {
+          "frazione_stimata": 0.2219,
+          "output_tokens_stimati": 3087,
+          "costo_stimato_usd": 0.1968
+        }
+      }
+    },
+    {
       "data": "2026-12-25",
       "modello": "claude-sonnet-4-6",
       "input_tokens": 579487,
