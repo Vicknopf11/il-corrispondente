@@ -1,53 +1,69 @@
 {
-  "generato": "2026-12-26T06:32:20.335081+00:00",
+  "generato": "2026-12-26T12:32:35.859308+00:00",
   "item": [
     {
-      "sottocategoria": "Combattimento",
+      "sottocategoria": "Equitazione e ippica",
       "tipo": "notizia",
-      "titolo": "Jake Paul, tutto qua? Joshua gli spaccò la mascella, anche Doumbe lo stende. Il futuro nella boxe a rischio",
-      "link": "https://www.gazzetta.it/Sport-Vari/25-12-2026/jack-paul-ko-doumbe-boxe.shtml",
-      "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-12-25"
-    },
-    {
-      "sottocategoria": "Racchette e precisione",
-      "tipo": "notizia",
-      "titolo": "SuperTennis Awards 2026: tra i premiati anche il professor Meneschincheri per il suo Tennis & Friends",
-      "link": "https://www.gazzetta.it/Tennis/25-12-2026/supertennis-awards-2026-tra-i-premiati-anche-meneschincheri-per-il-suo-tennis-friends.shtml",
-      "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-25"
-    },
-    {
-      "sottocategoria": "Acqua",
-      "tipo": "notizia",
-      "titolo": "Giovanni Ficarra: “L’Italia non è da meno alle nazioni di riferimento nel beach rowing”",
-      "link": "https://www.oasport.it/2026/12/giovanni-ficarra-litalia-non-e-da-meno-alle-nazioni-di-riferimento-nel-beach-rowing/",
-      "fonte": "OA Sport — Canottaggio",
-      "data_evento": "2026-12-25"
-    },
-    {
-      "sottocategoria": "Squadra",
-      "tipo": "notizia",
-      "titolo": "LIVE Novara-Milano, A1 volley femminile in DIRETTA: sfida d’alta classifica a Santo Stefano",
-      "link": "https://www.oasport.it/2026/12/live-novara-milano-a1-volley-femminile-in-diretta-sfida-tra-quinta-e-seconda-della-classifica/",
-      "fonte": "OA Sport — Pallavolo",
+      "titolo": "È morto Jonatan Bartoletti, fantino del Palio di Siena: \"Scompiglio\" aveva 45 anni",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/26-153520539/morto_jonatan_bartoletti_fantino_del_palio_di_siena_scompiglio_aveva_45_anni/",
+      "fonte": "Corriere dello Sport — Altri sport",
       "data_evento": "2026-12-26"
     },
     {
-      "sottocategoria": "Atletica",
+      "sottocategoria": "Mente e nicchia",
       "tipo": "notizia",
-      "titolo": "LIVE Ciclocross, Coppa del Mondo Gavere 2026 in DIRETTA: Van der Poel favorito contro Van Aert",
-      "link": "https://www.oasport.it/2026/12/live-ciclocross-coppa-del-mondo-gavere-2026-in-diretta-van-der-poel-vs-van-aert-a-santo-stefano/",
-      "fonte": "OA Sport — Ciclocross",
+      "titolo": "Scacchi: a Istanbul si celebra il rito dei Mondiali rapid e blitz. Carlsen c’è, il tris d’italiani pure",
+      "link": "https://www.oasport.it/2026/12/scacchi-a-istanbul-si-celebra-il-rito-dei-mondiali-rapid-e-blitz-carlsen-ce-il-tris-ditaliani-pure/",
+      "fonte": "OA Sport — Scacchi",
+      "data_evento": "2026-12-24"
+    },
+    {
+      "sottocategoria": "Ginnastica",
+      "tipo": "notizia",
+      "titolo": "Gabriele Targhetta: “Ho trovato ciò che mi mancava. Per emergere serve entrare in una bolla magica”",
+      "link": "https://www.oasport.it/2026/12/gabriele-targhetta-ho-trovato-cio-che-mi-mancava-per-emergere-serve-entrare-in-una-bolla-magica/",
+      "fonte": "OA Sport — Ginnastica",
       "data_evento": "2026-12-26"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Sollevamento pesi, un 2026 da allarme rosso per l’Italia. Risultati deludenti e presenza a Los Angeles 2028 in dubbio",
+      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-un-2026-da-allarme-rosso-per-litalia-risultati-deludenti-e-presenza-a-los-angeles-2028-in-dubbio/",
+      "fonte": "OA Sport — Sollevamento pesi",
+      "data_evento": "2026-12-25"
     },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Sci: le azzurre per l'inedita tappa di Coppa del mondo a Gosau",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/sci-le-azzurre-per-linedita-tappa-di-coppa-del-mondo-a-gosau_7eb0c057-875b-4bad-8f6c-720184d4f293.html",
+      "titolo": "Valanga in Francia alla vigilia di Natale: fratelli judoka salvano la vita a due sciatori",
+      "link": "https://www.gazzetta.it/Sport-Vari/26-12-2026/fratelli-judoka-salvano-sciatori-valanga-francia.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-26"
+    },
+    {
+      "sottocategoria": "Combattimento",
+      "tipo": "notizia",
+      "titolo": "Pugilato: terribile ko per Jake Paul, pugile youtuber steso da Doumbé al sesto round",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/pugilatoterribile-ko-per-jake-paul-pugile-youtuber-steso-da-doumbe-al-sesto-round_7737ade7-0ed5-4c70-b223-4abac473ffbc.html",
       "fonte": "ANSA Sport",
-      "data_evento": "2026-12-25"
+      "data_evento": "2026-12-26"
+    },
+    {
+      "sottocategoria": "Racchette e precisione",
+      "tipo": "notizia",
+      "titolo": "Six Kings Slam, Musetti può vincere? Ecco le quote",
+      "link": "https://www.gazzetta.it/scommesse/pronostici/tennis/26-12-2026/quote-musetti-vincente-six-king-slam-torneo-esibizione-a-ryad-83549.shtml",
+      "fonte": "Gazzetta — Tennis",
+      "data_evento": "2026-12-26"
+    },
+    {
+      "sottocategoria": "Acqua",
+      "tipo": "notizia",
+      "titolo": "Sydney-Hobart, la grande sfida dell'oceano: 628 miglia tra storia, spettacolo e pericoli",
+      "link": "https://www.gazzetta.it/vela/24-12-2026/sydney-hobart-2026-regata-boxing-day-storia-pericoli.shtml",
+      "fonte": "Gazzetta — Vela e Nautica",
+      "data_evento": "2026-12-24"
     }
   ]
 }
