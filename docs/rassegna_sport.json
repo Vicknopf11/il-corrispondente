@@ -1,6 +1,54 @@
 {
-  "generato": "2026-12-26T12:32:35.859308+00:00",
+  "generato": "2026-12-26T18:32:47.701459+00:00",
   "item": [
+    {
+      "sottocategoria": "Invernali",
+      "tipo": "notizia",
+      "titolo": "Valanga in Francia alla vigilia di Natale: fratelli judoka salvano la vita a due sciatori",
+      "link": "https://www.gazzetta.it/Sport-Vari/26-12-2026/fratelli-judoka-salvano-sciatori-valanga-francia.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-26"
+    },
+    {
+      "sottocategoria": "Combattimento",
+      "tipo": "notizia",
+      "titolo": "Trivi sul ring tra una chemioterapia e l'altra: \"I dottori dicono che sono pazzo\"",
+      "link": "https://www.gazzetta.it/fighting/pugilato/26-12-2026/harold-trivino-caicedo-pugile-tumore-chemioterapia.shtml",
+      "fonte": "Gazzetta — Fighting",
+      "data_evento": "2026-12-26"
+    },
+    {
+      "sottocategoria": "Racchette e precisione",
+      "tipo": "notizia",
+      "titolo": "Six Kings Slam: tra rinvii, assenze e cambi all'ultimo, la guida al torneo dei paperoni",
+      "link": "https://www.gazzetta.it/Tennis/atp/slam/26-12-2026/six-kings-slam-rinvii-assenze-e-sostituzioni-ecco-la-guida-al-torneo-di-riad.shtml",
+      "fonte": "Gazzetta — Tennis",
+      "data_evento": "2026-12-26"
+    },
+    {
+      "sottocategoria": "Acqua",
+      "tipo": "notizia",
+      "titolo": "Giovanni Ficarra: “L’Italia non è da meno alle nazioni di riferimento nel beach rowing”",
+      "link": "https://www.oasport.it/2026/12/giovanni-ficarra-litalia-non-e-da-meno-alle-nazioni-di-riferimento-nel-beach-rowing/",
+      "fonte": "OA Sport — Canottaggio",
+      "data_evento": "2026-12-25"
+    },
+    {
+      "sottocategoria": "Squadra",
+      "tipo": "notizia",
+      "titolo": "Il 2026 del rugby italiano nel solco della tradizione: exploit isolati e continuità nel lungo periodo che sembra una chimera",
+      "link": "https://www.oasport.it/2026/12/il-2026-del-rugby-italiano-nel-solco-della-tradizione-exploit-isolati-e-continuita-nel-lungo-periodo-che-sembra-una-chimera/",
+      "fonte": "OA Sport — Rugby",
+      "data_evento": "2026-12-26"
+    },
+    {
+      "sottocategoria": "Atletica",
+      "tipo": "notizia",
+      "titolo": "L''anno fantastico' di Andy Diaz: 'Ora punto al record del mondo'",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/26/lanno-fantastico-di-andy-diaz-ora-punto-al-record-del-mondo_6e57f2c6-35e0-4853-b814-fbc57d436b90.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-26"
+    },
     {
       "sottocategoria": "Equitazione e ippica",
       "tipo": "notizia",
@@ -15,54 +63,6 @@
       "titolo": "Scacchi: a Istanbul si celebra il rito dei Mondiali rapid e blitz. Carlsen c’è, il tris d’italiani pure",
       "link": "https://www.oasport.it/2026/12/scacchi-a-istanbul-si-celebra-il-rito-dei-mondiali-rapid-e-blitz-carlsen-ce-il-tris-ditaliani-pure/",
       "fonte": "OA Sport — Scacchi",
-      "data_evento": "2026-12-24"
-    },
-    {
-      "sottocategoria": "Ginnastica",
-      "tipo": "notizia",
-      "titolo": "Gabriele Targhetta: “Ho trovato ciò che mi mancava. Per emergere serve entrare in una bolla magica”",
-      "link": "https://www.oasport.it/2026/12/gabriele-targhetta-ho-trovato-cio-che-mi-mancava-per-emergere-serve-entrare-in-una-bolla-magica/",
-      "fonte": "OA Sport — Ginnastica",
-      "data_evento": "2026-12-26"
-    },
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Sollevamento pesi, un 2026 da allarme rosso per l’Italia. Risultati deludenti e presenza a Los Angeles 2028 in dubbio",
-      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-un-2026-da-allarme-rosso-per-litalia-risultati-deludenti-e-presenza-a-los-angeles-2028-in-dubbio/",
-      "fonte": "OA Sport — Sollevamento pesi",
-      "data_evento": "2026-12-25"
-    },
-    {
-      "sottocategoria": "Invernali",
-      "tipo": "notizia",
-      "titolo": "Valanga in Francia alla vigilia di Natale: fratelli judoka salvano la vita a due sciatori",
-      "link": "https://www.gazzetta.it/Sport-Vari/26-12-2026/fratelli-judoka-salvano-sciatori-valanga-francia.shtml",
-      "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-12-26"
-    },
-    {
-      "sottocategoria": "Combattimento",
-      "tipo": "notizia",
-      "titolo": "Pugilato: terribile ko per Jake Paul, pugile youtuber steso da Doumbé al sesto round",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/pugilatoterribile-ko-per-jake-paul-pugile-youtuber-steso-da-doumbe-al-sesto-round_7737ade7-0ed5-4c70-b223-4abac473ffbc.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-26"
-    },
-    {
-      "sottocategoria": "Racchette e precisione",
-      "tipo": "notizia",
-      "titolo": "Six Kings Slam, Musetti può vincere? Ecco le quote",
-      "link": "https://www.gazzetta.it/scommesse/pronostici/tennis/26-12-2026/quote-musetti-vincente-six-king-slam-torneo-esibizione-a-ryad-83549.shtml",
-      "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-26"
-    },
-    {
-      "sottocategoria": "Acqua",
-      "tipo": "notizia",
-      "titolo": "Sydney-Hobart, la grande sfida dell'oceano: 628 miglia tra storia, spettacolo e pericoli",
-      "link": "https://www.gazzetta.it/vela/24-12-2026/sydney-hobart-2026-regata-boxing-day-storia-pericoli.shtml",
-      "fonte": "Gazzetta — Vela e Nautica",
       "data_evento": "2026-12-24"
     }
   ]
