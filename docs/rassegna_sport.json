@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-25T18:32:26.238027+00:00",
+  "generato": "2026-12-26T06:32:20.335081+00:00",
   "item": [
     {
       "sottocategoria": "Combattimento",
@@ -20,26 +20,26 @@
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Sydney-Hobart, la grande sfida dell'oceano: 628 miglia tra storia, spettacolo e pericoli",
-      "link": "https://www.gazzetta.it/vela/24-12-2026/sydney-hobart-2026-regata-boxing-day-storia-pericoli.shtml",
-      "fonte": "Gazzetta — Vela e Nautica",
-      "data_evento": "2026-12-24"
+      "titolo": "Giovanni Ficarra: “L’Italia non è da meno alle nazioni di riferimento nel beach rowing”",
+      "link": "https://www.oasport.it/2026/12/giovanni-ficarra-litalia-non-e-da-meno-alle-nazioni-di-riferimento-nel-beach-rowing/",
+      "fonte": "OA Sport — Canottaggio",
+      "data_evento": "2026-12-25"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Perugia torna da regina del mondo: la Superlega riparte a Santo Stefano fra sfide di vertice e derby",
-      "link": "https://www.oasport.it/2026/12/perugia-torna-da-regina-del-mondo-la-superlega-riparte-a-santo-stefano-fra-sfide-di-vertice-e-derby/",
+      "titolo": "LIVE Novara-Milano, A1 volley femminile in DIRETTA: sfida d’alta classifica a Santo Stefano",
+      "link": "https://www.oasport.it/2026/12/live-novara-milano-a1-volley-femminile-in-diretta-sfida-tra-quinta-e-seconda-della-classifica/",
       "fonte": "OA Sport — Pallavolo",
-      "data_evento": "2026-12-25"
+      "data_evento": "2026-12-26"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Atletica: morto a 28 anni il velocista sudafricano Clarence Munyai",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/atletica-morto-a-28-anni-il-velocista-sudafricano-clarence-munyai_31e90d2a-37ce-4542-9d73-784736b4f4a8.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-25"
+      "titolo": "LIVE Ciclocross, Coppa del Mondo Gavere 2026 in DIRETTA: Van der Poel favorito contro Van Aert",
+      "link": "https://www.oasport.it/2026/12/live-ciclocross-coppa-del-mondo-gavere-2026-in-diretta-van-der-poel-vs-van-aert-a-santo-stefano/",
+      "fonte": "OA Sport — Ciclocross",
+      "data_evento": "2026-12-26"
     },
     {
       "sottocategoria": "Invernali",
@@ -48,22 +48,6 @@
       "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/sci-le-azzurre-per-linedita-tappa-di-coppa-del-mondo-a-gosau_7eb0c057-875b-4bad-8f6c-720184d4f293.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-25"
-    },
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "Scacchi: a Istanbul si celebra il rito dei Mondiali rapid e blitz. Carlsen c’è, il tris d’italiani pure",
-      "link": "https://www.oasport.it/2026/12/scacchi-a-istanbul-si-celebra-il-rito-dei-mondiali-rapid-e-blitz-carlsen-ce-il-tris-ditaliani-pure/",
-      "fonte": "OA Sport — Scacchi",
-      "data_evento": "2026-12-24"
-    },
-    {
-      "sottocategoria": "Ginnastica",
-      "tipo": "notizia",
-      "titolo": "Matteo Morandi: “All’Italia oggi manca un po’ di preparazione fisica per gli anelli”",
-      "link": "https://www.oasport.it/2026/12/matteo-morandi-allitalia-oggi-manca-un-po-di-preparazione-fisica-per-gli-anelli/",
-      "fonte": "OA Sport — Ginnastica",
-      "data_evento": "2026-12-24"
     }
   ]
 }
