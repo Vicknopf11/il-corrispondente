@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-26",
+      "slug": "new-york-legge-data-center-ai-rinnovabili-moratoria-hochul",
+      "categoria": "AI",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-26",
       "slug": "tumore-seno-neonod2-humanitas-linfonodi-micrometastasi",
       "categoria": "Scienza",
       "evidenza": false,
