@@ -1,69 +1,61 @@
 {
-  "generato": "2026-12-27T12:32:28.585634+00:00",
+  "generato": "2026-12-27T18:32:56.898245+00:00",
   "item": [
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "Ai Mondiali rapid di scacchi guida Sarana. Moroni in spolvero, impresa Lodici su Aronian prima del calo",
-      "link": "https://www.oasport.it/2026/12/ai-mondiali-rapid-di-scacchi-guida-sarana-moroni-in-spolvero-impresa-lodici-su-aronian-prima-del-calo/",
-      "fonte": "OA Sport — Scacchi",
-      "data_evento": "2026-12-26"
-    },
-    {
-      "sottocategoria": "Ginnastica",
-      "tipo": "notizia",
-      "titolo": "Gabriele Targhetta: “Ho trovato ciò che mi mancava. Per emergere serve entrare in una bolla magica”",
-      "link": "https://www.oasport.it/2026/12/gabriele-targhetta-ho-trovato-cio-che-mi-mancava-per-emergere-serve-entrare-in-una-bolla-magica/",
-      "fonte": "OA Sport — Ginnastica",
-      "data_evento": "2026-12-26"
-    },
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Sollevamento pesi, un 2026 da allarme rosso per l’Italia. Risultati deludenti e presenza a Los Angeles 2028 in dubbio",
-      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-un-2026-da-allarme-rosso-per-litalia-risultati-deludenti-e-presenza-a-los-angeles-2028-in-dubbio/",
-      "fonte": "OA Sport — Sollevamento pesi",
-      "data_evento": "2026-12-25"
-    },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Valanga in Francia alla vigilia di Natale: fratelli judoka salvano la vita a due sciatori",
-      "link": "https://www.gazzetta.it/Sport-Vari/26-12-2026/fratelli-judoka-salvano-sciatori-valanga-francia.shtml",
-      "fonte": "Gazzetta — Sport Vari",
-      "data_evento": "2026-12-26"
+      "titolo": "Marta Bassino: “Gosau sembra piatta e da spingere, proverò a tenere giù i piedi”",
+      "link": "https://www.oasport.it/2026/12/marta-bassino-gosau-sembra-piatta-e-da-spingere-provero-a-tenere-giu-i-piedi/",
+      "fonte": "OA Sport — Sport invernali",
+      "data_evento": "2026-12-27"
     },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Trivi sul ring tra una chemioterapia e l'altra: \"I dottori dicono che sono pazzo\"",
-      "link": "https://www.gazzetta.it/fighting/pugilato/26-12-2026/harold-trivino-caicedo-pugile-tumore-chemioterapia.shtml",
-      "fonte": "Gazzetta — Fighting",
-      "data_evento": "2026-12-26"
+      "titolo": "Scherma, un 2026 al vertice mondiale per l’Italia. Ma preoccupa la sciabola in chiave olimpica",
+      "link": "https://www.oasport.it/2026/12/scherma-un-2026-al-vertice-mondiale-per-litalia-ma-preoccupa-la-sciabola-in-chiave-olimpica/",
+      "fonte": "OA Sport — Scherma",
+      "data_evento": "2026-12-27"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Tsitsipas si racconta: \"A casa non c'era da mangiare. Poi il successo e il burnout. Voglio tornare al top\"",
-      "link": "https://www.gazzetta.it/Tennis/27-12-2026/stefanos-tsitsipas-l-infanzia-difficile-il-burnout-e-gli-obiettivi-per-il-2027.shtml",
+      "titolo": "La nuova Camila Giorgi riparte. Panichi: \"Ha una voglia assoluta di tornare ad alti livelli\"",
+      "link": "https://www.gazzetta.it/Tennis/27-12-2026/intervista-panichi-camila-giorgi-vuole-tornare-ad-alti-livelli.shtml",
       "fonte": "Gazzetta — Tennis",
       "data_evento": "2026-12-27"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Sapienza Foiling Team: dall’università alle regate, la sfida degli studenti che progettano barche volanti",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/sapienza-foiling-team/2026/12/23-153498303/sapienza_foiling_team_dalluniversit_alle_regate_la_sfida_degli_studenti_che_progettano_barche_volanti/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-23"
+      "titolo": "Paolo Barelli: “Gli azzurri saranno pronti per Los Angeles 2028. Rinnovamento per Settebello e Setterosa”",
+      "link": "https://www.oasport.it/2026/12/paolo-barelli-gli-azzurri-saranno-pronti-per-los-angeles-2028-rinnovamento-per-settebello-e-setterosa/",
+      "fonte": "OA Sport — Pallanuoto",
+      "data_evento": "2026-12-27"
+    },
+    {
+      "sottocategoria": "Squadra",
+      "tipo": "notizia",
+      "titolo": "Coppa Italia femminile, ecco le Final Four: a Torino le sfide Milano-Novara e Conegliano-Scandicci",
+      "link": "https://www.gazzetta.it/Volley/27-12-2026/final-four-coppa-italia-pallavolo-femminile-squadre-protagoniste.shtml",
+      "fonte": "Gazzetta — Volley",
+      "data_evento": "2026-12-27"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "L' \"anno fantastico\" di Andy Diaz, \"ora punto al record del mondo\"",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/26/l-anno-fantastico-di-andy-diaz-ora-punto-al-record-del-mondo_9dfcc370-d8d9-4070-9b2e-d28b3a4dbb3b.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-26"
+      "titolo": "Van Aert trionfa a Namur e torna al successo in Coppa del Mondo di ciclocross",
+      "link": "https://www.gazzetta.it/Ciclismo/27-12-2026/van-aert-trionfa-a-namur-primo-successo-in-coppa-del-mondo.shtml",
+      "fonte": "Gazzetta — Ciclismo",
+      "data_evento": "2026-12-27"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Demuro show in Giappone: storico bis nell’Arima Kinen, suona la trentesima G1 in carriera",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/27-153535788/demuro_show_in_giappone_storico_bis_nellarima_kinen_suona_la_trentesima_g1_in_carriera/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-27"
     }
   ]
 }
