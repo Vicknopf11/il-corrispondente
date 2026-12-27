@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-27",
+      "slug": "hanno-ucciso-uomo-ragno-883-rai2-chiaro-sky",
+      "categoria": "Cultura",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-27",
       "slug": "aifa-rimborsa-elinzanetant-vampate-tumore-seno-bayer",
       "categoria": "Wellness",
       "evidenza": false,
