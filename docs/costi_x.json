@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-27",
+      "slug": "plato-esa-lancio-rinviato-2027-esopianeti",
+      "categoria": "Scienza",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-27",
       "slug": "neonata-concetta-villa-betania-napoli-procura-indagini",
       "categoria": "Cronaca",
       "evidenza": false,
