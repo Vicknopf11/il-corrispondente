@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-27",
+      "slug": "nave-guerra-usa-cuba-pentagono-piani-trump",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-26",
       "slug": "giovanni-allevi-lost-time-symphony-prima-assoluta-roma",
       "categoria": "Cultura",
