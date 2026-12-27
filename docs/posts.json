@@ -1,6 +1,559 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-27",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Nave da guerra USA a 12 km da Cuba: il Pentagono aggiorna i piani, Trump non ha ancora deciso",
+          "slug": "nave-guerra-usa-cuba-pentagono-piani-trump",
+          "tag": [
+            "cuba",
+            "trump",
+            "usa",
+            "caraibi"
+          ],
+          "evidenza": true,
+          "fonte": "ANSA / Il Mattino / focusamerica.it",
+          "cerca_url": "https://www.google.com/search?q=nave+guerra+USA+Cuba+Pentagono+piani+27+dicembre+2026",
+          "post_x": "La USS Hershel «Woody» Williams a 12 km da Cuba con elicotteri a bordo. Il Pentagono aggiorna i piani, 16 aerei-cisterna in Florida, rotte civili deviate per «operazioni speciali». Trump: «Valuteremo nelle prossime settimane». Cuba non ha petrolio, però.",
+          "post_sito": "La vigilia di Natale una nave da guerra americana con soldati ed elicotteri a bordo si è avvistata a 12 chilometri dalle coste cubane — filmata dai passeggeri di una nave da crociera, perché la storia militare del XXI secolo si documenta ormai così. Il Pentagono parla di «esercitazioni», ma nel frattempo ha aggiornato i piani operativi, ha trasferito almeno 16 aerei-cisterna in Florida e ha deviato le rotte del traffico aereo civile attorno a Miami citando «operazioni speciali» — avvisi che non nominano Cuba, ovviamente. Trump ha spiegato al Wall Street Journal che Cuba non ha petrolio: a differenza del Venezuela, non c'è un bottino economico evidente. La domanda che nessuno pone è chi ci guadagna comunque: i contractor della difesa, i fondi che speculano su una crisi nei Caraibi, e soprattutto chi — dentro e fuori l'amministrazione Trump — ha interesse a spostare l'attenzione dal nodo Iran, dai dossier aperti in Medio Oriente e dall'impasse sul fronte ucraino. Steve Bannon ha già avvertito: i sostenitori Maga «hanno visto abbastanza guerre». Il deputato democratico Gregory Meeks ha presentato un disegno di legge per bloccare i finanziamenti a un'eventuale operazione militare che ha definito illegale. Cuba dista 150 chilometri dalla Florida e non ha petrolio — ma ha una posizione geografica che qualcuno potrebbe trovare utile.",
+          "fatti": [
+            {
+              "testo": "La nave da guerra statunitense USS Hershel «Woody» Williams è stata avvistata a 12 chilometri dalla costa cubana il 24 dicembre, con soldati ed elicotteri a bordo.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html"
+            },
+            {
+              "testo": "Secondo fonti citate dall'emittente ABC News, i vertici del Pentagono si sono riuniti la settimana scorsa per aggiornare i piani di una possibile operazione militare contro Cuba.",
+              "fonte": "Il Mattino",
+              "url": "https://www.ilmattino.it/primopiano/esteri/cuba_attacco_usa_piano_trump_ultime_notizie_oggi-9973077.html"
+            },
+            {
+              "testo": "Almeno 16 aerei-cisterna dell'Air Force sono stati trasferiti in Florida tra venerdì e sabato; l'aviazione civile americana ha deviato le rotte dei voli internazionali per Miami citando «operazioni speciali».",
+              "fonte": "focusamerica.it",
+              "url": "https://focusamerica.it/la-rassegna-stampa-di-domenica-27-dicembre-2026/"
+            },
+            {
+              "testo": "Trump ha dichiarato al Wall Street Journal: «Cuba non ha petrolio», rilevando la differenza con il caso Venezuela, e ha aggiunto «Valuteremo se procedere nelle prossime settimane».",
+              "fonte": "Il Mattino",
+              "url": "https://www.ilmattino.it/primopiano/esteri/cuba_attacco_usa_piano_trump_ultime_notizie_oggi-9973077.html"
+            },
+            {
+              "testo": "Il presidente cubano Miguel Díaz-Canel ha dichiarato: «Qualsiasi aggressione militare scatenerebbe un inferno».",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html"
+            }
+          ],
+          "incerto": [
+            "Trump non ha ancora preso una decisione definitiva sull'eventuale intervento militare.",
+            "La data ipotizzata del 3 gennaio per un'eventuale azione non è confermata da fonti ufficiali."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "distrazione utile"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La posizione di Washington",
+              "testo": "L'amministrazione Trump giustifica la presenza militare nei Caraibi come una serie di esercitazioni ordinarie, affidate al Comando Sud (USSOUTHCOM). Trump ha dichiarato che Cuba non dovrebbe possedere armamenti in grado di costituire anche solo una potenziale minaccia per gli Stati Uniti. Il Pentagono non ha confermato né smentito la revisione dei piani operativi, ma due funzionari anonimi citati da ABC News hanno riferito che i vertici militari si sono riuniti a tale scopo. L'ambasciatore USA all'ONU Mike Waltz ha definito «traballante» il regime dell'Avana."
+            },
+            {
+              "etichetta": "Le resistenze interne agli USA",
+              "testo": "Il progetto di un intervento militare incontra opposizione trasversale. Sul fronte democratico, il deputato Gregory Meeks ha presentato un disegno di legge per bloccare i finanziamenti a un'operazione che ha definito illegale, ricordando che il Congresso non ha autorizzato alcuna azione militare contro Cuba. All'interno del movimento Maga, Steve Bannon ha esplicitamente invitato Trump a non aprire un nuovo fronte, affermando che i sostenitori hanno «visto abbastanza guerre». Il segretario di Stato Marco Rubio, figlio di immigrati cubani e in contatto con il regime secondo le stesse parole di Trump, nutre dubbi sull'efficacia di un'operazione senza obiettivi chiari e senza una exit strategy."
+            },
+            {
+              "etichetta": "La risposta di Cuba e il contesto regionale",
+              "testo": "Il presidente cubano Díaz-Canel ha risposto alle mosse statunitensi escludendo qualsiasi resa e promettendo una reazione durissima a un'eventuale aggressione. Cuba ha denunciato una pressione crescente anche sul piano economico: Washington ha già tagliato le forniture di carburante all'isola, e la Repubblica Dominicana ha sequestrato un carico di gasolio diretto a Cuba. Messico e Brasile hanno espresso preoccupazione; Cina e Russia hanno protestato ufficialmente. L'uomo con cui l'amministrazione Trump starebbe cercando un canale di dialogo è Raul Guillermo Rodriguez Castro, nipote di Raul Castro."
+            },
+            {
+              "etichetta": "Il nodo del diritto internazionale",
+              "testo": "Parlamentari di entrambi gli schieramenti al Congresso ricordano che nessuna autorizzazione all'uso della forza contro Cuba è mai stata votata. Un intervento unilaterale senza mandato congressuale riaprirebbe il dibattito sui poteri di guerra del presidente. Cuba dista circa 150 chilometri dalle coste della Florida: la prossimità geografica è da sempre al centro della politica estera statunitense verso l'isola, dalla crisi dei missili del 1962 fino all'apertura diplomatica dell'era Obama, oggi de facto archiviata."
+            }
+          ],
+          "implicazioni": "Se Trump ordinasse un'operazione militare senza preventiva autorizzazione del Congresso, si aprirebbe immediatamente un conflitto costituzionale sul War Powers Act. Un intervento nelle acque cubane potrebbe destabilizzare l'intera regione caraibica, deteriorare ulteriormente i rapporti con Cina e Russia e dividere le opinioni in America Latina. Sul piano interno statunitense, l'eventuale azione militare a ridosso dell'insediamento del nuovo Congresso (3 gennaio) complicherebbe i lavori parlamentari sin dall'inizio della sessione. Se invece Trump non intervenisse, la crisi potrebbe risolversi in un esercizio di pressione senza sbocco, lasciando irrisolti tanto il dossier cubano quanto le tensioni con la fazione del Maga contraria alle avventure militari.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Internazionale",
+          "paese": "Germania",
+          "titolo": "Germania, bilancio 2026: export auto -4%, indice IFO esportazioni crolla da 9,1 a 2,1 punti, deficit al 4,1% del PIL",
+          "slug": "germania-bilancio-2026-export-auto-ifo-esportazioni-deficit",
+          "tag": [
+            "germania",
+            "automotive",
+            "economia-tedesca",
+            "ifo"
+          ],
+          "evidenza": false,
+          "fonte": "Il Sussidiario / Handelsblatt / Ifo Institut",
+          "cerca_url": "https://www.google.com/search?q=Germania+economia+bilancio+2026+automotive+export+IFO+dicembre",
+          "post_x": "La Germania chiude il 2026 con l'indice IFO sulle esportazioni crollato da 9,1 a 2,1 punti in un mese. Auto: -4% produzione, -4% export, 15% sotto i livelli 2019. Il deficit sale al 4,1% del PIL. La nazione che insegnava il rigore agli altri ora lo finanzia a debito.",
+          "post_sito": "Cala il sipario sul 2026 tedesco, e il conto è presentato dall'istituto IFO con tre indici che fanno riassunto: il clima degli affari è salito di un decimo di punto (da 90,6 a 90,7, una variazione che perfino l'ufficio stampa dell'IFO fatica a definire «miglioramento»); l'indice delle esportazioni è precipitato da 9,1 a 2,1 punti in un solo mese; e le aspettative per il primo semestre 2027 sono diventate più pessimistiche di quelle di novembre. Nel settore che ha tenuto in piedi l'economia tedesca per decenni — l'automotive — la produzione è calata del 4% nei primi nove mesi dell'anno e le esportazioni del 4%, con i livelli di produzione ancora del 15% al di sotto del 2019. Per reggere la barca, Berlino ha portato il deficit pubblico al 4,1% del PIL nel 2026, con proiezione al 4,9% nel 2027 — la stessa nazione che per anni ha preteso il rigore di bilancio dai Paesi del Sud Europa ora lo finanzia serenamente a debito. La domanda che conviene porsi è: chi ci guadagna dal rallentamento tedesco? Le industrie concorrenti — in primo luogo quella automobilistica italiana e francese, già in difficoltà — non sembrano goderne. Chi invece vede alleggerirsi la pressione competitiva sono i produttori di auto elettriche asiatici, che avanzano in tutti i mercati dove la Germania arretra. Il presidente dell'IFO Clemens Füst, intervistato da Handelsblatt, ha parlato di «situazione variegata, senza un denominatore comune». Tradotto dal tedesco istituzionale: non sappiamo bene cosa sta succedendo, ma non è un bel segno.",
+          "fatti": [
+            {
+              "testo": "L'indice IFO sulle esportazioni tedesche è sceso a 2,1 punti a dicembre 2026, rispetto ai 9,1 punti di novembre.",
+              "fonte": "Il Sussidiario",
+              "url": "https://www.ilsussidiario.net/news/dalla-germania-i-guai-di-stellantis-e-francia-rendono-meno-amaro-il-bilancio-2026/3034279/"
+            },
+            {
+              "testo": "L'indice IFO complessivo del clima degli affari in Germania è salito a 90,7 punti a dicembre, da 90,6 di novembre; le aspettative per il primo semestre 2027 sono diventate leggermente più pessimistiche.",
+              "fonte": "Ifo Institut",
+              "url": "https://www.ifo.de/en/media-center/2026-12-17/ifo-business-climate-rises-slightly-december-2026"
+            },
+            {
+              "testo": "Nei primi nove mesi del 2026 in Germania sono state prodotte 3,03 milioni di autovetture, il 4% in meno rispetto allo stesso periodo del 2025; le esportazioni di auto si sono fermate a 2,29 milioni di unità (-4%).",
+              "fonte": "Agenzia Nova / VDA",
+              "url": "https://www.agenzianova.com/news/germania-export-di-auto-in-calo-del-quattro-per-cento-nei-primi-sette-mesi-del-2026/"
+            },
+            {
+              "testo": "L'istituto IFO ha stimato il deficit pubblico tedesco al 4,1% del PIL nel 2026, con proiezione al 4,9% nel 2027, pari a 238 miliardi di euro.",
+              "fonte": "Il Politico Web",
+              "url": "https://www.ilpoliticoweb.it/ifo-germania-stime-crescita-2027/"
+            }
+          ],
+          "incerto": [
+            "Le previsioni IFO indicano una crescita del PIL 2027 all'1,1%, ma altri istituti (IWH Kiel: +0,7%, RWI Essen: +0,8%) sono più pessimisti: la forchetta è ampia."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "nesso_italia": {
+            "testo": "L'Italia è il terzo paese di destinazione dell'export automobilistico tedesco: nei primi sette mesi del 2026 sono stati esportati 147.000 veicoli verso l'Italia (7,4% del totale, per un valore stimato intorno ai 5,4 miliardi di euro), secondo i dati dell'Ufficio federale di statistica tedesco (Destatis).",
+            "fonte": "Agenzia Nova / Destatis",
+            "url": "https://www.agenzianova.com/news/germania-export-di-auto-in-calo-del-quattro-per-cento-nei-primi-sette-mesi-del-2026/"
+          },
+          "editoriale": false,
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Primarie del campo largo: carta dei valori, commissione garanti e soglia firme — tutti i nodi da sciogliere dopo le feste",
+          "slug": "primarie-campo-largo-carta-valori-garanti-nodi",
+          "tag": [
+            "campo-largo",
+            "primarie",
+            "centrosinistra",
+            "schlein-conte"
+          ],
+          "evidenza": false,
+          "fonte": "Il Messaggero / Il Politico Web / ANSA",
+          "cerca_url": "https://www.google.com/search?q=primarie+centrosinistra+campo+largo+carta+valori+garanti+27+dicembre+2026",
+          "post_x": "Campo largo: hanno il programma. Non hanno la data, le regole, i garanti, la carta d'intenti, la soglia per candidarsi (si ipotizzano 20mila firme). Hanno però già due candidati in campagna. L'unica cosa definitivamente condivisa è l'obiettivo di mandare a casa Meloni — che nel frattempo sale nei sondaggi.",
+          "post_sito": "Il campo largo ha un programma. Ha Schlein e Conte già in campagna, Ruffini pronto, Onorato disponibile. Ha la promessa di primarie entro febbraio. Quello che non ha — come documentato oggi da Il Messaggero — è qualsiasi regola concreta: mancano la Carta d'intenti che i candidati devono sottoscrivere, la commissione di garanti super partes, la soglia per candidarsi (in ambienti Pd si ragiona su 20mila firme), le modalità di voto (gazebo, online, doppio turno), e soprattutto un accordo scritto che impegni tutti i candidati a rispettare l'esito del voto. Non è un dettaglio: è l'intera macchina. Sull'Ucraina il programma è volutamente ambiguo — abbastanza da permettere a chi vince di leggerlo come vuole, abbastanza da tenere dentro sia chi manda armi sia chi non le manda — il che spiega perché +Europa minacci di non partecipare. Il vero mandante invisibile di questa storia non è né Schlein né Conte: sono i sondaggi, che assegnano al campo largo unito qualche punto di vantaggio sul centrodestra. L'unità non nasce da una visione condivisa; nasce dall'aritmetica. E l'aritmetica, a differenza dei programmi, non si discute ai tavoli.",
+          "fatti": [
+            {
+              "testo": "Secondo Il Messaggero del 27 dicembre, le condizioni necessarie per avviare le primarie del centrosinistra — Carta d'intenti condivisa e commissione di garanti super partes — non sono ancora state definite.",
+              "fonte": "Il Messaggero",
+              "url": "https://www.ilmessaggero.it/politica/primarie_centrosinistra_problemi_carta_dei_valori_garanti_conte_schlein-9972029.html"
+            },
+            {
+              "testo": "In ambienti parlamentari del Pd si fa strada l'ipotesi di una soglia di 20.000 firme per potersi candidare alle primarie.",
+              "fonte": "Il Politico Web",
+              "url": "https://www.ilpoliticoweb.it/primarie-campo-largo-candidati-schlein-conte/"
+            },
+            {
+              "testo": "Il leader del M5S Giuseppe Conte ha dichiarato il 23 dicembre che il confronto sulle modalità delle primarie partirà dopo le festività natalizie.",
+              "fonte": "ANSA / Giornale di Sicilia",
+              "url": "https://gds.it/articoli/politica/2026/12/23/2222227-f94ff555-a202-47ae-a686-547e35da1e36/"
+            },
+            {
+              "testo": "+Europa ha definito «inaccettabile» la formula programmatica sull'Ucraina e ha annunciato che valuterà se partecipare alle primarie e, dopo il voto, se aderire alla coalizione.",
+              "fonte": "Il Post",
+              "url": "https://www.ilpost.it/2026/12/22/campo-largo-accordo-programma-elezioni-politiche-2027/"
+            }
+          ],
+          "incerto": [
+            "Data precisa delle primarie non ancora fissata: le indiscrezioni indicano il 21 o il 28 febbraio 2027.",
+            "La partecipazione di +Europa alle primarie e alla coalizione resta condizionata all'accordo sulle regole e alla formula sull'Ucraina."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Manovra 2027: oggi la commissione Bilancio del Senato licenzia il testo, domani in Aula, martedì 29 il voto finale da 26 miliardi",
+          "slug": "manovra-2027-commissione-senato-licenzia-testo-voto-29-dicembre",
+          "tag": [
+            "manovra",
+            "senato",
+            "legge-di-bilancio",
+            "2027"
+          ],
+          "evidenza": false,
+          "fonte": "Adnkronos / Il Faro Online / Scuola Informa",
+          "cerca_url": "https://www.google.com/search?q=manovra+2027+senato+commissione+bilancio+27+dicembre+2026+licenzia",
+          "post_x": "Oggi, domenica 27 dicembre, la commissione Bilancio del Senato licenzia la manovra da 26 miliardi. Domani in Aula, martedì 29 il voto finale con fiducia. Tra Natale e Capodanno, con i senatori a turno in videoconferenza e il Parlamento in scadenza: il modo più elegante per varare la legge più importante dell'anno.",
+          "post_sito": "Oggi, domenica 27 dicembre, la commissione Bilancio del Senato si riunisce in seduta plenaria — con orario slittato alle 16 rispetto alle 13 inizialmente previste, perché anche le commissioni parlamentari hanno i loro imprevisti festivi — per licenziare il testo della manovra 2027 da circa 26 miliardi di euro. Domani, lunedì 28, il testo approda in Aula di Palazzo Madama; martedì 29 il voto di fiducia sulla prima sezione e, a seguire, il voto finale. Il calendario è blindato: se il Senato modificasse anche una virgola, il testo tornerebbe alla Camera a ridosso del 31 dicembre, con il rischio di esercizio provvisorio. Così la manovra più importante della legislatura — l'ultima del governo Meloni prima delle elezioni del 2027 — si approva tra Santo Stefano e Capodanno, con la discussione parlamentare compressa in quarantotto ore e l'opposizione che può intervenire in Aula ma non può cambiare nulla. La stessa opposizione che si prepara a governare con primarie senza regole. Nel frattempo il testo contiene, tra l'altro: Quota 64, cedolare al 21% per i negozi, targhe personalizzate, bonus mamme, fondi rimodulati per il Ponte sullo Stretto. Chi ci guadagna è difficile elencarli tutti in 280 caratteri — ma è sicuro che il Parlamento, in questa fase, non è tra loro.",
+          "fatti": [
+            {
+              "testo": "La commissione Bilancio del Senato è convocata oggi, 27 dicembre 2026, per licenziare in seduta plenaria il testo della manovra 2027.",
+              "fonte": "Il Faro Online",
+              "url": "https://www.ilfaroonline.it/2026/12/24/il-calendario-del-senato-per-la-manovra-fiducia-e-voto-finale-in-aula-il-29-dicembre/665138"
+            },
+            {
+              "testo": "La Camera aveva approvato la manovra il 22 dicembre con 210 voti favorevoli e 139 contrari; il testo vale circa 26 miliardi di euro.",
+              "fonte": "Scuola Informa",
+              "url": "https://www.scuolainforma.news/manovra-2027-al-senato-oggi-si-chiude-in-commissione-aula-domani-voto-il-29-dicembre/"
+            },
+            {
+              "testo": "Il voto di fiducia sulla prima sezione e il voto finale sul disegno di legge di bilancio sono previsti per martedì 29 dicembre; le dichiarazioni di voto saranno trasmesse in diretta televisiva dalle 11.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/politica/manovra-2027-senato-calendario-lavori_4368wbfbKDfndxVVUEqNMy"
+            },
+            {
+              "testo": "Se il Senato modificasse il testo, la manovra dovrebbe tornare alla Camera, con il rischio di non rispettare il termine del 31 dicembre ed entrare in esercizio provvisorio.",
+              "fonte": "Notizie.it",
+              "url": "https://www.notizie.it/manovra-rush-finale-al-senato-via-libera-atteso-martedi-29/"
+            }
+          ],
+          "incerto": [
+            "L'orario della plenaria è stato posticipato dalle 13 alle 16: eventuali ulteriori slittamenti potrebbero comprimere ulteriormente i tempi."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Six Kings Slam: Musetti a Riad al posto di Sinner, in palio 6 milioni. Solo su Netflix",
+          "slug": "six-kings-slam-2026-musetti-medvedev-riad-netflix",
+          "tag": [
+            "tennis",
+            "six-kings-slam",
+            "musetti",
+            "netflix"
+          ],
+          "evidenza": false,
+          "fonte": "Sky Sport / OA Sport",
+          "cerca_url": "https://www.google.com/search?q=Six+Kings+Slam+2026+Musetti+Medvedev+Riad+Netflix",
+          "post_x": "Musetti a Riad per 1,5 milioni garantiti (solo di gettone). In chiaro: zero. L'Arabia Saudita compra il tennis, Netflix lo distribuisce, voi guardate con l'abbonamento. Che bello il mecenatismo sportivo. #SixKingsSlam #Musetti",
+          "post_sito": "Oggi a Riad parte la terza edizione del Six Kings Slam: torneo di esibizione saudita con un montepremi totale di 13,5 milioni di dollari, 6 dei quali al vincitore — il premio singolo più alto nella storia del tennis, quasi il doppio di uno Slam. Lorenzo Musetti è stato convocato in extremis dopo la rinuncia di Jannik Sinner (operato al ginocchio destro) e l'infortunio di Alex De Minaur: gettone di partecipazione garantito da 1,5 milioni di dollari, che da solo supera il montepremi di qualsiasi Masters 1000. L'intero torneo è visibile in diretta streaming esclusiva su Netflix, incluso nell'abbonamento, senza copertura televisiva tradizionale: una scelta di distribuzione che riflette il modello con cui l'Arabia Saudita della «Riyadh Season» acquista visibilità globale attraverso le piattaforme, pagando i campioni abbastanza da farli volare a dicembre, quando il calendario ufficiale ATP è fermo. Chi guadagna? L'Arabia Saudita in immagine internazionale, Netflix in abbonamenti, i tennisti in cifre che il circuito ufficiale non potrebbe offrire. Chi ci rimette? La televisione in chiaro — e il tifoso che non ha Netflix.",
+          "fatti": [
+            {
+              "testo": "Il Six Kings Slam 2026 si svolge a Riad dal 27 al 30 dicembre alla ANB Arena; Lorenzo Musetti affronta Daniil Medvedev nel quarto di finale alle 17:30 italiane del 27 dicembre.",
+              "fonte": "Sky Sport",
+              "url": "https://sport.sky.it/tennis/2026/12/27/musetti-medvedev-six-kings-slam-2026-tv-streaming"
+            },
+            {
+              "testo": "Il montepremi totale è di 13,5 milioni di dollari; ogni partecipante riceve un gettone garantito di 1,5 milioni di dollari e il vincitore incassa 6 milioni in totale.",
+              "fonte": "Sky Sport",
+              "url": "https://sport.sky.it/tennis/2026/12/27/six-kings-slam-2026-montepremi"
+            },
+            {
+              "testo": "Jannik Sinner, vincitore delle prime due edizioni, è assente per l'operazione al ginocchio destro del 24 novembre 2026; Musetti lo ha sostituito insieme a Casper Ruud, che ha preso il posto di De Minaur.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/musetti-medvedev-six-kings-slam-2026-ufficiale-lorario-programma-canale-streaming/"
+            },
+            {
+              "testo": "L'intero torneo è visibile in diretta streaming esclusiva su Netflix per gli abbonati, senza copertura televisiva tradizionale.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/su-che-canale-vedere-in-tv-musetti-medvedev-six-kings-slam-2026-orario-programma-streaming/"
+            }
+          ],
+          "incerto": [
+            "Il risultato del quarto di finale Musetti-Medvedev non è ancora noto al momento della pubblicazione."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Neonata Concetta morta a Villa Betania: la Procura di Napoli avvia gli accertamenti e chiede perizia medico-legale",
+          "slug": "neonata-concetta-villa-betania-napoli-procura-indagini",
+          "tag": [
+            "sanità",
+            "malpractice",
+            "napoli",
+            "neonatologia"
+          ],
+          "evidenza": false,
+          "fonte": "Sky TG24, Fanpage, Cronache della Campania",
+          "cerca_url": "https://www.google.com/search?q=neonata+Concetta+Villa+Betania+Napoli+procura+indagini+27+dicembre+2026",
+          "post_x": "Napoli, neonata morta a 12 giorni: la Procura apre gli accertamenti e chiede perizia medico-legale. I genitori denunciano l'uso della ventosa. L'ospedale: «Fatto tutto il possibile». Chi stabilirà la verità è ancora tutto da vedere. #VillaBetania",
+          "post_sito": "La piccola Concetta è morta il 24 dicembre all'ospedale Evangelico Villa Betania di Ponticelli, dopo undici giorni in terapia intensiva neonatale. I genitori — ventenni, lui già senza lavoro dopo aver chiesto il congedo di paternità — hanno sporto denuncia ai carabinieri sostenendo che l'uso della ventosa ostetrica durante il parto del 13 dicembre abbia causato un grave ematoma cranico e una severa encefalopatia ipossico-ischemica. La Procura di Napoli ha avviato gli accertamenti e chiesto un parere medico-legale indipendente per ricostruire la dinamica del parto. L'ospedale si dice a piena disposizione della magistratura e ha sequestrato la cartella clinica. Quello che i comunicati istituzionali non dicono è il contesto strutturale in cui questa vicenda si consuma: liste d'attesa, turni estenuanti, carenze di personale ostetrico — elementi che non scagionano né condannano nessuno, ma che scompaiono ogni volta che la cronaca riduce una tragedia sistemica a un singolo episodio di presunta negligenza individuale.",
+          "fatti": [
+            {
+              "testo": "La neonata Concetta è nata il 13 dicembre all'ospedale Evangelico Villa Betania di Ponticelli (Napoli) ed è morta il 24 dicembre dopo undici giorni in terapia intensiva neonatale.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/25/napoli-morta-neonata"
+            },
+            {
+              "testo": "I genitori hanno denunciato ai carabinieri che l'uso della ventosa ostetrica durante il parto avrebbe provocato una grave ferita alla testa della neonata, determinando una severa encefalopatia ipossico-ischemica.",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/napoli/morta-la-neonata-che-era-in-coma-al-villa-betania-la-denuncia-dei-genitori-ferita-durante-la-nascita/"
+            },
+            {
+              "testo": "La Procura di Napoli ha valutato gli elementi portati dai familiari e ha chiesto un parere medico-legale indipendente sull'entità dei fatti accaduti durante il parto.",
+              "fonte": "HeadTopics / Leggo",
+              "url": "https://it.headtopics.com/news/bimba-morta-a-12-giorni-all-ospedale-villa-betania-di-91033891"
+            },
+            {
+              "testo": "L'ospedale Villa Betania si è dichiarato a piena disposizione dell'autorità giudiziaria e la cartella clinica è stata acquisita e sequestrata dagli inquirenti.",
+              "fonte": "Cronache della Campania",
+              "url": "https://www.cronachedellacampania.it/2026/12/napoli-morta-piccola-concetta-allospedale-betania-indagini-corso/"
+            },
+            {
+              "testo": "Il padre della neonata, 21 anni, ha perso il lavoro dopo aver chiesto il congedo di paternità per stare accanto alla figlia ricoverata.",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/napoli/neonata-morta-villa-betania-avvocato-miracolo/"
+            }
+          ],
+          "incerto": [
+            "Le cause esatte del decesso e l'eventuale nesso tra l'uso della ventosa e le condizioni della neonata non sono ancora accertate: lo stabiliranno gli accertamenti della magistratura e la perizia medico-legale indipendente.",
+            "Non risultano ancora iscrizioni nel registro degli indagati né un ipotesi di reato formalizzata dalla Procura di Napoli."
+          ],
+          "stato_giudiziario": [
+            {
+              "soggetto": "Équipe ostetrica di Villa Betania (persone non ancora identificate pubblicamente)",
+              "stato": "indagato",
+              "dettaglio": "La Procura di Napoli ha avviato accertamenti a seguito della denuncia dei genitori; la cartella clinica è stata sequestrata e la Procura ha chiesto una perizia medico-legale indipendente. Non risultano ancora iscrizioni formali nel registro degli indagati né un'ipotesi di reato ufficialmente comunicata.",
+              "fonte": "HeadTopics / Leggo",
+              "url": "https://it.headtopics.com/news/bimba-morta-a-12-giorni-all-ospedale-villa-betania-di-91033891",
+              "estremi_sentenza": "",
+              "url_sentenza": ""
+            }
+          ],
+          "meccanismi": [
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "PLATO slitta a inizio 2027: il telescopio ESA per la caccia agli esopianeti non parte a dicembre",
+          "slug": "plato-esa-lancio-rinviato-2027-esopianeti",
+          "tag": [
+            "spazio",
+            "esa",
+            "esopianeti",
+            "ariane-6"
+          ],
+          "evidenza": false,
+          "fonte": "ESA, Arianespace, DLR",
+          "cerca_url": "https://www.google.com/search?q=PLATO+ESA+lancio+rinviato+2027+Ariane+6",
+          "post_x": "PLATO, il telescopio ESA da 26 camere che doveva partire a dicembre 2026 per cercare pianeti abitabili, è slittato a inizio 2027. Ariane 6 è pronta. La missione no. L'universo aspetta — come del resto il contribuente europeo. #ESA #PLATO",
+          "post_sito": "Il telescopio spaziale PLATO dell'ESA — 26 camere, missione di cercare pianeti rocciosi abitabili attorno a stelle simili al Sole, investimento di circa 4 miliardi di euro — era atteso al lancio a bordo di un Ariane 62 dal cosmodromo di Kourou entro la fine del 2026. Le ultime comunicazioni ufficiali dell'ESA, però, collocano il lancio «all'inizio del 2027», confermando uno slittamento rispetto alla data originariamente prevista. La missione, sviluppata da un consorzio europeo guidato dall'OHB tedesco con contributi italiani di Leonardo e INAF, rappresenta la prima grande missione scientifica affidata al nuovo razzo Ariane 6 — il cui debutto era già costato anni di ritardo rispetto alle previsioni. Chi ci guadagna dall'attesa? I concorrenti privati che intanto macinano lanci con cadenze da catena di montaggio. La domanda che nessuno pone apertamente è se il modello di governance spaziale europeo — consorzi da 23 Paesi, processi decisionali pluriennali, contratti istituzionali — regga il confronto con i tempi dell'industria privata che non aspetta i verbali dei comitati scientifici.",
+          "fatti": [
+            {
+              "testo": "PLATO (PLAnetary Transits and Oscillations of stars) è una missione ESA dotata di 26 camere per studiare esopianeti terrestri in orbita nella zona abitabile di stelle simili al Sole, con una durata nominale di 4 anni.",
+              "fonte": "DLR",
+              "url": "https://www.dlr.de/en/latest/news/2025/plato-mission-to-launch-in-late-2026-onboard-ariane-6"
+            },
+            {
+              "testo": "Il lancio di PLATO era previsto a bordo di un razzo Ariane 62 dal cosmodromo europeo di Kourou, in Guyana Francese, entro la fine del 2026; la comunicazione ESA aggiornata a marzo 2026 indica il lancio «all'inizio del 2027».",
+              "fonte": "ESA Television",
+              "url": "https://www.esa.int/esatv/Videos/2026/03/Plato_s_launch_on_Ariane_6"
+            },
+            {
+              "testo": "Il contratto di lancio tra Arianespace ed ESA per PLATO è stato firmato il 29 gennaio 2025 alla Conferenza spaziale europea di Bruxelles.",
+              "fonte": "Arianespace",
+              "url": "https://newsroom.arianespace.com/?p=43682"
+            },
+            {
+              "testo": "L'Italia partecipa alla missione con INAF, ASI e Leonardo (che realizza le unità ottiche a Campi Bisenzio, Firenze); la missione coinvolge ricercatori da 23 Paesi europei.",
+              "fonte": "quicosenza.it",
+              "url": "https://www.quicosenza.it/news/italia/losservatorio-plato-dellesa-scova-i-sosia-della-terra-ecco-il-progetto-che-parla-italiano"
+            }
+          ],
+          "incerto": [
+            "La data esatta del lancio nel 2027 non è stata ancora comunicata ufficialmente dall'ESA; le cause dello slittamento rispetto alla finestra di dicembre 2026 non sono state rese pubbliche."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "«Gyurareru»: in Giappone la parola dell'anno 2026 significa «essere sostituito dall'IA»",
+          "slug": "gyurareru-giappone-parola-anno-2026-sostituito-ia",
+          "tag": [
+            "intelligenza-artificiale",
+            "lavoro",
+            "giappone",
+            "linguaggio"
+          ],
+          "evidenza": false,
+          "fonte": "Fanpage, Sanseido, Young Post Club",
+          "cerca_url": "https://www.google.com/search?q=gyurareru+parola+anno+2026+Giappone+intelligenza+artificiale",
+          "post_x": "In Giappone la parola del 2026 è «gyurareru»: perdere il lavoro per colpa dell'IA. Il dizionario Sanseido l'ha incoronata su 2.527 candidati. Meno male che l'IA non capisce il giapponese — per ora. #AI #Giappone #gyurareru",
+          "post_sito": "Il dizionario Sanseido ha scelto «gyurareru» — letteralmente «essere reso obsoleto dall'intelligenza artificiale» — come parola giapponese dell'anno 2026, selezionandola tra 2.527 candidature proposte dal pubblico. Il termine, nato sui social media verso l'inizio del 2025 e diffusosi rapidamente nel 2026, descrive la condizione di chi perde il lavoro perché l'IA lo ha reso superfluo. L'ironia della situazione è che gyurareru ha vinto su 2.527 concorrenti — più candidature di quante molti uffici risorse umane ne processino in un anno — eppure risultava solo diciottesimo nelle preferenze popolari: a sceglierlo sono stati i redattori del dizionario, cioè esattamente la categoria di professionisti che l'IA minaccia di rendere obsoleta per prima. Vale la pena chiedersi chi ci guadagna dalla diffusione dell'ansia da sostituzione: le stesse aziende che vendono strumenti di «riqualificazione professionale», i fornitori di corsi di aggiornamento e, soprattutto, le grandi piattaforme AI che traggono valore strategico dal fatto che il mercato del lavoro percepisca la loro tecnologia come inevitabile prima ancora che sia stata realmente dispiegata su scala.",
+          "fatti": [
+            {
+              "testo": "Il dizionario Sanseido ha selezionato «gyurareru» come parola giapponese dell'anno 2026 il 1° dicembre 2026, scegliendo tra 2.527 candidature pubbliche.",
+              "fonte": "Fanpage",
+              "url": "https://fanpage.it/innovazione/tecnologia/in-giappone-la-parola-del-2026-e-gyurareru-vuol-dire-essere-sostituito-dallia"
+            },
+            {
+              "testo": "«Gyurareru» (ギュられる) significa perdere il lavoro perché si è diventati obsoleti a causa dell'intelligenza artificiale; il termine è apparso sui social media intorno all'inizio del 2025 e si è diffuso rapidamente nel corso del 2026.",
+              "fonte": "Young Post Club",
+              "url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai"
+            },
+            {
+              "testo": "Nonostante la vittoria editoriale, gyurareru si collocava solo al diciottesimo posto nella classifica delle preferenze espresse dal pubblico tra i 2.527 termini candidati.",
+              "fonte": "The Daily Jagran",
+              "url": "https://www.thedailyjagran.com/world/news/what-is-gyurareru-japans-2026-word-of-the-year-for-ai-job-replacement-fears-10341196"
+            },
+            {
+              "testo": "Il Giappone registra una grave carenza di manodopera: una ricerca dell'ottobre 2026 del Japan Institute for Labour Policy and Training riporta 2,33 milioni di posizioni lavorative non coperte a livello nazionale.",
+              "fonte": "Young Post Club",
+              "url": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai"
+            }
+          ],
+          "incerto": [
+            "Non è quantificato il numero effettivo di lavoratori giapponesi che hanno già perso il posto a causa diretta dell'automazione AI nel 2026; la diffusione del termine misura la percezione sociale del fenomeno, non necessariamente la sua entità reale."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Vampate di calore da chemio: AIFA rimborsa elinzanetant. Il produttore è Bayer",
+          "slug": "aifa-rimborsa-elinzanetant-vampate-tumore-seno-bayer",
+          "tag": [
+            "tumore-al-seno",
+            "aifa",
+            "farmaci",
+            "bayer"
+          ],
+          "evidenza": false,
+          "fonte": "Sanitainformazione / Quotidiano Sanità",
+          "cerca_url": "https://www.google.com/search?q=AIFA+elinzanetant+rimborsabilità+tumore+seno+2026",
+          "post_x": "AIFA rimborsa il farmaco Bayer contro le vampate da terapia oncologica. Colpisce che interessi clinici e industriali coincidano sempre così perfettamente. #AIFA #tumoralseno #elinzanetant",
+          "post_sito": "L'AIFA ha approvato la rimborsabilità SSN di elinzanetant (nome commerciale Lynkuet), prima terapia non ormonale contro le vampate di calore e le sudorazioni notturne causate dalle cure endocrine per il tumore al seno: colpisce fino al 70% delle pazienti e spesso le spinge ad abbandonare la terapia. Il produttore è Bayer, che ha annunciato la notizia tramite il proprio direttore medico italiano sottolineando «un bisogno clinico ancora insoddisfatto». Il bisogno è reale — nessuno lo nega — ma vale la pena ricordare che elinzanetant ha ottenuto l'autorizzazione europea (EMA) già nel novembre 2025: il percorso verso il rimborso pubblico ha impiegato esattamente un anno, il tempo minimo di legge, nemmeno un giorno in più. Ciò che non appare nelle comunicazioni istituzionali è quanto costerà al SSN il farmaco, né se esistono alternative già rimborsate per le stesse pazienti: dati che, stranamente, non campeggiano nei comunicati stampa della conferenza di presentazione.",
+          "fatti": [
+            {
+              "testo": "L'AIFA ha approvato la rimborsabilità SSN di elinzanetant (Lynkuet), prima terapia non ormonale per i sintomi vasomotori da moderati a severi causati dalla terapia endocrina adiuvante nelle donne con tumore mammario.",
+              "fonte": "Sanitainformazione",
+              "url": "https://www.sanitainformazione.it/tumore-al-seno-aifa-approva-la-rimborsabilita-di-elinzanetant-prima-terapia-non-ormonale-contro-le-vampate-di-calore-da-terapia-endocrina/"
+            },
+            {
+              "testo": "Il Consiglio di Amministrazione AIFA ha deliberato la rimborsabilità il 18 novembre 2026, l'annuncio pubblico è avvenuto il 17 dicembre 2026 a Roma con oncologi AIOM e associazioni di pazienti.",
+              "fonte": "SbirciaLaNotizia",
+              "url": "https://www.sbircialanotizia.it/articoli/2026/12/18/elinzanetant-aifa-rimborsabile-vampate-tumore-seno-m7p3w/"
+            },
+            {
+              "testo": "L'EMA aveva autorizzato elinzanetant il 17 novembre 2025; il produttore è Bayer.",
+              "fonte": "SbirciaLaNotizia",
+              "url": "https://www.sbircialanotizia.it/articoli/2026/12/18/elinzanetant-aifa-rimborsabile-vampate-tumore-seno-m7p3w/"
+            },
+            {
+              "testo": "I sintomi vasomotori riguardano fino al 70% delle pazienti sottoposte a terapia endocrina adiuvante e possono compromettere la continuità delle cure.",
+              "fonte": "FarmaciaVirtuale",
+              "url": "https://farmaciavirtuale.it/tumore-al-seno-ok-dellaifa-a-rimborsabilita-di-elinzanetant/"
+            }
+          ],
+          "incerto": [
+            "Il costo per il SSN e il prezzo negoziato tra AIFA e Bayer non risultano resi pubblici nelle fonti disponibili.",
+            "Non è documentato pubblicamente se esistano alternative terapeutiche già rimborsate per lo stesso profilo di pazienti."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "«Hanno ucciso l'Uomo Ragno» su Rai 2: la serie Sky degli 883 arriva in chiaro due anni dopo",
+          "slug": "hanno-ucciso-uomo-ragno-883-rai2-chiaro-sky",
+          "tag": [
+            "883",
+            "serie-tv",
+            "rai2",
+            "sky"
+          ],
+          "evidenza": false,
+          "fonte": "OndaRock / Movieplayer",
+          "cerca_url": "https://www.google.com/search?q=Hanno+ucciso+l+Uomo+Ragno+883+Rai+2+27+dicembre+2026",
+          "post_x": "La serie Sky sugli 883 arriva su Rai 2, gratis, due anni dopo. Chi ha già Sky l'ha vista. Chi non ce l'ha la scopre adesso. Il servizio pubblico come sala d'attesa del premium. #883 #Rai2",
+          "post_sito": "Questa sera Rai 2 trasmette il quinto e sesto episodio di «Hanno ucciso l'Uomo Ragno – La leggendaria storia degli 883», la serie prodotta da Sky Studios e Groenlandia che racconta le origini del duo pop pavese: definita «la serie Sky più vista di sempre» prima del passaggio in chiaro. Il meccanismo è classico: la piattaforma a pagamento incassa gli abbonamenti dei fan più fedeli, poi cede il prodotto alla tv pubblica quando il valore commerciale si è già estratto. La Rai, nel frattempo, riempie il palinsesto festivo con un prodotto già ammortizzato da altri, e il contribuente paga due volte — il canone e, se voleva vederla prima, l'abbonamento Sky. Nessuno lo dirà mai esplicitamente, ma il modello di distribuzione seriale italiano segue questa sequenza con una precisione che farebbe invidia a una catena di montaggio: prima pagamento, poi chiaro, sempre con due anni di distanza.",
+          "fatti": [
+            {
+              "testo": "«Hanno ucciso l'Uomo Ragno – La leggendaria storia degli 883», serie prodotta da Sky Studios e Groenlandia, viene trasmessa in chiaro su Rai 2 dal 20 dicembre 2026, con il quinto e sesto episodio previsti il 27 dicembre 2026.",
+              "fonte": "Movieplayer",
+              "url": "https://movieplayer.it/news/hanno-ucciso-luomo-ragno-883-anticipazioni-21-dicembre-calendario-rai2_172579/"
+            },
+            {
+              "testo": "La prima stagione era stata trasmessa in prima visione su Sky Serie e Now dall'11 ottobre al 1° novembre 2024, poi in chiaro su TV8 dal 7 al 28 novembre 2025.",
+              "fonte": "Wikipedia",
+              "url": "https://it.wikipedia.org/wiki/La_leggendaria_storia_degli_883"
+            },
+            {
+              "testo": "La seconda stagione è stata trasmessa in prima visione su Sky Serie e Now dal 9 ottobre al 20 novembre 2026.",
+              "fonte": "Wikipedia",
+              "url": "https://it.wikipedia.org/wiki/La_leggendaria_storia_degli_883"
+            },
+            {
+              "testo": "La serie è diretta da Sydney Sibilia e scritta da Francesco Agostini, Chiara Laudani, Giorgio Nerone e Sydney Sibilia; interpreta Max Pezzali: Elia Nuzzolo, Mauro Repetto: Matteo Oscar Giuggioli.",
+              "fonte": "SpettacoloMusicaSport",
+              "url": "https://spettacolomusicasport.com/2026/12/27/terzo-appuntamento-su-rai-2-con-hanno-ucciso-luomo-ragno-la-leggendaria-storia-degli-883/"
+            }
+          ],
+          "incerto": [
+            "Non sono stati resi noti i dati di ascolto delle prime due puntate su Rai 2 (20 e 21 dicembre 2026)."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "richieste": 3,
+        "gruppi_saltati": [],
+        "virgolette_riparate": 0,
+        "url_ricerca": 261,
+        "fatti_proposti": 42,
+        "fatti_scartati": 0,
+        "stati_giudiziari_scartati": 0,
+        "nessi_italia_scartati": 0,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 1,
+        "etichette_politiche": 0,
+        "paesi_seguiti": [
+          {
+            "paese": "Germania",
+            "presente": true,
+            "slug": "germania-bilancio-2026-export-auto-ifo-esportazioni-deficit",
+            "testate_diverse": 4,
+            "nesso_italia": true
+          }
+        ]
+      }
+    },
+    {
       "data": "2026-12-26",
       "post": [
         {
@@ -12805,391 +13358,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-27",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Zelensky accusa gli USA sui missili, Trump incontra Rutte",
-          "slug": "zelensky-accusa-usa-missili-trump-rutte",
-          "tag": [
-            "ucraina",
-            "usa",
-            "guerra",
-            "zelensky"
-          ],
-          "evidenza": false,
-          "fonte": "Sky TG24 / Il Messaggero",
-          "cerca_url": "https://www.google.com/search?q=Zelensky+accusa+USA+missili+antibalistici+novembre+2026",
-          "post_x": "Zelensky lamenta che gli USA non premono abbastanza sulla Russia. Nel frattempo Trump incontra Rutte e «invita» Mosca a non allargare il conflitto. Quasi cinque anni di guerra e siamo ancora alla fase degli inviti. #Ucraina",
-          "post_sito": "Zelensky è furioso con Washington: i missili antibalistici non arrivano e le vite degli ucraini si pagano con i ritardi burocratici americani. Trump risponde incontrando il segretario Nato Rutte e chiedendo alla Russia di non estendere il conflitto — un «invito», appunto, non una pressione. Il coro mediatico si divide tra chi accusa Mosca e chi accusa Kiev, ma la domanda che nessuno fa è: chi ci guadagna dal protrarsi di questa guerra? L'industria bellica europea e americana — Rheinmetall, Leonardo, Lockheed — macina contratti miliardari da quasi cinque anni. Beneficio taciuto: ogni settimana di guerra vale ordini, non perdite, per chi produce le armi. Il contesto rimosso: già nel 2022 diversi analisti avvertivano che i ritardi nelle forniture non erano logistici ma politici — calibrati per non far vincere né perdere nessuno troppo in fretta.",
-          "fatti": [
-            {
-              "testo": "Zelensky ha dichiarato che i ritardi nella consegna di missili antibalistici stanno costando vite umane agli ucraini e che gli USA non esercitano pressione sufficiente sulla Russia durante i colloqui di pace.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/mondo/2026/11/27/guerra-ucraina-russia-ultime-notizie-diretta"
-            },
-            {
-              "testo": "Trump ha incontrato il segretario generale della Nato Mark Rutte e ha esortato Mosca a non estendere il conflitto in Ucraina.",
-              "fonte": "Il Messaggero",
-              "url": "https://www.ilmessaggero.it/mondo/guerra_ucraina_attacchi_oggi_diretta_cosa_succede-9916414.html"
-            },
-            {
-              "testo": "Media ucraini riportano la cifra di 700mila soldati russi morti dall'inizio della guerra; la Germania segnala che Mosca sarebbe pronta a schierare un'arma nucleare nello spazio.",
-              "fonte": "Il Messaggero",
-              "url": "https://www.ilmessaggero.it/mondo/guerra_ucraina_attacchi_oggi_diretta_cosa_succede-9916414.html"
-            }
-          ],
-          "incerto": [
-            "La cifra di 700mila soldati russi morti è riportata da media ucraini e non è verificata da fonti indipendenti.",
-            "L'esito dei colloqui di pace e le tempistiche delle forniture di missili Patriot restano non confermati."
-          ],
-          "editoriale": false,
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Meloni contro i magistrati sugli stipendi, diserta il congresso dell'Anm",
-          "slug": "meloni-contro-magistrati-stipendi-congresso-anm",
-          "tag": [
-            "magistratura",
-            "meloni",
-            "anm",
-            "manovra"
-          ],
-          "evidenza": false,
-          "fonte": "Torresette News / Il Post",
-          "cerca_url": "https://www.google.com/search?q=Meloni+magistrati+stipendi+congresso+ANM+novembre+2026",
-          "post_x": "Meloni rifiuta di firmare il decreto sugli stipendi dei magistrati (quasi un miliardo) e diserta il loro congresso a Napoli. L'Anm risponde richiamando il rispetto della legge. Prossima puntata: chi nominerà i prossimi capi degli uffici giudiziari. #Magistratura",
-          "post_sito": "La premier Giorgia Meloni annuncia che non firmerà il decreto sugli adeguamenti stipendiali delle toghe — un costo di quasi un miliardo di euro — e diserta il congresso nazionale dell'Associazione Nazionale Magistrati, inaugurato oggi al Teatro San Carlo di Napoli alla presenza del presidente Mattarella. La mossa viene letta come ennesimo capitolo dello scontro governo-magistratura, ma il meccanismo sottostante è più interessante dello scontro di facciata: mandante invisibile. Chi tira i fili di questa guerra non è solo Palazzo Chigi, ma la pressione interna di correnti di partito che vedono nella magistratura un ostacolo permanente alle proprie ambizioni — da Berlusconi in poi, è un copione che si ripete. Il contesto che il racconto dominante rimuove: il conflitto tra esecutivo e magistratura in Italia ha radici nei processi di Tangentopoli, e ogni governo che si sente «minacciato» dalle toghe trova conveniente alzare i toni — a prescindere dallo schieramento. Quanto alla questione salariale dei magistrati, l'Anm ricorda che si tratta di un obbligo di legge, non di una concessione.",
-          "fatti": [
-            {
-              "testo": "La premier Meloni ha annunciato che non firmerà il decreto sugli adeguamenti stipendiali dei magistrati, dal costo di quasi un miliardo di euro.",
-              "fonte": "Torresette News",
-              "url": "https://www.torresette.news/24-news/2026/11/27/rassegna-stampa-venerdi-27-novembre-scontro-meloni-magistrati-italiani-morti-in-kuwait-e-notizie-dalla-campania"
-            },
-            {
-              "testo": "Il congresso nazionale dell'Anm si apre oggi al Teatro San Carlo di Napoli alla presenza del presidente della Repubblica Sergio Mattarella; Meloni non parteciperà.",
-              "fonte": "Torresette News",
-              "url": "https://www.torresette.news/24-news/2026/11/27/rassegna-stampa-venerdi-27-novembre-scontro-meloni-magistrati-italiani-morti-in-kuwait-e-notizie-dalla-campania"
-            },
-            {
-              "testo": "L'Anm ha replicato duramente, richiamando il rispetto della legge.",
-              "fonte": "Torresette News",
-              "url": "https://www.torresette.news/24-news/2026/11/27/rassegna-stampa-venerdi-27-novembre-scontro-meloni-magistrati-italiani-morti-in-kuwait-e-notizie-dalla-campania"
-            }
-          ],
-          "incerto": [
-            "Non è ancora chiaro se il decreto verrà comunque adottato tramite altri strumenti normativi o se la questione finirà davanti alla Corte Costituzionale."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "De Cos designato alla guida della BCE, mentre la Fed valuta un nuovo rialzo dei tassi",
-          "slug": "de-cos-bce-fed-rialzo-tassi-novembre-2026",
-          "tag": [
-            "bce",
-            "fed",
-            "tassi",
-            "inflazione"
-          ],
-          "evidenza": false,
-          "fonte": "Milano Finanza / FocusAmerica",
-          "cerca_url": "https://www.google.com/search?q=De+Cos+BCE+presidente+Fed+tassi+novembre+2026",
-          "post_x": "Lo spagnolo De Cos designato alla BCE. La Fed valuta un altro rialzo dei tassi. Due banche centrali, stesso problema: inflazione che non scende quanto promesso. Chi ci guadagna? Chi ha già i soldi investiti in obbligazioni a tasso fisso alto. #Economia",
-          "post_sito": "I 21 Paesi dell'eurozona hanno trovato l'accordo sul nome del prossimo presidente della BCE: lo spagnolo Paolo De Cos, ex governatore della Banca di Spagna, succederà a Christine Lagarde in un momento quanto mai delicato. L'inflazione in Francia a novembre si attende attorno al 3,2% e in Spagna al 4,7% — ben sopra il target del 2% — mentre il Pil francese del terzo trimestre mostra un -0,1%. Oltreoceano, la Fed considera un nuovo rialzo dei tassi nonostante la volatilità dei mercati legata ai timori sul boom dell'intelligenza artificiale. Beneficio taciuto: ogni punto percentuale di tasso in più vale decine di miliardi in interessi per chi detiene obbligazioni governative — fondi pensione, banche, investitori istituzionali — mentre le famiglie con mutui variabili pagano il conto. Il mandante invisibile della politica monetaria europea non è il presidente della BCE, ma il meccanismo di pressione dei mercati finanziari e delle agenzie di rating: oggi S&P pubblica la revisione del merito di credito di Francia e Ungheria.",
-          "fatti": [
-            {
-              "testo": "I 21 Paesi dell'eurozona si sono accordati sulla designazione dello spagnolo Paolo De Cos come nuovo presidente della BCE, in sostituzione di Christine Lagarde.",
-              "fonte": "Il Meridiano / Milano Finanza",
-              "url": "https://www.milanofinanza.it/news/borse-oggi-diretta-27-novembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202611270737073527"
-            },
-            {
-              "testo": "Il consensus degli analisti prevede l'inflazione a novembre al 3,2% in Francia e al 4,7% in Spagna; il PIL francese del terzo trimestre è atteso a -0,1%.",
-              "fonte": "CicliEAscTrading",
-              "url": "https://www.ciclieasctrading.it/dati-macro-di-oggi-27-novembre-2026-inflazione-europea-aste-btp-e-wall-street-a-orario-ridotto/"
-            },
-            {
-              "testo": "Il Tesoro italiano offre in asta BTP a 5 e 10 anni per massimi 9 miliardi di euro nella giornata odierna.",
-              "fonte": "Il Sole 24 Ore",
-              "url": "https://www.ilsole24ore.com/art/morning-note-l-agenda-venerdi-27-novembre-AJoowPUC"
-            }
-          ],
-          "incerto": [
-            "Non è ancora confermato se la Fed procederà effettivamente al rialzo dei tassi nella prossima riunione.",
-            "L'entità dell'impatto dei nuovi dazi di Trump sui 14 partner commerciali sull'inflazione europea è ancora oggetto di dibattito tra gli analisti."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Coppa Davis, Italia in semifinale a Bologna contro la Repubblica Ceca",
-          "slug": "coppa-davis-italia-repubblica-ceca-semifinale-bologna-2026",
-          "tag": [
-            "coppa-davis",
-            "tennis",
-            "italia",
-            "bologna"
-          ],
-          "evidenza": true,
-          "fonte": "Il Fatto Quotidiano / Sky Sport",
-          "cerca_url": "https://www.google.com/search?q=Italia+Repubblica+Ceca+Coppa+Davis+semifinale+Bologna+27+novembre+2026",
-          "post_x": "Oggi alle 16 l'Italia di Volandri (senza Sinner) affronta la Rep. Ceca per la quarta finale consecutiva di Davis. In chiaro su Rai 1 e SuperTennis. Una squadra, un capitano, zero stelle da copertina: il tennis che piace quando vince davvero. #DavisCup",
-          "post_sito": "Oggi alle 16 alla BolognaFiere Arena l'Italia affronta la Repubblica Ceca nella semifinale della Coppa Davis 2026 — che potrebbe essere la quarta finale consecutiva per gli azzurri di Filippo Volandri. Un risultato straordinario costruito senza Jannik Sinner, assente anche quest'anno, con Musetti, Berrettini, Cobolli e Vavassori a reggere il peso. L'avversario ceco non è banale: Machac, Lehecka e il potenziale jolly Mensik formano una delle squadre più solide del tabellone, che ha eliminato il Canada 2-0 ai quarti. Ciò che vale la pena notare, anche solo per sport: la partita è visibile gratuitamente in chiaro su Rai 1 e SuperTennis — una rarità nell'era della frammentazione televisiva a pagamento. Il conto dietro la medaglia esiste: la Final 8 è a Bologna da anni grazie a un accordo con la Federazione internazionale che vale milioni di indotto per la città e per gli sponsor, ma stavolta il prodotto sportivo è così buono che la battuta sul mercato può aspettare.",
-          "fatti": [
-            {
-              "testo": "La semifinale Italia-Repubblica Ceca si disputa oggi a Bologna, alla BolognaFiere Arena, con inizio alle ore 16:00; i singolari vedono in campo Musetti e Cobolli per l'Italia.",
-              "fonte": "Il Fatto Quotidiano",
-              "url": "https://www.ilfattoquotidiano.it/2026/11/27/italia-repubblica-ceca-coppa-davis-semifinale-orari-tv-streaming/8584709/"
-            },
-            {
-              "testo": "La partita è trasmessa in diretta in chiaro su Rai 1 (dalla semifinale in poi) e su SuperTennis (canale 64 del digitale terrestre), senza abbonamento.",
-              "fonte": "Fanpage",
-              "url": "https://www.fanpage.it/sport/tennis/coppa-davis-2026-italia-in-semifinale-contro-la-cechia-orario-programma-e-dove-vederla-in-tv/"
-            },
-            {
-              "testo": "L'Italia ha vinto le ultime tre edizioni della Davis Cup (2023, 2024, 2025) e punta alla quarta finale consecutiva; Sinner è assente anche in questa edizione.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/sport/2026/11/22/tabellone-coppa-davis-2026"
-            },
-            {
-              "testo": "La Repubblica Ceca, guidata dal capitano Tomas Berdych, ha eliminato il Canada per 2-0 ai quarti di finale con le vittorie nei singolari di Machac e Lehecka.",
-              "fonte": "Sky Sport",
-              "url": "https://sport.sky.it/tennis/2026/11/27/italia-repubblica-ceca-coppa-davis-quando-giocano"
-            }
-          ],
-          "incerto": [
-            "L'esito della semifinale non è ancora noto al momento della redazione.",
-            "Non è confermato se Mensik, non al meglio fisicamente, scenderà in campo per la Repubblica Ceca."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione sportiva",
-              "testo": "L'Italia si presenta alla semifinale come campione in carica per il terzo anno consecutivo, con una squadra priva del suo giocatore più forte — Jannik Sinner, assente per ragioni non rese pubbliche — eppure competitiva. Musetti e Cobolli hanno già dimostrato qualità nei turni precedenti, e la coppia di doppio Berrettini-Vavassori è considerata tra le migliori in circolazione. La Repubblica Ceca ha talenti di primo livello, in particolare Machac, numero nell'elite del ranking ATP, e Lehecka; l'incognita Mensik, non in perfetta condizione fisica, potrebbe pesare sulle scelte del capitano Berdych."
-            },
-            {
-              "etichetta": "Il nodo dell'accesso televisivo",
-              "testo": "Per la prima volta nella storia recente degli eventi sportivi maggiori in Italia, la semifinale è visibile gratuitamente su due canali in chiaro: Rai 1 e SuperTennis. Questo modello contrasta con la tendenza prevalente alla frammentazione dei diritti su piattaforme a pagamento. La scelta è in parte legata all'accordo istituzionale tra la Federazione italiana e la Rai, che copre i match della nazionale dalla semifinale in poi. I quarti di finale non erano su Rai 1."
-            },
-            {
-              "etichetta": "L'economia dell'evento",
-              "testo": "Bologna ospita la Final 8 della Davis Cup dal 2021, in virtù di un accordo con la Federazione Internazionale di Tennis (ITF) che garantisce alla città e agli organizzatori locali un significativo indotto economico — stimato in decine di milioni di euro tra ospitalità, ristorazione e indotto turistico. L'evento contribuisce al posizionamento della città come capitale italiana del tennis e ha spinto gli investimenti nella BolognaFiere Arena."
-            }
-          ],
-          "implicazioni": "Se l'Italia raggiungerà la finale domenica, si tratterà della quarta finale consecutiva di Davis Cup: un record senza precedenti nell'era moderna del torneo. Una vittoria consoliderebbe il modello di squadra coesa senza una singola stella dominante — un argomento nel dibattito sul futuro del tennis italiano una volta che Sinner si ritirerà. Sul fronte televisivo, l'eventuale finale domenica sarà anch'essa in chiaro, aumentando l'audience e potenzialmente riaprendo il dibattito sui diritti sportivi pubblici vs. piattaforme a pagamento.",
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Due tecnici italiani della Rheinmetall uccisi da droni in Kuwait",
-          "slug": "tecnici-italiani-rheinmetall-uccisi-droni-kuwait",
-          "tag": [
-            "kuwait",
-            "iran",
-            "rheinmetall",
-            "vittime-italiane"
-          ],
-          "evidenza": false,
-          "fonte": "Il Post / Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=tecnici+italiani+Rheinmetall+uccisi+droni+Kuwait+novembre+2026",
-          "post_x": "Due italiani morti in Kuwait: lavoravano per Rheinmetall ai radar antiaerei. «La guerra in subappalto», titola Repubblica. Tajani accusa l'Iran. Teheran nega. Intanto i contractor continuano a essere presenti nelle zone di guerra senza tutele da combattenti. #Kuwait",
-          "post_sito": "Antonio Saccoccio ed Emanuele Lo Russo sono morti a nord di Kuwait City in un attacco con droni: erano tecnici di Rheinmetall Italia impegnati nella manutenzione del sistema di difesa antiaerea Skyguard. «La guerra in subappalto», titola Repubblica con precisione chirurgica: sono civili assunti da un'azienda privata tedesca, inviati in una zona di conflitto senza lo status di militari e quindi senza le tutele che ne derivano. Il ministro Tajani accusa l'Iran, che nega e propone un'inchiesta congiunta. Beneficio taciuto: Rheinmetall è uno dei principali produttori europei di armamenti, con un fatturato in forte crescita negli ultimi tre anni grazie alla domanda bellica. La causa strutturale rimossa: il ricorso massiccio a contractor civili nelle zone di guerra — un fenomeno espanso soprattutto dopo il 2001 — trasferisce il rischio operativo dalle forze armate all'industria privata, e abbassa la soglia politica di coinvolgimento nei conflitti perché le perdite non figurano nelle statistiche militari ufficiali.",
-          "fatti": [
-            {
-              "testo": "Antonio Saccoccio ed Emanuele Lo Russo, tecnici di Rheinmetall Italia, sono stati uccisi da un attacco con droni a nord di Kuwait City mentre svolgevano manutenzione al sistema di difesa antiaerea Skyguard.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/11/27/prime-pagine-quotidiani-oggi-27-novembre"
-            },
-            {
-              "testo": "Il ministro degli Esteri Antonio Tajani ha accusato l'Iran per l'attacco; la Repubblica islamica ha negato ogni coinvolgimento e si è detta disponibile a una commissione d'inchiesta congiunta.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-27-novembre-2026.html"
-            },
-            {
-              "testo": "La Farnesina ha dichiarato l'allerta massima nella regione del Golfo e si valuta il rafforzamento delle misure di sicurezza per il contingente italiano tra Tripoli e Misurata.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/11/27/prime-pagine-quotidiani-oggi-27-novembre"
-            }
-          ],
-          "incerto": [
-            "La responsabilità dell'attacco non è stata accertata: Tajani indica l'Iran, che nega; un'inchiesta congiunta è proposta ma non ancora avviata.",
-            "Non è confermato se altri tecnici italiani siano presenti nella zona e in quale condizione di sicurezza operino."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Starmind: la FCC autorizza SpaceX a lanciare un milione di satelliti per l'AI nello spazio",
-          "slug": "spacex-starmind-fcc-milione-satelliti-ai-spazio",
-          "tag": [
-            "spacex",
-            "starmind",
-            "fcc",
-            "intelligenza-artificiale"
-          ],
-          "evidenza": false,
-          "fonte": "AstroSpace / Tom's Hardware / Scienze Notizie",
-          "cerca_url": "https://www.google.com/search?q=SpaceX+Starmind+FCC+milione+satelliti+AI+novembre+2026",
-          "post_x": "La FCC ha autorizzato SpaceX a lanciare fino a 1 milione di satelliti Starmind per data center AI in orbita. Gli astronomi: «Il cielo notturno diventerà irriconoscibile». Musk risponde con un post su X. #Starmind #SpaceX",
-          "post_sito": "Il 25 novembre la Federal Communications Commission ha dato il via libera — condizionato — a SpaceX per lanciare fino a un milione di satelliti della costellazione Starmind, progettati come data center orbitali per l'intelligenza artificiale. È la prima autorizzazione di questo tipo nella storia statunitense. Oggi in orbita ci sono meno di 20mila satelliti: un milione significherebbe moltiplicarli per oltre 50. Il beneficio taciuto è evidente: chi possiede l'infrastruttura di calcolo possiede il mercato AI, e SpaceX — cioè Elon Musk — si candida a controllare la spina dorsale computazionale globale del prossimo decennio, dall'orbita terrestre bassa. Il coro compatto dei comunicati entusiasti oscura due questioni concrete: gli astronomi avvertono che centinaia di satelliti potrebbero essere visibili a occhio nudo simultaneamente, rendendo l'osservazione del cielo impossibile; e la FCC ha respinto la richiesta di deroga sullo smaltimento dei satelliti oltre i 600 km di quota, per mancanza di dettagli sul ciclo di vita. Amazon Leo, ex Project Kuiper, si è opposta formalmente all'autorizzazione — segnale che la guerra commerciale per l'orbita bassa è già aperta.",
-          "fatti": [
-            {
-              "testo": "La FCC ha autorizzato con condizioni SpaceX a lanciare fino a un milione di satelliti Starmind il 25 novembre 2026, prima approvazione di una costellazione di data center orbitali nella storia USA.",
-              "fonte": "AstroSpace",
-              "url": "https://www.astrospace.it/2026/11/26/la-fcc-autorizza-spacex-a-lanciare-fino-a-un-milione-di-satelliti-starmind/"
-            },
-            {
-              "testo": "Le scadenze vincolanti fissate dalla FCC prevedono: primo satellite operativo entro novembre 2033, 100.000 satelliti entro novembre 2035, costellazione completa entro novembre 2040.",
-              "fonte": "Tom's Hardware",
-              "url": "https://www.tomshw.it/scienze/spacex-ottiene-l-ok-a-starmind-fino-a-1-milione-di-satelliti"
-            },
-            {
-              "testo": "Secondo le simulazioni degli astronomi, il sistema potrebbe rendere visibili a occhio nudo centinaia o migliaia di satelliti contemporaneamente; la FCC non ha imposto condizioni specifiche per proteggere l'astronomia ottica.",
-              "fonte": "Scienze Notizie",
-              "url": "https://www.scienzenotizie.it/2026/11/26/spacex-ha-ottenuto-lapprovazione-per-lanciare-un-milione-di-satelliti-con-intelligenza-artificiale-allarme-degli-astronomi-22134758"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto quanti satelliti SpaceX lancerà effettivamente né quando inizieranno i lanci operativi.",
-            "L'impatto economico reale del progetto sul mercato AI e sugli operatori concorrenti (Amazon Leo, Google) è ancora tutto da verificare."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Moonshot AI cerca server in Europa per il modello Kimi K4, mentre i Paesi Bassi sfidano il MATCH Act USA",
-          "slug": "moonshot-kimi-k4-server-europa-match-act-asml",
-          "tag": [
-            "cina",
-            "ai",
-            "chip",
-            "asml"
-          ],
-          "evidenza": false,
-          "fonte": "Smartphonology",
-          "cerca_url": "https://www.google.com/search?q=Moonshot+Kimi+K4+server+Europa+ASML+MATCH+Act+novembre+2026",
-          "post_x": "La Cina non può addestrare la propria AI sui chip americani. Quindi cerca i server in Europa. I Paesi Bassi protestano contro il MATCH Act USA che minaccia le vendite di ASML a Pechino. La guerra dei chip è diventata la vera guerra fredda del decennio. #AI #Chip",
-          "post_sito": "Dal 19 novembre, le nuove regole americane richiedono una licenza per fornire servizi di calcolo all'estero con chip avanzati di produzione USA. Il risultato immediato: Moonshot AI, l'azienda cinese dietro i modelli Kimi, ha intensificato la ricerca di server in Europa per addestrare il successore di Kimi K3 — il possibile Kimi K4, atteso intorno alla metà del 2027 se trovasse la potenza di calcolo necessaria. Nel frattempo i Paesi Bassi contestano la proposta americana nota come MATCH Act, che colpirebbe le vendite di ASML — il monopolista olandese delle macchine per la produzione di chip — verso la Cina: una quota stimata intorno al 20% delle vendite 2026 di ASML. Il mandante invisibile di tutta questa architettura normativa non è il Congresso americano ma l'industria dei semiconduttori USA — Nvidia, Intel, AMD — che vuole eliminare la concorrenza cinese prima che raggiunga la parità tecnologica. L'eufemismo di potere è «sicurezza nazionale»: nella realtà si tratta di protezione industriale mascherata da geopolitica.",
-          "fatti": [
-            {
-              "testo": "Dal 19 novembre 2026 le nuove regole USA richiedono una licenza per fornire servizi di calcolo all'estero con chip americani avanzati; Moonshot AI ha intensificato la ricerca di server in Europa per addestrare i propri modelli.",
-              "fonte": "Smartphonology",
-              "url": "https://www.smartphonology.it/tech-news-del-27-novembre-2026-i-chip-per-kimi-e-il-caso-asml"
-            },
-            {
-              "testo": "Per ASML la Cina dovrebbe rappresentare circa il 20% delle vendite del 2026; i Paesi Bassi stanno cercando il sostegno di altri Paesi europei contro il MATCH Act americano.",
-              "fonte": "Smartphonology",
-              "url": "https://www.smartphonology.it/tech-news-del-27-novembre-2026-i-chip-per-kimi-e-il-caso-asml"
-            },
-            {
-              "testo": "Una fonte di Reuters colloca il possibile debutto di Kimi K4 intorno alla metà del 2027, subordinato all'accesso ai server esteri.",
-              "fonte": "Smartphonology",
-              "url": "https://www.smartphonology.it/tech-news-del-27-novembre-2026-i-chip-per-kimi-e-il-caso-asml"
-            }
-          ],
-          "incerto": [
-            "Non è confermato dove Moonshot AI troverà effettivamente i server europei né a quali condizioni.",
-            "L'esito del confronto tra Paesi Bassi e USA sul MATCH Act è ancora aperto."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Wellness Valley Report 2026: il settore vale 2 miliardi in Romagna, ma è Technogym a presentarlo",
-          "slug": "wellness-valley-report-2026-romagna-technogym",
-          "tag": [
-            "wellness",
-            "romagna",
-            "technogym",
-            "industria-benessere"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Il Resto del Carlino",
-          "cerca_url": "https://www.google.com/search?q=Wellness+Valley+Report+2026+Romagna+Technogym",
-          "post_x": "Il Wellness Valley Report 2026 certifica: il benessere in Romagna vale 2 miliardi (+86% dal 2011) e il 57% della popolazione è «attiva». La presentazione? Al Technogym Village. Chi finanzia l'osservatorio che misura il successo di Technogym? #Wellness",
-          "post_sito": "Il Wellness Valley Report 2026, elaborato dall'Osservatorio Wellness dell'Emilia-Romagna, certifica numeri impressionanti: il settore vale oltre 2 miliardi di euro, è cresciuto dell'86% tra il 2011 e il 2024, e il 57% della popolazione romagnola è «attiva» rispetto alla media italiana del 50%. Nei primi otto mesi del 2026 gli arrivi turistici nella zona superano i 6 milioni. Tutti numeri presentati al Technogym Village — sede dell'azienda fondata da Nerio Alessandri a Cesena, leader mondiale dell'attrezzatura fitness. Il beneficio taciuto sta nella composizione stessa dell'Osservatorio: vi partecipano Regione, Università di Bologna, Wellness Foundation, Apt Servizi, Art-er, Unioncamere — un ecosistema istituzionale che produce dati utili a certificare il successo di un distretto industriale dove Technogym è il principale attore economico. Non è cospirazione, è marketing istituzionale ben confezionato: la narrazione «la Romagna fa bene alla salute» è anche la narrazione «comprate attrezzature Technogym e venite in vacanza qui». Il dato sulla sedentarietà — 15% in Romagna contro 26% nazionale — è reale e positivo; chiedersi chi finanzia la ricerca che lo certifica è semplicemente buon giornalismo.",
-          "fatti": [
-            {
-              "testo": "Secondo il Wellness Valley Report 2026 elaborato dall'Osservatorio Wellness dell'Emilia-Romagna, il settore wellness in Romagna vale oltre 2 miliardi di euro ed è cresciuto dell'86% tra il 2011 e il 2024.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/ansacom/notizie/emiliaromagna/2026/11/26/in-romagna-il-settore-wellness-e-cresciuto-dell86-vale-oltre-2-miliardi_59beb550-3de8-48fd-8324-b522734f2300.html"
-            },
-            {
-              "testo": "In Romagna il 57% della popolazione è attiva (media italiana 50%), la percentuale di adulti sedentari è del 15% contro il 26% nazionale.",
-              "fonte": "Il Resto del Carlino",
-              "url": "https://www.ilrestodelcarlino.it/cesena/cronaca/economia-e-salute-dei-cittadini-dbe02b23"
-            },
-            {
-              "testo": "Nei primi otto mesi del 2026 gli arrivi turistici in Romagna sono stati oltre 6 milioni (+2,3% sul 2025).",
-              "fonte": "Il Resto del Carlino",
-              "url": "https://www.ilrestodelcarlino.it/cesena/cronaca/wellness-valley-economia-e-salute-7fb5da4f"
-            }
-          ],
-          "incerto": [
-            "I dati sulla sedentarietà e sull'attività fisica si riferiscono all'osservazione 2024 e non al 2026 in corso."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Il Teatro dell'Opera di Roma inaugura la stagione con «The Rake's Progress» di Stravinskij — dopo 58 anni di assenza",
-          "slug": "teatro-opera-roma-rakes-progress-stravinskij-stagione-2026",
-          "tag": [
-            "opera",
-            "roma",
-            "stravinskij",
-            "stagione-lirica"
-          ],
-          "evidenza": false,
-          "fonte": "Fattitaliani",
-          "cerca_url": "https://www.google.com/search?q=Teatro+Opera+Roma+The+Rake%27s+Progress+Stravinskij+2026",
-          "post_x": "Il Teatro dell'Opera di Roma inaugura la stagione 2026/2027 con «The Rake's Progress» di Stravinskij: 58 anni di assenza dal Costanzi. L'opera che racconta la rovina morale di un giovane ricco scialacquatore. Stasera come metafora del momento sembra perfetta. #Opera",
-          "post_sito": "Questa sera alle 19 il Teatro dell'Opera di Roma alza il sipario sulla stagione 2026/2027 con «The Rake's Progress» di Igor' Stravinskij su libretto di Wystan Hugh Auden e Chester Kallman: l'opera torna al Costanzi dopo 58 anni di assenza. È una scelta editorialmente coraggiosa — il titolo è difficile, poco popolare, lontano dal grande repertorio italiano — e già questo merita attenzione in un panorama operistico italiano spesso dominato dalla logica del titolo sicuro e del botteghino garantito. «The Rake's Progress» racconta la parabola di un giovane che eredita una fortuna, cede alla dissolutezza, si rovini e finisce in manicomio: il libretto di Auden non è mai stato così contemporaneo. Il mandante invisibile di ogni stagione operistica è il sistema dei finanziamenti pubblici e dei grandi sponsor privati — banche e fondazioni — che orientano le scelte artistiche verso il sicuro o verso il «coraggioso di facciata». Scegliere Stravinskij anziché Puccini stasera suggerisce che qualcuno, almeno per una sera, abbia scelto il rischio artistico vero.",
-          "fatti": [
-            {
-              "testo": "Il Teatro dell'Opera di Roma inaugura la stagione 2026/2027 il 27 novembre alle ore 19 con «The Rake's Progress», favola in tre atti con musica di Stravinskij su libretto di Auden e Kallman, con repliche fino al 5 dicembre.",
-              "fonte": "Fattitaliani",
-              "url": "https://www.fattitaliani.it/2026/11/roma-cultura-in-citta-gran-finale-di.html"
-            },
-            {
-              "testo": "L'opera torna sul palco del Teatro Costanzi di Roma dopo 58 anni di assenza.",
-              "fonte": "Fattitaliani",
-              "url": "https://www.fattitaliani.it/2026/11/roma-cultura-in-citta-gran-finale-di.html"
-            }
-          ],
-          "incerto": [
-            "Non sono disponibili al momento dati sulle vendite dei biglietti o sull'accoglienza della prima serata."
-          ],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 101,
-        "fatti_proposti": 27,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-26T08:27:53.080252+00:00"
+  "ultimo_aggiornamento": "2026-12-27T08:24:44.396056+00:00"
 }

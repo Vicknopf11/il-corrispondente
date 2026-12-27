@@ -1,53 +1,85 @@
 {
-  "data": "2026-12-26",
+  "data": "2026-12-27",
   "tweet": [
     {
-      "testo": "Sara Casasola a Gavere per la quinta vittoria di fila in Coppa del Mondo di ciclocross. In chiaro su RaiSport HD. Uno sport vero, trasmesso gratis, con un'italiana in testa. Buon Santo Stefano.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/26/ciclocross-gavere-2026-casasola-quinta-vittoria/",
-      "slug": "ciclocross-gavere-2026-casasola-quinta-vittoria",
-      "categoria": "Sport",
+      "testo": "La USS Hershel «Woody» Williams a 12 km da Cuba con elicotteri a bordo. Il Pentagono aggiorna i piani, 16 aerei-cisterna in Florida, rotte civili deviate per «operazioni speciali». Trump: «Valuteremo nelle prossime settimane». Cuba non ha petrolio, però.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/27/nave-guerra-usa-cuba-pentagono-piani-trump/",
+      "slug": "nave-guerra-usa-cuba-pentagono-piani-trump",
+      "categoria": "Politica Internazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Nexi scopre l'attacco il 10 dicembre. Lo comunica al pubblico l'11 giorni dopo, il 21. E lo fa il giorno di Natale, quando banche e uffici antifrode sono chiusi. Tranquilli: il CVV rubato «non basta a completare le transazioni». 🎁",
-      "url": "https://corrispondente.filoclastos.it/2026/12/26/nexi-hacker-dati-42mila-transazioni-comunicazione-ritardo/",
-      "slug": "nexi-hacker-dati-42mila-transazioni-comunicazione-ritardo",
+      "testo": "La Germania chiude il 2026 con l'indice IFO sulle esportazioni crollato da 9,1 a 2,1 punti in un mese. Auto: -4% produzione, -4% export, 15% sotto i livelli 2019. Il deficit sale al 4,1% del PIL. La nazione che insegnava il rigore agli altri ora lo finanzia a debito.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/27/germania-bilancio-2026-export-auto-ifo-esportazioni-deficit/",
+      "slug": "germania-bilancio-2026-export-auto-ifo-esportazioni-deficit",
+      "categoria": "Politica Internazionale",
+      "evidenza": false,
+      "pubblicato": false
+    },
+    {
+      "testo": "Campo largo: hanno il programma. Non hanno la data, le regole, i garanti, la carta d'intenti, la soglia per candidarsi (si ipotizzano 20mila firme). Hanno però già due candidati in campagna. L'unica cosa definitivamente condivisa è l'obiettivo di mandare a casa Meloni — che nel frattempo sale nei sondaggi.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/27/primarie-campo-largo-carta-valori-garanti-nodi/",
+      "slug": "primarie-campo-largo-carta-valori-garanti-nodi",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "pubblicato": false
+    },
+    {
+      "testo": "Oggi, domenica 27 dicembre, la commissione Bilancio del Senato licenzia la manovra da 26 miliardi. Domani in Aula, martedì 29 il voto finale con fiducia. Tra Natale e Capodanno, con i senatori a turno in videoconferenza e il Parlamento in scadenza: il modo più elegante per varare la legge più importante dell'anno.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/27/manovra-2027-commissione-senato-licenzia-testo-voto-29-dicembre/",
+      "slug": "manovra-2027-commissione-senato-licenzia-testo-voto-29-dicembre",
+      "categoria": "Economia",
+      "evidenza": false,
+      "pubblicato": false
+    },
+    {
+      "testo": "Musetti a Riad per 1,5 milioni garantiti (solo di gettone). In chiaro: zero. L'Arabia Saudita compra il tennis, Netflix lo distribuisce, voi guardate con l'abbonamento. Che bello il mecenatismo sportivo. #SixKingsSlam #Musetti",
+      "url": "https://corrispondente.filoclastos.it/2026/12/27/six-kings-slam-2026-musetti-medvedev-riad-netflix/",
+      "slug": "six-kings-slam-2026-musetti-medvedev-riad-netflix",
+      "categoria": "Sport",
+      "evidenza": false,
+      "pubblicato": false
+    },
+    {
+      "testo": "Napoli, neonata morta a 12 giorni: la Procura apre gli accertamenti e chiede perizia medico-legale. I genitori denunciano l'uso della ventosa. L'ospedale: «Fatto tutto il possibile». Chi stabilirà la verità è ancora tutto da vedere. #VillaBetania",
+      "url": "https://corrispondente.filoclastos.it/2026/12/27/neonata-concetta-villa-betania-napoli-procura-indagini/",
+      "slug": "neonata-concetta-villa-betania-napoli-procura-indagini",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Studio italiano su 595 pazienti: in caso di micrometastasi ai linfonodi dopo chemio, evitare la dissezione ascellare non peggiora la sopravvivenza. Buone notizie per le donne, meno per chi vende interventi chirurgici «di precauzione». #NEONOD2",
-      "url": "https://corrispondente.filoclastos.it/2026/12/26/tumore-seno-neonod2-humanitas-linfonodi-micrometastasi/",
-      "slug": "tumore-seno-neonod2-humanitas-linfonodi-micrometastasi",
+      "testo": "PLATO, il telescopio ESA da 26 camere che doveva partire a dicembre 2026 per cercare pianeti abitabili, è slittato a inizio 2027. Ariane 6 è pronta. La missione no. L'universo aspetta — come del resto il contribuente europeo. #ESA #PLATO",
+      "url": "https://corrispondente.filoclastos.it/2026/12/27/plato-esa-lancio-rinviato-2027-esopianeti/",
+      "slug": "plato-esa-lancio-rinviato-2027-esopianeti",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "New York: i data center da 20 MW in su dovranno ricavare il 70% dell'energia da fonti rinnovabili entro il 2040. Chi costruisce i nuovi impianti rinnovabili? Le stesse aziende energy che già riforniscono Big Tech. Il cerchio si chiude elegantemente. ♻️",
-      "url": "https://corrispondente.filoclastos.it/2026/12/26/new-york-legge-data-center-ai-rinnovabili-moratoria-hochul/",
-      "slug": "new-york-legge-data-center-ai-rinnovabili-moratoria-hochul",
+      "testo": "In Giappone la parola del 2026 è «gyurareru»: perdere il lavoro per colpa dell'IA. Il dizionario Sanseido l'ha incoronata su 2.527 candidati. Meno male che l'IA non capisce il giapponese — per ora. #AI #Giappone #gyurareru",
+      "url": "https://corrispondente.filoclastos.it/2026/12/27/gyurareru-giappone-parola-anno-2026-sostituito-ia/",
+      "slug": "gyurareru-giappone-parola-anno-2026-sostituito-ia",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "L'OMS chiude il 2026 con 12 buone notizie sulla salute globale. Stessa OMS che ha tagliato il 21% del budget e licenziato circa 2.400 dipendenti. L'ottimismo, a quanto pare, non pesa sul bilancio.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/26/oms-bilancio-2026-12-buone-notizie-budget-tagliato/",
-      "slug": "oms-bilancio-2026-12-buone-notizie-budget-tagliato",
+      "testo": "AIFA rimborsa il farmaco Bayer contro le vampate da terapia oncologica. Colpisce che interessi clinici e industriali coincidano sempre così perfettamente. #AIFA #tumoralseno #elinzanetant",
+      "url": "https://corrispondente.filoclastos.it/2026/12/27/aifa-rimborsa-elinzanetant-vampate-tumore-seno-bayer/",
+      "slug": "aifa-rimborsa-elinzanetant-vampate-tumore-seno-bayer",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Giovanni Allevi porta a Roma la prima assoluta della «Lost Time Symphony»: una sinfonia nata dal dolore, da 37,95 euro a biglietto. Il mercato del lutto orchestrale è aperto. Buone feste.",
-      "url": "https://corrispondente.filoclastos.it/2026/12/26/giovanni-allevi-lost-time-symphony-prima-assoluta-roma/",
-      "slug": "giovanni-allevi-lost-time-symphony-prima-assoluta-roma",
+      "testo": "La serie Sky sugli 883 arriva su Rai 2, gratis, due anni dopo. Chi ha già Sky l'ha vista. Chi non ce l'ha la scopre adesso. Il servizio pubblico come sala d'attesa del premium. #883 #Rai2",
+      "url": "https://corrispondente.filoclastos.it/2026/12/27/hanno-ucciso-uomo-ragno-883-rai2-chiaro-sky/",
+      "slug": "hanno-ucciso-uomo-ragno-883-rai2-chiaro-sky",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }
