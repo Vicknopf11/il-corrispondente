@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-27",
+      "slug": "aifa-rimborsa-elinzanetant-vampate-tumore-seno-bayer",
+      "categoria": "Wellness",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-27",
       "slug": "gyurareru-giappone-parola-anno-2026-sostituito-ia",
       "categoria": "AI",
       "evidenza": false,
