@@ -1,13 +1,37 @@
 {
-  "generato": "2026-12-27T06:32:34.468236+00:00",
+  "generato": "2026-12-27T12:32:28.585634+00:00",
   "item": [
+    {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "Ai Mondiali rapid di scacchi guida Sarana. Moroni in spolvero, impresa Lodici su Aronian prima del calo",
+      "link": "https://www.oasport.it/2026/12/ai-mondiali-rapid-di-scacchi-guida-sarana-moroni-in-spolvero-impresa-lodici-su-aronian-prima-del-calo/",
+      "fonte": "OA Sport — Scacchi",
+      "data_evento": "2026-12-26"
+    },
+    {
+      "sottocategoria": "Ginnastica",
+      "tipo": "notizia",
+      "titolo": "Gabriele Targhetta: “Ho trovato ciò che mi mancava. Per emergere serve entrare in una bolla magica”",
+      "link": "https://www.oasport.it/2026/12/gabriele-targhetta-ho-trovato-cio-che-mi-mancava-per-emergere-serve-entrare-in-una-bolla-magica/",
+      "fonte": "OA Sport — Ginnastica",
+      "data_evento": "2026-12-26"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Sollevamento pesi, un 2026 da allarme rosso per l’Italia. Risultati deludenti e presenza a Los Angeles 2028 in dubbio",
+      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-un-2026-da-allarme-rosso-per-litalia-risultati-deludenti-e-presenza-a-los-angeles-2028-in-dubbio/",
+      "fonte": "OA Sport — Sollevamento pesi",
+      "data_evento": "2026-12-25"
+    },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "LIVE Sci alpino, Seconda prova discesa Bormio 2026 in DIRETTA: ultima rifinitura per Franzoni e Paris sulla Stelvio",
-      "link": "https://www.oasport.it/2026/12/live-sci-alpino-seconda-prova-discesa-bormio-2026-in-diretta-paris-affina-le-linee-sulla-stelvio/",
-      "fonte": "OA Sport — Sport invernali",
-      "data_evento": "2026-12-27"
+      "titolo": "Valanga in Francia alla vigilia di Natale: fratelli judoka salvano la vita a due sciatori",
+      "link": "https://www.gazzetta.it/Sport-Vari/26-12-2026/fratelli-judoka-salvano-sciatori-valanga-francia.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2026-12-26"
     },
     {
       "sottocategoria": "Combattimento",
@@ -20,41 +44,25 @@
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Six Kings Slam: tra rinvii, assenze e cambi all'ultimo, la guida al torneo dei paperoni",
-      "link": "https://www.gazzetta.it/Tennis/atp/slam/26-12-2026/six-kings-slam-rinvii-assenze-e-sostituzioni-ecco-la-guida-al-torneo-di-riad.shtml",
+      "titolo": "Tsitsipas si racconta: \"A casa non c'era da mangiare. Poi il successo e il burnout. Voglio tornare al top\"",
+      "link": "https://www.gazzetta.it/Tennis/27-12-2026/stefanos-tsitsipas-l-infanzia-difficile-il-burnout-e-gli-obiettivi-per-il-2027.shtml",
       "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-26"
+      "data_evento": "2026-12-27"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Vela, un 2026 positivo, ma meno brillante per l’Italia rispetto alle stagioni precedenti",
-      "link": "https://www.oasport.it/2026/12/vela-un-2026-positivo-ma-meno-brillante-per-litalia-rispetto-alle-stagioni-precedenti/",
-      "fonte": "OA Sport — Vela",
-      "data_evento": "2026-12-27"
-    },
-    {
-      "sottocategoria": "Squadra",
-      "tipo": "notizia",
-      "titolo": "LIVE Benetton Treviso-Zebre, United Rugby Championship in DIRETTA: va in scena il derby di ritorno",
-      "link": "https://www.oasport.it/2026/12/live-benetton-treviso-zebre-united-rugby-championship-in-diretta-va-in-scena-il-derby-di-ritorno/",
-      "fonte": "OA Sport — Rugby",
-      "data_evento": "2026-12-27"
+      "titolo": "Sapienza Foiling Team: dall’università alle regate, la sfida degli studenti che progettano barche volanti",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/sapienza-foiling-team/2026/12/23-153498303/sapienza_foiling_team_dalluniversit_alle_regate_la_sfida_degli_studenti_che_progettano_barche_volanti/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-23"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Il caso dei Marghiev, una famiglia nel segno del doping: tre fratelli, tre squalifiche",
-      "link": "https://www.gazzetta.it/Atletica/26-12-2026/marghiev-tre-fratelli-tre-squalifiche-doping.shtml",
-      "fonte": "Gazzetta — Atletica",
-      "data_evento": "2026-12-26"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "È morto Jonatan Bartoletti, fantino del Palio di Siena: \"Scompiglio\" aveva 45 anni",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/26-153520539/morto_jonatan_bartoletti_fantino_del_palio_di_siena_scompiglio_aveva_45_anni/",
-      "fonte": "Corriere dello Sport — Altri sport",
+      "titolo": "L' \"anno fantastico\" di Andy Diaz, \"ora punto al record del mondo\"",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/26/l-anno-fantastico-di-andy-diaz-ora-punto-al-record-del-mondo_9dfcc370-d8d9-4070-9b2e-d28b3a4dbb3b.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-26"
     }
   ]
