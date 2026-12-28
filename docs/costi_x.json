@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-28",
+      "slug": "usa-attaccano-cuba-trump-raid-avana-droni-missili",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-27",
       "slug": "hanno-ucciso-uomo-ragno-883-rai2-chiaro-sky",
       "categoria": "Cultura",
