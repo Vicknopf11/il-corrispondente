@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-28",
+      "slug": "cappella-sistina-patina-bianca-affreschi-dicembre-2026",
+      "categoria": "Cultura",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-28",
       "slug": "withings-bodyscan2-bilancia-longevita-abbonamento",
       "categoria": "Wellness",
       "evidenza": false,
