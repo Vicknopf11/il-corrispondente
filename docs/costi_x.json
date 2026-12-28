@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-28",
+      "slug": "nvidia-huang-frontier-ai-model-company-spacex-rivale",
+      "categoria": "AI",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-28",
       "slug": "vischio-guinness-genoma-record-94-miliardi-paia-basi",
       "categoria": "Scienza",
       "evidenza": false,
