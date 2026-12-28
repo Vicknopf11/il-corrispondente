@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-28",
+      "slug": "valanga-val-dultimo-scialpinista-morto-53-anni",
+      "categoria": "Cronaca",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-28",
       "slug": "discesa-libera-bormio-sarrazin-vince-stelvio-2026",
       "categoria": "Sport",
       "evidenza": false,
