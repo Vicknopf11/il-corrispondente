@@ -17,6 +17,7 @@ import shutil
 from datetime import datetime
 
 from og_immagine import genera_immagine_og
+from trasparenza import parla_di_anthropic, DICHIARAZIONE
 
 POSTS_FILE = "docs/posts.json"
 SITEMAP_FILE = "docs/sitemap.xml"
@@ -195,6 +196,10 @@ def costruisci_pagina(post: dict, data_str: str, anno: str, mese: str, giorno: s
     meta_html = f'<div class="post-data">{esc(data_leggibile)}</div>'
     lettura_html = f'<div class="post-testo">{esc(testo)}</div>'
     fatti_html = incerto_html = generato_html = correlati_html = stato_html = nesso_html = ""
+    # Conflitto d'interessi (dal 23/12/2026): se l'articolo parla di Anthropic o
+    # di Claude, la dichiarazione la mette il codice, in cima alla pagina.
+    conflitto_html = (f'<p class="avviso-conflitto"><strong>Conflitto d\'interessi.</strong> '
+                      f'{esc(DICHIARAZIONE)}</p>' if parla_di_anthropic(post) else "")
     # Paese seguito (dal 22/12/2026): occhiello «Sezione · Paese» e, se c'è un
     # legame documentato, il riquadro «Cosa c'entra l'Italia» dopo i fatti.
     paese = post.get("paese") if isinstance(post.get("paese"), str) else ""
@@ -562,6 +567,7 @@ def costruisci_pagina(post: dict, data_str: str, anno: str, mese: str, giorno: s
     .blocco.stato-procedimento {{ border-left: 4px solid #c0392b; background: #fbf8f2; padding: 0.9rem 1.2rem; }}
     .blocco.stato-procedimento ul {{ padding-left: 1.1rem; margin: 0.4rem 0; }}
     .blocco.stato-procedimento li {{ margin-bottom: 0.4rem; line-height: 1.5; }}
+    .avviso-conflitto {{ border: 1px solid #c0392b; background: #fdf3f2; padding: 0.7rem 1rem; margin: 0.8rem 0 1rem; font-size: 0.92rem; line-height: 1.5; }}
     .blocco.nesso-italia {{ border-left: 4px solid #2c3e50; background: #f4f6f8; padding: 0.9rem 1.2rem; }}
     .blocco.nesso-italia p {{ margin: 0.4rem 0 0; line-height: 1.5; }}
     .estremi-sentenza {{ display: block; font-size: 0.9em; color: #555; margin-top: 0.15rem; }}
@@ -615,6 +621,7 @@ def costruisci_pagina(post: dict, data_str: str, anno: str, mese: str, giorno: s
     <div class="categoria-label {cat_slug}">{esc(etichetta_sezione)}</div>
     <h1 class="post-titolo">{esc(titolo)}</h1>
     {meta_html}
+    {conflitto_html}
     {stato_html}
     {fatti_html}
     {nesso_html}

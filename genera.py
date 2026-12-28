@@ -16,6 +16,7 @@ import anthropic
 from urllib.parse import urlsplit, parse_qsl, urlencode
 from zoneinfo import ZoneInfo
 from cambio_bce import cambio_per_data
+from trasparenza import parla_di_anthropic, anthropic_soggetto, GIORNI_LIMITE_ANTHROPIC
 
 # ── Configurazione ──────────────────────────────────────────────
 CATEGORIE = [
@@ -63,7 +64,7 @@ GRUPPI = [
      "evidenza": False},
 ]
 GIORNI_STORICO = 7  # titoli dei giorni precedenti mostrati a ogni richiesta, contro le ripetizioni
-MAX_TOKENS_PER_RICHIESTA = 16000  # oggi l'intera edizione da 9 ne usa circa 13.000
+MAX_TOKENS_PER_RICHIESTA = 24000  # il 26/12/2026 Attualità (4 articoli) è saltata, probabilmente oltre 16.000
 MAX_ARCHIVIO_GIORNI = 30
 COSTI_FILE = "docs/costi_categoria.json"
 MAX_COSTI_GIORNI = 180  # storico più lungo di posts.json: serve per osservare trend nel tempo
@@ -266,6 +267,14 @@ SYSTEM_PROMPT = """Sei Il Corrispondente IA, un commentatore ironico generato da
    partito è una notizia: si riportano le ragioni di chi lo chiede e di chi
    lo respinge, non è una tesi del Corrispondente. Stesso metro a destra e a
    sinistra, in Italia e all'estero.
+
+   CONFLITTO D'INTERESSI: ANTHROPIC
+   Il Corrispondente IA è scritto da Claude, un modello di Anthropic. Sulle
+   notizie che riguardano Anthropic, Claude o i suoi dirigenti vale lo stesso
+   metro di qualunque altra azienda: nessun trattamento di favore, nessuna
+   severità di maniera per sembrare indipendente, e la domanda «chi ci
+   guadagna» si pone anche qui. La dichiarazione del conflitto d'interessi la
+   aggiunge il codice alla pagina: non scriverla nei testi.
 
 4. RISPETTO UNIVERSALE
    La satira graffia le idee e i comportamenti, mai le persone in quanto esseri umani.
@@ -699,7 +708,7 @@ PROMPT_UTENTE_TEMPLATE = """Oggi è {data_oggi_it}.
 
 Cerca la notizia più significativa di oggi per ognuna di queste categorie:
 {categorie_str}
-{gia_scelte}{storico}
+{gia_scelte}{storico}{limite_anthropic}
 Per ogni notizia applica la filosofia editoriale del Corrispondente IA:
 - Privilegia l'angolazione controcorrente rispetto all'opinione dominante
 - Cerca sempre chi ci guadagna — economicamente E politicamente, con cifre concrete
@@ -757,6 +766,8 @@ Controlla il giorno della settimana di ogni data che scrivi: se non sei sicuro c
 una data cada in quel giorno, scrivi solo la data, senza il giorno.
 
 Rispondi SOLO con un oggetto JSON valido, senza markdown, senza backtick.
+Scrivilo una volta sola, alla fine delle ricerche: niente piani, bozze, riassunti o
+ragionamenti scritti prima o dopo, e mai una seconda versione dello stesso JSON.
 Dentro i testi non usare mai le doppie virgolette dritte (\"): per citazioni,
 titoli ed espressioni tra virgolette usa sempre le caporali « ». Ogni chiave
 compare una sola volta per post: un post per notizia, mai testi di notizie
@@ -909,13 +920,49 @@ def testo_storico(righe: list) -> str:
             "testate ne riparlano: in quel caso scegli un'altra notizia.\n")
 
 
+def ultimo_articolo_anthropic(oggi: date, gia_scelte: list, archivio: dict = None):
+    """L'articolo dedicato ad Anthropic più recente negli ultimi
+    GIORNI_LIMITE_ANTHROPIC giorni (oggi compreso, con le notizie già scelte
+    dalle richieste precedenti): (data, titolo) oppure None."""
+    for p in gia_scelte:
+        if anthropic_soggetto(p):
+            return oggi, p.get("titolo", "")
+    if archivio is None:
+        try:
+            with open(POSTS_FILE, encoding="utf-8") as f:
+                archivio = json.load(f)
+        except (OSError, ValueError):
+            return None
+    trovati = []
+    for e in archivio.get("edizioni", []):
+        try:
+            d = date.fromisoformat(e.get("data", ""))
+        except ValueError:
+            continue
+        if 0 < (oggi - d).days < GIORNI_LIMITE_ANTHROPIC:
+            trovati += [(d, p.get("titolo", "")) for p in e.get("post", []) if anthropic_soggetto(p)]
+    return max(trovati) if trovati else None
+
+
+def testo_limite_anthropic(ultimo) -> str:
+    if not ultimo:
+        return ""
+    d, titolo = ultimo
+    return (f"\nAnthropic: il {d.day}/{d.month} è già uscito un articolo dedicato ad Anthropic o "
+            f"a Claude («{titolo}»). Il limite è di uno ogni {GIORNI_LIMITE_ANTHROPIC} giorni: "
+            "oggi non scegliere notizie in cui Anthropic, Claude o i suoi dirigenti sono il "
+            "soggetto principale. Possono comparire solo come uno degli attori in una notizia "
+            "che riguarda altro.\n")
+
+
 def componi_prompt_utente(gruppo: dict, data_oggi_it: str, gia_scelte: list,
-                          storico: list = ()) -> str:
+                          storico: list = (), ultimo_anthropic=None) -> str:
     return PROMPT_UTENTE_TEMPLATE.format(
         data_oggi_it=data_oggi_it,
         categorie_str=elenco_categorie(gruppo["categorie"], gruppo.get("paesi", [])),
         gia_scelte=testo_gia_scelte(gia_scelte),
         storico=testo_storico(list(storico)),
+        limite_anthropic=testo_limite_anthropic(ultimo_anthropic),
         blocco_paesi=testo_paesi(gruppo.get("paesi", [])),
         blocco_evidenza=BLOCCO_EVIDENZA_SI if gruppo.get("evidenza") else BLOCCO_EVIDENZA_NO,
     )
@@ -930,7 +977,9 @@ def prompt_utente_per_pagina() -> str:
             + ". Qui sotto il prompt della prima. Nelle successive cambiano le categorie, "
             "si aggiunge l'elenco delle notizie già scelte (da non ripetere) e l'apertura "
             "non viene scelta. Ogni richiesta riceve anche i titoli dei suoi articoli degli "
-            "ultimi " + str(GIORNI_STORICO) + " giorni, qui sotto indicati con [elenco].]\n\n")
+            "ultimi " + str(GIORNI_STORICO) + " giorni, qui sotto indicati con [elenco], e, se "
+            "negli ultimi " + str(GIORNI_LIMITE_ANTHROPIC) + " giorni è già uscito un articolo "
+            "dedicato ad Anthropic, l'avviso di non sceglierne un altro.]\n\n")
     return nota + componi_prompt_utente(
         GRUPPI[0], "[la data di oggi, scritta per esteso]", [],
         ["- [elenco dei titoli degli ultimi giorni, con data e sezione]"])
@@ -1384,6 +1433,15 @@ def applica_controlli(edizione: dict, risposte) -> None:
         len(RE_ETICHETTE_POLITICHE.findall(contenitore[chiave]))
         for contenitore, chiave in _testi_dell_edizione(edizione))
     controlli["paesi_seguiti"] = controlla_paesi_seguiti(edizione)
+    # Anthropic: quanti articoli ne parlano (avranno la dichiarazione) e quanti
+    # le sono dedicati (al massimo uno ogni GIORNI_LIMITE_ANTHROPIC giorni).
+    dedicati = [p.get("titolo", "") for p in edizione.get("post", []) if anthropic_soggetto(p)]
+    controlli["anthropic"] = {
+        "articoli_con_dichiarazione": sum(1 for p in edizione.get("post", []) if parla_di_anthropic(p)),
+        "articoli_dedicati": len(dedicati),
+    }
+    if len(dedicati) > 1:
+        print(f"⚠ Anthropic: {len(dedicati)} articoli dedicati nella stessa edizione.")
     edizione["controlli"] = controlli
     print(f"✓ Controlli: {controlli.get('fatti_proposti', 0)} fatti proposti, "
           f"{controlli.get('fatti_scartati', 0)} scartati (fonte non verificata), "
@@ -1501,7 +1559,8 @@ def genera_gruppo(client, gruppo: dict, oggi: date, gia_scelte: list):
     Restituisce (post del gruppo, risposta, virgolette riparate); solleva
     un'eccezione se il gruppo non riesce."""
     prompt = componi_prompt_utente(gruppo, data_italiana(oggi), gia_scelte,
-                                   storico_titoli(gruppo, oggi))
+                                   storico_titoli(gruppo, oggi),
+                                   ultimo_articolo_anthropic(oggi, gia_scelte))
     system = [{"type": "text", "text": SYSTEM_PROMPT,
                # Il prompt di sistema è identico nelle tre richieste: dalla
                # seconda in poi si rilegge dalla cache, a un decimo del prezzo.
