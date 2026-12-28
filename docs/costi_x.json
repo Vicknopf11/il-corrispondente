@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-28",
+      "slug": "decreto-ucraina-meloni-salvini-compromesso-cdm-29-dicembre",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-28",
       "slug": "usa-attaccano-cuba-trump-raid-avana-droni-missili",
       "categoria": "Politica Internazionale",
       "evidenza": true,
