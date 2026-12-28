@@ -1,61 +1,69 @@
 {
-  "generato": "2026-12-28T06:32:40.789692+00:00",
+  "generato": "2026-12-28T12:32:39.180688+00:00",
   "item": [
+    {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "Lotta furiosa ai Mondiali rapid: in sei al comando nell’Open! Moroni e Lodici a centro classifica",
+      "link": "https://www.oasport.it/2026/12/lotta-furiosa-ai-mondiali-rapid-in-sei-al-comando-nellopen-moroni-e-lodici-a-centro-classifica/",
+      "fonte": "OA Sport — Scacchi",
+      "data_evento": "2026-12-27"
+    },
+    {
+      "sottocategoria": "Ginnastica",
+      "tipo": "notizia",
+      "titolo": "Gabriele Targhetta: “Ho trovato ciò che mi mancava. Per emergere serve entrare in una bolla magica”",
+      "link": "https://www.oasport.it/2026/12/gabriele-targhetta-ho-trovato-cio-che-mi-mancava-per-emergere-serve-entrare-in-una-bolla-magica/",
+      "fonte": "OA Sport — Ginnastica",
+      "data_evento": "2026-12-26"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Sollevamento pesi, un 2026 da allarme rosso per l’Italia. Risultati deludenti e presenza a Los Angeles 2028 in dubbio",
+      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-un-2026-da-allarme-rosso-per-litalia-risultati-deludenti-e-presenza-a-los-angeles-2028-in-dubbio/",
+      "fonte": "OA Sport — Sollevamento pesi",
+      "data_evento": "2026-12-25"
+    },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "LIVE Sci alpino, Discesa Bormio 2026 in DIRETTA: svizzeri favoriti sulla Stelvio, Franzoni e Paris mine vaganti",
-      "link": "https://www.oasport.it/2026/12/live-sci-alpino-discesa-bormio-2026-in-diretta-svizzeri-favoriti-sulla-mitica-stelvio-franzoni-e-paris-ci-provano/",
-      "fonte": "OA Sport — Sport invernali",
+      "titolo": "Odermatt davanti a tutti: primo trionfo in discesa sulla Stelvio. Casse 7°",
+      "link": "https://www.gazzetta.it/Sport-Invernali/Sci-Alpino/Coppa-Mondo-Sci/28-12-2026/sci-discesa-a-bormio-diretta-e-risultati.shtml",
+      "fonte": "Gazzetta — Sport Invernali",
       "data_evento": "2026-12-28"
     },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Scherma, un 2026 al vertice mondiale per l’Italia. Ma preoccupa la sciabola in chiave olimpica",
-      "link": "https://www.oasport.it/2026/12/scherma-un-2026-al-vertice-mondiale-per-litalia-ma-preoccupa-la-sciabola-in-chiave-olimpica/",
-      "fonte": "OA Sport — Scherma",
+      "titolo": "Trivi sul ring tra una chemioterapia e l'altra: \"I dottori dicono che sono pazzo\"",
+      "link": "https://www.gazzetta.it/fighting/pugilato/26-12-2026/harold-trivino-caicedo-pugile-tumore-chemioterapia.shtml",
+      "fonte": "Gazzetta — Fighting",
+      "data_evento": "2026-12-26"
+    },
+    {
+      "sottocategoria": "Acqua",
+      "tipo": "notizia",
+      "titolo": "Sydney-Hobart 2026: Tribeca Loyal vince nella bonaccia, aperta la sfida per la Tattersall Cup",
+      "link": "https://www.gazzetta.it/vela/28-12-2026/vela-sydney-hobart-2026-tribeca-loyal-vince-le-line-honours-nella-bonaccia.shtml",
+      "fonte": "Gazzetta — Vela e Nautica",
+      "data_evento": "2026-12-28"
+    },
+    {
+      "sottocategoria": "Atletica",
+      "tipo": "notizia",
+      "titolo": "Pogacar: 'Colnago una leggenda, con lui parlavo la lingua del ciclismo'",
+      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/27/pogacar-colnago-una-leggenda-con-lui-parlavo-la-lingua-del-ciclismo_2ac0de6b-aa70-4bc3-a84e-14c136da95e5.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-27"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Calendario badminton: tutti gli eventi del 2027. Spiccano Europei a squadre e Mondiali",
-      "link": "https://www.oasport.it/2026/12/calendario-badminton-tutti-gli-eventi-del-2027-spiccano-europei-a-squadre-e-mondiali/",
-      "fonte": "OA Sport — Badminton",
+      "titolo": "Tennis: Musetti è tornato, batte Medvedev a Riad e ora c'è Alcaraz",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-six-kings-slam-musetti-batte-medvedev-e-va-in-semifinale-con-alcaraz_160daab4-73d8-443d-8607-385b828ba633.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2026-12-28"
-    },
-    {
-      "sottocategoria": "Acqua",
-      "tipo": "notizia",
-      "titolo": "Sydney-Hobart, la grande sfida dell'oceano: 628 miglia tra storia, spettacolo e pericoli",
-      "link": "https://www.gazzetta.it/vela/24-12-2026/sydney-hobart-2026-regata-boxing-day-storia-pericoli.shtml",
-      "fonte": "Gazzetta — Vela e Nautica",
-      "data_evento": "2026-12-24"
-    },
-    {
-      "sottocategoria": "Squadra",
-      "tipo": "notizia",
-      "titolo": "Chieri e Scandicci vincono a fatica. Vallefoglia, tutto facile con Brescia",
-      "link": "https://www.gazzetta.it/volley/serie-a1-femminile/calendario-risultati/",
-      "fonte": "Gazzetta — Volley",
-      "data_evento": "2026-12-27"
-    },
-    {
-      "sottocategoria": "Atletica",
-      "tipo": "notizia",
-      "titolo": "Van Aert trionfa a Namur e torna al successo in Coppa del Mondo di ciclocross",
-      "link": "https://www.gazzetta.it/Ciclismo/27-12-2026/van-aert-trionfa-a-namur-primo-successo-in-coppa-del-mondo.shtml",
-      "fonte": "Gazzetta — Ciclismo",
-      "data_evento": "2026-12-27"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Demuro show in Giappone: storico bis nell’Arima Kinen, suona la trentesima G1 in carriera",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/27-153535788/demuro_show_in_giappone_storico_bis_nellarima_kinen_suona_la_trentesima_g1_in_carriera/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-27"
     }
   ]
 }
