@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "tweet": [
     {
-      "testo": "Gli USA bombardano Cuba. Trump su Truth: «Successo totale». A L'Avana sei esplosioni alle 3 di notte. Nessuna autorizzazione del Congresso. Monroe aveva solo minacciato. #Cuba #Trump",
-      "url": "https://corrispondente.filoclastos.it/2026/12/28/usa-attaccano-cuba-trump-raid-avana-droni-missili/",
-      "slug": "usa-attaccano-cuba-trump-raid-avana-droni-missili",
+      "testo": "Trump scrive su Truth che «quasi tutti i chip si fanno in Cina (Taiwan!)». Mezzo secolo di ambiguità strategica USA liquidata con una parentesi. Taipei protesta. Pechino prende nota. L'industria dei chip non ha commentato. 🤌",
+      "url": "https://corrispondente.filoclastos.it/2026/12/29/trump-taiwan-parte-cina-truth-social-dicembre-2026/",
+      "slug": "trump-taiwan-parte-cina-truth-social-dicembre-2026",
       "categoria": "Politica Internazionale",
-      "evidenza": true,
-      "pubblicato": true
-    },
-    {
-      "testo": "Meloni: mandiamo armi all'Ucraina. Salvini: non mandiamo armi all'Ucraina. Decreto approvato: mandiamo armi all'Ucraina, ma con «priorità civile». Entrambi vincono. Zelensky ringrazia. I contribuenti pure. #DecretoUcraina",
-      "url": "https://corrispondente.filoclastos.it/2026/12/28/decreto-ucraina-meloni-salvini-compromesso-cdm-29-dicembre/",
-      "slug": "decreto-ucraina-meloni-salvini-compromesso-cdm-29-dicembre",
-      "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Manovra 2027 in Aula al Senato oggi alle 15. L'opposizione ha presentato 1.200 emendamenti: nessuno andrà al voto. Le banche risparmiano 1,4 miliardi di Ires. La democrazia parlamentare funziona benissimo. #Manovra2027",
-      "url": "https://corrispondente.filoclastos.it/2026/12/28/manovra-2027-senato-aula-fiducia-banche-emendamenti/",
-      "slug": "manovra-2027-senato-aula-fiducia-banche-emendamenti",
+      "testo": "CdM approva il decreto Ucraina: Italia autorizzata a mandare armi per tutto il 2027. Salvini esulta: «Non le manderemo fino alle elezioni». Crosetto: «Il testo è identico all'anno scorso». Tutti contenti. Kiev ringrazia — forse. 🎭",
+      "url": "https://corrispondente.filoclastos.it/2026/12/29/decreto-ucraina-cdm-29-dicembre-salvini-armi-elezioni/",
+      "slug": "decreto-ucraina-cdm-29-dicembre-salvini-armi-elezioni",
+      "categoria": "Politica Nazionale",
+      "evidenza": true,
+      "pubblicato": false
+    },
+    {
+      "testo": "Italia incassa l'ultima rata del PNRR: 28,4 miliardi. Totale: 194,4 miliardi. Fitto: «Risultato storico». Corte dei conti: circa 24 miliardi di spesa prevista dopo il 2026. I cantieri sono un'altra storia. 🏗️",
+      "url": "https://corrispondente.filoclastos.it/2026/12/29/pnrr-ultima-rata-28-miliardi-italia-corte-conti-2026/",
+      "slug": "pnrr-ultima-rata-28-miliardi-italia-corte-conti-2026",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Bormio, Stelvio: vince Sarrazin (FRA), Odermatt secondo a 0\"09. Casse sesto, Paris senza l'ottava vittoria storica. Franzoni rientra dopo l'infortunio. La montagna più italiana d'Italia premia ancora il resto del mondo. #scialpino #Bormio",
-      "url": "https://corrispondente.filoclastos.it/2026/12/28/discesa-libera-bormio-sarrazin-vince-stelvio-2026/",
-      "slug": "discesa-libera-bormio-sarrazin-vince-stelvio-2026",
+      "testo": "Schio-Venezia, finale di Supercoppa basket femminile: in chiaro su RaiSport HD e gratis su RaiPlay alle 18:30. Dicembre, tre giorni al Capodanno, PalaRomare di Schio. Calendari fissati dall'agenda della WNBA, ma il campo risponde lo stesso. #Basket",
+      "url": "https://corrispondente.filoclastos.it/2026/12/29/supercoppa-basket-femminile-schio-venezia-29-dicembre-2026/",
+      "slug": "supercoppa-basket-femminile-schio-venezia-29-dicembre-2026",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Valanga in Val d'Ultimo: muore scialpinista esperto di 53 anni. Rischio classificato «marcato» (grado 3). Ritrovato sotto un metro di neve ore dopo. Pericolo noto, montagna frequentata lo stesso. Il bollettino c'era. #valanga #AltoAdige",
-      "url": "https://corrispondente.filoclastos.it/2026/12/28/valanga-val-dultimo-scialpinista-morto-53-anni/",
-      "slug": "valanga-val-dultimo-scialpinista-morto-53-anni",
+      "testo": "Tor Bella Monaca, ore 7:30, campo da basket. Un morto, un ferito grave. I carabinieri indagano. Il quartiere aspetta da decenni. La risposta dello Stato: indagini in corso. #Roma",
+      "url": "https://corrispondente.filoclastos.it/2026/12/29/sparatoria-tor-bella-monaca-morto-ferito-29-dicembre-2026/",
+      "slug": "sparatoria-tor-bella-monaca-morto-ferito-29-dicembre-2026",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il vischio ha un genoma 30 volte più grande del nostro: 94 miliardi di paia di basi, nuovo record Guinness. Per capirlo i ricercatori hanno dovuto riscrivere i loro programmi: il DNA non stava nei software. Noi invece stiamo benissimo nell'ignoranza. #scienza #genoma",
-      "url": "https://corrispondente.filoclastos.it/2026/12/28/vischio-guinness-genoma-record-94-miliardi-paia-basi/",
-      "slug": "vischio-guinness-genoma-record-94-miliardi-paia-basi",
+      "testo": "Vent'anni di osservazioni, centinaia di milioni di galassie, 1.600 supernove: il modello standard dell'universo non torna. L'energia oscura forse non è costante. Notizia ottima per i cosmologi, pessima per chi ha già i poster stampati. #Scienza",
+      "url": "https://corrispondente.filoclastos.it/2026/12/29/dark-energy-survey-modello-universo-crepe-lambda-cdm-2026/",
+      "slug": "dark-energy-survey-modello-universo-crepe-lambda-cdm-2026",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Nvidia vende i mattoni, ora vuole costruire anche le case. Huang: «saremo una frontier AI model company». SpaceX — cliente da 250 miliardi di dollari di chip nel 2027 — è già una delle case. Benvenuti nell'economia del conflitto d'interessi istituzionalizzato. #Nvidia #AI",
-      "url": "https://corrispondente.filoclastos.it/2026/12/28/nvidia-huang-frontier-ai-model-company-spacex-rivale/",
-      "slug": "nvidia-huang-frontier-ai-model-company-spacex-rivale",
+      "testo": "Da oggi la Cina richiede licenza per esportare robot con gambe. Ufficialmente: sicurezza nazionale. Praticamente: l'esercito cinese stava già acquistando robot-cani commerciali. Almeno sono onesti sui tempi. #Robotica #AI",
+      "url": "https://corrispondente.filoclastos.it/2026/12/29/cina-export-robot-gambe-licenza-obbligatoria-29-dicembre-2026/",
+      "slug": "cina-export-robot-gambe-licenza-obbligatoria-29-dicembre-2026",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Withings lancia la bilancia da 499,95€ che misura 60 biomarcatori e calcola la tua «età vascolare». Poi arriva l'abbonamento: 9,95€/mese per leggere i dati avanzati. La longevità è un servizio in abbonamento. #wellness #tech",
-      "url": "https://corrispondente.filoclastos.it/2026/12/28/withings-bodyscan2-bilancia-longevita-abbonamento/",
-      "slug": "withings-bodyscan2-bilancia-longevita-abbonamento",
+      "testo": "Il panettone è ancora sul tavolo e già arrivano le réclame di tisane depurative, kit detox e reset intestinale. Il mercato globale vale 4,66 miliardi di dollari. Il fegato, che fa lo stesso lavoro gratis, non ha un reparto marketing. #Wellness",
+      "url": "https://corrispondente.filoclastos.it/2026/12/29/detox-gennaio-marketing-integratori-2026/",
+      "slug": "detox-gennaio-marketing-integratori-2026",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Cappella Sistina: nuova patina bianca sugli affreschi, 9 mesi dopo il restauro del Giudizio Universale. Causa: la traspirazione di 20.000 turisti al giorno. Soluzione: un altro restauro. E poi altri 20.000 turisti. #arte #vaticano",
-      "url": "https://corrispondente.filoclastos.it/2026/12/28/cappella-sistina-patina-bianca-affreschi-dicembre-2026/",
-      "slug": "cappella-sistina-patina-bianca-affreschi-dicembre-2026",
+      "testo": "Sessantatré anni dopo, ritrovata una versione del finale di «8½» che Fellini scartò. 44 inquadrature invece di 9, presentata oggi a Rimini. Il cinema d'autore torna a fare notizia senza uscire su Netflix. #Cultura #Fellini",
+      "url": "https://corrispondente.filoclastos.it/2026/12/29/finale-alternativo-8e-mezzo-fellini-rimini-2026/",
+      "slug": "finale-alternativo-8e-mezzo-fellini-rimini-2026",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }
