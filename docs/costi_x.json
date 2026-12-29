@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-29",
+      "slug": "dark-energy-survey-modello-universo-crepe-lambda-cdm-2026",
+      "categoria": "Scienza",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-29",
       "slug": "sparatoria-tor-bella-monaca-morto-ferito-29-dicembre-2026",
       "categoria": "Cronaca",
       "evidenza": false,
