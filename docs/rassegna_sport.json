@@ -1,30 +1,6 @@
 {
-  "generato": "2026-12-29T12:32:51.905830+00:00",
+  "generato": "2026-12-29T18:32:31.013557+00:00",
   "item": [
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "Incredibile Pranav: beffa i signori degli scacchi e vince i Mondiali rapid! Carlsen sorpassato sul filo di lana. Lodici chiude in positivo",
-      "link": "https://www.oasport.it/2026/12/incredibile-pranav-beffa-i-signori-degli-scacchi-e-vince-i-mondiali-rapid-carlsen-sorpassato-sul-filo-di-lana-lodici-chiude-in-positivo/",
-      "fonte": "OA Sport — Scacchi",
-      "data_evento": "2026-12-28"
-    },
-    {
-      "sottocategoria": "Ginnastica",
-      "tipo": "notizia",
-      "titolo": "Calendario ginnastica ritmica: tutti gli eventi del 2027. Mondiali ed Europei verso Los Angeles",
-      "link": "https://www.oasport.it/2026/12/calendario-ginnastica-ritmica-tutti-gli-eventi-del-2027-mondiali-ed-europei-verso-los-angeles/",
-      "fonte": "OA Sport — Ginnastica",
-      "data_evento": "2026-12-29"
-    },
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Calendario arrampicata sportiva: tutti gli eventi del 2027. Riflettori sui Mondiali",
-      "link": "https://www.oasport.it/2026/12/calendario-arrampicata-sportiva-tutti-gli-eventi-del-2027-riflettori-sui-mondiali/",
-      "fonte": "OA Sport — Arrampicata",
-      "data_evento": "2026-12-29"
-    },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
@@ -36,34 +12,50 @@
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Trivi sul ring tra una chemioterapia e l'altra: \"I dottori dicono che sono pazzo\"",
-      "link": "https://www.gazzetta.it/fighting/pugilato/26-12-2026/harold-trivino-caicedo-pugile-tumore-chemioterapia.shtml",
-      "fonte": "Gazzetta — Fighting",
-      "data_evento": "2026-12-26"
+      "titolo": "Calendario scherma: tutti gli eventi del 2027. Mondiali a luglio in Uzbekistan",
+      "link": "https://www.oasport.it/2026/12/calendario-scherma-tutti-gli-eventi-del-2027-mondiali-a-luglio-in-uzbekistan/",
+      "fonte": "OA Sport — Scherma",
+      "data_evento": "2026-12-29"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Sydney-Hobart 2026: Tribeca Loyal vince nella bonaccia, aperta la sfida per la Tattersall Cup",
-      "link": "https://www.gazzetta.it/vela/28-12-2026/vela-sydney-hobart-2026-tribeca-loyal-vince-le-line-honours-nella-bonaccia.shtml",
-      "fonte": "Gazzetta — Vela e Nautica",
-      "data_evento": "2026-12-28"
+      "titolo": "Calendario pallanuoto: tutti gli eventi del 2027. Settebello e Setterosa a caccia del pass olimpico",
+      "link": "https://www.oasport.it/2026/12/calendario-pallanuoto-tutti-gli-eventi-del-2027-settebello-e-setterosa-a-caccia-del-pass-olimpico/",
+      "fonte": "OA Sport — Pallanuoto",
+      "data_evento": "2026-12-29"
+    },
+    {
+      "sottocategoria": "Squadra",
+      "tipo": "notizia",
+      "titolo": "Dal calcio alla pallavolo: il colpo americano di Andrea Agnelli e Chiellini",
+      "link": "https://www.gazzetta.it/Volley/29-12-2026/andrea-agnelli-investe-nella-pallavolo-usa-gamma-waves-entra-in-league-one-volleyball.shtml",
+      "fonte": "Gazzetta — Volley",
+      "data_evento": "2026-12-29"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Bebe Vio,\"L'anno che vorrei? Imparare a correre e una visita di Mattarella...\"",
-      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/29/bebe-violanno-che-vorrei-imparare-a-correre-e-una-visita-di-mattarella..._c3859afc-524d-49c5-8199-e784a26aca66.html",
-      "fonte": "ANSA Sport",
+      "titolo": "Coppa del Mondo di ciclocross, Viezzi trionfa tra gli Under 23",
+      "link": "https://www.gazzetta.it/Ciclismo/29-12-2026/coppa-del-mondo-di-ciclocross-viezzi-trionfa-tra-gli-under-23.shtml",
+      "fonte": "Gazzetta — Ciclismo",
       "data_evento": "2026-12-29"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Tennis: Six Kings Slam, Djokovic in finale contro Musetti",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-six-kings-slam-djokovic-in-finale-contro-musetti_23904b98-52dc-4a7b-879a-9b389ddd847d.html",
+      "titolo": "Tennis: sfida a Djokovic, Musetti a Riad insegue la rivincita e una racchetta d'oro",
+      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/29/tennis-sfida-a-djokovic-musetti-a-riad-insegue-la-rivincita-e-una-racchetta-doro_6552af35-d99c-445b-84f1-eb6926efca53.html",
       "fonte": "ANSA Sport",
-      "data_evento": "2026-12-28"
+      "data_evento": "2026-12-29"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Equitazione: la danese Cathrine Laudrup-Dufour vince nella World Cup di dressage a Mechelen",
+      "link": "https://www.oasport.it/2026/12/equitazione-la-danese-cathrine-laudrup-dufour-vince-nella-world-cup-di-dressage-a-mechelen/",
+      "fonte": "OA Sport — Equitazione",
+      "data_evento": "2026-12-29"
     }
   ]
 }
