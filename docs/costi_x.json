@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-29",
+      "slug": "supercoppa-basket-femminile-schio-venezia-29-dicembre-2026",
+      "categoria": "Sport",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-29",
       "slug": "pnrr-ultima-rata-28-miliardi-italia-corte-conti-2026",
       "categoria": "Economia",
       "evidenza": false,
