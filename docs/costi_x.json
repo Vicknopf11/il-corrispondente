@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-29",
+      "slug": "detox-gennaio-marketing-integratori-2026",
+      "categoria": "Wellness",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-29",
       "slug": "cina-export-robot-gambe-licenza-obbligatoria-29-dicembre-2026",
       "categoria": "AI",
       "evidenza": false,
