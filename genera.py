@@ -45,19 +45,39 @@ PAESI_SEGUITI = {
         "categoria": "Politica Internazionale",
         # Per riconoscere l'articolo se il modello dimentica il campo "paese".
         "parole": r"german|tedesc|berlin|bundestag|bundesrat|bundesbank|cancelliere merz|\bmerz\b|\bafd\b|\bspd\b|\bcdu\b",
-        "fonti": ("servizio pubblico: Tagesschau (ARD) o Deutschlandfunk; quotidiani e "
-                  "settimanali di orientamento diverso: Süddeutsche Zeitung, Der Spiegel o taz da "
-                  "una parte, Frankfurter Allgemeine Zeitung o Die Welt dall'altra; Handelsblatt "
-                  "per l'economia. Fonti primarie per dati e atti: Destatis, Bundestag, governo "
-                  "federale (bundesregierung.de), Bundesbank"),
+        "fonti": ("per i fatti il servizio pubblico (Tagesschau, Deutschlandfunk, ZDFheute, "
+                  "Deutsche Welle e le emittenti regionali ARD: MDR, BR, SWR, WDR, NDR, RBB, HR) e "
+                  "le fonti primarie (Destatis, Bundestag, governo federale, Bundesbank); per le "
+                  "posizioni le testate di orientamento diverso (taz, Süddeutsche Zeitung, Der "
+                  "Spiegel, Die Zeit da una parte; Focus Online, Frankfurter Allgemeine Zeitung, "
+                  "Die Welt, NZZ dall'altra)"),
+        # La ricerca della richiesta dedicata vede SOLO questi siti (allowed_domains
+        # dello strumento di ricerca web): le fonti tedesche le garantisce il codice.
+        "siti": [
+            # fatti: servizio pubblico nazionale e regionale
+            "tagesschau.de", "deutschlandfunk.de", "zdf.de", "dw.com",
+            "mdr.de", "br.de", "swr.de", "wdr.de", "ndr.de", "rbb24.de", "hessenschau.de",
+            # fatti: fonti primarie
+            "destatis.de", "bundestag.de", "bundesregierung.de", "bundesbank.de",
+            # posizioni: testate di orientamento diverso
+            "taz.de", "sueddeutsche.de", "spiegel.de", "zeit.de",
+            "focus.de", "faz.net", "welt.de", "nzz.ch",
+            # solo per il riquadro «Cosa c'entra l'Italia»: dati ufficiali
+            "istat.it", "esteri.it", "ice.it", "ec.europa.eu",
+        ],
+        "max_ricerche": 6,
+        "paese_ricerca": "DE",
     },
 }
 
 GRUPPI = [
     {"nome": "Attualità",
-     "categorie": ["Politica Internazionale", "Politica Internazionale", "Politica Nazionale", "Economia"],
-     "paesi": ["Germania"],
+     "categorie": ["Politica Internazionale", "Politica Nazionale", "Economia"],
      "evidenza": True},
+    # Richiesta dedicata al paese seguito: la sua ricerca vede solo i siti
+    # dell'elenco in PAESI_SEGUITI (dal 30/12/2026).
+    {"nome": "Germania", "categorie": ["Politica Internazionale"], "paesi": ["Germania"],
+     "evidenza": False},
     {"nome": "Società e scienza", "categorie": ["Cronaca", "Scienza", "AI"],
      "evidenza": False},
     {"nome": "Vita e cultura", "categorie": ["Wellness", "Cultura", "Sport"],
@@ -147,6 +167,50 @@ SITI_SENTENZE = (
     "cortecostituzionale.it", "giurisprudenzapenale.com", "sistemapenale.it",
     "questionegiustizia.it",
 )
+
+
+# Siti che non valgono mai come fonte di un fatto (enciclopedie online,
+# aggregatori, siti che ripubblicano articoli altrui): decisione del 23/12/2026.
+DOMINI_ESCLUSI = (
+    "wikipedia.org", "wikiwand.com", "wikimili.com", "wikiquote.org",
+    "news.google.com", "msn.com", "news.yahoo.com", "headtopics.com",
+    "ground.news", "newsbreak.com", "flipboard.com", "newsnow.co.uk",
+    # Siti di codice e pagine personali ospitate lì: il 21/12/2026 un notiziario
+    # automatico pubblicato su GitHub è stato la fonte di un fatto non vero (Kerch).
+    "github.com", "github.io", "githubusercontent.com", "gitlab.com", "codeberg.org",
+)
+
+# Rassegne stampa e riepiloghi di più notizie: servono a trovare una notizia,
+# non come fonte (decisione del 28/12/2026, dopo l'articolo su Kerch del 21/12).
+# Il codice le riconosce dall'indirizzo o dal titolo del risultato di ricerca.
+RE_RASSEGNA = re.compile(
+    r"rassegna[\s_-]*(della[\s_-]*)?stampa|rassegnastampa|press[\s_-]*review|"
+    r"revue[\s_-]*de[\s_-]*presse|presseschau|pressespiegel|"
+    r"notizie[\s_-]*del[\s_-]*giorno", re.IGNORECASE)
+
+
+def dominio_escluso(url) -> bool:
+    from urllib.parse import urlparse
+    try:
+        host = (urlparse(str(url or "")).hostname or "").lower()
+    except ValueError:
+        return False
+    return any(host == d or host.endswith("." + d) for d in DOMINI_ESCLUSI)
+
+
+def strumento_ricerca(gruppo: dict) -> dict:
+    """Lo strumento di ricerca web della richiesta: per il gruppo di un paese
+    seguito, limitato ai siti del suo elenco."""
+    tool = {"type": "web_search_20250305", "name": "web_search"}
+    for nome in gruppo.get("paesi", []):
+        info = PAESI_SEGUITI.get(nome, {})
+        if info.get("siti"):
+            tool["allowed_domains"] = list(info["siti"])
+        if info.get("max_ricerche"):
+            tool["max_uses"] = info["max_ricerche"]
+        if info.get("paese_ricerca"):
+            tool["user_location"] = {"type": "approximate", "country": info["paese_ricerca"]}
+    return tool
 
 
 def sito_sentenze_ammesso(url: str) -> bool:
@@ -549,7 +613,25 @@ Il Fatto Quotidiano, Il Messaggero, TGCom24, Sky TG24, Fanpage e altre testate n
 Internazionali: BBC, The Guardian, Le Monde, Der Spiegel, Al Jazeera, The Economist,
 New York Times, Washington Post, Reuters, AP.
 
+Scienza: per i fatti, gli enti di ricerca e le agenzie (INAF, INFN, CNR, ISS, ESA,
+NASA, CERN), le riviste scientifiche (Nature, Science, The Lancet, NEJM, PNAS) e i
+comunicati su EurekAlert!; per la divulgazione Le Scienze, Galileo, Quark, New
+Scientist, Scientific American. Uno studio si cita dalla fonte primaria, non dal
+titolo di giornale che lo riassume.
+
 Privilegia fonti diverse tra loro per ogni categoria.
+
+Fonti escluse in TUTTE le sezioni: Wikipedia e le altre enciclopedie online,
+gli aggregatori di notizie, i siti che ripubblicano articoli altrui, le rassegne
+stampa e ogni pagina che riassume più notizie in poche righe (anche quando non
+si chiama rassegna: riepiloghi del giorno, notiziari, newsletter), i siti di
+codice come GitHub. Servono al massimo a scoprire una notizia: la fonte è
+l'articolo della testata o il comunicato dell'ente che l'ha pubblicata, e la
+data del fatto è quella che riporta quella fonte. Il codice toglie i fatti che
+rimandano a questi siti.
+
+Una pagina contiene anche menu, riquadri laterali, titoli di altri articoli e di
+video: un fatto si prende solo dal testo dell'articolo, mai da quei titoli.
 """
 
 def slugify(testo: str) -> str:
@@ -841,7 +923,10 @@ def elenco_categorie(categorie: list, paesi: list = ()) -> str:
         viste.append(c)
         n = categorie.count(c)
         fissi = [p for p in paesi if PAESI_SEGUITI.get(p, {}).get("categoria") == c]
-        if fissi:
+        if fissi and n == len(fissi) == 1:
+            righe.append(f"- {c}: una notizia dedicata al paese seguito, {fissi[0]}: "
+                         "vedi PAESE SEGUITO più sotto")
+        elif fissi:
             altre = n - len(fissi)
             parti = [f"una dedicata al paese seguito, {p}: vedi PAESE SEGUITO più sotto" for p in fissi]
             if altre > 0:
@@ -863,13 +948,18 @@ economia, società, rapporti con l'Europa e con l'Italia. Marcala con
 "paese": "{nome}"; le altre notizie hanno "paese": "".
 - Scegli un fatto degli ultimi due giorni. Su una vicenda già raccontata nei
   giorni scorsi torna solo se c'è un fatto nuovo.
-- Fonti: {info["fonti"]}. Usa almeno due testate diverse, possibilmente di
-  orientamento diverso; per cifre e atti ufficiali, la fonte primaria. Le
-  citazioni in lingua originale si traducono in italiano.
+- Fonti: {info["fonti"]}. In questa richiesta la ricerca web vede solo questi
+  siti. Usa almeno due testate diverse, possibilmente di orientamento diverso;
+  per cifre e atti ufficiali, la fonte primaria. Da una testata a pagamento cita
+  solo ciò che compare nel titolo o nel sommario trovato (chi ha detto cosa, la
+  posizione della testata), mai cifre o dettagli che non vedi. Le citazioni in
+  lingua originale si traducono in italiano, con il nome della testata.
 - "nesso_italia": un oggetto con "testo", "fonte" e "url": UN fatto documentato
   che lega questa notizia all'Italia (scambi commerciali, imprese italiane,
   comunità italiana, decisioni europee che ci riguardano, energia, migrazioni),
-  con l'indirizzo esatto della pagina, come per i fatti. Se un legame
+  con l'indirizzo esatto della pagina, come per i fatti. Il legame deve
+  riguardare QUESTA notizia, non i rapporti tra i due paesi in generale; solo il
+  fatto, senza previsioni né ipotesi («potrebbe», «rischia»). Se un legame
   documentato non c'è, lascia "testo" vuoto: non inventare un ponte con l'Italia.
 - Vale con particolare attenzione la regola ETICHETTE POLITICHE.
 """)
@@ -1317,15 +1407,51 @@ def raccogli_url_ricerca(risposte) -> set:
     return trovati
 
 
-def verifica_fatti(edizione: dict, ammessi: set) -> dict:
+def raccogli_rassegne(risposte) -> set:
+    """Gli indirizzi dei risultati di ricerca che sono rassegne stampa o
+    riepiloghi di più notizie, riconosciuti dall'indirizzo o dal titolo."""
+    if not isinstance(risposte, (list, tuple)):
+        risposte = [risposte]
+    trovati = set()
+    for r in risposte:
+        for blocco in (_attr(r, "content") or []):
+            if _attr(blocco, "type") != "web_search_tool_result":
+                continue
+            risultati = _attr(blocco, "content")
+            if not isinstance(risultati, list):
+                continue
+            for ris in risultati:
+                url = _attr(ris, "url")
+                testo = f"{url or ''} {_attr(ris, 'title') or ''}"
+                if RE_RASSEGNA.search(testo) and normalizza_url(url):
+                    trovati.add(normalizza_url(url))
+    return trovati
+
+
+def fonte_esclusa(url, rassegne=()) -> bool:
+    """Un sito escluso, oppure una rassegna stampa (dall'indirizzo, o dal titolo
+    del risultato di ricerca se è tra le rassegne raccolte)."""
+    return (dominio_escluso(url) or bool(RE_RASSEGNA.search(str(url or "")))
+            or normalizza_url(url) in rassegne)
+
+
+RE_IPOTESI = re.compile(
+    r"\b(potrebbe|potrebbero|potrà|potranno|rischia|rischiano|potenzialmente|"
+    r"probabilmente|forse)\b", re.IGNORECASE)
+
+
+def verifica_fatti(edizione: dict, ammessi: set, rassegne=frozenset()) -> dict:
     """Tiene solo i fatti il cui indirizzo è tra quelli restituiti dalla ricerca.
     Un fatto senza fonte verificata non entra nella sezione dei fatti."""
-    proposti = scartati = stati_scartati = nessi_scartati = 0
+    proposti = scartati = stati_scartati = nessi_scartati = esclusi = 0
     for p in edizione.get("post", []):
         buoni = []
         for f in p.get("fatti", []):
             proposti += 1
-            if normalizza_url(f.get("url")) in ammessi:
+            if fonte_esclusa(f.get("url"), rassegne):
+                esclusi += 1
+                scartati += 1
+            elif normalizza_url(f.get("url")) in ammessi:
                 buoni.append(f)
             else:
                 scartati += 1
@@ -1341,12 +1467,23 @@ def verifica_fatti(edizione: dict, ammessi: set) -> dict:
         stati_scartati += len(stati) - len(tenuti)
         p["stato_giudiziario"] = tenuti
         nesso = p.get("nesso_italia")
-        if nesso and normalizza_url(nesso.get("url")) not in ammessi:
+        if nesso and (normalizza_url(nesso.get("url")) not in ammessi
+                      or fonte_esclusa(nesso.get("url"), rassegne)):
             p.pop("nesso_italia")
             nessi_scartati += 1
+        elif nesso:
+            # Solo il fatto: le frasi con previsioni o ipotesi si tolgono.
+            frasi = re.split(r"(?<=[.!?])\s+", nesso["testo"])
+            tenute = [f for f in frasi if not RE_IPOTESI.search(f)]
+            if not tenute:
+                p.pop("nesso_italia")
+                nessi_scartati += 1
+            else:
+                nesso["testo"] = " ".join(tenute)
     return {"fatti_proposti": proposti, "fatti_scartati": scartati,
             "stati_giudiziari_scartati": stati_scartati,
-            "nessi_italia_scartati": nessi_scartati}
+            "nessi_italia_scartati": nessi_scartati,
+            "fatti_fonte_esclusa": esclusi}
 
 
 def _testi_dell_edizione(edizione: dict):
@@ -1410,7 +1547,9 @@ def applica_controlli(edizione: dict, risposte) -> None:
     ammessi = raccogli_url_ricerca(risposte)
     controlli["url_ricerca"] = len(ammessi)
     if ammessi:
-        controlli.update(verifica_fatti(edizione, ammessi))
+        rassegne = raccogli_rassegne(risposte)
+        controlli["risultati_rassegne"] = len(rassegne)
+        controlli.update(verifica_fatti(edizione, ammessi, rassegne))
     else:
         # Se per qualunque motivo non riusciamo a leggere gli indirizzi delle
         # ricerche, NON scartiamo tutto: i fatti restano, segnati come non verificati.
@@ -1473,8 +1612,13 @@ def controlla_paesi_seguiti(edizione: dict) -> list:
             print(f"⚠ Paese seguito {nome}: oggi nessun articolo.")
             continue
         domini = {_dominio(f.get("url")) for f in p.get("fatti", []) if _dominio(f.get("url"))}
+        siti = PAESI_SEGUITI[nome].get("siti", [])
+        dal_paese = sum(1 for f in p.get("fatti", [])
+                        if any(_dominio(f.get("url")) == s or _dominio(f.get("url")).endswith("." + s)
+                               for s in siti))
         esito.append({"paese": nome, "presente": True, "slug": p.get("slug"),
-                      "testate_diverse": len(domini), "nesso_italia": "nesso_italia" in p})
+                      "testate_diverse": len(domini), "fatti_da_fonti_del_paese": dal_paese,
+                      "nesso_italia": "nesso_italia" in p})
         if len(domini) < 2:
             print(f"⚠ Paese seguito {nome}: fatti da {len(domini)} testata/e soltanto.")
     return esito
@@ -1575,7 +1719,7 @@ def genera_gruppo(client, gruppo: dict, oggi: date, gia_scelte: list):
                 max_tokens=MAX_TOKENS_PER_RICHIESTA,
                 system=system,
                 messages=[{"role": "user", "content": prompt}],
-                tools=[{"type": "web_search_20250305", "name": "web_search"}],
+                tools=[strumento_ricerca(gruppo)],
             )
         except anthropic.APIError as e:
             # Sovraccarico, timeout, errore di rete: si riprova dopo una pausa.
