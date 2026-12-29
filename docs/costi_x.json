@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-29",
+      "slug": "pnrr-ultima-rata-28-miliardi-italia-corte-conti-2026",
+      "categoria": "Economia",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-29",
       "slug": "decreto-ucraina-cdm-29-dicembre-salvini-armi-elezioni",
       "categoria": "Politica Nazionale",
       "evidenza": true,
