@@ -64,7 +64,8 @@ GRUPPI = [
      "evidenza": False},
 ]
 GIORNI_STORICO = 7  # titoli dei giorni precedenti mostrati a ogni richiesta, contro le ripetizioni
-MAX_TOKENS_PER_RICHIESTA = 24000  # il 26/12/2026 Attualità (4 articoli) è saltata, probabilmente oltre 16.000
+MAX_TOKENS_PER_RICHIESTA = 20000  # il 26/12/2026 Attualità (4 articoli) è saltata, probabilmente oltre 16.000;
+# non oltre circa 21.000: sopra, la libreria anthropic rifiuta le richieste senza streaming (29/12/2026)
 MAX_ARCHIVIO_GIORNI = 30
 COSTI_FILE = "docs/costi_categoria.json"
 MAX_COSTI_GIORNI = 180  # storico più lungo di posts.json: serve per osservare trend nel tempo
