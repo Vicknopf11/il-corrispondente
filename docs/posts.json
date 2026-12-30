@@ -1,6 +1,497 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-30",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "USA soli all'ONU su Cuba: Guterres condanna il raid, Trump parla di «colloqui positivi» — L'Avana dice «menzogne»",
+          "slug": "usa-soli-onu-cuba-guterres-condanna-trump-colloqui-avana-menzogne",
+          "tag": [
+            "cuba",
+            "usa",
+            "onu",
+            "diplomazia"
+          ],
+          "evidenza": true,
+          "fonte": "focusamerica.it / Sky TG24 / Il Messaggero",
+          "cerca_url": "https://www.google.com/search?q=USA+isolati+ONU+Cuba+Guterres+condanna+30+dicembre+2026",
+          "post_x": "All'ONU tutti contro gli USA su Cuba — tranne la Colombia. Trump: «colloqui positivi». Cuba: «menzogne». Guterres cita la Carta ONU. Waltz mostra foto di armi. Scena da teatro dell'assurdo, poltrone di velluto rosso comprese. #Cuba #ONU",
+          "post_sito": "Nella sessione d'emergenza del Consiglio di Sicurezza dell'ONU convocata dopo il raid americano su L'Avana, gli Stati Uniti hanno trovato un solo alleato disposto a dirlo in pubblico: la Colombia. Il segretario generale António Guterres ha citato la Carta dell'ONU — quella che proibisce l'uso della forza contro l'integrità territoriale di qualunque Stato — mentre l'ambasciatore americano Mike Waltz mostrava fotografie di armi cubane, come se il diritto internazionale fosse una questione di slide. Trump, nel frattempo, dichiarava al vertice dello «Scudo delle Americhe» che il segretario di Stato Rubio stava avendo «colloqui estremamente positivi» con L'Avana; L'Avana, dal canto suo, definiva quelle parole «menzogne». La Slovacchia di Fico è rimasta l'unico paese UE a non firmare la dichiarazione comune — senza peraltro che quella dichiarazione menzionasse esplicitamente gli USA come responsabili della violazione del diritto internazionale, perché nell'UE la «moderazione» si chiama anche non dire il nome di chi ha bombardato. Vale la pena ricordare che gli USA e Cuba non avevano relazioni diplomatiche dal 1961 al 2015: la normalizzazione voluta da Obama aveva impiegato cinquantaquattro anni, e Trump l'ha azzerata nel giro di quarantotto ore. Chi ci guadagna economicamente dal caos cubano resta una domanda aperta: i contractor della difesa, le lobby anti-Castro di Miami e il settore energetico che guarda alle riserve offshore cubane hanno storie ben documentate di interesse nella regione — ma quale di questi attori abbia pesato sulla decisione di Trump rimane, per ora, una questione che i fatti disponibili non permettono di rispondere con certezza.",
+          "fatti": [
+            {
+              "testo": "Il segretario generale António Guterres ha condannato il bombardamento de L'Avana ricordando che «la Carta dell'ONU proibisce la minaccia o l'uso della forza contro l'integrità territoriale o l'indipendenza politica di qualsiasi Stato».",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/28/usa-cuba-trump-news-diretta"
+            },
+            {
+              "testo": "L'ambasciatore cubano all'ONU ha definito «menzogne» le dichiarazioni del presidente americano sull'attacco e ha confermato la rottura delle relazioni diplomatiche con gli Stati Uniti.",
+              "fonte": "SBS Italian",
+              "url": "https://www.sbs.com.au/language/italian/it/podcast-episode/news-flash-mercoledi-30-dicembre-2026/3m5c4f88e"
+            },
+            {
+              "testo": "La Slovacchia è l'unico paese UE a non aver firmato la dichiarazione congiunta in cui l'Unione richiama al rispetto del diritto internazionale, senza però nominare esplicitamente gli USA.",
+              "fonte": "tp24.it",
+              "url": "https://tp24.it/2026/12/30/cronaca/30-dicembre-critiche-agli-usa-putin-chiama-cuba-vittime-del-maltempo/244243"
+            }
+          ],
+          "incerto": [
+            "Non è ancora noto se i diplomatici americani lasceranno Cuba entro le 72-96 ore indicate da fonti anonime citate da Fox News.",
+            "Non è confermato se i «colloqui positivi» citati da Trump abbiano prodotto o possano produrre un accordo concreto con L'Avana."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "coro compatto"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La posizione di Washington",
+              "testo": "L'ambasciatore americano Mike Waltz ha difeso l'operazione militare sostenendo che Trump abbia agito per proteggere il territorio nazionale, mostrando al Consiglio di Sicurezza fotografie di quelle che Washington descrive come armi offensive cubane. Trump ha contestualmente dichiarato che Rubio è impegnato in «colloqui estremamente positivi» con L'Avana, aprendo alla possibilità di una soluzione diplomatica dopo il raid. Il presidente ha anche riunito quattordici leader latinoamericani nell'ambito dello «Scudo delle Americhe», ribadendo che gli USA continueranno a difendere i propri interessi nella regione."
+            },
+            {
+              "etichetta": "La risposta di Cuba e della comunità internazionale",
+              "testo": "Il ministro degli Esteri cubano Bruno Rodríguez ha annunciato il 29 dicembre la rottura delle relazioni diplomatiche con gli Stati Uniti, definendo il raid una «aggressione brutale» e respingendo le accuse di possedere armi offensive. L'ambasciatore cubano all'ONU ha definito «menzogne» le dichiarazioni americane. Russia, Cina, Francia e il segretario generale Guterres hanno condannato l'operazione. L'UE ha chiesto «moderazione» in una dichiarazione firmata da 26 dei 27 stati membri, con la Slovacchia di Fico unico assente."
+            },
+            {
+              "etichetta": "La divisione interna USA: i democratici e i poteri di guerra",
+              "testo": "I democratici al Congresso hanno annunciato l'intenzione di preparare una stretta sui poteri di guerra del presidente, contestando la legittimità dell'operazione militare condotta senza autorizzazione congressuale. Secondo fonti citate da Il Fatto Quotidiano, i dem vogliono Rubio e il segretario alla Difesa Hegseth a testimoniare sotto giuramento. Il New York Times ha ricordato che la «Dottrina Monroe» — evocata implicitamente da Trump — è la stessa che la Cina potrebbe invocare per la propria sfera d'influenza, compresa Taiwan."
+            },
+            {
+              "etichetta": "Il contesto storico rimosso",
+              "testo": "Gli USA e Cuba non avevano relazioni diplomatiche dal 1961 al 2015. La normalizzazione avviata da Obama era costata oltre cinquant'anni di lavoro diplomatico. Il raid del 28 dicembre ha azzerato quella normalizzazione in meno di quarantotto ore. Cuba è sottoposta a embargo commerciale americano dal 1962: le sue condizioni economiche sono in parte il prodotto diretto di quella pressione, che Washington ha sempre giustificato con ragioni di sicurezza nazionale, le stesse invocate ora per il raid."
+            }
+          ],
+          "implicazioni": "Se le relazioni diplomatiche non verranno ristabilite, Cuba perderà il canale diretto con Washington proprio mentre attraversa una grave crisi economica interna. Per gli USA, l'isolamento all'ONU e la divisione con gli alleati europei potrebbero complicare le richieste di sostegno multilaterale su altri dossier geopolitici. L'eventuale stretta congressuale sui poteri di guerra potrebbe limitare le future opzioni militari dell'esecutivo. Sul piano regionale, il vertice latinoamericano convocato da Trump suggerisce un tentativo di costruire una legittimazione alternativa a quella delle istituzioni multilaterali.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Fazzolari: «Preferirei votare a maggio-giugno». Salvini e Tajani frenano: dentro il centrodestra si apre il dossier-data",
+          "slug": "fazzolari-voto-maggio-giugno-2027-salvini-tajani-frenano",
+          "tag": [
+            "elezioni-2027",
+            "fdi",
+            "centrodestra",
+            "fazzolari"
+          ],
+          "evidenza": false,
+          "fonte": "Fanpage / Il Foglio / imgpress",
+          "cerca_url": "https://www.google.com/search?q=Fazzolari+elezioni+2027+maggio+giugno+voto+30+dicembre+2026",
+          "post_x": "Fazzolari al Foglio: «Preferirei votare a maggio-giugno». Salvini e Tajani: meglio l'autunno. Dentro il governo che ha appena chiuso l'«ultima manovra della legislatura» sono già in campagna elettorale su quando fare campagna elettorale. #Elezioni2027",
+          "post_sito": "Un giorno dopo che il Senato ha approvato quella che tutti chiamano «l'ultima manovra della legislatura», il sottosegretario Giovanbattista Fazzolari — braccio destro di Meloni e architetto silenzioso di molte scelte di Palazzo Chigi — dice al Foglio che preferirebbe andare al voto «a maggio-giugno». La motivazione è tecnica ma non ingenua: un governo eletto in primavera avrebbe tutto l'estate per impostare la legge di bilancio senza gli affanni dell'autunno. Tradotto: chi vota a giugno ha più tempo per governare, e chi governa di più controlla di più. Il problema è che dentro la stessa coalizione Salvini e Tajani preferiscono arrivare a ottobre — la scadenza naturale del mandato — e Lupi (Noi Moderati) ha già frenato. La data delle elezioni non è una questione tecnica: è la variabile che decide chi ha più tempo per farsi le liste, chi consolida le correnti, chi fa fuori i rivali interni. Che Fazzolari scelga il 30 dicembre — l'indomani della manovra approvata, alla vigilia di capodanno — per riaprire pubblicamente questo dossier, dice qualcosa su come a Palazzo Chigi si legga il calendario politico del 2027.",
+          "fatti": [
+            {
+              "testo": "In un'intervista al Foglio del 30 dicembre 2026, il sottosegretario alla presidenza del Consiglio Giovanbattista Fazzolari ha dichiarato: «Io preferirei votare a maggio-giugno».",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/politica/elezioni-politiche-2027-fazzolari-propone-il-voto-tra-maggio-e-giugno-e-apre-al-nuovo-partito-popolare/"
+            },
+            {
+              "testo": "La scadenza naturale del mandato parlamentare è fissata al 13 ottobre 2027; l'ipotesi di anticipare il voto a fine maggio circolava da settimane nei retroscena parlamentari.",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/politica/elezioni-politiche-2027-fazzolari-propone-il-voto-tra-maggio-e-giugno-e-apre-al-nuovo-partito-popolare/"
+            },
+            {
+              "testo": "Sia Matteo Salvini (Lega) che Antonio Tajani (Forza Italia) hanno espresso preferenza per arrivare alla fine naturale del mandato in autunno; anche Maurizio Lupi (Noi Moderati) ha frenato sull'ipotesi maggio-giugno.",
+              "fonte": "Fanpage",
+              "url": "https://www.fanpage.it/politica/elezioni-politiche-2027-fazzolari-propone-il-voto-tra-maggio-e-giugno-e-apre-al-nuovo-partito-popolare/"
+            },
+            {
+              "testo": "Fazzolari ha aperto alla formazione di un nuovo partito popolare centrista, precisando che non è «cosa che può costruire Fratelli d'Italia a tavolino».",
+              "fonte": "imgpress",
+              "url": "https://www.imgpress.it/attualita/centrodestra-fazzolari-vorrei-votare-a-maggio-giugno-noi-costretti-a-governare/"
+            }
+          ],
+          "incerto": [
+            "Non è ancora noto se Meloni abbia formalmente avallato la finestra di maggio-giugno o se l'uscita di Fazzolari sia una prova di terreno politico."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Gigafactory AI europea: Tim e Poste non si candidano, il bando EuroHPC scade oggi alle 17 — l'Italia fuori dalla corsa",
+          "slug": "gigafactory-ai-tim-poste-no-candidatura-bando-eurohpc-scade-30-dicembre",
+          "tag": [
+            "intelligenza-artificiale",
+            "tim",
+            "poste-italiane",
+            "eurohpc"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano / Agenda Digitale / Reuters / Techzilla",
+          "cerca_url": "https://www.google.com/search?q=gigafactory+AI+Tim+Poste+candidatura+EuroHPC+scadenza+30+dicembre+2026",
+          "post_x": "Il bando UE per la gigafactory AI scade oggi alle 17. Tim ha cancellato il CdA del 29 dicembre. Poste non commenta. Il governo non commenta. L'Italia — che puntava a un contributo UE fino a 1 miliardo — non commenta. Silenzio di Stato, punteggio di rilevanza: alto. #AI #Tim",
+          "post_sito": "La Commissione europea ha avviato a luglio una procedura per costruire sette gigafactory dedicate all'intelligenza artificiale, con l'obiettivo di mobilitare oltre 30 miliardi di euro di investimenti. L'Italia puntava a uno dei tre lotti «grandi», ammissibili a un contributo pubblico UE fino a 1 miliardo di euro. Il consorzio capofila era composto da Tim, Poste Italiane, Eni, Enel, Cassa depositi e prestiti, Leonardo, Saipem, Snam, Terna e FiberCo — praticamente l'elenco delle grandi aziende a partecipazione pubblica italiana. Tim ha cancellato il consiglio di amministrazione del 29 dicembre che avrebbe dovuto esaminare la candidatura; il bando scade oggi, 30 dicembre, alle ore 17. Nessuno dei soggetti coinvolti — Tim, Poste, la Presidenza del Consiglio, i ministeri competenti — ha rilasciato un commento ufficiale. Il motivo del passo indietro, stando alle fonti citate da Reuters, è la difficoltà di quantificare i ritorni economici in un mercato di chip AI soggetto a rapida obsolescenza tecnologica: il consorzio avrebbe dovuto anticipare almeno 1,18 miliardi di spesa informatica per coprire il lotto completo e trovare clienti per il resto della capacità. Vale la pena chiedersi chi — tra i partecipanti al consorzio, molti dei quali a controllo pubblico — avrebbe davvero assorbito il rischio finanziario se la candidatura fosse andata avanti, e se il ritiro non riveli qualcosa sulla qualità della governance degli investimenti strategici italiani in un settore dove la finestra temporale non aspetta.",
+          "fatti": [
+            {
+              "testo": "Il bando EuroHPC per il lotto 2 delle gigafactory AI europee — quello dei grandi impianti, a cui puntava l'Italia — scade il 30 dicembre 2026 alle ore 17.",
+              "fonte": "Agenda Digitale",
+              "url": "https://www.agendadigitale.eu/infrastrutture/gigafactory-ai-cosa-rischia-litalia-con-lo-stallo-tim-poste/"
+            },
+            {
+              "testo": "Tim ha cancellato il consiglio di amministrazione del 29 dicembre che avrebbe dovuto esaminare la candidatura italiana; Tim, Poste Italiane e un rappresentante del governo hanno declinato ogni richiesta di commento.",
+              "fonte": "Reuters / Techzilla",
+              "url": "https://www.techzilla.it/gigafactory-ai-tim-poste-rinuncia-candidatura-italia"
+            },
+            {
+              "testo": "L'Italia era in corsa per ospitare uno dei grandi impianti, ammissibile a un contributo UE fino a 1 miliardo di euro; il consorzio avrebbe dovuto anticipare almeno 1,18 miliardi di spesa informatica per il pieno contributo.",
+              "fonte": "Agenda Digitale",
+              "url": "https://www.agendadigitale.eu/infrastrutture/gigafactory-ai-cosa-rischia-litalia-con-lo-stallo-tim-poste/"
+            },
+            {
+              "testo": "La cordata promossa dal governo comprendeva Tim, Poste Italiane, Eni, Enel, Cassa depositi e prestiti, Leonardo, Saipem, Snam, Terna e FiberCo; a frenare sarebbero soprattutto le incertezze sulla redditività e sui tempi di recupero del capitale.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/29/gigafactory-intelligenza-artificiale-tim-poste-candidatura-notizie/8615592/"
+            },
+            {
+              "testo": "La Commissione europea punta a mobilitare oltre 30 miliardi di euro per sette mega data center AI, di cui almeno 20 miliardi dal settore privato.",
+              "fonte": "Fortune Italia",
+              "url": "https://www.fortuneita.com/2026/12/23/gigafactory-ai-tim-e-poste-frenano-e-la-candidatura-italiana-alla-gara-europea-e-a-rischio/"
+            }
+          ],
+          "incerto": [
+            "Non è stato rilasciato alcun annuncio ufficiale da Tim, Poste o dal governo: la rinuncia alla candidatura è confermata da fonti anonime citate da Reuters, non da una comunicazione formale.",
+            "Non è noto se il governo cercherà soluzioni alternative per partecipare al lotto 1 (scadenza 4 febbraio 2027, impianti di dimensioni medie) o ad altre procedure future."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "responsabilità diffusa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Musetti-Djokovic, finale del Six Kings Slam a Riad: 6 milioni di dollari in palio, nessun punto ATP, diretta esclusiva Netflix",
+          "slug": "musetti-djokovic-finale-six-kings-slam-riad-2026",
+          "tag": [
+            "tennis",
+            "six-kings-slam",
+            "musetti",
+            "arabia-saudita"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano / Sky Sport",
+          "cerca_url": "https://www.google.com/search?q=Musetti+Djokovic+finale+Six+Kings+Slam+30+dicembre+2026",
+          "post_x": "Finale Musetti-Djokovic a Riad: 6 milioni al vincitore, 0 punti ranking. Arabia Saudita paga, Netflix trasmette, il tennis ci mette il logo. Modello di business perfetto. #Tennis #SixKingsSlam",
+          "post_sito": "Lorenzo Musetti gioca oggi la finale del Six Kings Slam 2026 a Riad contro Novak Djokovic — non prima delle 19:00 italiane, in diretta esclusiva su Netflix. Il carrarino è entrato nel tabellone all'ultimo momento al posto di Alex De Minaur, infortunato, e ha battuto nell'ordine Daniil Medvedev (7-5, 6-3) e Carlos Alcaraz (6-4, 7-5) in semifinale. In palio c'è l'assegno più ricco nella storia del tennis: 6 milioni di dollari complessivi per il vincitore, composti da un gettone di presenza da 1,5 milioni garantito a tutti e da 4,5 milioni di bonus per il titolo. Il montepremi complessivo dell'esibizione è di 13,5 milioni di dollari. Jannik Sinner, vincitore delle prime due edizioni, è assente. Vale la pena di ricordare cosa il torneo non offre: zero punti per il ranking ATP, zero rilevanza ai fini della stagione 2027. Il Six Kings Slam è il prodotto flagship della «Riyadh Season», il programma di intrattenimento dell'Arabia Saudita che ha già inglobato il pugilato, il golf, il calcio e il padel. Chi ci guadagna è documentato: l'Arabia Saudita acquista visibilità e legittimità sportiva internazionale; Netflix ottiene contenuti esclusivi di punta per la fine dell'anno; i giocatori incassano cifre che nessun Grand Slam può avvicinare. Chi non guadagna nulla, tranne le immagini di un italiano in finale, è il ranking e il movimento tennistico globale.",
+          "fatti": [
+            {
+              "testo": "La finale del Six Kings Slam 2026 tra Lorenzo Musetti e Novak Djokovic si disputa il 30 dicembre alla ANB Arena di Riad, non prima delle ore 19:00 italiane, in diretta esclusiva su Netflix.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/30/six-kings-slam-musetti-djokovic-finale-orario-dove-vedere-tv-streaming-in-chiaro/8615338/"
+            },
+            {
+              "testo": "Il vincitore del Six Kings Slam 2026 incassa 6 milioni di dollari complessivi: 1,5 milioni di gettone di presenza garantito a tutti e 4,5 milioni di bonus per la vittoria finale. Il montepremi complessivo è di 13,5 milioni di dollari.",
+              "fonte": "Sky Sport",
+              "url": "https://sport.sky.it/tennis/2026/12/30/musetti-six-kings-slam-2026-montepremi"
+            },
+            {
+              "testo": "Musetti ha battuto Carlos Alcaraz in semifinale con il punteggio di 6-4, 7-5 il 28 dicembre, dopo aver eliminato Daniil Medvedev al primo turno. Era entrato nel tabellone al posto di Alex De Minaur, che ha dato forfait per infortunio.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/sport/2026/12/28/musetti-alcaraz-six-kings-slam"
+            },
+            {
+              "testo": "Djokovic ha raggiunto la finale battendo Alexander Zverev, numero 1 del ranking ATP, per 6-3, 6-4 in semifinale. Il torneo esibizione non assegna punti per il ranking ATP.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-six-kings-slam-djokovic-in-finale-contro-musetti_23904b98-52dc-4a7b-879a-9b389ddd847d.html"
+            }
+          ],
+          "incerto": [
+            "Il risultato della finale Musetti-Djokovic, non ancora disputata al momento della pubblicazione."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Lethicia Aline Willians trovata morta a Bologna: la Procura apre per omicidio",
+          "slug": "lethicia-aline-willians-trovata-morta-bologna-procura-omicidio",
+          "tag": [
+            "omicidio",
+            "bologna",
+            "migranti",
+            "lavoro-nero"
+          ],
+          "evidenza": false,
+          "fonte": "Il Resto del Carlino",
+          "cerca_url": "https://www.google.com/search?q=Lethicia+Aline+Willians+Bologna+omicidio+30+dicembre+2026",
+          "post_x": "Una ragazza brasiliana, 22 anni, arrivata in Italia per fare la babysitter senza contratto. L'hanno trovata morta in un appartamento non suo a Bologna. La Procura indaga per omicidio. L'Italia che non vuole vedere. #Bologna #Cronaca",
+          "post_sito": "Lethicia Aline Willians, 22 anni, brasiliana, era venuta in Italia sette mesi fa per fare la babysitter — senza contratto, perché irregolare, con la promessa di passare presto a tempo pieno. Il 29 dicembre il suo corpo è stato trovato in un appartamento di via San Vitale a Bologna, in un'abitazione in cui, stando alle prime ricostruzioni, non viveva. La Procura ha aperto un fascicolo per omicidio. L'ultimo contatto telefonico con la famiglia, in Brasile, risale al 22 dicembre: il padre aveva presentato denuncia di scomparsa alla Policia Civil di Guaratuba, nel Paranà, il giorno di Natale. La storia di Lethicia è quella di un'economia sommersa che l'Italia usa ogni giorno e nasconde ogni volta: una ragazza dall'altra parte del mondo, senza rete di protezione, senza contratto, senza nessuno a cui rispondere se scompare. La causa strutturale — il lavoro di cura domestico lasciato deliberatamente fuori dalla tutela ordinaria — scompare nel racconto del delitto. Resta la caccia al colpevole individuale, che è giusta e doverosa. Ma il sistema che ha reso possibile questa invisibilità non ha un nome sul registro degli indagati.",
+          "fatti": [
+            {
+              "testo": "Il corpo di una donna identificata come Lethicia Aline Willians, 22 anni, di origine brasiliana, è stato trovato il 29 dicembre 2026 in un appartamento di via San Vitale 78, nel centro storico di Bologna.",
+              "fonte": "Il Resto del Carlino",
+              "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/omicidio-ragazza-bjf4tr22"
+            },
+            {
+              "testo": "La ragazza risultava scomparsa da Roma dal 21 dicembre 2026; il padre aveva presentato denuncia alla Policia Civil di Guaratuba, nello stato del Paranà, il giorno di Natale.",
+              "fonte": "Gazzetta del Sud",
+              "url": "https://gazzettadelsud.it/articoli/cronaca/2026/12/30/mistero-sullomicidio-di-una-ragazza-a-bologna-si-pensa-sia-una-giovane-brasiliana-scomparsa-d38ed4e6-d437-4cc8-8366-6469a58d6a35/"
+            },
+            {
+              "testo": "Secondo le prime informazioni, Lethicia lavorava part time come babysitter da una famiglia italiana senza contratto, in quanto irregolare, con la prospettiva di passare a tempo pieno.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/30/ragazza-morta-bologna-ultime-notizie"
+            },
+            {
+              "testo": "La Questura di Bologna ha precisato in un comunicato che è in corso l'identificazione certa della vittima; l'identificazione ufficiale non è ancora stata confermata al momento della pubblicazione.",
+              "fonte": "Il Messaggero",
+              "url": "https://www.ilmessaggero.it/italia/ragazza_uccisa_bologna_cosa_e_successo-9976967.html"
+            }
+          ],
+          "incerto": [
+            "L'identificazione ufficiale della vittima non è ancora stata confermata dalla Questura di Bologna al momento della pubblicazione.",
+            "Le cause esatte della morte e l'identità dell'autore restano da accertare; nessun indagato è stato iscritto nel registro al momento."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Vaccino mRNA contro il melanoma: lo studio di fase 3 riduce del 42% il rischio di recidiva",
+          "slug": "vaccino-mrna-melanoma-fase-3-riduce-rischio-recidiva-42-percento",
+          "tag": [
+            "oncologia",
+            "vaccino-mrna",
+            "melanoma",
+            "moderna"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano",
+          "cerca_url": "https://www.google.com/search?q=vaccino+mRNA+melanoma+fase+3+Moderna+Merck+risultati+2026",
+          "post_x": "Il primo vaccino a mRNA contro il cancro supera la fase 3: riduce del 42% la recidiva del melanoma. Moderna e Merck esultano. Le loro azioni anche. Coincidenza? #Scienza #Melanoma #mRNA",
+          "post_sito": "Il vaccino personalizzato a mRNA contro il melanoma, sviluppato da Moderna e Merck sotto il nome commerciale di intismeran autogene, ha superato per la prima volta nella storia uno studio clinico di fase 3: aggiunto all'immunoterapia con pembrolizumab, ha ridotto del 42% il rischio relativo di recidiva o morte rispetto alla sola immunoterapia, e del 38% il rischio di metastasi a distanza. Lo studio INTerpath-001, presentato a un congresso europeo di oncologia a Madrid a fine ottobre 2026, ha coinvolto oltre 1.100 pazienti operati per melanoma ad alto rischio. Il risultato è reale e significativo — il primo di questo tipo per una terapia oncologica a mRNA — e sarebbe disonesto minimizzarlo. Ma è altrettanto onesto notare che, contestualmente all'annuncio, le azioni di Moderna sono volate a Wall Street, e che il meccanismo della personalizzazione del vaccino — costruito sulle mutazioni specifiche del tumore di ogni paziente — rende per definizione questo trattamento tra i più costosi e difficilmente scalabili a livello globale. Chi potrà permetterselo, e dove, sono domande che i comunicati stampa congiunti di due grandi farmaceutiche tendono a non sollevare.",
+          "fatti": [
+            {
+              "testo": "Il 19 agosto 2026 Moderna e Merck hanno annunciato i primi risultati positivi dello studio di fase 3 INTerpath-001 sul vaccino personalizzato a mRNA intismeran autogene in combinazione con pembrolizumab per il melanoma ad alto rischio asportato chirurgicamente.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/08/19/vaccino-mrna-melanoma-moderna-notizie/8483086/"
+            },
+            {
+              "testo": "Lo studio ha coinvolto 1.137 pazienti; la combinazione ha ridotto del 42% il rischio relativo di recidiva o morte e del 38% il rischio di metastasi a distanza o morte rispetto alla sola immunoterapia.",
+              "fonte": "Firenze Ora",
+              "url": "https://www.firenzeora.it/2026/12/27/melanoma-il-vaccino-personalizzato-a-mrna-riduce-del-42-il-rischio-di-recidiva-i-risultati-della-fase-3/"
+            },
+            {
+              "testo": "Si tratta del primo annuncio di risultati positivi di fase 3 per una terapia oncologica basata su mRNA, secondo quanto dichiarato congiuntamente da Merck e Moderna.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/salute-e-benessere/2026/08/19/vaccino-mrna-melanoma-moderna-meck-risultati"
+            },
+            {
+              "testo": "La rivista Treccani ha inserito il vaccino mRNA contro il melanoma tra i dieci progressi scientifici più rilevanti del 2026.",
+              "fonte": "Treccani",
+              "url": "https://www.treccani.it/magazine/atlante/scienze/il-2026-in-dieci-scoperte-cosa-ci-lascia-la-scienza.html"
+            }
+          ],
+          "incerto": [
+            "I risultati di fase 3 non sono ancora stati pubblicati su una rivista scientifica peer-reviewed con i dati completi: al momento della pubblicazione erano disponibili solo i dati presentati al congresso e il comunicato stampa congiunto delle aziende.",
+            "L'effetto osservato nella fase 3 (riduzione del 42%) è inferiore a quello della fase 2 precedente (riduzione del 49%); i ricercatori sottolineano che non è possibile escludere un margine di riduzione nella trasposizione alla popolazione più ampia."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "Hacker ruba il codice di Gemini 4 a Natale: Google conferma, l'FBI indaga",
+          "slug": "hacker-ruba-codice-gemini-4-google-fbi-indaga",
+          "tag": [
+            "google",
+            "gemini",
+            "cybersecurity",
+            "furto-codice"
+          ],
+          "evidenza": false,
+          "fonte": "Il Post",
+          "cerca_url": "https://www.google.com/search?q=Google+Gemini+4+codice+rubato+hacker+FBI+30+dicembre+2026",
+          "post_x": "A Natale, mentre i dipendenti Google erano in ferie, un hacker è entrato nell'ambiente di test e ha rubato il codice di Gemini 4. L'FBI indaga. La lezione: i modelli più potenti del mondo sono protetti come la password del Wi-Fi di casa. #AI #Google #Gemini",
+          "post_sito": "Il 24 e 25 dicembre 2026 un hacker non identificato ha sfruttato le credenziali di accesso di un dipendente Google per entrare in un ambiente di test sul cloud e copiare il codice di due modelli di intelligenza artificiale: Gemini 4 Hydrogen e Gemini 4 Carbon, rilasciati a novembre. Google ha dichiarato il 29 dicembre di aver bloccato l'accesso e di non aver trovato prove di manomissione dei modelli, di coinvolgimento interno o di accesso a dati di clienti o utenti. L'FBI indaga per identificare il responsabile. È il primo caso documentato di furto del codice proprietario di un grande sviluppatore di AI da parte di un estraneo — il che non significa che sia il primo tentativo: Google stessa ha ammesso nel proprio blog che di simili tentativi ne ha già visti «numerosi». La domanda che i comunicati non formulano è quella economica e geopolitica: le credenziali di un singolo dipendente, usate mentre la Silicon Valley brindava, hanno aperto le porte a quello che potrebbe valere miliardi in ricerca e sviluppo. Cynthia Kaiser, già ai vertici della divisione cyber dell'FBI, ha indicato al Financial Times Cina e Russia come destinazioni più probabili per il materiale sottratto — ipotesi, non ancora attribuzione. Nel frattempo Google assicura che «prodotti e operazioni continuano a funzionare normalmente», che è un po' come dire che il caveau è stato svuotato ma la banca è ancora aperta.",
+          "fatti": [
+            {
+              "testo": "Il 24 e 25 dicembre 2026 un hacker ha sfruttato una vulnerabilità legata alle credenziali di accesso di un dipendente Google per entrare in un ambiente di test sul cloud e copiare codice dei modelli Gemini 4 Hydrogen e Gemini 4 Carbon.",
+              "fonte": "Euronews",
+              "url": "https://it.euronews.com/2026/12/30/google-hacker-ha-rubato-il-codice-dei-modelli-ia-gemini-4-hydrogen-e-carbon"
+            },
+            {
+              "testo": "Google ha confermato il furto il 29 dicembre 2026 dichiarando di non aver trovato prove di manomissione dei modelli, di coinvolgimento interno o di accesso non autorizzato a dati di clienti, utenti o dati di addestramento.",
+              "fonte": "Il Post",
+              "url": "https://ilpost.it/2026/12/30/google-hacker-furto-codici-modelli-intelligenza-artificiale"
+            },
+            {
+              "testo": "Si tratta del primo caso confermato pubblicamente di furto del codice proprietario di un grande sviluppatore di AI da parte di un estraneo.",
+              "fonte": "Il Post",
+              "url": "https://ilpost.it/2026/12/30/google-hacker-furto-codici-modelli-intelligenza-artificiale"
+            },
+            {
+              "testo": "Il Wall Street Journal e il Financial Times hanno riferito che Google sta lavorando con gli investigatori dell'FBI per identificare il responsabile; al momento dell'attacco non è stato ancora attribuito a nessun soggetto.",
+              "fonte": "Il Politico Web",
+              "url": "https://www.ilpoliticoweb.it/google-rubato-codice-gemini-hacker/"
+            },
+            {
+              "testo": "Cynthia Kaiser, già ai vertici della divisione cyber dell'FBI, ha indicato al Financial Times Cina e Russia come destinazioni più probabili del codice sottratto, senza che sia stata formulata un'attribuzione ufficiale.",
+              "fonte": "Il Politico Web",
+              "url": "https://www.ilpoliticoweb.it/google-rubato-codice-gemini-hacker/"
+            }
+          ],
+          "incerto": [
+            "Non è stato reso noto se l'hacker abbia avuto accesso ai pesi del modello — i valori numerici che codificano ciò che il modello ha appreso durante l'addestramento — oltre che al codice sorgente.",
+            "L'attacco non è stato attribuito a nessun soggetto: le ipotesi su Cina e Russia circolate sulla stampa non costituiscono un'attribuzione ufficiale."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "Ozempic anti-invecchiamento: lo studio su 84 pazienti HIV diventa la promessa di longevità per tutti",
+          "slug": "ozempic-semaglutide-anti-invecchiamento-studio-nature-communications",
+          "tag": [
+            "semaglutide",
+            "ozempic",
+            "longevità",
+            "industria-farmaceutica"
+          ],
+          "evidenza": false,
+          "fonte": "Nature Communications / Il Post",
+          "cerca_url": "https://www.google.com/search?q=semaglutide+invecchiamento+ozempic+2026+nature+communications",
+          "post_x": "Uno studio su 84 pazienti HIV rallenta l'orologio biologico del 9%. Ovviamente il titolo è «Ozempic ferma l'invecchiamento». Novo Nordisk ringrazia. #Wellness #Ozempic",
+          "post_sito": "Pubblicato a maggio su Nature Communications, uno studio condotto dall'Università della California San Diego ha misurato su 84 adulti con HIV e lipodistrofia un rallentamento del 9% nell'invecchiamento biologico dopo 32 settimane di semaglutide — il principio attivo di Ozempic e Wegovy. Gli stessi autori precisano che si tratta di un'analisi esplorativa post-hoc, su una popolazione molto specifica, e non di un trial clinico progettato per misurare la longevità. Nel frattempo, sullo studio parallelo pubblicato a settembre su Nature — condotto su topi femmina anziani con fondi NIH — il risultato era un allungamento della vita media del 12%: nei topi, appunto. Nessuno studio ha ancora misurato se la semaglutide allunghi la vita di persone sane. La coincidenza temporale con la ripresa mediatica di fine anno — quando l'industria del wellness prepara i listini per il detox di gennaio — è, come sempre, pura casualità. Chi produce Ozempic (Novo Nordisk) ha visto il proprio titolo azionario crescere del 33% nel settore healthcare nel 2026. Domanda retorica: chi finanzia la «nuova frontiera» della longevità?",
+          "fatti": [
+            {
+              "testo": "Uno studio pubblicato su Nature Communications a maggio 2026, firmato da Michael Corley e colleghi dell'Università della California San Diego, ha misurato un rallentamento del 9% nel ritmo di invecchiamento biologico (DunedinPACE) in 84 adulti con HIV e lipodistrofia trattati con semaglutide per 32 settimane.",
+              "fonte": "University of California San Diego / Nature Communications",
+              "url": "https://www.universityofcalifornia.edu/news/new-study-shows-popular-glp-1-weight-loss-drug-may-slow-biological-aging"
+            },
+            {
+              "testo": "Gli autori precisano che lo studio è un'analisi esplorativa post-hoc e non un trial clinico specificamente progettato per valutare parametri di longevità.",
+              "fonte": "Meteoweb",
+              "url": "https://www.meteoweb.eu/2026/07/per-la-prima-volta-uno-studio-scientifico-dimostra-che-la-semaglutide-puo-rallentare-linvecchiamento-biologico/1001957006/"
+            },
+            {
+              "testo": "Un secondo studio pubblicato su Nature il 2 settembre 2026 dall'Università della California Berkeley, guidato da Danica Chen e finanziato dai National Institutes of Health, ha mostrato che la semaglutide ha prolungato la vita media di topi femmina anziani da 742 a 834 giorni, circa il 12% in più.",
+              "fonte": "Salutedomani.com",
+              "url": "https://www.salutedomani.com/2026/09/04/semaglutide-longevita-topi-anziani-studio-nature/"
+            },
+            {
+              "testo": "Nessuno studio ha ancora misurato se la semaglutide allunghi la vita in persone sane; i primi test su individui sani sono in preparazione.",
+              "fonte": "Futuroprossimo.it",
+              "url": "https://www.futuroprossimo.it/2026/12/perche-la-semaglutide-di-ozempic-potrebbe-frenare-linvecchiamento-oltre-lappetito-e-cosa-centra-la-dieta/"
+            }
+          ],
+          "incerto": [
+            "Se e quando i risultati ottenuti su pazienti con HIV e su topi siano replicabili nella popolazione generale in buona salute.",
+            "Quando i trial clinici specificamente progettati per testare gli effetti della semaglutide sulla longevità umana saranno completati e pubblicati."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "coro compatto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Treccani 2026: per la prima volta un personaggio letterario tra i protagonisti dell'anno — è Ulisse, l'eroe di Nolan",
+          "slug": "treccani-libro-anno-2026-ulisse-personaggio-letterario",
+          "tag": [
+            "treccani",
+            "ulisse",
+            "nolan",
+            "cultura-italiana"
+          ],
+          "evidenza": false,
+          "fonte": "AGI / Sky TG24",
+          "cerca_url": "https://www.google.com/search?q=Treccani+libro+anno+2026+Ulisse+personaggio",
+          "post_x": "Treccani sceglie Ulisse tra i personaggi dell'anno 2026. Per trovare il mito bimillenario, l'enciclopedia nazionale ha aspettato un blockbuster di Hollywood da 7 milioni di spettatori. L'umanesimo siamo noi. #Cultura #Treccani",
+          "post_sito": "Per la prima volta nella sua storia, il Libro dell'anno dell'Istituto della Enciclopedia Italiana include tra i protagonisti dell'anno una figura letteraria: Ulisse. Il direttore del volume Stefano Salis spiega la scelta come un richiamo alla «funzione fondamentale dei libri», quella di «accompagnarci nella vita attraverso esperienze di invenzione». La tempistica è però eloquente: Ulisse è tornato «al centro del dibattito culturale», come scrive l'AGI, perché Christopher Nolan — a sua volta selezionato tra i personaggi dell'anno — ha portato l'Odissea al cinema nella scorsa estate raccogliendo oltre 7 milioni di spettatori in Italia. L'enciclopedia nazionale — istituto pubblico fondato nel 1925, che riceve contributi statali — legittima così come «personaggio dell'anno» un eroe millenario riscoperto grazie a un blockbuster di produzione hollywoodiana. Il paradosso è sottile: la Treccani celebra la letteratura scegliendo un personaggio che quest'anno ha funzionato soprattutto come proprietà intellettuale cinematografica. Si potrebbe leggere come un omaggio all'umanesimo; si potrebbe anche leggere come la misura di quanto conti, nel 2026, che una storia abbia il logo di un grande studio alle spalle.",
+          "fatti": [
+            {
+              "testo": "Ulisse entra per la prima volta tra i personaggi dell'anno del Libro dell'anno Treccani 2026, diretto da Stefano Salis: è la prima figura letteraria mai inclusa nella selezione.",
+              "fonte": "AGI",
+              "url": "https://www.agi.it/cultura/news/2026-12-29/ulisse-treccani-personaggi-anno-40712204/"
+            },
+            {
+              "testo": "Il ritorno di Ulisse nel dibattito culturale è legato all'uscita nelle sale della scorsa estate di «Odissea» di Christopher Nolan, che ha superato i 7 milioni di spettatori al cinema in Italia.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/cronaca/2026/12/29/treccani-libro-anno-protagonisti-2026"
+            },
+            {
+              "testo": "Tra gli altri personaggi dell'anno Treccani 2026 figurano Christopher Nolan, la sindaca giapponese Shoko Kawata, le atlete italiane Nadia Battocletti e Sara Curtis, il pilota di Formula 1 Andrea Kimi Antonelli e l'artista Maurizio Cattelan.",
+              "fonte": "Agenzia Nova",
+              "url": "https://www.agenzianova.com/news/treccani-ulisse-tra-i-personaggi-del-2026-con-nolan-battocletti-curtis-e-kimi-antonelli/"
+            },
+            {
+              "testo": "Il volume conta 600 pagine, 1.160 notizie approfondite, 49 articoli, 56 box redazionali, 74 grafici e mappe e 337 immagini; copre gli avvenimenti da novembre 2025 a ottobre 2026.",
+              "fonte": "Quotidiano Nazionale",
+              "url": "https://www.quotidiano.net/magazine/treccani-ulisse-omero-2026-nb1r0866"
+            }
+          ],
+          "incerto": [],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "richieste": 3,
+        "gruppi_saltati": [
+          "Germania"
+        ],
+        "virgolette_riparate": 0,
+        "url_ricerca": 223,
+        "risultati_rassegne": 9,
+        "fatti_proposti": 40,
+        "fatti_scartati": 3,
+        "stati_giudiziari_scartati": 1,
+        "nessi_italia_scartati": 0,
+        "fatti_fonte_esclusa": 2,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "etichette_politiche": 0,
+        "paesi_seguiti": [
+          {
+            "paese": "Germania",
+            "presente": false
+          }
+        ],
+        "anthropic": {
+          "articoli_con_dichiarazione": 0,
+          "articoli_dedicati": 0
+        }
+      }
+    },
+    {
       "data": "2026-12-29",
       "post": [
         {
@@ -13135,408 +13626,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-11-30",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Spagna: PP e Vox conquistano la maggioranza assoluta, finisce l'era Sanchez",
-          "slug": "spagna-pp-vox-maggioranza-assoluta-sanchez-sconfitto",
-          "tag": [
-            "spagna",
-            "elezioni",
-            "vox",
-            "destra"
-          ],
-          "evidenza": true,
-          "fonte": "LaPresse / Adnkronos",
-          "cerca_url": "https://www.google.com/search?q=elezioni+spagna+2026+PP+Vox+maggioranza+assoluta+Feijoo+Sanchez",
-          "post_x": "La Spagna «svolta a destra» — titolano tutti. Domanda che nessuno fa: chi ci guadagna economicamente da un governo PP-Vox? Risposta: le stesse lobby energetiche e immobiliari che già finanziavano la destra. Il coro è compatto. #Spagna2026",
-          "post_sito": "Il coro mediatico europeo piange Sanchez come fosse l'ultimo baluardo del progressismo — dimenticando che il suo governo ha gestito la crisi abitativa peggio di qualsiasi precedente esecutivo, con i prezzi delle case aumentati del 40% in sei anni. PP e Vox ottengono insieme 186 seggi su 350, dieci oltre la soglia della maggioranza assoluta: una vittoria netta, ma costruita quasi per metà sull'impennata di Vox, salita da 33 a 52 deputati. Chi ci guadagna? Il settore immobiliare spagnolo, che ha già finanziato campagne del PP e si aspetta deregolamentazione degli affitti; le grandi utility energetiche ostili alla transizione verde accelerata di Sanchez; e, sul piano geopolitico, Orbán, Meloni e il governo Netanyahu, che si è detto pronto a «ripristinare le relazioni» con Madrid dopo i litigi sui diritti dei palestinesi. Il contesto rimosso dal racconto dominante: Sanchez non è caduto per un'improvvisa deriva populista degli elettori, ma dopo lo scandalo della moglie indagata, una crisi istituzionale con la magistratura e un'inflazione che ha morso soprattutto le classi medie. Trump ha già definito la sconfitta di Sanchez «un'ottima notizia». Il coro si è chiuso in fretta.",
-          "fatti": [
-            {
-              "testo": "Il Partito Popolare di Feijoo ha vinto con 132 seggi; insieme a Vox (52 seggi) e UPN (2 seggi) il blocco di destra raggiunge 186 deputati, dieci oltre la maggioranza assoluta fissata a 176.",
-              "fonte": "LaPresse",
-              "url": "https://www.lapresse.it/esteri/2026/11/30/elezioni-spagna-2026-finita-lera-sanchez-il-paese-svolta-a-destra-il-pp-di-feijoo-primo-partito-la-diretta/"
-            },
-            {
-              "testo": "Vox è salito da 33 a 52 seggi rispetto alle elezioni del 2023, registrando la crescita percentuale più alta tra tutti i partiti.",
-              "fonte": "Tuttonotizie.eu",
-              "url": "https://tuttonotizie.eu/esteri/elezioni-spagna-2026-risultati-feijoo-vince-vox-decisivo/"
-            },
-            {
-              "testo": "L'affluenza ha raggiunto circa il 79,6%, la più alta in quarant'anni in Spagna.",
-              "fonte": "Adnkronos",
-              "url": "https://www.adnkronos.com/internazionale/esteri/elezioni-spagna-2026-risultati-news-diretta_5jmXUvhFUchJkwmbsO3X51"
-            },
-            {
-              "testo": "Trump ha definito la sconfitta di Sanchez «un'ottima notizia», mentre il governo israeliano si è detto pronto a «ripristinare le relazioni» con la Spagna.",
-              "fonte": "LaPresse",
-              "url": "https://www.lapresse.it/esteri/2026/11/30/elezioni-spagna-2026-finita-lera-sanchez-il-paese-svolta-a-destra-il-pp-di-feijoo-primo-partito-la-diretta/"
-            }
-          ],
-          "incerto": [
-            "L'accordo di governo tra PP e Vox non è ancora stato formalizzato: Vox avrebbe chiesto ministeri, e le trattative potrebbero rivelarsi più complesse del previsto.",
-            "Non è ancora chiaro se Feijoo otterrà l'investitura parlamentare con il solo blocco PP-Vox-UPN o dovrà cercare altri appoggi."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione del centrodestra vincitore",
-              "testo": "Alberto Núñez Feijóo ha presentato la vittoria come il ritorno della Spagna alla stabilità dopo anni di governo socialista fragile, fondato su alleanze con indipendentisti catalani e baschi. Il PP sostiene che la crescita economica non ha raggiunto le famiglie a causa di politiche fiscali e regolatorie inadeguate, e che la gestione delle crisi — dalla siccità agli incendi del 2026 — ha rivelato le debolezze dell'esecutivo uscente. Feijóo ha promesso di «governare per tutti gli spagnoli» e di rilanciare i rapporti con Israele, deteriorati durante il mandato Sanchez."
-            },
-            {
-              "etichetta": "La versione della sinistra sconfitta",
-              "testo": "Pedro Sanchez ha parlato di «notte triste per il paese» e ha esortato la sinistra a resistere. I socialisti sottolineano che il PP perde cinque seggi rispetto al 2023 e che la vera novità è la crescita di Vox, non un consenso autonomo del centrodestra moderato. L'ingresso dell'estrema destra nell'area di governo spagnola — per la prima volta dal ritorno della democrazia dopo Franco — è considerato dal PSOE un rischio per i diritti civili conquistati negli ultimi vent'anni, in particolare quelli delle donne e della comunità LGBTQ+."
-            },
-            {
-              "etichetta": "Il nodo europeo",
-              "testo": "La Spagna è la quarta economia dell'Eurozona e un pilastro del fronte meridionale dell'Unione. Un governo PP-Vox ridisegnerà i rapporti con Bruxelles su immigrazione, transizione verde e bilancio. Vox è contraria al Green Deal europeo e alla redistribuzione dei migranti, posizioni che avvicinano Madrid a Budapest e Roma. La sconfitta di Sanchez — l'ultimo grande leader socialdemocratico al governo in un grande paese UE — riduce ulteriormente il peso della sinistra nel Consiglio europeo, con possibili effetti sulle maggioranze nelle prossime votazioni su politica migratoria e regole di bilancio."
-            },
-            {
-              "etichetta": "Chi guadagna economicamente",
-              "testo": "Il settore immobiliare spagnolo, duramente frenato dalla proposta Sanchez di tetto agli affitti, è il primo attore che beneficia del cambio di governo: PP e Vox si sono impegnati a smontare le misure di regolamentazione del mercato abitativo. Le grandi compagnie energetiche, contrarie all'accelerazione della transizione rinnovabile, guardano con interesse a un esecutivo che ha incluso nel programma la revisione degli obiettivi climatici nazionali. Sul piano finanziario, i mercati hanno accolto la notizia con un lieve rimbalzo del mercato azionario di Madrid."
-            }
-          ],
-          "implicazioni": "Un governo PP-Vox cambierà la posizione spagnola su migrazione, Green Deal e rapporti con Israele e Marocco. Se Vox entrerà nell'esecutivo con portafoglio ministeriale, sarà la prima volta dal franchismo che l'estrema destra detiene potere di governo in Spagna: una svolta con possibili ricadute sui diritti civili e sulla coesione della coalizione stessa, che dovrà gestire tensioni interne tra il moderatismo di Feijóo e il radicalismo di Abascal.",
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Giuli rinnova le commissioni cinema: dentro Marzullo e le ex colleghe del Foglio",
-          "slug": "giuli-commissioni-cinema-marzullo-nomine-destra",
-          "tag": [
-            "cultura",
-            "cinema",
-            "nomine",
-            "giuli"
-          ],
-          "evidenza": false,
-          "fonte": "Domani / Cinematografo",
-          "cerca_url": "https://www.google.com/search?q=Giuli+commissioni+cinema+Marzullo+nomine+novembre+2026",
-          "post_x": "Giuli rinnova le commissioni che decidono i fondi pubblici al cinema. Dentro Marzullo, dentro ex colleghe del Foglio del ministro stesso. «Più trasparenza», assicura. Già. #Cinema #Giuli #Nomine",
-          "post_sito": "Il ministro della Cultura Alessandro Giuli ha firmato il 23 novembre i decreti di nomina dei 27 esperti che compongono le due commissioni incaricate di distribuire i contributi selettivi al cinema italiano. Il meccanismo che si chiama «riforma per la trasparenza» include la riconferma di Luigi Marzullo — il volto notturno della Rai universalmente associato all'establishment televisivo di Stato — e di due ex colleghe di Giuli ai tempi del Foglio, Selma Jean Dell'Olio e Mariarosa Mancuso. Il mandante invisibile non è oscuro: chi controlla i commissari che valutano i progetti cinematografici controlla decine di milioni di fondi pubblici annui, orientando di fatto quale cinema italiano viene prodotto e quale no. La storia delle commissioni MiC è una sequenza di dimissioni per conflitti d'interesse, proteste per il mancato finanziamento di documentari scomodi (il caso Regeni era esploso nella gestione precedente), e pressioni di correnti politiche. La novità di Giuli è che l'asse è «saldamente ancorato alla destra», scrive Domani. La differenza rispetto al passato? Sostanzialmente il colore politico dei beneficiari.",
-          "fatti": [
-            {
-              "testo": "Il ministro Giuli ha firmato il 23 novembre 2026 i decreti di nomina di 27 esperti per le due commissioni cinema del MiC.",
-              "fonte": "RB Casting",
-              "url": "https://www.rbcasting.com/altri-articoli/2026/11/25/cinema-e-audiovisivo-giuli-nomina-27-esperti-nelle-nuove-commissioni-di-valutazione/"
-            },
-            {
-              "testo": "Tra i nominati figurano Luigi Marzullo (volto Rai), Selma Jean Dell'Olio e Mariarosa Mancuso, ex colleghe di Giuli al Foglio.",
-              "fonte": "Domani",
-              "url": "https://www.editorialedomani.it/politica/italia/marzullo-and-co-giuli-rifa-commissioni-cinema-razza-poltrona-i7qn1q0r"
-            },
-            {
-              "testo": "Le nomine danno attuazione alla riforma avviata con i decreti del 3 luglio 2026, che hanno rivisto i criteri di costituzione e funzionamento delle commissioni ministeriali.",
-              "fonte": "Box Office",
-              "url": "https://boxofficebiz.it/news/cinema-nominati-i-27-esperti-delle-nuove-commissioni-per-selettivi-e-promozione/"
-            }
-          ],
-          "incerto": [
-            "Non sono noti i criteri esatti con cui i 27 esperti sono stati selezionati rispetto agli avvisi pubblici previsti dalla riforma."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Nvidia GTC e il caso Blackwell: chip vietati a Shanghai, Huang verso il Congresso",
-          "slug": "nvidia-chip-blackwell-shanghai-huang-congresso",
-          "tag": [
-            "nvidia",
-            "chip",
-            "cina",
-            "semiconduttori"
-          ],
-          "evidenza": false,
-          "fonte": "Semafor / Benzinga / QuiFinanza",
-          "cerca_url": "https://www.google.com/search?q=Nvidia+Blackwell+chip+Shanghai+Jensen+Huang+Congresso+2026",
-          "post_x": "Nvidia apre la conferenza GTC mentre i suoi chip vietati spuntano in un data center di Shanghai. Jensen Huang verso il Congresso. I chip pesavano due tonnellate: «Non li metti in uno zaino», disse. Qualcuno evidentemente ha trovato un altro modo. #Nvidia #Blackwell",
-          "post_sito": "Oggi Nvidia apre la conferenza GTC a Las Vegas con l'obiettivo di rilanciare l'immagine post-scandalo, ma la giornata è dominata da una rivelazione di Bloomberg: una rack GB300 NVL72 contenente 72 chip Blackwell soggetti ai controlli sulle esportazioni statunitensi è stata trovata in un data center di Shanghai, collegato ad Alice Huang, la dirigente al centro dello scandalo che aveva costretto Jensen Huang alle dimissioni da CEO (poi rientrate) a novembre. Gigabyte ha tracciato il server a un compratore malaysiano non identificato, scaricando la responsabilità — ma la catena di fornitura rimane opaca. Il beneficio taciuto è nitido: i chip Blackwell valgono milioni di dollari ciascuno, e il mercato cinese — tecnicamente inaccessibile — rappresenta una domanda enorme che qualcuno sta chiaramente soddisfacendo attraverso intermediari. Jensen Huang è atteso al Congresso il 1° dicembre per un'audizione a porte chiuse sulla sicurezza nazionale. Il titolo Nvidia aveva recuperato quasi il 20% dopo il reintegro di Huang, ma rimane circa il 26% sotto rispetto all'inizio di novembre.",
-          "fatti": [
-            {
-              "testo": "Una rack GB300 NVL72 contenente 72 chip Blackwell soggetti ai controlli sulle esportazioni USA è stata individuata in un data center di Shanghai collegato ad Alice Huang, secondo Bloomberg.",
-              "fonte": "Benzinga",
-              "url": "https://www.benzinga.com/markets/tech/26/11/63691896/nvidias-banned-blackwell-ai-chips-reportedly-found-at-china-data-center-linked-to-alice-huang-gigabyte-denies-introducing-her-to-jensen-huang"
-            },
-            {
-              "testo": "Gigabyte Technology ha tracciato il server con i chip vietati a un compratore malaysiano non identificato, secondo Reuters.",
-              "fonte": "Invezz",
-              "url": "https://invezz.com/news/2026/11/30/nvidia-stock-could-a-fresh-china-controversy-derail-its-recovery/"
-            },
-            {
-              "testo": "Jensen Huang è atteso il 1° dicembre 2026 davanti al Congresso per un'audizione a porte chiuse sui rischi per la sicurezza nazionale legati alla sua relazione con Alice Huang.",
-              "fonte": "Piqmarkets",
-              "url": "https://piqmarkets.com/story/nvidia-s-jensen-huang-faces-closed-door-congress-hearing-on-tuesday"
-            },
-            {
-              "testo": "Il titolo Nvidia aveva recuperato quasi il 20% nella settimana successiva al reintegro di Huang, ma rimane circa il 26% sotto rispetto all'inizio di novembre.",
-              "fonte": "Invezz",
-              "url": "https://invezz.com/news/2026/11/30/nvidia-stock-could-a-fresh-china-controversy-derail-its-recovery/"
-            }
-          ],
-          "incerto": [
-            "Non è confermato ufficialmente chi abbia venduto o trasportato i chip in Cina né se Nvidia fosse a conoscenza della destinazione finale.",
-            "L'esito dell'audizione al Congresso del 1° dicembre e le eventuali conseguenze regolamentari sulle esportazioni di chip non sono ancora noti."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Italia campione di Coppa Davis per la quarta volta consecutiva: battuta la Spagna a Bologna",
-          "slug": "italia-coppa-davis-2026-quarta-vittoria-consecutiva",
-          "tag": [
-            "tennis",
-            "coppa-davis",
-            "italia",
-            "musetti"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / Corriere dello Sport",
-          "cerca_url": "https://www.google.com/search?q=Italia+Coppa+Davis+2026+quarta+vittoria+consecutiva+Musetti+Vavassori",
-          "post_x": "Italia campione di Davis per la quarta volta di fila, senza Sinner infortunato, in finale contro la Spagna di Alcaraz. Decisivo il doppio Musetti-Vavassori. Volandri 4, resto del mondo 0. Però adesso qualcuno spieghi perché Sinner era assente. #CoppaDavis",
-          "post_sito": "L'Italia batte la Spagna e conquista la sua quinta Coppa Davis della storia, la quarta consecutiva — un'impresa che non ha precedenti nel tennis moderno e che stavolta arriva senza Jannik Sinner, assente per infortunio. Decisivo il doppio Musetti-Vavassori contro la coppia Alcaraz-Granollers, che ha chiuso la finale 2-1 in favore degli azzurri. Il dato che il racconto celebrativo tende a silenziare è il conto dietro la medaglia: la macchina tennistica italiana gira su fondi federali, strutture di allenamento che negli ultimi anni hanno beneficiato di investimenti pubblici significativi, mentre lo stesso sistema non riesce a garantire ai giovani dei circuiti minori l'accesso a infrastrutture analoghe. La Coppa Davis è trasmessa in chiaro sulla Rai, quindi accessibile a tutti. Carlos Alcaraz, da gentiluomo, è andato a congratularsi con la panchina italiana. Il presidente federale Binaghi guarda già alle Olimpiadi. Sinner ha scritto su Instagram: «Incredibile».",
-          "fatti": [
-            {
-              "testo": "L'Italia ha battuto la Spagna in finale di Coppa Davis 2026, conquistando il quarto titolo consecutivo e il quinto nella storia.",
-              "fonte": "ANSA",
-              "url": "https://ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/29/litalia-batte-la-spagna-e-vince-la-coppa-davis-le-foto_7dd75615-d982-4935-8e0d-81d0135ef0b0.html"
-            },
-            {
-              "testo": "Il punto decisivo è stato conquistato nel doppio da Lorenzo Musetti e Andrea Vavassori contro Carlos Alcaraz e Marcel Granollers.",
-              "fonte": "Il Meridiano",
-              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28726-la-rassegna-stampa-del-meridiano-lunedi-30-novembre-economia-e-sport-083001.html"
-            },
-            {
-              "testo": "La finale si è disputata a Bologna e Jannik Sinner non ha partecipato per infortunio.",
-              "fonte": "Radio Pavia",
-              "url": "https://www.paviaunotv.it/radio-pavia-breakfast-news-30-novembre-2026/"
-            }
-          ],
-          "incerto": [
-            "Le condizioni fisiche di Sinner e i tempi di recupero dall'infortunio non sono stati ufficializzati dalla federazione."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Michelle Valentino, 14 anni, muore per shock anafilattico dopo una pizza a Casalnuovo",
-          "slug": "michelle-valentino-14anni-morta-shock-anafilattico-pizza-casalnuovo",
-          "tag": [
-            "allergia",
-            "shock-anafilattico",
-            "casalnuovo",
-            "cronaca"
-          ],
-          "evidenza": false,
-          "fonte": "Sky TG24 / Fanpage",
-          "cerca_url": "https://www.google.com/search?q=Michelle+Valentino+14+anni+morta+pizza+Casalnuovo+shock+anafilattico",
-          "post_x": "Michelle Valentino, 14 anni, muore per shock anafilattico dopo aver tolto la mozzarella da un trancio di pizza. Aveva un'allergia grave alle proteine del latte. Oggi i funerali a Casalnuovo. Una morte evitabile — se la legge sugli allergeni nei locali venisse davvero applicata.",
-          "post_sito": "Michelle Valentino aveva 14 anni, era allergica alle proteine del latte e lo sapeva: aveva tolto la mozzarella dalla pizza pensando che bastasse. Non bastava: i residui rimasti sull'impasto le hanno scatenato uno shock anafilattico fulminante nella notte tra il 28 e il 29 novembre. Trasportata alla clinica Villa dei Fiori di Acerra, è arrivata già senza vita. Oggi a Casalnuovo è lutto cittadino, bandiere a mezz'asta, funerali nella Chiesa della Visitazione. La causa strutturale rimossa dal racconto emotivo di queste ore è scomoda: il Regolamento UE 1169/2011 obbliga pizzerie e ristoranti a dichiarare per iscritto i 14 allergeni per ogni piatto, incluso l'asporto, dal dicembre 2014 — con sanzioni tra i 3.000 e i 24.000 euro per i trasgressori. I carabinieri di Casalnuovo e Castello di Cisterna indagano, ma al momento sembrerebbero escluse responsabilità della pizzeria, poiché l'allergia non era stata segnalata al personale. La domanda che resta è sistemica: quante pizzerie rispettano davvero l'obbligo di informazione sugli allergeni, e quanti controlli vengono effettuati? Michelle avrebbe compiuto 15 anni il 27 gennaio.",
-          "fatti": [
-            {
-              "testo": "Michelle Valentino, 14 anni, è deceduta nella notte tra il 28 e il 29 novembre 2026 per shock anafilattico dopo aver consumato un trancio di pizza a Casalnuovo di Napoli.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/11/29/napoli-ragazza-morta-pizzeria"
-            },
-            {
-              "testo": "La ragazza era allergica alle proteine del latte e aveva rimosso la mozzarella dalla pizza, ma i residui rimasti sull'impasto avrebbero scatenato la reazione allergica.",
-              "fonte": "Confronto.eu",
-              "url": "https://confronto.eu/michelle-valentino-la-14enne-morta-dopo-aver-mangiato-una-pizza/"
-            },
-            {
-              "testo": "Il Regolamento UE 1169/2011, in vigore in Italia dal 13 dicembre 2014, obbliga pizzerie e ristoranti a dichiarare per iscritto i 14 allergeni per ogni piatto, con sanzioni da 3.000 a 24.000 euro.",
-              "fonte": "Brainrooms",
-              "url": "https://www.brainrooms.net/blog/allergeni-ristoranti-e-mense-guida-completa-2026-1783208216647"
-            },
-            {
-              "testo": "I funerali di Michelle si sono tenuti oggi, lunedì 30 novembre, nella Chiesa della Visitazione di Casalnuovo; il Comune ha proclamato il lutto cittadino.",
-              "fonte": "Fanpage",
-              "url": "https://www.fanpage.it/napoli/michelle-valentino-morta-a-14-anni-per-choc-anafilattico-dopo-la-pizza-oggi-i-funerali-a-casalnuovo/"
-            }
-          ],
-          "incerto": [
-            "Le indagini della Procura di Napoli Nord — delegate ai carabinieri di Casalnuovo e Castello di Cisterna — sono ancora in corso: la causa esatta del decesso e le eventuali responsabilità penali non sono state accertate.",
-            "Non è ancora confermato se la pizzeria avesse esposto correttamente le informazioni sugli allergeni come previsto dalla normativa."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "ChatGPT compie quattro anni: da demo gratuita a 1,2 miliardi di utenti settimanali e piattaforma di pagamento",
-          "slug": "chatgpt-quattro-anni-miliardi-utenti-openai",
-          "tag": [
-            "chatgpt",
-            "openai",
-            "anniversario",
-            "intelligenza-artificiale"
-          ],
-          "evidenza": false,
-          "fonte": "Money.it",
-          "cerca_url": "https://www.google.com/search?q=ChatGPT+quattro+anni+anniversario+30+novembre+2026+OpenAI+miliardi+utenti",
-          "post_x": "ChatGPT compie 4 anni oggi. Partì come «anteprima di ricerca gratuita». Oggi ha 1,2 miliardi di utenti settimanali e accetta pagamenti. Domanda: a chi appartengono i dati con cui si è allenato negli ultimi 4 anni? Risposta: non a voi. #ChatGPT #OpenAI",
-          "post_sito": "Esattamente quattro anni fa, il 30 novembre 2022, OpenAI metteva online ChatGPT come «anteprima di ricerca gratuita» per raccogliere opinioni. Nessuno immaginava — o forse qualcuno sì — che quello strumento sarebbe diventato uno dei prodotti tecnologici più diffusi della storia. Oggi OpenAI dichiara 1,2 miliardi di utenti ogni settimana e ha lanciato in beta «Businesses in ChatGPT», che permette alle aziende di registrare schede commerciali e pubblicare agenti di risposta al cliente. Il mandante invisibile di questo percorso si chiama Microsoft, che ha investito miliardi in OpenAI e che integra ChatGPT in tutti i suoi prodotti enterprise. La trasformazione da demo gratuita a piattaforma di pagamento segue un percorso già visto con ogni grande piattaforma digitale: attrai utenti con la gratuità, raccogli dati, poi monetizza. I dati raccolti in questi quattro anni — conversazioni, documenti caricati, abitudini di ricerca di oltre un miliardo di persone — sono il vero bilancio patrimoniale di OpenAI, non i ricavi in abbonamento. Il coro mediatico festeggia l'anniversario. Pochi chiedono a chi appartenga quella miniera.",
-          "fatti": [
-            {
-              "testo": "ChatGPT è stato lanciato come anteprima di ricerca gratuita il 30 novembre 2022; oggi, 30 novembre 2026, compie esattamente quattro anni.",
-              "fonte": "Money.it",
-              "url": "https://www.money.it/chatgpt-compie-quattro-anni-miliardi-utenti-pagamenti"
-            },
-            {
-              "testo": "Il 10 novembre 2026, OpenAI ha dichiarato che ChatGPT viene usato da 1,2 miliardi di persone ogni settimana.",
-              "fonte": "Money.it",
-              "url": "https://www.money.it/chatgpt-compie-quattro-anni-miliardi-utenti-pagamenti"
-            },
-            {
-              "testo": "OpenAI ha lanciato in beta «Businesses in ChatGPT», che permette alle imprese di registrare schede commerciali, aggiornare prezzi e pubblicare agenti di risposta al cliente.",
-              "fonte": "Money.it",
-              "url": "https://www.money.it/chatgpt-compie-quattro-anni-miliardi-utenti-pagamenti"
-            }
-          ],
-          "incerto": [
-            "I dati sul numero di utenti paganti rispetto agli utenti gratuiti non sono stati resi pubblici da OpenAI."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Anthropic avrebbe fatto un passo avanti nella crittoanalisi: il MIT convoca un panel d'emergenza",
-          "slug": "anthropic-crittoanalisi-mit-panel-sicurezza",
-          "tag": [
-            "anthropic",
-            "crittografia",
-            "sicurezza",
-            "ai"
-          ],
-          "evidenza": false,
-          "fonte": "Dev.to / Smartphonology.it",
-          "cerca_url": "https://www.google.com/search?q=Anthropic+breakthrough+cryptanalysis+MIT+workshop+novembre+2026",
-          "post_x": "Voci di corridoio: Anthropic avrebbe fatto un passo avanti nella crittoanalisi che preoccupa i ricercatori. Il MIT ha convocato un panel d'emergenza. Nessun paper pubblicato, nessuna prova. Ma 21 crittografi indipendenti si sono già riuniti. L'hype o la minaccia? #Anthropic #AI",
-          "post_sito": "La notizia della settimana nel mondo AI è quella che nessuno riesce ancora a verificare: fonti del settore sostengono che Anthropic abbia compiuto un passo significativo nella crittoanalisi teorica — il tipo di avanzamento che, se confermato, potrebbe avere implicazioni sulle infrastrutture crittografiche globali. Il MIT ha ospitato un panel dedicato a «comprendere i risultati di Anthropic», e nel fine settimana si è spontaneamente formato il Cryptography Incident Review Group, un gruppo di 21 crittografi indipendenti. Il problema è che non esiste ancora alcun paper pubblicato, nessun teorema, nessun attacco documentato. L'eufemismo di potere qui è la parola «breakthrough»: nel lessico dei comunicati tech, significa tutto e niente. Chi ci guadagna dall'allarme? Chi vende sicurezza crittografica e chi vende strumenti di AI più «sicuri». Chi ci guadagna dal silenzio? Anthropic, che non ha confermato né smentito, lasciando che le voci corressero. Nel frattempo, secondo un rapporto del Government Accountability Office statunitense, le principali piattaforme AI hanno già prodotto piani d'attacco giudicati «realizzabili» da esperti di sicurezza. Il coro è in attesa. Il bastian contrario suggerisce di aspettare le prove prima di comprare il bunker.",
-          "fatti": [
-            {
-              "testo": "Un workshop di crittografia al MIT ha ospitato un panel dedicato a «comprendere i risultati di Anthropic» in materia di crittoanalisi, secondo fonti del settore citate su DEV Community.",
-              "fonte": "Dev.to",
-              "url": "https://dev.to/rpgbyters/the-week-in-ai-november-30-2026-4iee"
-            },
-            {
-              "testo": "Si è formato spontaneamente il Cryptography Incident Review Group, un gruppo indipendente di 21 crittografi, in risposta alle voci sui progressi di Anthropic.",
-              "fonte": "Smartphonology.it",
-              "url": "https://www.smartphonology.it/tech-news-del-30-novembre-2026"
-            },
-            {
-              "testo": "Secondo Challenger, Gray & Christmas, i tagli occupazionali attribuiti all'AI nei primi dieci mesi del 2026 hanno già superato il totale dell'intero 2025.",
-              "fonte": "Acro-polis.it",
-              "url": "https://www.acro-polis.it/2026/11/30/le-ultime-notizie-su-intelligenza-artificiale-e-robotica-30-novembre/"
-            }
-          ],
-          "incerto": [
-            "Anthropic non ha pubblicato alcun paper né confermato ufficialmente il presunto avanzamento nella crittoanalisi: l'intera vicenda si basa su fonti anonime del settore.",
-            "Non è chiaro se il presunto risultato riguardi crittoanalisi teorica pura o abbia applicazioni pratiche sulle infrastrutture crittografiche in uso."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Il wellness vale 2 miliardi in Romagna: il report di Technogym fotografa il distretto del benessere",
-          "slug": "wellness-valley-report-2026-romagna-due-miliardi-technogym",
-          "tag": [
-            "wellness",
-            "technogym",
-            "romagna",
-            "benessere"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / CesenaToday",
-          "cerca_url": "https://www.google.com/search?q=Wellness+Valley+Report+2026+Romagna+due+miliardi+Technogym",
-          "post_x": "Il settore wellness in Romagna vale 2 miliardi e cresce dell'86% in 13 anni, dice il report presentato nella sede di Technogym a Cesena. Il fondatore di Technogym siede nella fondazione che produce il report. Chiamarla indipendente è ottimistico. #Wellness #Technogym",
-          "post_sito": "Il Wellness Valley Report 2026, elaborato dall'Osservatorio Wellness dell'Emilia-Romagna e presentato nella sede di Technogym a Cesena, fotografa un settore del benessere romagnolo da oltre 2 miliardi di euro, cresciuto dell'86% tra il 2011 e il 2024. I dati mostrano che il 57% della popolazione romagnola è fisicamente attiva contro il 50% nazionale, e che gli adulti sedentari si fermano al 15% contro il 26% di media italiana. Fin qui i numeri. Il beneficio taciuto è nel soggetto che produce e presenta il report: la Wellness Foundation è stata fondata da Nerio Alessandri, che è anche il fondatore di Technogym — la principale azienda di attrezzature fitness al mondo, con sede a Cesena. Un report che afferma che il wellness è un settore in espansione, presentato nella sede della multinazionale che più di ogni altra beneficia di quell'espansione, non è un documento neutro: è un ottimo strumento di marketing istituzionale. A livello globale, secondo il Global Wellness Economy Monitor 2026, il mercato mondiale del benessere ha raggiunto 7.500 miliardi di dollari. L'Italia è al decimo posto mondiale con un mercato da 140,6 miliardi di dollari. L'industria che vende la cura di sé è sana. I conti li fate voi.",
-          "fatti": [
-            {
-              "testo": "Il Wellness Valley Report 2026 certifica che il settore wellness in Romagna vale oltre 2 miliardi di euro e ha registrato una crescita dell'86% tra il 2011 e il 2024.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/ansacom/notizie/emiliaromagna/2026/11/26/in-romagna-il-settore-wellness-e-cresciuto-dell86-vale-oltre-2-miliardi_59beb550-3de8-48fd-8324-b522734f2300.html"
-            },
-            {
-              "testo": "Il 57% della popolazione romagnola risulta fisicamente attiva, contro il 50% della media nazionale; gli adulti sedentari si fermano al 15%, contro il 26% nazionale.",
-              "fonte": "CesenaToday",
-              "url": "https://www.cesenatoday.it/economia/wellness-valley-report-2026-romagna-salute-economia.html"
-            },
-            {
-              "testo": "Il Global Wellness Economy Monitor 2026 ha stimato il mercato mondiale del benessere a 7.500 miliardi di dollari nel 2025, con l'Italia al decimo posto globale con 140,6 miliardi di dollari.",
-              "fonte": "MilanoLuxuryLife",
-              "url": "https://www.milanoluxurylife.it/terme-italiane-wellness-investimenti-turismo-2026/"
-            }
-          ],
-          "incerto": [
-            "La metodologia con cui l'Osservatorio regionale calcola il «valore aggregato» del settore wellness non è dettagliata nel comunicato stampa: non è chiaro quali attività siano incluse nel perimetro dei 2 miliardi."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Grande Fratello Vip, finale stasera su Canale 5: chi vince e quanto vale il reality per Mediaset",
-          "slug": "grande-fratello-vip-finale-30-novembre-2026-canale5",
-          "tag": [
-            "grande-fratello",
-            "mediaset",
-            "reality",
-            "televisione"
-          ],
-          "evidenza": false,
-          "fonte": "KissKiss / Il Messaggero",
-          "cerca_url": "https://www.google.com/search?q=Grande+Fratello+Vip+finale+30+novembre+2026+Canale+5",
-          "post_x": "Stasera finale del Grande Fratello Vip su Canale 5. Endemol intasca i diritti, Mediaset intasca la pubblicità, il televoto intasca i click. I concorrenti intascano la notorietà. Lo spettatore intasca... la serata. #GFVip #Mediaset",
-          "post_sito": "Questa sera, lunedì 30 novembre, Canale 5 trasmette in prima serata la finalissima della nona edizione del Grande Fratello Vip, condotta da Ilary Blasi con Cesara Buonamici e Selvaggia Lucarelli. La finale era originariamente prevista prima, poi spostata al 30 novembre — lo stesso giorno in cui tutte le aperture dei giornali sono dominate dalle elezioni spagnole, dalla Coppa Davis e dai funerali di Michelle Valentino. La distrazione utile è un meccanismo che funziona in entrambe le direzioni: il GFVip distrae dal dibattito pubblico, il dibattito pubblico distrae dall'analisi di cosa produce davvero un format come il Grande Fratello. Il mandante invisibile è Endemol, la società che detiene i diritti del format in tutto il mondo e che incassa royalty su ogni edizione italiana. Mediaset incassa la raccolta pubblicitaria — in una finale di reality l'ascolto atteso è nell'ordine di 3-4 milioni di spettatori, con uno share intorno al 20%, che si traduce in tariffe pubblicitarie premium. Il Grande Fratello Vip è, nella sua essenza, una macchina industriale di produzione del consenso di intrattenimento, travestita da finestra sull'anima umana. Funziona alla perfezione. Forse è questo il vero talento nascosto.",
-          "fatti": [
-            {
-              "testo": "La finale della nona edizione del Grande Fratello Vip va in onda stasera, lunedì 30 novembre 2026, alle 21:20 su Canale 5, con possibilità di seguirla in streaming su Mediaset Infinity.",
-              "fonte": "KissKiss",
-              "url": "https://kisskiss.it/spettacolo/grande-fratello-vip-anticipazioni-30-novembre-2026-la-finale-lultimo-televoto-e-la-proclamazione-del-vincitore/"
-            },
-            {
-              "testo": "Il programma è condotto da Ilary Blasi, affiancata dalle opinioniste Cesara Buonamici e Selvaggia Lucarelli; tra i finalisti, Federica Morello è indicata dai sondaggi online tra i favoriti.",
-              "fonte": "KissKiss",
-              "url": "https://kisskiss.it/spettacolo/grande-fratello-vip-anticipazioni-30-novembre-2026-la-finale-lultimo-televoto-e-la-proclamazione-del-vincitore/"
-            },
-            {
-              "testo": "Secondo Wikipedia, la precedente edizione (stagione 8, 2026) ha registrato una media di 1,96 milioni di spettatori con uno share del 16,93%.",
-              "fonte": "Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/Grande_Fratello_VIP"
-            }
-          ],
-          "incerto": [
-            "Il vincitore della nona edizione non è ancora noto al momento della pubblicazione."
-          ],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 138,
-        "fatti_proposti": 30,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-29T09:14:59.392159+00:00"
+  "ultimo_aggiornamento": "2026-12-30T08:28:07.419559+00:00"
 }

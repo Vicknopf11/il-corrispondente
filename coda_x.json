@@ -1,74 +1,74 @@
 {
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "tweet": [
     {
-      "testo": "Trump scrive su Truth che «quasi tutti i chip si fanno in Cina (Taiwan!)». Mezzo secolo di ambiguità strategica USA liquidata con una parentesi. Taipei protesta. Pechino prende nota. L'industria dei chip non ha commentato. 🤌",
-      "url": "https://corrispondente.filoclastos.it/2026/12/29/trump-taiwan-parte-cina-truth-social-dicembre-2026/",
-      "slug": "trump-taiwan-parte-cina-truth-social-dicembre-2026",
+      "testo": "All'ONU tutti contro gli USA su Cuba — tranne la Colombia. Trump: «colloqui positivi». Cuba: «menzogne». Guterres cita la Carta ONU. Waltz mostra foto di armi. Scena da teatro dell'assurdo, poltrone di velluto rosso comprese. #Cuba #ONU",
+      "url": "https://corrispondente.filoclastos.it/2026/12/30/usa-soli-onu-cuba-guterres-condanna-trump-colloqui-avana-menzogne/",
+      "slug": "usa-soli-onu-cuba-guterres-condanna-trump-colloqui-avana-menzogne",
       "categoria": "Politica Internazionale",
-      "evidenza": false,
-      "pubblicato": true
-    },
-    {
-      "testo": "CdM approva il decreto Ucraina: Italia autorizzata a mandare armi per tutto il 2027. Salvini esulta: «Non le manderemo fino alle elezioni». Crosetto: «Il testo è identico all'anno scorso». Tutti contenti. Kiev ringrazia — forse. 🎭",
-      "url": "https://corrispondente.filoclastos.it/2026/12/29/decreto-ucraina-cdm-29-dicembre-salvini-armi-elezioni/",
-      "slug": "decreto-ucraina-cdm-29-dicembre-salvini-armi-elezioni",
-      "categoria": "Politica Nazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Italia incassa l'ultima rata del PNRR: 28,4 miliardi. Totale: 194,4 miliardi. Fitto: «Risultato storico». Corte dei conti: circa 24 miliardi di spesa prevista dopo il 2026. I cantieri sono un'altra storia. 🏗️",
-      "url": "https://corrispondente.filoclastos.it/2026/12/29/pnrr-ultima-rata-28-miliardi-italia-corte-conti-2026/",
-      "slug": "pnrr-ultima-rata-28-miliardi-italia-corte-conti-2026",
+      "testo": "Fazzolari al Foglio: «Preferirei votare a maggio-giugno». Salvini e Tajani: meglio l'autunno. Dentro il governo che ha appena chiuso l'«ultima manovra della legislatura» sono già in campagna elettorale su quando fare campagna elettorale. #Elezioni2027",
+      "url": "https://corrispondente.filoclastos.it/2026/12/30/fazzolari-voto-maggio-giugno-2027-salvini-tajani-frenano/",
+      "slug": "fazzolari-voto-maggio-giugno-2027-salvini-tajani-frenano",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "pubblicato": false
+    },
+    {
+      "testo": "Il bando UE per la gigafactory AI scade oggi alle 17. Tim ha cancellato il CdA del 29 dicembre. Poste non commenta. Il governo non commenta. L'Italia — che puntava a un contributo UE fino a 1 miliardo — non commenta. Silenzio di Stato, punteggio di rilevanza: alto. #AI #Tim",
+      "url": "https://corrispondente.filoclastos.it/2026/12/30/gigafactory-ai-tim-poste-no-candidatura-bando-eurohpc-scade-30-dicembre/",
+      "slug": "gigafactory-ai-tim-poste-no-candidatura-bando-eurohpc-scade-30-dicembre",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Schio-Venezia, finale di Supercoppa basket femminile: in chiaro su RaiSport HD e gratis su RaiPlay alle 18:30. Dicembre, tre giorni al Capodanno, PalaRomare di Schio. Calendari fissati dall'agenda della WNBA, ma il campo risponde lo stesso. #Basket",
-      "url": "https://corrispondente.filoclastos.it/2026/12/29/supercoppa-basket-femminile-schio-venezia-29-dicembre-2026/",
-      "slug": "supercoppa-basket-femminile-schio-venezia-29-dicembre-2026",
+      "testo": "Finale Musetti-Djokovic a Riad: 6 milioni al vincitore, 0 punti ranking. Arabia Saudita paga, Netflix trasmette, il tennis ci mette il logo. Modello di business perfetto. #Tennis #SixKingsSlam",
+      "url": "https://corrispondente.filoclastos.it/2026/12/30/musetti-djokovic-finale-six-kings-slam-riad-2026/",
+      "slug": "musetti-djokovic-finale-six-kings-slam-riad-2026",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Tor Bella Monaca, ore 7:30, campo da basket. Un morto, un ferito grave. I carabinieri indagano. Il quartiere aspetta da decenni. La risposta dello Stato: indagini in corso. #Roma",
-      "url": "https://corrispondente.filoclastos.it/2026/12/29/sparatoria-tor-bella-monaca-morto-ferito-29-dicembre-2026/",
-      "slug": "sparatoria-tor-bella-monaca-morto-ferito-29-dicembre-2026",
+      "testo": "Una ragazza brasiliana, 22 anni, arrivata in Italia per fare la babysitter senza contratto. L'hanno trovata morta in un appartamento non suo a Bologna. La Procura indaga per omicidio. L'Italia che non vuole vedere. #Bologna #Cronaca",
+      "url": "https://corrispondente.filoclastos.it/2026/12/30/lethicia-aline-willians-trovata-morta-bologna-procura-omicidio/",
+      "slug": "lethicia-aline-willians-trovata-morta-bologna-procura-omicidio",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Vent'anni di osservazioni, centinaia di milioni di galassie, 1.600 supernove: il modello standard dell'universo non torna. L'energia oscura forse non è costante. Notizia ottima per i cosmologi, pessima per chi ha già i poster stampati. #Scienza",
-      "url": "https://corrispondente.filoclastos.it/2026/12/29/dark-energy-survey-modello-universo-crepe-lambda-cdm-2026/",
-      "slug": "dark-energy-survey-modello-universo-crepe-lambda-cdm-2026",
+      "testo": "Il primo vaccino a mRNA contro il cancro supera la fase 3: riduce del 42% la recidiva del melanoma. Moderna e Merck esultano. Le loro azioni anche. Coincidenza? #Scienza #Melanoma #mRNA",
+      "url": "https://corrispondente.filoclastos.it/2026/12/30/vaccino-mrna-melanoma-fase-3-riduce-rischio-recidiva-42-percento/",
+      "slug": "vaccino-mrna-melanoma-fase-3-riduce-rischio-recidiva-42-percento",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Da oggi la Cina richiede licenza per esportare robot con gambe. Ufficialmente: sicurezza nazionale. Praticamente: l'esercito cinese stava già acquistando robot-cani commerciali. Almeno sono onesti sui tempi. #Robotica #AI",
-      "url": "https://corrispondente.filoclastos.it/2026/12/29/cina-export-robot-gambe-licenza-obbligatoria-29-dicembre-2026/",
-      "slug": "cina-export-robot-gambe-licenza-obbligatoria-29-dicembre-2026",
+      "testo": "A Natale, mentre i dipendenti Google erano in ferie, un hacker è entrato nell'ambiente di test e ha rubato il codice di Gemini 4. L'FBI indaga. La lezione: i modelli più potenti del mondo sono protetti come la password del Wi-Fi di casa. #AI #Google #Gemini",
+      "url": "https://corrispondente.filoclastos.it/2026/12/30/hacker-ruba-codice-gemini-4-google-fbi-indaga/",
+      "slug": "hacker-ruba-codice-gemini-4-google-fbi-indaga",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il panettone è ancora sul tavolo e già arrivano le réclame di tisane depurative, kit detox e reset intestinale. Il mercato globale vale 4,66 miliardi di dollari. Il fegato, che fa lo stesso lavoro gratis, non ha un reparto marketing. #Wellness",
-      "url": "https://corrispondente.filoclastos.it/2026/12/29/detox-gennaio-marketing-integratori-2026/",
-      "slug": "detox-gennaio-marketing-integratori-2026",
+      "testo": "Uno studio su 84 pazienti HIV rallenta l'orologio biologico del 9%. Ovviamente il titolo è «Ozempic ferma l'invecchiamento». Novo Nordisk ringrazia. #Wellness #Ozempic",
+      "url": "https://corrispondente.filoclastos.it/2026/12/30/ozempic-semaglutide-anti-invecchiamento-studio-nature-communications/",
+      "slug": "ozempic-semaglutide-anti-invecchiamento-studio-nature-communications",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Sessantatré anni dopo, ritrovata una versione del finale di «8½» che Fellini scartò. 44 inquadrature invece di 9, presentata oggi a Rimini. Il cinema d'autore torna a fare notizia senza uscire su Netflix. #Cultura #Fellini",
-      "url": "https://corrispondente.filoclastos.it/2026/12/29/finale-alternativo-8e-mezzo-fellini-rimini-2026/",
-      "slug": "finale-alternativo-8e-mezzo-fellini-rimini-2026",
+      "testo": "Treccani sceglie Ulisse tra i personaggi dell'anno 2026. Per trovare il mito bimillenario, l'enciclopedia nazionale ha aspettato un blockbuster di Hollywood da 7 milioni di spettatori. L'umanesimo siamo noi. #Cultura #Treccani",
+      "url": "https://corrispondente.filoclastos.it/2026/12/30/treccani-libro-anno-2026-ulisse-personaggio-letterario/",
+      "slug": "treccani-libro-anno-2026-ulisse-personaggio-letterario",
       "categoria": "Cultura",
       "evidenza": false,
       "pubblicato": false
