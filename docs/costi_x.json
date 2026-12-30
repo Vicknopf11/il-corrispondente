@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-30",
+      "slug": "treccani-libro-anno-2026-ulisse-personaggio-letterario",
+      "categoria": "Cultura",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-30",
       "slug": "ozempic-semaglutide-anti-invecchiamento-studio-nature-communications",
       "categoria": "Wellness",
       "evidenza": false,
