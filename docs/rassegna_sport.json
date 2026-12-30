@@ -1,29 +1,45 @@
 {
-  "generato": "2026-12-30T06:33:03.851543+00:00",
+  "generato": "2026-12-30T12:32:26.985553+00:00",
   "item": [
     {
-      "sottocategoria": "Invernali",
+      "sottocategoria": "Mente e nicchia",
       "tipo": "notizia",
-      "titolo": "LIVE Biathlon, World Team Challenge 2026 in DIRETTA: Italia assente, Francia e Svezia favorite",
-      "link": "https://www.oasport.it/2026/12/live-biathlon-world-team-challenge-2026-in-diretta-italia-assente-francia-e-svezia-favorite/",
-      "fonte": "OA Sport — Sport invernali",
+      "titolo": "Hans Niemann davanti a tutti ai Mondiali blitz, Carlsen insegue. Moroni patta con Caruana e Abdusattorov",
+      "link": "https://www.oasport.it/2026/12/hans-niemann-davanti-a-tutti-ai-mondiali-blitz-carlsen-insegue-moroni-patta-con-caruana-e-abdusattorov/",
+      "fonte": "OA Sport — Scacchi",
+      "data_evento": "2026-12-29"
+    },
+    {
+      "sottocategoria": "Ginnastica",
+      "tipo": "notizia",
+      "titolo": "Ginnastica artistica, l’incognita delle gemelle D’Amato per un’Italia che fissa l’obiettivo della qualificazione olimpica",
+      "link": "https://www.oasport.it/2026/12/ginnastica-artistica-lincognita-delle-gemelle-damato-per-unitalia-che-fissa-lobiettivo-della-qualificazione-olimpica/",
+      "fonte": "OA Sport — Ginnastica",
       "data_evento": "2026-12-30"
     },
     {
-      "sottocategoria": "Combattimento",
+      "sottocategoria": "Altri olimpici",
       "tipo": "notizia",
-      "titolo": "Judo, i ranking olimpici aggiornati. Per l’Italia al momento 12 quote. Alice Bellandi ancora senza punti",
-      "link": "https://www.oasport.it/2026/12/judo-i-ranking-olimpici-aggiornati-per-litalia-al-momento-12-quote-alice-bellandi-ancora-senza-punti/",
-      "fonte": "OA Sport — Judo",
+      "titolo": "Calendario arrampicata sportiva: tutti gli eventi del 2027. Riflettori sui Mondiali",
+      "link": "https://www.oasport.it/2026/12/calendario-arrampicata-sportiva-tutti-gli-eventi-del-2027-riflettori-sui-mondiali/",
+      "fonte": "OA Sport — Arrampicata",
+      "data_evento": "2026-12-29"
+    },
+    {
+      "sottocategoria": "Invernali",
+      "tipo": "notizia",
+      "titolo": "In Basilicata nasce la pista da sci sintetica più lunga d'Italia",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/sci/2026/12/30-153584802/in_basilicata_nasce_la_pista_da_sci_sintetica_pi_lunga_d_italia/",
+      "fonte": "Corriere dello Sport — Altri sport",
       "data_evento": "2026-12-30"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Calendario canottaggio: tutti gli eventi del 2027. Mondiali a Lucerna, beach sprint protagonista ai Giochi Europei",
-      "link": "https://www.oasport.it/2026/12/calendario-canottaggio-tutti-gli-eventi-del-2027-mondiali-a-lucerna-beach-sprint-protagonista-ai-giochi-europei/",
-      "fonte": "OA Sport — Canottaggio",
-      "data_evento": "2026-12-30"
+      "titolo": "Sydney-Hobart 2026: Tribeca Loyal vince nella bonaccia, aperta la sfida per la Tattersall Cup",
+      "link": "https://www.gazzetta.it/vela/28-12-2026/vela-sydney-hobart-2026-tribeca-loyal-vince-le-line-honours-nella-bonaccia.shtml",
+      "fonte": "Gazzetta — Vela e Nautica",
+      "data_evento": "2026-12-28"
     },
     {
       "sottocategoria": "Squadra",
@@ -36,26 +52,18 @@
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Coppa del Mondo di ciclocross, Viezzi trionfa tra gli Under 23",
-      "link": "https://www.gazzetta.it/Ciclismo/29-12-2026/coppa-del-mondo-di-ciclocross-viezzi-trionfa-tra-gli-under-23.shtml",
+      "titolo": "Lorenzo Finn, il predestinato: \"Pronto al salto. Io e Evenepoel? Golf e sgarri. Vorrei essere Kimi\"",
+      "link": "https://www.gazzetta.it/Ciclismo/30-12-2026/lorenzo-finn-intervista-giro-kimi-antonelli-red-bull-bora.shtml",
       "fonte": "Gazzetta — Ciclismo",
-      "data_evento": "2026-12-29"
+      "data_evento": "2026-12-30"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Il trofeo del Six Kings Slam: quattro chili d'oro e 164 ore di lavoro per una racchetta che vale una fortuna",
-      "link": "https://www.gazzetta.it/Tennis/ATP/29-12-2026/six-kings-slam-quanto-vale-la-racchetta-d-oro-del-premio.shtml",
-      "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-29"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Demuro show in Giappone: storico bis nell’Arima Kinen, suona la trentesima G1 in carriera",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/27-153535788/demuro_show_in_giappone_storico_bis_nellarima_kinen_suona_la_trentesima_g1_in_carriera/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-27"
+      "titolo": "Tennis: United Cup, Cobolli e Cocciaretto a Perth e subito allenamento",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-united-cup-cobolli-e-cocciaretto-a-perth-e-subito-allenamento_17ce7dac-f5f7-4340-a0d5-eb3a509be066.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-30"
     }
   ]
 }
