@@ -1,37 +1,37 @@
 {
-  "generato": "2026-12-29T18:32:31.013557+00:00",
+  "generato": "2026-12-30T06:33:03.851543+00:00",
   "item": [
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Anna Trocker, la scuola sci di Fill e Karbon e il tennis da bambina: chi è la nuova stella azzurra",
-      "link": "https://www.gazzetta.it/Sport-Invernali/Sci-Alpino/Coppa-Mondo-Sci/29-12-2026/chi-e-anna-trocker-eta-storia-e-successi-della-nuova-stella-dello-sci-azzurro.shtml",
-      "fonte": "Gazzetta — Sport Invernali",
-      "data_evento": "2026-12-29"
+      "titolo": "LIVE Biathlon, World Team Challenge 2026 in DIRETTA: Italia assente, Francia e Svezia favorite",
+      "link": "https://www.oasport.it/2026/12/live-biathlon-world-team-challenge-2026-in-diretta-italia-assente-francia-e-svezia-favorite/",
+      "fonte": "OA Sport — Sport invernali",
+      "data_evento": "2026-12-30"
     },
     {
       "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Calendario scherma: tutti gli eventi del 2027. Mondiali a luglio in Uzbekistan",
-      "link": "https://www.oasport.it/2026/12/calendario-scherma-tutti-gli-eventi-del-2027-mondiali-a-luglio-in-uzbekistan/",
-      "fonte": "OA Sport — Scherma",
-      "data_evento": "2026-12-29"
+      "titolo": "Judo, i ranking olimpici aggiornati. Per l’Italia al momento 12 quote. Alice Bellandi ancora senza punti",
+      "link": "https://www.oasport.it/2026/12/judo-i-ranking-olimpici-aggiornati-per-litalia-al-momento-12-quote-alice-bellandi-ancora-senza-punti/",
+      "fonte": "OA Sport — Judo",
+      "data_evento": "2026-12-30"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Calendario pallanuoto: tutti gli eventi del 2027. Settebello e Setterosa a caccia del pass olimpico",
-      "link": "https://www.oasport.it/2026/12/calendario-pallanuoto-tutti-gli-eventi-del-2027-settebello-e-setterosa-a-caccia-del-pass-olimpico/",
-      "fonte": "OA Sport — Pallanuoto",
-      "data_evento": "2026-12-29"
+      "titolo": "Calendario canottaggio: tutti gli eventi del 2027. Mondiali a Lucerna, beach sprint protagonista ai Giochi Europei",
+      "link": "https://www.oasport.it/2026/12/calendario-canottaggio-tutti-gli-eventi-del-2027-mondiali-a-lucerna-beach-sprint-protagonista-ai-giochi-europei/",
+      "fonte": "OA Sport — Canottaggio",
+      "data_evento": "2026-12-30"
     },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Dal calcio alla pallavolo: il colpo americano di Andrea Agnelli e Chiellini",
-      "link": "https://www.gazzetta.it/Volley/29-12-2026/andrea-agnelli-investe-nella-pallavolo-usa-gamma-waves-entra-in-league-one-volleyball.shtml",
+      "titolo": "Modena batte Piacenza con super Mati ed è alla Final Four di Coppa dopo sei anni",
+      "link": "https://www.gazzetta.it/Volley/30-12-2026/volley-coppa-italia-modena-in-semifinale.shtml",
       "fonte": "Gazzetta — Volley",
-      "data_evento": "2026-12-29"
+      "data_evento": "2026-12-30"
     },
     {
       "sottocategoria": "Atletica",
@@ -44,18 +44,18 @@
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Tennis: sfida a Djokovic, Musetti a Riad insegue la rivincita e una racchetta d'oro",
-      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/29/tennis-sfida-a-djokovic-musetti-a-riad-insegue-la-rivincita-e-una-racchetta-doro_6552af35-d99c-445b-84f1-eb6926efca53.html",
-      "fonte": "ANSA Sport",
+      "titolo": "Il trofeo del Six Kings Slam: quattro chili d'oro e 164 ore di lavoro per una racchetta che vale una fortuna",
+      "link": "https://www.gazzetta.it/Tennis/ATP/29-12-2026/six-kings-slam-quanto-vale-la-racchetta-d-oro-del-premio.shtml",
+      "fonte": "Gazzetta — Tennis",
       "data_evento": "2026-12-29"
     },
     {
       "sottocategoria": "Equitazione e ippica",
       "tipo": "notizia",
-      "titolo": "Equitazione: la danese Cathrine Laudrup-Dufour vince nella World Cup di dressage a Mechelen",
-      "link": "https://www.oasport.it/2026/12/equitazione-la-danese-cathrine-laudrup-dufour-vince-nella-world-cup-di-dressage-a-mechelen/",
-      "fonte": "OA Sport — Equitazione",
-      "data_evento": "2026-12-29"
+      "titolo": "Demuro show in Giappone: storico bis nell’Arima Kinen, suona la trentesima G1 in carriera",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/27-153535788/demuro_show_in_giappone_storico_bis_nellarima_kinen_suona_la_trentesima_g1_in_carriera/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-27"
     }
   ]
 }
