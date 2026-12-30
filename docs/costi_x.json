@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-30",
+      "slug": "usa-soli-onu-cuba-guterres-condanna-trump-colloqui-avana-menzogne",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-29",
       "slug": "detox-gennaio-marketing-integratori-2026",
       "categoria": "Wellness",
