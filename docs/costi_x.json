@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-30",
+      "slug": "fazzolari-voto-maggio-giugno-2027-salvini-tajani-frenano",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-30",
       "slug": "usa-soli-onu-cuba-guterres-condanna-trump-colloqui-avana-menzogne",
       "categoria": "Politica Internazionale",
       "evidenza": true,
