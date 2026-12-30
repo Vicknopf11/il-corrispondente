@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-30",
+      "slug": "musetti-djokovic-finale-six-kings-slam-riad-2026",
+      "categoria": "Sport",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-30",
       "slug": "gigafactory-ai-tim-poste-no-candidatura-bando-eurohpc-scade-30-dicembre",
       "categoria": "Economia",
       "evidenza": false,
