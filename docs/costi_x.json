@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-30",
+      "slug": "hacker-ruba-codice-gemini-4-google-fbi-indaga",
+      "categoria": "AI",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-30",
       "slug": "vaccino-mrna-melanoma-fase-3-riduce-rischio-recidiva-42-percento",
       "categoria": "Scienza",
       "evidenza": false,
