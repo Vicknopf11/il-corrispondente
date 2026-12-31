@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-31",
+      "slug": "boclassic-2026-battocletti-quarta-vittoria-bolzano",
+      "categoria": "Sport",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-31",
       "slug": "fed-verbali-rialzi-tassi-2027-dazi-rame-auto-cinesi",
       "categoria": "Economia",
       "evidenza": false,
