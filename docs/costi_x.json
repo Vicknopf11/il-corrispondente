@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-31",
+      "slug": "mattarella-discorso-fine-anno-31-dicembre-2026-pace-giovani",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-31",
       "slug": "tregua-capodanno-ucraina-trump-putin-negoziati-abu-dhabi-gennaio",
       "categoria": "Politica Internazionale",
       "evidenza": true,
