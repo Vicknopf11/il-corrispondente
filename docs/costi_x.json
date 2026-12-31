@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-31",
+      "slug": "rsa-alassio-rette-aumento-15-percento-gennaio-2027",
+      "categoria": "Wellness",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-31",
       "slug": "spacex-claude-anthropic-grok-addestramento-nyt",
       "categoria": "AI",
       "evidenza": false,
