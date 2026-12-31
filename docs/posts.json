@@ -1,6 +1,524 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-31",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Tregua di Capodanno in Ucraina, Trump e Putin concordano nuovi negoziati ad Abu Dhabi a gennaio",
+          "slug": "tregua-capodanno-ucraina-trump-putin-negoziati-abu-dhabi-gennaio",
+          "tag": [
+            "ucraina",
+            "russia",
+            "trump",
+            "negoziati-pace"
+          ],
+          "evidenza": true,
+          "fonte": "Adnkronos",
+          "cerca_url": "https://www.google.com/search?q=tregua+Capodanno+Ucraina+Russia+Trump+Putin+Abu+Dhabi+negoziati+gennaio+2027",
+          "post_x": "48 ore di silenzio, 700 prigionieri scambiati, nuovi colloqui ad Abu Dhabi. La pace in Ucraina si negozia negli Emirati perché evidentemente né Ginevra né L'Aia sono abbastanza neutrali — o abbastanza lussuose. #Ucraina #Trump #Putin",
+          "post_sito": "È entrata in vigore alle 22.01 del 30 dicembre, ora italiana, la tregua di Capodanno tra Russia e Ucraina: quarantotto ore di cessate il fuoco, già la seconda pausa dall'inizio di dicembre, con una terza prevista tra il 6 e l'8 gennaio. Nel frattempo Trump ha telefonato a Putin — l'ottava volta nel 2026 — e ha scritto su Truth Social di avere la «forte sensazione» che il capo del Cremlino voglia la pace. Dal Cremlino, puntuale come un orologio svizzero avariato, è arrivata la precisazione che la Russia non vuole una tregua «temporanea» ma un accordo «complessivo e duraturo»: la formula con cui Mosca ha giustificato ogni escalation degli ultimi tre anni. I negoziatori designati sono Steve Whitkoff e Jared Kushner, genero del presidente e già protagonista degli Accordi di Abramo: due persone senza esperienza diplomatica tradizionale che tratteranno la pace in Europa in uno stato del Golfo. Chi ci guadagna dall'impasse? Gli Emirati Arabi, che si confermano hub diplomatico globale e hub energetico alternativo — e il cui ruolo di mediatore vale miliardi in credibilità geopolitica. Quanto all'Ucraina, Zelensky non è stato citato tra chi «desidera la pace»: un'omissione che vale più di qualunque dichiarazione.",
+          "fatti": [
+            {
+              "testo": "La tregua di Capodanno tra Russia e Ucraina è entrata in vigore alle 22.01 ora italiana del 30 dicembre 2026 e durerà 48 ore, fino alle 22.01 del 1° gennaio.",
+              "fonte": "Vocenuova.info",
+              "url": "https://www.vocenuova.info/news/ucraina-tregua-capodanno-trump-putin-colloqui-abu-dhabi/"
+            },
+            {
+              "testo": "Trump e Putin hanno concordato un nuovo ciclo di colloqui sull'Ucraina ad Abu Dhabi a gennaio, con la partecipazione dei negoziatori americani Steve Whitkoff e Jared Kushner.",
+              "fonte": "Adnkronos",
+              "url": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-capodanno_7riYVQFEcaLOzhLhIM04Zp"
+            },
+            {
+              "testo": "Quella del 30 dicembre è stata l'ottava telefonata del 2026 tra Trump e Putin, secondo il consigliere presidenziale russo Yuri Ushakov.",
+              "fonte": "Vocenuova.info",
+              "url": "https://www.vocenuova.info/news/ucraina-tregua-capodanno-trump-putin-colloqui-abu-dhabi/"
+            },
+            {
+              "testo": "La Russia ha chiesto una «ferma condanna» internazionale per l'attacco ucraino su Lgov, nella regione di Kursk, che ha provocato almeno 18 morti e 40 feriti, in gran parte civili, avvenuto prima dell'entrata in vigore della tregua.",
+              "fonte": "Sky TG24",
+              "url": "https://tg24.sky.it/mondo/2026/12/31/guerra-ucraina-russia-ultime-notizie-diretta"
+            }
+          ],
+          "incerto": [
+            "Non è confermata la data esatta dei colloqui di Abu Dhabi a gennaio né l'agenda negoziale.",
+            "Non è chiaro se Zelensky abbia formalmente accettato il formato trilaterale concordato da Trump e dal Cremlino."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La versione di Mosca",
+              "testo": "Il Cremlino ha presentato la tregua e i nuovi negoziati come un passo verso un accordo «complessivo e duraturo», ribadendo che la Russia non accetterà soluzioni temporanee. Il consigliere Ushakov ha sottolineato che Putin ha trasmesso a Trump la volontà di chiudere il conflitto in modo definitivo, non di congelare le linee del fronte. Per Mosca, il formato Abu Dhabi — con la mediazione americana — è preferibile ai tavoli multilaterali europei, in cui Russia e Ucraina siedono in posizione asimmetrica rispetto al blocco occidentale."
+            },
+            {
+              "etichetta": "La posizione di Kiev",
+              "testo": "L'Ucraina ha accettato la tregua e partecipa allo scambio di prigionieri, ma Zelensky non è stato citato nelle dichiarazioni pubbliche di Trump sulla volontà di pace — una asimmetria comunicativa che Kiev ha già segnalato nelle settimane precedenti. Il negoziatore ucraino David Arakhamia ha confermato un ulteriore scambio di prigionieri intorno al 7 gennaio, con 500 persone per parte. La posizione ufficiale di Kiev è che qualsiasi accordo deve includere garanzie di sicurezza verificabili e il ritiro russo dai territori occupati."
+            },
+            {
+              "etichetta": "Il ruolo degli Emirati e dei mediatori",
+              "testo": "Abu Dhabi si conferma il luogo prescelto per i colloqui trilaterali, dopo aver già ospitato round precedenti nel 2026. Gli Emirati Arabi Uniti mantengono relazioni attive sia con Washington sia con Mosca, e la loro neutralità dichiarata li rende accettabili a entrambe le parti. I negoziatori designati dal lato americano — Whitkoff e Kushner — non provengono dalla diplomazia tradizionale: il primo è un operatore immobiliare, il secondo è il genero del presidente e fu già architetto degli Accordi di Abramo del 2020."
+            },
+            {
+              "etichetta": "La dimensione umanitaria",
+              "testo": "Prima dell'entrata in vigore della tregua, un attacco ucraino sulla città di Lgov, nella regione russa di Kursk, ha provocato almeno 18 morti e 40 feriti, in gran parte civili, secondo le autorità locali. Lo scambio di prigionieri in corso riguarda complessivamente 1.404 militari. Le organizzazioni umanitarie internazionali chiedono da mesi che le pause nei combattimenti siano usate anche per aprire corridoi di aiuti nelle zone più colpite, ma questo punto non figura nelle dichiarazioni ufficiali delle parti."
+            }
+          ],
+          "implicazioni": "Se i colloqui di Abu Dhabi a gennaio si terranno nei tempi annunciati, sarà il primo round negoziale trilaterale formale con la partecipazione diretta degli Stati Uniti nel 2027. La terza tregua, già annunciata tra il 6 e l'8 gennaio, offrirà un test sulla tenuta del cessate il fuoco. Il nodo irrisolto resta la cornice di qualsiasi accordo: Mosca chiede garanzie sulla non-adesione dell'Ucraina alla Nato, Kiev chiede garanzie di sicurezza e ritiro. Le posizioni di partenza restano distanti, e il formato negoziale — che esclude de facto l'UE dal tavolo — solleva interrogativi sul ruolo europeo in un eventuale accordo.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Mattarella alle 20.30: dodicesimo discorso di fine anno, dalla Galleria dei Busti del Quirinale su pace, giovani e Repubblica",
+          "slug": "mattarella-discorso-fine-anno-31-dicembre-2026-pace-giovani",
+          "tag": [
+            "mattarella",
+            "quirinale",
+            "fine-anno",
+            "elezioni-2027"
+          ],
+          "evidenza": false,
+          "fonte": "DIRE.it",
+          "cerca_url": "https://www.google.com/search?q=Mattarella+discorso+fine+anno+31+dicembre+2026",
+          "post_x": "Mattarella stasera alle 20.30 parlerà agli italiani di pace, giovani e fiducia. Dodici anni di discorsi di fine anno: ha visto sette governi, tre crisi finanziarie e due pandemie. Stasera l'Italia che si prepara a votare ascolterà un capo dello Stato che — per definizione — non ha candidati. Strano lusso.",
+          "post_sito": "Questa sera alle 20.30, a reti unificate, Sergio Mattarella terrà il suo dodicesimo discorso di fine anno: lo farà in piedi, senza scrivania, dalla Galleria dei Busti del Quirinale appena restaurata, con la Costituzione come unica guida visiva. Temi attesi: pace, giovani, e gli ottant'anni della Repubblica. Nessuna invasione di campo nella politica di partito — il che, in un paese che è già tecnicamente in campagna elettorale senza aver ancora fissato la data del voto, equivale a un esercizio di equilibrismo su un filo teso tra Palazzo Chigi e Montecitorio. L'anno che si chiude ha visto il Quirinale ricordare che gli over 65 sono il 25,2% della popolazione e gli under 14 l'11,6%: una demografia che parla da sola, senza bisogno di commenti presidenziali. Chi trae vantaggio dal fatto che stasera, nel mezzo di un anno che ha visto bombardamenti americani a Cuba, una tregua intermittente in Ucraina e una manovra da 26 miliardi approvata con tre voti di scarto, il messaggio istituzionale sia centrato sulla «fiducia»? Probabilmente chiunque abbia qualcosa da far dimenticare. L'anno scorso lo guardarono quasi undici milioni di italiani.",
+          "fatti": [
+            {
+              "testo": "Il messaggio di fine anno di Mattarella andrà in onda il 31 dicembre 2026 alle 20.30 a reti unificate: è il dodicesimo discorso da presidente della Repubblica, il quinto del secondo mandato.",
+              "fonte": "DIRE.it",
+              "url": "https://www.dire.it/30-12-2026/1304106-pace-e-fiducia-nel-futuro-domani-il-12esimo-discorso-di-fine-anno-di-mattarella/"
+            },
+            {
+              "testo": "Il presidente ha scelto la Galleria dei Busti del Quirinale, appena restaurata, come location del discorso; parlerà in piedi usando la Costituzione come riferimento.",
+              "fonte": "Il Sole 24 Ore",
+              "url": "https://www.ilsole24ore.com/art/il-discorso-presidente-mattarella-diretta-sole-24-ore-tv-AJPZ440C"
+            },
+            {
+              "testo": "Secondo ilpoliticoweb.it, Mattarella ha già ricordato il 21 dicembre agli auguri alle Alte cariche che gli over 65 sono il 25,2% della popolazione e gli under 14 l'11,6%.",
+              "fonte": "ilpoliticoweb.it",
+              "url": "https://www.ilpoliticoweb.it/discorso-mattarella-fine-anno-31-dicembre-2026/"
+            },
+            {
+              "testo": "L'anno scorso il discorso di fine anno di Mattarella fu visto da quasi 11 milioni di italiani.",
+              "fonte": "BlogSicilia",
+              "url": "https://www.blogsicilia.it/oltrelostretto/mattarella-discorso-fine-anno-2026-orario-dove-vederlo/1353287/"
+            }
+          ],
+          "incerto": [
+            "Il testo integrale del discorso non è ancora noto: i temi anticipati (pace, giovani, Repubblica) sono attesi ma non confermati fino all'allocuzione serale."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Verbali Fed: quasi tutti i membri vogliono altri rialzi nel 2027. Trump impone dazi del 15% sul rame e vieta le auto cinesi negli Usa",
+          "slug": "fed-verbali-rialzi-tassi-2027-dazi-rame-auto-cinesi",
+          "tag": [
+            "federal-reserve",
+            "tassi",
+            "dazi",
+            "inflazione-usa"
+          ],
+          "evidenza": false,
+          "fonte": "Il Fatto Quotidiano / FocusAmerica",
+          "cerca_url": "https://www.google.com/search?q=Fed+verbali+rialzi+tassi+2027+dazi+rame+auto+cinesi+Trump+31+dicembre+2026",
+          "post_x": "La Fed vuole alzare ancora i tassi nel 2027. Trump risponde con dazi al 15% sul rame e vieta le auto cinesi. La Casa Bianca crea inflazione con una mano e la combatte con l'altra — poi si lamenta della banca centrale. Sistema rodato.",
+          "post_sito": "I verbali della riunione della Federal Reserve dell'8-9 dicembre 2026, pubblicati il 30 dicembre, chiariscono quello che i mercati temevano: quasi tutti i membri del FOMC ritengono necessari ulteriori rialzi dei tassi nel 2027, con la stima mediana che porta il tasso sui fed funds al 4,6% a fine anno — contro il 4,1% previsto a settembre. Il presidente della Fed Kevin Warsh ha tenuto la linea contro le pressioni di Trump, che continua a chiedere i tassi «più bassi di qualsiasi altro Paese al mondo». Nel frattempo la Casa Bianca ha firmato dazi del 15% sul rame raffinato a partire da gennaio e una legge che vieta la vendita di auto cinesi negli Usa, nonostante la proroga di sei mesi della tregua commerciale con Pechino: due misure che, secondo gli economisti, alimentano esattamente l'inflazione che la Fed è costretta a combattere alzando il costo del denaro. Chi ci guadagna? I produttori americani di rame — Freeport-McMoRan in testa, che già registrava utili record — e il comparto dell'auto domestico, che ottiene protezione senza dover aumentare la competitività. Chi paga? Le famiglie americane, con mutui e prestiti al consumo destinati a salire, e le imprese europee esposte al dollaro forte. A Piazza Affari, chiusa oggi per San Silvestro, l'ultima seduta del 30 dicembre ha comunque certificato un 2026 da incorniciare: +15% per il FTSE MIB, con Saipem a +130%.",
+          "fatti": [
+            {
+              "testo": "I verbali della riunione della Fed dell'8-9 dicembre 2026, pubblicati il 30 dicembre, mostrano che quasi tutti i partecipanti ritengono probabili ulteriori rialzi dei tassi nel 2027; la stima mediana porta il tasso al 4,6% a fine 2027.",
+              "fonte": "ilpoliticoweb.it",
+              "url": "https://www.ilpoliticoweb.it/tassi-fed-2027-verbali-nuovi-rialzi/"
+            },
+            {
+              "testo": "La Fed ha alzato i tassi al 4-4,25% il 9 dicembre 2026 con voto unanime 12-0, secondo rialzo dell'anno.",
+              "fonte": "Il Fatto Quotidiano",
+              "url": "https://www.ilfattoquotidiano.it/2026/12/09/federal-reserve-rialzo-tassi-trump-notizie/8597475/"
+            },
+            {
+              "testo": "Borsa Italiana è chiusa il 31 dicembre 2026 per San Silvestro; l'ultima seduta del 2026 si è tenuta il 30 dicembre, con il FTSE MIB che ha chiuso l'anno in rialzo del 15%.",
+              "fonte": "Repubblica / Teleborsa",
+              "url": "http://a.fin.rep.teleborsa.it/News/Repubblica/"
+            }
+          ],
+          "incerto": [
+            "Non è ancora confermata la tempistica esatta dei prossimi rialzi Fed nel 2027: la prima riunione utile è prevista il 26-27 gennaio, ma la Fed ha ribadito che deciderà in base ai dati."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "BOclassic 2026: Battocletti a caccia del poker storico a Bolzano, nell'anno del cinquantenario femminile",
+          "slug": "boclassic-2026-battocletti-quarta-vittoria-bolzano",
+          "tag": [
+            "atletica",
+            "boclassic",
+            "battocletti",
+            "bolzano"
+          ],
+          "evidenza": false,
+          "fonte": "FIDAL / ANSA",
+          "cerca_url": "https://www.google.com/search?q=BOclassic+2026+Battocletti+quarta+vittoria+Bolzano",
+          "post_x": "Nadia Battocletti oggi a Bolzano per la quarta BOclassic di fila. Nessuna donna ci è mai riuscita in 52 edizioni. Diretta gratis su Rai Sport. Sport minore, si dice. #BOclassic #Battocletti #atletica",
+          "post_sito": "Oggi, 31 dicembre, sulle strade del centro storico di Bolzano va in scena la 52ª BOclassic Alto Adige, la corsa di San Silvestro in diretta gratuita su Rai Sport dalle 12:45. Nadia Battocletti, 26 anni, trentina, già campionessa mondiale indoor sui 3.000 metri, doppietta europea sui 5.000 e 10.000 a Birmingham, e per la terza volta campionessa europea di cross a Belgrado il 13 dicembre, punta alla quarta vittoria consecutiva: un record assoluto nella storia della gara femminile, che quest'anno festeggia il cinquantesimo anniversario. Nessun'altra atleta ci è mai riuscita. Vale la pena ricordare che la corsa di Bolzano è trasmessa in chiaro e gratuita — dettaglio tutt'altro che scontato in un'epoca in cui la maggior parte dello sport di punta è scivolata dietro abbonamenti a pagamento. La domanda che nessuno pone mai è perché un'atleta di questo livello non riempia i giornali quanto un centrocampista di medio cabotaggio della Serie A: la risposta, come sempre, si trova negli introiti televisivi e negli sponsor.",
+          "fatti": [
+            {
+              "testo": "Il 31 dicembre 2026 si disputa la 52ª BOclassic Alto Adige, la tradizionale corsa di San Silvestro a Bolzano: gara femminile sui 5 km alle 13:30, gara maschile sui 10 km alle 12:50.",
+              "fonte": "FIDAL",
+              "url": "https://www.fidal.it/content/BOclassic-Battocletti-a-caccia-del-poker/188260"
+            },
+            {
+              "testo": "Nadia Battocletti punta alla quarta vittoria consecutiva nella gara femminile, traguardo mai raggiunto da nessuna atleta nella storia della manifestazione.",
+              "fonte": "ANSA Trentino",
+              "url": "https://www.ansa.it/trentino/notizie/2026/12/23/atletica-battocletti-in-gara-il-31-dicembre-a-bolzano_181c2ae9-ef08-435e-93ca-1f1c3cff96fe.html"
+            },
+            {
+              "testo": "Il 2026 femminile della BOclassic coincide con il cinquantesimo anniversario della gara femminile.",
+              "fonte": "World-Track",
+              "url": "https://world-track.org/2026/12/nadia-battocletti-boclassic-2026-historic-fourth-straight-title/"
+            },
+            {
+              "testo": "Nel 2026 Battocletti ha conquistato l'oro mondiale indoor sui 3.000 metri a Toruń, la doppietta europea sui 5.000 e 10.000 metri a Birmingham e il terzo titolo consecutivo agli Europei di cross a Belgrado il 13 dicembre.",
+              "fonte": "Sportface",
+              "url": "https://news.sportface.it/atletica-leggera/boclassic-2026-nadia-battocletti-e-yeman-crippa-chiudono-lanno-a-bolzano/2834661"
+            },
+            {
+              "testo": "La gara è trasmessa in diretta gratuita su Rai Sport HD e in streaming su RaiPlay a partire dalle 12:45.",
+              "fonte": "FIDAL",
+              "url": "https://www.fidal.it/content/BOclassic-Battocletti-a-caccia-del-poker/188260"
+            }
+          ],
+          "incerto": [
+            "L'esito della gara femminile non è ancora noto al momento della redazione; l'eventuale quarta vittoria di Battocletti è l'obiettivo dichiarato, non un risultato acquisito.",
+            "Il risultato della gara maschile, con Yeman Crippa a caccia del primo successo in carriera alla BOclassic, è anch'esso ancora da definire."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "doppio standard"
+          ],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Castiglione del Lago: duplice omicidio, figlio della badante rintracciato in Polonia e già rilasciato",
+          "slug": "castiglione-del-lago-duplice-omicidio-figlio-badante-poland",
+          "tag": [
+            "omicidio",
+            "umbria",
+            "indagini",
+            "capodanno"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA / La Nazione",
+          "cerca_url": "https://www.google.com/search?q=Castiglione+del+Lago+duplice+omicidio+figlio+badante+Polonia+2026",
+          "post_x": "A Castiglione del Lago trovate morte anziana 98enne e badante il 28 dic. Figlio della badante rintracciato in Polonia, indagato per duplice omicidio — e già rilasciato. Buon anno.",
+          "post_sito": "Il 28 dicembre a Castiglione del Lago, in provincia di Perugia, vengono trovate senza vita Egle Danesi, 98 anni, e la sua badante polacca Alicja Poswiata, 62 anni. La Procura di Perugia apre per duplice omicidio — l'ipotesi di omicidio-suicidio viene scartata rapidamente — e i carabinieri cercano il figlio della badante, Kamil Poswiata, 34 anni, arrivato dalla Polonia per le feste e poi sparito. L'uomo viene rintracciato su un treno in Polonia con sé la gonna della madre, i suoi anelli e le sue carte di credito, e dichiara agli agenti polacchi che «sua madre è morta dieci anni fa». Ciò nonostante, al 31 dicembre risulta già rilasciato: la Polonia non può trattenerlo senza un mandato d'arresto europeo, e la Procura di Perugia sta ancora costruendo il quadro indiziario. Vale la pena ricordarlo: indagato non è colpevole, e un mandato d'arresto europeo richiede una base giuridica che al momento, a quanto risulta, non c'è ancora. Nel frattempo, il sistema di assistenza agli anziani — dove una 98enne dipende da una badante straniera che dipende a sua volta da dinamiche familiari opache — resta sullo sfondo, come quasi sempre accade in queste vicende.",
+          "fatti": [
+            {
+              "testo": "Il 28 dicembre 2026 Egle Danesi, 98 anni, e la sua badante Alicja Poswiata, 62 anni, sono state trovate senza vita in un'abitazione di via Silvio Pellico a Castiglione del Lago (Perugia).",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/donne-morte-in-umbria-rintracciato-in-polonia-figlio-della-badante_b75f8d11-649d-456a-9b6f-548c0cfe4669.html"
+            },
+            {
+              "testo": "La Procura della Repubblica di Perugia indaga per duplice omicidio; l'ipotesi iniziale di omicidio-suicidio è stata rapidamente accantonata.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/donne-morte-in-umbria-rintracciato-in-polonia-figlio-della-badante_b75f8d11-649d-456a-9b6f-548c0cfe4669.html"
+            },
+            {
+              "testo": "Kamil Poswiata, 34 anni, figlio della badante, è stato rintracciato in Polonia e iscritto nel registro degli indagati per duplice omicidio; al momento non risultano provvedimenti restrittivi a suo carico.",
+              "fonte": "La Nazione",
+              "url": "https://www.lanazione.it/umbria/cronaca/anziana-badante-uccise-tzlubj8o"
+            },
+            {
+              "testo": "Al 31 dicembre 2026 Kamil Poswiata risulta già rilasciato in Polonia, secondo il Corriere dell'Umbria.",
+              "fonte": "Corriere dell'Umbria",
+              "url": "https://www.corrieredellumbria.it/news/cronaca/472639/duplice-omicidio-a-castiglione-del-lago-presunto-assassino-gia-rilasciato-in-polonia.html"
+            },
+            {
+              "testo": "Secondo fonti investigative citate dall'ANSA, l'uomo sarebbe uscito da un ospedale psichiatrico poco prima di arrivare a Castiglione del Lago per le festività natalizie.",
+              "fonte": "Corriere dell'Umbria",
+              "url": "https://www.corrieredellumbria.it/news/cronaca/472639/duplice-omicidio-a-castiglione-del-lago-presunto-assassino-gia-rilasciato-in-polonia.html"
+            }
+          ],
+          "incerto": [
+            "Le cause esatte della morte delle due donne non sono ancora accertate in attesa dei risultati dell'autopsia.",
+            "Non è noto se e quando la Procura di Perugia richiederà un mandato d'arresto europeo per Kamil Poswiata."
+          ],
+          "stato_giudiziario": [
+            {
+              "soggetto": "Kamil Poswiata",
+              "stato": "indagato",
+              "dettaglio": "Iscritto nel registro degli indagati della Procura della Repubblica di Perugia per duplice omicidio; al 31 dicembre 2026 non risultano provvedimenti restrittivi e l'uomo è stato rilasciato in Polonia.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/donne-morte-in-umbria-rintracciato-in-polonia-figlio-della-badante_b75f8d11-649d-456a-9b6f-548c0cfe4669.html",
+              "estremi_sentenza": "",
+              "url_sentenza": ""
+            }
+          ],
+          "meccanismi": [
+            "causa strutturale rimossa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "Nature's 10 2026: daraxonrasib quasi raddoppia la sopravvivenza nel tumore al pancreas, FDA lo approva ad agosto",
+          "slug": "natures-10-2026-daraxonrasib-tumore-pancreas-wolpin",
+          "tag": [
+            "oncologia",
+            "tumore-pancreas",
+            "farmaci",
+            "nature"
+          ],
+          "evidenza": false,
+          "fonte": "Nature / Dana-Farber Cancer Institute",
+          "cerca_url": "https://www.google.com/search?q=Nature+10+2026+daraxonrasib+tumore+pancreas+Wolpin",
+          "post_x": "Daraxonrasib quasi raddoppia la sopravvivenza nel tumore al pancreas: da 6,7 a 13,2 mesi. Nature lo mette tra i 10 eventi scientifici dell'anno. Royalty Pharma stima ricavi di picco fino a 11 miliardi. La scienza avanza. I portafogli anche.",
+          "post_sito": "Nel numero del 24/31 dicembre 2026 (volume 660), Nature ha pubblicato la sua lista annuale «Nature's 10», le dieci persone che hanno segnato la scienza nell'anno: tra loro figura Brian Wolpin del Dana-Farber Cancer Institute di Boston, che ha guidato il trial clinico internazionale di fase 3 «RASolute 302» sul daraxonrasib, farmaco sviluppato da Revolution Medicines che agisce sui recettori KRAS mutati — presenti nel 90% circa dei tumori al pancreas, a lungo considerati «non trattabili». I risultati, pubblicati sul New England Journal of Medicine, mostrano che il farmaco ha quasi raddoppiato la sopravvivenza mediana nei pazienti con tumore al pancreas avanzato già trattato, portandola da 6,7 a 13,2 mesi; l'FDA lo ha approvato il 26 agosto 2026, con sei mesi di anticipo rispetto alla scadenza prevista. Fin qui la scienza, che è reale e va riconosciuta. Ma il contesto finanziario merita di essere messo in chiaro: Revolution Medicines ha raccolto 2,2 miliardi di dollari in offerte pubbliche nel 2026, e il farmaco — commercializzato come RASONQUE — ha già generato 197,6 milioni di dollari di fatturato nel solo terzo trimestre 2026, cioè in circa cinque settimane di commercializzazione negli USA. Royalty Pharma, che ha finanziato parte dello sviluppo, stima ricavi di picco fino a 11 miliardi di dollari e per sé fino a 340 milioni di royalties annue. Per i 60.000 pazienti circa che ogni anno ricevono una diagnosi di tumore al pancreas metastatico negli Stati Uniti, una sopravvivenza mediana raddoppiata è un risultato straordinario; per chi tiene i conti, è anche un mercato stimato in miliardi. Le due cose non si escludono — ma è utile nominarle entrambe.",
+          "fatti": [
+            {
+              "testo": "Nel numero del 24/31 dicembre 2026 (volume 660), Nature ha pubblicato la lista annuale «Nature's 10», che include Brian Wolpin del Dana-Farber Cancer Institute per il trial clinico di fase 3 sul daraxonrasib.",
+              "fonte": "Nature",
+              "url": "https://www.nature.com/articles/d41586-026-03734-4"
+            },
+            {
+              "testo": "Il trial RASolute 302, guidato da Wolpin, ha mostrato che daraxonrasib ha quasi raddoppiato la sopravvivenza mediana nei pazienti con tumore al pancreas avanzato già trattato, da 6,7 a 13,2 mesi rispetto alla chemioterapia.",
+              "fonte": "Dana-Farber Cancer Institute",
+              "url": "https://www.dana-farber.org/newsroom/news-releases/2026/dana-farbers-brian-wolpin-md-mph-named-to-natures-10"
+            },
+            {
+              "testo": "L'FDA ha approvato daraxonrasib il 26 agosto 2026, rendendolo il primo inibitore RAS approvato per il tumore al pancreas, con circa sei mesi e mezzo di anticipo rispetto alla scadenza prevista.",
+              "fonte": "innlifes.com / FDA",
+              "url": "https://www.innlifes.com/stakeholder/nature-10-2026-protagonisti-salute/"
+            },
+            {
+              "testo": "Revolution Medicines ha riportato un fatturato netto di 197,6 milioni di dollari per RASONQUE nel terzo trimestre 2026, corrispondente a circa cinque settimane di commercializzazione negli USA.",
+              "fonte": "Revolution Medicines / BioSpace",
+              "url": "https://www.biospace.com/press-releases/revolution-medicines-reports-third-quarter-2026-financial-results-and-update-on-corporate-progress"
+            },
+            {
+              "testo": "Royalty Pharma stima che daraxonrasib possa generare ricavi di picco fino a 11 miliardi di dollari e fino a 340 milioni di dollari di royalties annue di picco per sé stessa.",
+              "fonte": "The Motley Fool",
+              "url": "https://www.fool.com/investing/2026/11/08/why-royalty-pharma-investors-could-be-the-quiet-wi/"
+            }
+          ],
+          "incerto": [
+            "I dati di sopravvivenza a lungo termine (oltre i 13,2 mesi di mediana) devono ancora essere acquisiti da studi di follow-up più estesi.",
+            "L'approvazione da parte dell'EMA in Europa era in corso di raccomandazione positiva dal CHMP a fine 2026, ma non ancora definitiva per tutti i mercati."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "SpaceX ha usato di nascosto Claude per addestrare Grok per oltre un anno: Anthropic ha ottenuto diritti di audit",
+          "slug": "spacex-claude-anthropic-grok-addestramento-nyt",
+          "tag": [
+            "intelligenza-artificiale",
+            "spacex",
+            "grok",
+            "anthropic"
+          ],
+          "evidenza": false,
+          "fonte": "New York Times / Reuters",
+          "cerca_url": "https://www.google.com/search?q=SpaceX+Claude+Anthropic+Grok+addestramento+New+York+Times+2026",
+          "post_x": "Il NYT rivela: SpaceX ha usato di nascosto Claude di Anthropic per addestrare Grok per oltre un anno. Musk non nega il numero di query («microscopico»). Anthropic ha ottenuto il diritto di audit. Chi forma chi, alla fine?",
+          "post_sito": "Il 30 dicembre il New York Times ha rivelato, citando più di una dozzina di dipendenti ed ex dipendenti di SpaceX, che gli ingegneri dell'azienda di Elon Musk hanno usato i modelli di Anthropic — Claude — per addestrare Grok per oltre un anno, in violazione dei termini di servizio di Anthropic: una pratica nota come «distillazione», che consiste nell'usare le risposte di un modello per addestrarne un altro. In novembre i vertici di Anthropic si sono lamentati con la leadership di SpaceX; l'accesso è stato revocato, anche per gli ingegneri di Tesla che non centravano nulla con il progetto Grok, e Anthropic ha ottenuto il diritto di verificare come SpaceX usa i suoi modelli. Musk non ha negato l'uso di Claude, ma ha definito il numero di query «microscopico». Nel frattempo, SpaceX affitta capacità di calcolo ad Anthropic e Google — cioè il concorrente che stava copiando paga l'affitto al copiato — e Tesla continua a spendere migliaia di dollari a settimana per ingegnere sui modelli Anthropic. La notizia ha fatto scendere le azioni SpaceX di oltre il 3% il 30 dicembre. Chi ci guadagna dalla storia? Il NYT, che sta anche facendo causa all'unità AI di SpaceX per l'uso dei suoi articoli nell'addestramento di Grok. Il conflitto d'interessi è completo e distribuito in ogni direzione.",
+          "fatti": [
+            {
+              "testo": "Il New York Times ha riportato il 30 dicembre 2026, citando più di una dozzina di dipendenti ed ex dipendenti di SpaceX, che gli ingegneri dell'azienda hanno usato i modelli Claude di Anthropic per addestrare Grok per oltre un anno.",
+              "fonte": "Reuters / The Next Web",
+              "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+            },
+            {
+              "testo": "In novembre 2026 i vertici di Anthropic si sono lamentati direttamente con la leadership di SpaceX; l'accesso a Claude è stato revocato agli ingegneri che lavoravano sull'addestramento di Grok, che risultano tagliati fuori in modo permanente.",
+              "fonte": "Electrek",
+              "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
+            },
+            {
+              "testo": "Anthropic ha ottenuto il diritto di verificare come SpaceX utilizza i suoi modelli, secondo quanto riferito da una fonte al New York Times.",
+              "fonte": "madrobot.blog / NYT",
+              "url": "https://madrobot.blog/2026/12/30/spacex-secretly-trained-grok-on-claude/"
+            },
+            {
+              "testo": "Le azioni SpaceX sono scese di oltre il 3% nella mattinata di mercoledì 30 dicembre 2026 a seguito della pubblicazione del reportage del New York Times.",
+              "fonte": "Reuters",
+              "url": "https://money.usnews.com/investing/news/articles/2026-12-30/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports"
+            },
+            {
+              "testo": "SpaceX e Tesla non hanno risposto alle richieste di commento del New York Times; Anthropic ha declinato di commentare.",
+              "fonte": "Electrek",
+              "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
+            }
+          ],
+          "incerto": [
+            "Musk ha contestato la ricostruzione del NYT, definendo «microscopico» il numero di query usate; non è stato verificato in modo indipendente quale quota esatta delle risposte di Claude sia confluita nell'addestramento di Grok.",
+            "Non è noto se Anthropic intenda avviare un'azione legale contro SpaceX per la violazione dei termini di servizio."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "mandante invisibile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "RSA Alassio: rette su del 15%, da gennaio. Pannelli solari come risposta",
+          "slug": "rsa-alassio-rette-aumento-15-percento-gennaio-2027",
+          "tag": [
+            "rsa",
+            "anziani",
+            "rette",
+            "sanità"
+          ],
+          "evidenza": false,
+          "fonte": "La Stampa / ADUC",
+          "cerca_url": "https://www.google.com/search?q=RSA+Alassio+aumento+rette+15+percento+gennaio+2027",
+          "post_x": "RSA di Alassio, rette +15% da gennaio. Il Comune risponde con i pannelli solari. Gli anziani non autosufficienti aspetteranno l'ammortamento. #RSA #anziani #welfare",
+          "post_sito": "Dal 1° gennaio 2027 le rette alla residenza protetta e RSA «Giacomo Natale» di Alassio aumentano del 15%: fino a 400 euro al mese in più per gli ospiti non autosufficienti. Il gestore imputa i rincari ai costi energetici e al rinnovo contrattuale del personale — argomenti legittimi, tranne che a pagarli non è l'azienda ma le famiglie degli anziani più fragili. Il Comune ha risposto annunciando pannelli solari sulla struttura: una risposta energetica a un problema sociale, con tempi e risparmi ancora tutti da quantificare. Vale la pena chiedersi quanto sia cresciuto il margine dei gestori privati di RSA nell'ultimo decennio, e quanto di questo aumento riguardi davvero le bollette e quanto la remunerazione del capitale investito — domanda che nessuna delibera comunale ha ancora posto.",
+          "fatti": [
+            {
+              "testo": "Dal gennaio 2027 le rette alla RSA e residenza protetta «Giacomo Natale» di Alassio aumentano del 15%, con rincari mensili tra 300 e 400 euro a seconda del grado di autosufficienza.",
+              "fonte": "ADUC / La Stampa",
+              "url": "https://www.aduc.it/notizia/alassio+savona+gennaio+rette+rsa+piu+care+fino+al_145140.php"
+            },
+            {
+              "testo": "La retta annuale alla residenza protetta salirà da un minimo di 3.630 euro a un massimo di 4.870 euro.",
+              "fonte": "ADUC",
+              "url": "https://www.aduc.it/notizia/alassio+savona+gennaio+rette+rsa+piu+care+fino+al_145140.php"
+            },
+            {
+              "testo": "Il consigliere comunale Jan Casella (opposizione) ha denunciato l'aumento come «insostenibile» e ha chiesto al Comune di confrontarsi con la direzione della struttura.",
+              "fonte": "AlbengaCorsara",
+              "url": "https://www.albengacorsara.it/2026/12/30/alassio-giacomo-natale-rette-pannelli-solari-servizi-pubblici-consiglio-29-dicembre-2026"
+            },
+            {
+              "testo": "Il sindaco di Alassio ha dichiarato che il contratto con il gestore non offre strumenti per imporre un contenimento dell'aumento, e ha annunciato l'installazione di pannelli solari per ridurre i costi energetici della struttura.",
+              "fonte": "AlbengaCorsara",
+              "url": "https://www.albengacorsara.it/2026/12/30/alassio-giacomo-natale-rette-pannelli-solari-servizi-pubblici-consiglio-29-dicembre-2026"
+            }
+          ],
+          "incerto": [
+            "Non è stato quantificato di quanto i pannelli solari potranno ridurre le rette né quando il risparmio diventerà effettivo per le famiglie.",
+            "Non è stato verificato se altri comuni dell'area savonese abbiano registrato aumenti analoghi e di quale entità."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "«Otello» di Verdi in replica su Rai 5: la Prima della Scala chiude l'anno sul piccolo schermo",
+          "slug": "otello-verdi-prima-scala-replica-rai5-31-dicembre-2026",
+          "tag": [
+            "opera",
+            "teatro-alla-scala",
+            "rai",
+            "verdi"
+          ],
+          "evidenza": false,
+          "fonte": "Teatro alla Scala / Rai",
+          "cerca_url": "https://www.google.com/search?q=Otello+Prima+Scala+2026+replica+Rai+5+31+dicembre",
+          "post_x": "La Prima della Scala era gratis su Rai 1 il 7 dicembre. Stasera replica gratis su Rai 5. Nel mezzo: biglietti da 50 a 3.500 euro. Verdi, tu che ci capisci qualcosa. #Scala #Otello #Rai5",
+          "post_sito": "Questa sera alle 21:20 Rai 5 manda in onda la replica dell'«Otello» di Verdi, produzione che il 7 dicembre ha aperto la stagione scaligera 2026/27 — in diretta gratuita su Rai 1 e RaiPlay, con Myung-Whun Chung alla guida e la regia di Damiano Michieletto, accolta con dieci minuti di applausi e qualche fischio in platea. L'opera torna alla Scala ventincinque anni dopo l'ultima rappresentazione nella stessa casa dove debuttò nel 1887. Chi voleva vederla dal vivo ha dovuto sborsare tra 50 e 3.500 euro per la Prima (esaurita), oppure attendere la replica gratuita di stasera — che è anche l'unica finestra televisiva rimasta, dato che la disponibilità su RaiPlay di quindici giorni dalla messa in onda è già scaduta. Vale la pena notare che la stessa opera che si vede gratis stasera, in teatro esige un biglietto fino a 350 euro per le recite ordinarie: l'accesso alla cultura dipende ancora, in larga parte, da quanto si è disposti a pagare per il privilegio della presenza.",
+          "fatti": [
+            {
+              "testo": "Il 31 dicembre alle 21:20, Rai 5 trasmette la replica dell'«Otello» di Giuseppe Verdi, che ha inaugurato la stagione del Teatro alla Scala il 7 dicembre 2026.",
+              "fonte": "Teatro alla Scala",
+              "url": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html"
+            },
+            {
+              "testo": "La regia è di Damiano Michieletto e la direzione musicale di Myung-Whun Chung, entrambi al debutto in una serata inaugurale della Scala.",
+              "fonte": "Sbircialanotizia",
+              "url": "https://www.sbircialanotizia.it/articoli/2026/12/08/scala-otello-7m4qx/"
+            },
+            {
+              "testo": "La prima del 7 dicembre era disponibile in diretta gratuita su Rai 1, RaiPlay e Rai Radio 3; la replica di stasera su Rai 5 è la seconda e ultima finestra televisiva programmata.",
+              "fonte": "Skuola.net",
+              "url": "https://www.skuola.net/news/trend/prima-della-scala-2026-otello-verdi-diretta-tv.html"
+            },
+            {
+              "testo": "Per la Prima del 7 dicembre i biglietti al Teatro alla Scala andavano da 50 a 3.500 euro; le repliche ordinarie hanno prezzi da 10 a 350 euro.",
+              "fonte": "OperaPerTutti",
+              "url": "https://www.operapertutti.it/2026/06/10/quanto-costa-un-biglietto-alla-scala-di-milano-tutti-i-prezzi-dai-posti-a-10-euro-alla-prima/"
+            },
+            {
+              "testo": "L'«Otello» torna alla Scala a venticinque anni dall'ultima rappresentazione; la prima assoluta dell'opera verdiana avvenne nel 1887 nello stesso teatro.",
+              "fonte": "L'Officiel Italia",
+              "url": "https://www.lofficielitalia.com/pop-culture/otello-verdi-prima-della-scala-2026-streaming-live"
+            }
+          ],
+          "incerto": [],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "distrazione utile"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "richieste": 3,
+        "gruppi_saltati": [
+          "Germania"
+        ],
+        "virgolette_riparate": 0,
+        "url_ricerca": 212,
+        "risultati_rassegne": 9,
+        "fatti_proposti": 42,
+        "fatti_scartati": 2,
+        "stati_giudiziari_scartati": 0,
+        "nessi_italia_scartati": 0,
+        "fatti_fonte_esclusa": 2,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "etichette_politiche": 0,
+        "paesi_seguiti": [
+          {
+            "paese": "Germania",
+            "presente": false
+          }
+        ],
+        "anthropic": {
+          "articoli_con_dichiarazione": 1,
+          "articoli_dedicati": 1
+        }
+      }
+    },
+    {
       "data": "2026-12-30",
       "post": [
         {
@@ -13237,396 +13755,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-12-01",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Sarkozy condannato in appello: 5 anni per i fondi di Gheddafi, ma niente carcere",
-          "slug": "sarkozy-condanna-appello-fondi-libia-5-anni",
-          "tag": [
-            "sarkozy",
-            "libia",
-            "francia",
-            "corruzione"
-          ],
-          "evidenza": false,
-          "fonte": "Il Post",
-          "cerca_url": "https://www.google.com/search?q=Sarkozy+condanna+appello+fondi+Libia+5+anni+2026",
-          "post_x": "Sarkozy condannato a 5 anni per i fondi di Gheddafi. Non andrà in carcere. Nel 2007 bombardava la Libia, nel 2011 la distruggeva, nel 2026 viene condannato per essersela comprata. Quarant'anni dopo, la giustizia arriva. Piano.",
-          "post_sito": "La Corte d'appello di Parigi ha confermato la condanna a 5 anni per associazione a delinquere all'ex presidente Nicolas Sarkozy, con una multa di 100mila euro e 5 anni di interdizione dai diritti civili — ma nessuna carcerazione immediata, in attesa del ricorso in Cassazione. Il meccanismo è antico quanto la République: il potere si prende tutto il tempo necessario. Il dato che nessun titolo mette in primo piano è quello cronologico: Sarkozy avrebbe cercato i fondi libici nel 2007, poi nel 2011 è stato tra i più ardenti promotori dell'intervento militare che ha distrutto lo Stato libico e ucciso Gheddafi — il testimone scomodo più utile. Chi ci ha guadagnato da quel conflitto? Contractor, industrie degli armamenti, compagnie petrolifere che hanno potuto rinegoziare le concessioni nel caos post-Gheddafi. La storia dei fondi libici non è solo la storia di un politico corrotto: è la storia di un intero sistema in cui il finanziamento occulto e la politica estera si intrecciano con interessi economici che restano fuori dai processi.",
-          "fatti": [
-            {
-              "testo": "La Corte d'appello di Parigi ha confermato la condanna di Nicolas Sarkozy a 5 anni di carcere per associazione a delinquere finalizzata a ottenere finanziamenti libici per la campagna del 2007.",
-              "fonte": "Il Post",
-              "url": "https://www.ilpost.it/2026/11/30/nicolas-sarkozy-colpevole-sentenza-processo-appello-finanziamenti-libia-francia-2007/"
-            },
-            {
-              "testo": "Sarkozy è stato anche condannato a una multa di 100mila euro e privato del diritto di voto per 5 anni; lui e altri due coimputati dovranno restituire alla Libia quasi 5 milioni di euro.",
-              "fonte": "Il Globo",
-              "url": "https://ilglobo.com/news/sarkozy-confermata-in-appello-la-condanna-a-cinque-anni-di-carcere-155497/"
-            },
-            {
-              "testo": "La condanna di primo grado del 2025 aveva portato Sarkozy nel carcere della Santé per 20 giorni, prima della scarcerazione in attesa dell'appello.",
-              "fonte": "Il Globo",
-              "url": "https://ilglobo.com/news/sarkozy-confermata-in-appello-la-condanna-a-cinque-anni-di-carcere-155497/"
-            }
-          ],
-          "incerto": [
-            "L'esito del ricorso in Cassazione e i tempi di eventuale esecuzione della pena restano da definire.",
-            "Un secondo procedimento su altri capi d'accusa, tra cui la corruzione, è ancora pendente e potrebbe portare a pene fino a 10 anni."
-          ],
-          "editoriale": false,
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Decreto Cortei, la maggioranza si inceppa sull'emendamento Delmastro",
-          "slug": "decreto-cortei-emendamento-delmastro-maggioranza-divisa",
-          "tag": [
-            "decreto-cortei",
-            "delmastro",
-            "maggioranza",
-            "sicurezza"
-          ],
-          "evidenza": false,
-          "fonte": "Il Manifesto",
-          "cerca_url": "https://www.google.com/search?q=decreto+cortei+emendamento+Delmastro+maggioranza+1+dicembre+2026",
-          "post_x": "Il decreto Cortei arriva in aula e la destra moderata si ribella all'ala dura. 45 emendamenti, zero accordo. Il governo che doveva essere granitico scopre che anche i muri hanno le crepe. #DecretoCortei",
-          "post_sito": "A quattro giorni dall'approdo del decreto Cortei alla Camera, la maggioranza non ha ancora trovato un accordo sui propri 45 emendamenti — e la frattura non è tra governo e opposizione, ma interna alla coalizione. L'emendamento Delmastro, che punta a inasprire ulteriormente le misure, non piace alla destra moderata: Forza Italia e una parte della Lega frenano. La domanda che nessun titolo si pone è: chi trae vantaggio politico da questo caos interno? I giochi di corrente in un partito come FdI, che governa con una coalizione eterogenea, producono spesso mosse che appaiono ideologiche ma servono a rafforzare posizioni interne. L'inasprimento delle norme sui cortei colpisce l'opposizione di piazza e rafforza la narrativa della «sicurezza», ma il vero mandante invisibile del decreto è il consenso di un elettorato che chiede ordine — e che nessun partito di governo può permettersi di deludere, pena la fuga verso partiti più radicali. Nel frattempo, la BCE ha già bocciato la manovra economica, e questa notizia rischia di passare in second'ordine.",
-          "fatti": [
-            {
-              "testo": "A quattro giorni dall'approdo del decreto Cortei in aula alla Camera, le forze di maggioranza non hanno ancora trovato un accordo sui loro 45 emendamenti.",
-              "fonte": "Il Manifesto",
-              "url": "https://www.musicletter.it/home/2026/12/01/rassegna-stampa-prime-pagine-quotidiani-nazionali-oggi/"
-            },
-            {
-              "testo": "La BCE, interpellata formalmente dal ministro Giorgetti, ha avvertito che alcune misure della manovra italiana sul settore bancario potrebbero frenare il credito e la crescita.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/12/01/prime-pagine-quotidiani-oggi-1-dicembre"
-            },
-            {
-              "testo": "Secondo la BCE, il rinvio della compensazione dei crediti d'imposta (tra cui quelli del Superbonus spalmati su 10 anni) aumenta l'incertezza giuridica e rischia di generare un ampio contenzioso.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-1-dicembre-2026.html"
-            }
-          ],
-          "incerto": [
-            "Non è noto se e quando la maggioranza raggiungerà un accordo sugli emendamenti al decreto Cortei prima del voto in aula."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "PNRR: via libera alla decima rata da 28,4 miliardi. L'Italia centra tutti i 572 obiettivi",
-          "slug": "pnrr-decima-rata-28-miliardi-italia-572-obiettivi",
-          "tag": [
-            "pnrr",
-            "ue",
-            "miliardi",
-            "recovery-fund"
-          ],
-          "evidenza": true,
-          "fonte": "Milano Finanza",
-          "cerca_url": "https://www.google.com/search?q=PNRR+decima+rata+28+miliardi+Italia+572+obiettivi+1+dicembre+2026",
-          "post_x": "L'UE sblocca 28,4 miliardi di PNRR per l'Italia: «Centrati tutti i 572 obiettivi». Bravo. Ora qualcuno spieghi dove sono finiti i 194 miliardi già incassati, e soprattutto chi ha vinto gli appalti.",
-          "post_sito": "La Commissione europea ha dato il via libera alla decima rata del PNRR per l'Italia: 28,4 miliardi di euro, dopo il raggiungimento di tutti i 572 obiettivi previsti, per un totale complessivo di 194,4 miliardi incassati dal 2021. Il coro dei comunicati istituzionali è, prevedibilmente, trionfale. Ma la domanda che il racconto dominante non si pone è quella più antica del giornalismo economico: chi ha vinto gli appalti? La storia dei fondi europei in Italia è da decenni inseparabile dalla storia delle infiltrazioni nelle gare pubbliche — un elemento strutturale documentato da decine di relazioni antimafia — e nessun annuncio di «obiettivi centrati» risponde alla domanda su chi abbia concretamente costruito, ristrutturato, digitalizzato. La BCE, nello stesso giorno, boccia la manovra finanziaria italiana avvertendo che le misure sulle banche «possono frenare il credito e la crescita»: una schizofrenia perfetta, fondi in entrata e regole contestate in uscita, che produce l'unica certezza di questo sistema — l'incertezza per i cittadini, non per chi gestisce i flussi.",
-          "fatti": [
-            {
-              "testo": "La Commissione europea ha approvato la decima rata del PNRR per l'Italia da 28,4 miliardi di euro, dopo il raggiungimento di tutti i 572 obiettivi concordati.",
-              "fonte": "Milano Finanza",
-              "url": "https://video.milanofinanza.it/video/borse-oggi-jensen-huang-al-congresso-le-critiche-bce-alla-manovra-italiana-e-le-altre-storie-xc1dcsu"
-            },
-            {
-              "testo": "Il totale dei fondi PNRR incassati dall'Italia con questa rata sale a 194,4 miliardi di euro.",
-              "fonte": "Milano Finanza",
-              "url": "https://video.milanofinanza.it/video/borse-oggi-jensen-huang-al-congresso-le-critiche-bce-alla-manovra-italiana-e-le-altre-storie-xc1dcsu"
-            },
-            {
-              "testo": "La Commissione europea ha approvato complessivamente 40 miliardi del Next Generation EU per Italia, Romania e Slovacchia.",
-              "fonte": "eu24news",
-              "url": "https://eu24news.eu/la-rassegna-stampa-europea-del-1-dicembre-2026-via-libera-a-40-miliardi-del-next-generation-eu-piano-ue-sullia-inflazione-al-4-e-nuovi-bandi/"
-            },
-            {
-              "testo": "La BCE ha avvertito che le misure sulla rateizzazione del Superbonus su 10 anni aumentano l'incertezza giuridica e rischiano di ridurre la capacità delle banche di erogare prestiti all'economia reale.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-1-dicembre-2026.html"
-            }
-          ],
-          "incerto": [
-            "Non è verificabile, con i dati attualmente disponibili, la distribuzione degli appalti PNRR per soggetti aggiudicatari e aree geografiche.",
-            "L'impatto concreto delle misure bancarie contestate dalla BCE sulla manovra è ancora oggetto di negoziato politico."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione del governo",
-              "testo": "Il governo italiano ha presentato il raggiungimento di tutti i 572 obiettivi della decima rata come un risultato di governance eccezionale, sottolineando che l'Italia è tra i Paesi europei che hanno rispettato con maggiore puntualità le scadenze del Piano. Il ministro dell'Economia Giancarlo Giorgetti ha indicato il via libera della Commissione come conferma della solidità del percorso di riforme avviato."
-            },
-            {
-              "etichetta": "Le riserve della BCE sulla manovra",
-              "testo": "Nello stesso giorno, la Banca Centrale Europea — interpellata formalmente dal ministro Giorgetti in base agli obblighi previsti dai Trattati UE — ha espresso riserve significative su alcune misure della legge di bilancio italiana. In particolare, la BCE segnala che la rateizzazione su 10 anni dei crediti d'imposta legati al Superbonus genera incertezza giuridica e potrebbe ridurre la capacità del sistema bancario di erogare credito all'economia reale. Il parere non è giuridicamente vincolante, ma ha un peso politico rilevante."
-            },
-            {
-              "etichetta": "Il nodo della qualità della spesa",
-              "testo": "Organizzazioni di monitoraggio civico e diversi economisti ricordano che il raggiungimento degli obiettivi formali del PNRR — misurati su indicatori quantitativi concordati con Bruxelles — non equivale automaticamente a un'allocazione efficiente delle risorse. Il dibattito sulla trasparenza degli appalti pubblici, sulla concentrazione dei beneficiari e sul rischio di infiltrazioni criminali nella gestione dei fondi è documentato in numerose relazioni istituzionali, dalla Corte dei Conti all'Autorità Anticorruzione, e rimane aperto."
-            },
-            {
-              "etichetta": "Il contesto europeo",
-              "testo": "Il via libera all'Italia arriva mentre il vertice sul bilancio pluriennale dell'UE si è chiuso senza intesa e l'inflazione nell'area euro è risalita al 4%, trascinata dai prezzi dell'energia. Von der Leyen ha nel frattempo annunciato l'obiettivo di portare al 15% la quota europea sulla capacità globale di calcolo per l'intelligenza artificiale entro il 2030: segnale che parte consistente degli investimenti futuri sarà orientata in quella direzione, con potenziali implicazioni per la destinazione dei prossimi fondi comunitari."
-            }
-          ],
-          "implicazioni": "Il via libera alla decima rata completa il ciclo di finanziamenti PNRR previsto per l'Italia, che ha incassato complessivamente 194,4 miliardi. Le risorse restano vincolate ai progetti approvati, ma la contestazione BCE sulle misure bancarie della manovra potrebbe complicare le trattative sui prossimi dossier europei e sulle condizioni di accesso ai futuri strumenti comuni di finanziamento. Sul piano interno, la coesistenza di un risultato positivo sul PNRR e di una bocciatura tecnica sulla legge di bilancio pone il governo di fronte a due narrazioni difficili da conciliare.",
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Sara Curtis polverizza il record italiano dei 100 dorso ai Mondiali di Pechino",
-          "slug": "sara-curtis-record-italiano-100-dorso-mondiali-pechino-2026",
-          "tag": [
-            "nuoto",
-            "mondiali",
-            "sara-curtis",
-            "record-italiano"
-          ],
-          "evidenza": false,
-          "fonte": "OA Sport",
-          "cerca_url": "https://www.google.com/search?q=Sara+Curtis+record+italiano+100+dorso+Mondiali+Pechino+2026",
-          "post_x": "Sara Curtis: 55\"31 nei 100 dorso, record italiano abbassato di 1\"26. Mondiali di nuoto a Pechino, prima giornata, prima mattina. Nessun patrocinio milionario, nessun prime-time garantito. Solo un cronometro.",
-          "post_sito": "Al Water Cube di Pechino — la stessa vasca olimpica dove Federica Pellegrini scrisse la storia — Sara Curtis ha aperto i Mondiali di nuoto in vasca corta 2026 con un record italiano nei 100 dorso da 55\"31, migliorando di 1\"26 il primato di Margherita Panziera che resisteva dal 2019. Curtis ha chiuso seconda nel crono assoluto delle batterie, a soli 5 centesimi dall'americana Katharine Berkoff. I mondiali di nuoto in vasca corta sono trasmessi in diretta gratuita su RaiSport HD e in streaming su RaiPlay e Eurovision Sport: una delle poche eccezioni in un panorama sportivo sempre più frammentato tra abbonamenti. Il risultato di Curtis arriva in un'edizione italiana ricca: oltre a lei, Alberto Razzetti è in finale nei 200 misti e le due staffette 4x100 stile libero hanno superato le batterie. Vale la pena ricordarlo in un giorno in cui i giornali sportivi aprono quasi tutti sul Milan.",
-          "fatti": [
-            {
-              "testo": "Sara Curtis ha nuotato i 100 dorso in 55\"31 nelle batterie dei Mondiali di vasca corta a Pechino, stabilendo il nuovo record italiano e migliorando di 1\"26 il primato di Margherita Panziera del 2019.",
-              "fonte": "OA Sport",
-              "url": "https://www.oasport.it/2026/12/nuoto-sara-curtis-riscrive-il-record-italiano-a-pechino-razzetti-e-le-due-4x100-in-finale/"
-            },
-            {
-              "testo": "I Mondiali di nuoto in vasca corta 2026 si svolgono al National Aquatics Center di Pechino dal 1° al 6 dicembre e sono trasmessi in diretta su RaiSport HD, con streaming gratuito su RaiPlay ed Eurovision Sport.",
-              "fonte": "OA Sport",
-              "url": "https://oasport.it/2026/12/a-che-ora-i-mondiali-di-nuoto-oggi-in-tv-orari-finali-1-dicembre-streaming-azzurri-in-gara"
-            }
-          ],
-          "incerto": [
-            "Il risultato di Curtis nella semifinale del pomeriggio (ore 12:00 italiane) non era ancora noto al momento della ricerca."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Caso Garlasco: la Procura generale di Milano chiede la revisione della condanna di Stasi",
-          "slug": "garlasco-revisione-condanna-stasi-procura-milano",
-          "tag": [
-            "garlasco",
-            "stasi",
-            "revisione",
-            "giustizia"
-          ],
-          "evidenza": false,
-          "fonte": "Sky TG24",
-          "cerca_url": "https://www.google.com/search?q=Garlasco+Stasi+revisione+condanna+Procura+Milano+2026",
-          "post_x": "La stessa magistratura che condannò Stasi ora chiede di rivedere la condanna. 19 anni, 16 anni di reclusione quasi scontati, e cinque nuovi elementi. La giustizia è lenta. Talvolta torna sui propri passi. Sempre in ritardo.",
-          "post_sito": "A 19 anni dall'omicidio di Chiara Poggi a Garlasco, la Procura generale di Milano ha depositato alla Corte d'Appello di Brescia la richiesta di revisione della condanna a 16 anni inflitta ad Alberto Stasi — pena ormai quasi interamente scontata. L'istanza si fonda su cinque nuovi elementi: il DNA sulle unghie della vittima, l'impronta numero 33 (attribuita da nuove consulenze ad Andrea Sempio), i tappetini dell'auto di Stasi privi di qualsiasi traccia di sangue, e le presunte anomalie degli accertamenti svolti 19 anni fa dai Ris di Parma. Nello stesso giorno, anche la difesa di Stasi ha depositato una propria istanza separata. La presunzione di innocenza impone cautela: né la richiesta di revisione né le nuove consulenze equivalgono a un'assoluzione. La Corte d'appello di Brescia dovrà prima pronunciarsi sull'ammissibilità. Va anche segnalato che la causa strutturale rimossa dal racconto mediatico è quella di sempre: un sistema indiziario che condanna senza prove materiali decisive, e che impiega quasi vent'anni a interrogarsi sui propri errori — quando la pena è quasi espiata.",
-          "fatti": [
-            {
-              "testo": "La Procura Generale presso la Corte d'Appello di Milano, nella persona della procuratrice Francesca Nanni, ha depositato alla Corte d'Appello di Brescia la richiesta di revisione della condanna a 16 anni di Alberto Stasi per l'omicidio di Chiara Poggi.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/12/01/garlasco-revisione-processo-stasi-news"
-            },
-            {
-              "testo": "L'istanza si fonda su cinque gruppi di elementi nuovi, tra cui il DNA sui margini ungueali della vittima, l'impronta 33, i tappetini dell'auto di Stasi e presunte anomalie nelle indagini biologiche del 2007 dei Ris di Parma.",
-              "fonte": "Leggo",
-              "url": "https://www.leggo.it/schede/01_dicembre_2026_garlasco_revisione_cosa_sta_succedendo_sempio_stasi_innocente-9923178.html"
-            },
-            {
-              "testo": "Anche la difesa di Stasi ha depositato, nello stesso giorno, una propria istanza di revisione.",
-              "fonte": "Sarnò Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-1-dicembre-2026/"
-            },
-            {
-              "testo": "La condanna definitiva a 16 anni risale al 2015; Stasi sta attualmente finendo di scontarla in regime di affidamento in prova.",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/cronaca/caso-garlasco-cinque-elementi-revisione-condanna-stasi.html"
-            }
-          ],
-          "incerto": [
-            "La Corte d'appello di Brescia deve ancora pronunciarsi sull'ammissibilità delle istanze: solo con l'ok all'ammissibilità partirà il processo di revisione, che potrebbe durare mesi.",
-            "Andrea Sempio, indicato come possibile autore alternativo, è attualmente indagato dalla Procura di Pavia, ma non è stato condannato né è a processo per l'omicidio."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Giornata mondiale contro l'AIDS: in Italia 6 diagnosi su 10 arrivano in ritardo, i fondi calano",
-          "slug": "giornata-aids-diagnosi-ritardo-italia-fondi-tagliati",
-          "tag": [
-            "aids",
-            "hiv",
-            "salute-globale",
-            "finanziamenti"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA",
-          "cerca_url": "https://www.google.com/search?q=Giornata+AIDS+2026+Italia+diagnosi+ritardo+fondi",
-          "post_x": "Giornata mondiale contro l'AIDS: in Italia 6 diagnosi di HIV su 10 arrivano quando il sistema immunitario è già compromesso. E i finanziamenti internazionali calano. Abbiamo la cura. Mancano i soldi. Per chi?",
-          "post_sito": "Il primo dicembre, Giornata mondiale contro l'AIDS, porta con sé una doppia notizia scomoda: in Italia il 59% delle nuove diagnosi di HIV viene registrato quando il sistema immunitario è già compromesso — spesso con AIDS conclamato — e il Paese ha ridotto il proprio contributo al Fondo globale da 185 a 150 milioni di euro per il triennio 2026-2028. Chi ci guadagna dall'allarme? Chi ci guadagna dal silenzio? La risposta del mercato farmaceutico è chiara: una terapia iniettiva semestrale che protegge dal contagio — la PrEP di nuova generazione — costa oltre 28.000 dollari l'anno per paziente nei Paesi ad alto reddito, mentre grazie ai farmaci generici il costo potrebbe scendere a 40 dollari. Il beneficio taciuto è quello delle case farmaceutiche che, in assenza di volontà politica di espandere l'accesso ai generici, mantengono un mercato protetto. In Italia vivono con l'infezione circa 150mila persone, e il racconto dominante — quello della «battaglia vinta» grazie alle terapie moderne — rimuove sistematicamente la causa strutturale: il ritardo diagnostico non è un fatto biologico, è il risultato di decenni di sottoinvestimento nella prevenzione.",
-          "fatti": [
-            {
-              "testo": "In Italia, il 59% delle nuove diagnosi di HIV viene registrato quando il sistema immunitario è già compromesso, in molti casi con AIDS conclamato.",
-              "fonte": "ANSA",
-              "url": "https://ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/in-italia-6-diagnosi-hiv-su-10-in-ritardo-e-150mila-con-virus-la-giornata-mondiale_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html"
-            },
-            {
-              "testo": "In Italia vivono con l'infezione da HIV circa 150mila persone.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/salute-e-benessere/2026/12/01/giornata-lotta-aids-dati-italia-europa-2026"
-            },
-            {
-              "testo": "L'Italia ha annunciato uno stanziamento di 150 milioni di euro al Fondo globale per il triennio 2026-2028, in diminuzione rispetto ai 185 milioni del triennio precedente.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/salute-e-benessere/2026/12/01/giornata-lotta-aids-dati-italia-europa-2026"
-            },
-            {
-              "testo": "The One Campaign, co-fondata da Bono Vox, ha segnalato che una terapia iniettiva semestrale contro l'HIV costa oltre 28.000 dollari l'anno per paziente, ma grazie ai farmaci generici il costo potrebbe scendere a 40 dollari.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/salute-e-benessere/2026/12/01/giornata-lotta-aids-dati-italia-europa-2026"
-            }
-          ],
-          "incerto": [
-            "L'impatto concreto del taglio dei finanziamenti italiani al Fondo globale sulla disponibilità di terapie nei Paesi a basso reddito è difficile da quantificare con i dati attuali."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "Jensen Huang al Congresso USA: chip, spionaggio cinese e il rebus Nvidia",
-          "slug": "jensen-huang-congresso-usa-nvidia-chip-cina-spionaggio",
-          "tag": [
-            "nvidia",
-            "jensen-huang",
-            "congresso-usa",
-            "chip"
-          ],
-          "evidenza": false,
-          "fonte": "Euronews",
-          "cerca_url": "https://www.google.com/search?q=Jensen+Huang+Congresso+USA+1+dicembre+2026+Nvidia+Cina",
-          "post_x": "Jensen Huang al Congresso per spiegare come i chip Nvidia siano arrivati in Cina. Trump lo ha reintegrato CEO. I mercati hanno festeggiato +30%. Il Congresso fa domande. Chi tira i fili è abbastanza evidente.",
-          "post_sito": "Oggi, 1 dicembre, Jensen Huang siede davanti a tre commissioni della Camera americana — Intelligence, Affari Esteri e Commissione speciale sul Partito Comunista Cinese — in un'audizione a porte chiuse. Al centro: i sospetti che chip Nvidia di fascia alta siano stati esportati verso la Cina attraverso Megaspeed, società singaporiana guidata da Alice Huang, sospettata dai servizi di intelligence di lavorare per Pechino. Il mandante invisibile di questa storia ha molti nomi. Il primo è Trump: che ha reintegrato Huang come CEO nonostante lo scandalo, con una mossa che ha fatto schizzare il titolo del 30% in un giorno. Il secondo è il mercato: Nvidia vale, secondo Forbes, circa 143 miliardi di patrimonio personale per il solo Huang. Il terzo è il Congresso stesso, che aveva minacciato la citazione coattiva. Prima dell'audizione, Nvidia ha già annunciato un «aggiornamento» della sua politica di controllo sull'export, compreso l'obbligo per i clienti cloud esteri di tracciare la posizione dei chip. Una mossa che sembra una risposta, non un'iniziativa. L'eufemismo di potere è: «revisione della politica export». Il significato concreto è: sapevate benissimo dove andavano quei chip.",
-          "fatti": [
-            {
-              "testo": "Il CEO di Nvidia Jensen Huang è stato ascoltato il 1° dicembre a porte chiuse, in audizione congiunta verbalizzata, da tre commissioni della Camera USA: Intelligence, Affari Esteri e Commissione speciale sul Partito Comunista Cinese.",
-              "fonte": "Euronews",
-              "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal"
-            },
-            {
-              "testo": "Al centro delle audizioni i sospetti che chip Nvidia siano stati dirottati verso la Cina attraverso Megaspeed, società guidata da Alice Huang, sospettata di lavorare per i servizi segreti cinesi.",
-              "fonte": "Euronews",
-              "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal"
-            },
-            {
-              "testo": "Alla vigilia dell'audizione, Nvidia ha annunciato una revisione della propria politica di controllo sull'export, con l'obbligo per alcuni clienti cloud esteri di tracciare la posizione dei chip.",
-              "fonte": "Euronews",
-              "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal"
-            },
-            {
-              "testo": "Huang è stato reintegrato come CEO da Trump dopo le dimissioni di novembre 2026; il titolo Nvidia è salito di oltre il 30% nel giorno del reintegro.",
-              "fonte": "La Voce di New York",
-              "url": "https://lavocedinewyork.com/news/2026/11/30/nvidia-jensen-huang-alla-prova-del-congresso-dopo-il-reintegro-voluto-da-trump/"
-            }
-          ],
-          "incerto": [
-            "I contenuti dell'audizione a porte chiuse non sono stati resi pubblici al momento della ricerca.",
-            "Giovedì 3 dicembre è prevista un'audizione pubblica di Huang davanti alla Commissione bancaria del Senato: l'esito è ignoto."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "AIDS 2026: la PrEP è efficace al 99%, ma in Italia i centri prescrittori sono ancora pochi",
-          "slug": "prep-prevenzione-hiv-italia-accesso-limitato-2026",
-          "tag": [
-            "prep",
-            "hiv",
-            "prevenzione",
-            "sanita-pubblica"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA",
-          "cerca_url": "https://www.google.com/search?q=PrEP+Italia+accesso+centri+2026+giornata+AIDS",
-          "post_x": "Esiste un farmaco che previene il contagio da HIV quasi al 100%. In Italia, il primo ambulatorio PrEP in Emilia-Romagna apre oggi, 1 dicembre 2026. Il primo. In Emilia-Romagna. Nel 2026. Coraggio, dice Treccani.",
-          "post_sito": "Oggi, Giornata mondiale contro l'AIDS, apre a Modena il primo ambulatorio dedicato alla PrEP — la profilassi pre-esposizione all'HIV — in tutta l'Emilia-Romagna, tra le prime strutture di questo tipo in Italia. La PrEP è una terapia farmacologica che, assunta correttamente, riduce il rischio di contagio da HIV in maniera drastica. Il mercato wellness, intanto, propone ogni anno integratori, diete e ritiri per «rafforzare il sistema immunitario» a prezzi che possono sfiorare il migliaio di euro per un weekend. L'industria del benessere cresce, quella della prevenzione reale fa fatica ad aprire un ambulatorio per regione. Il bersaglio satirico non sono le persone che scelgono percorsi di benessere — ognuno ha il diritto di curarsi come crede — ma il sistema che investe in marketing della salute e disinveste nella sanità pubblica di prevenzione. Chi ci guadagna? Chi vende la salute come aspirazione individuale, non come diritto collettivo.",
-          "fatti": [
-            {
-              "testo": "Il 1° dicembre 2026 ha aperto a Modena il primo ambulatorio dedicato alla PrEP (profilassi pre-esposizione all'HIV) in Emilia-Romagna, tra i primi in Italia.",
-              "fonte": "ANSA",
-              "url": "https://ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/in-italia-6-diagnosi-hiv-su-10-in-ritardo-e-150mila-con-virus-la-giornata-mondiale_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html"
-            },
-            {
-              "testo": "L'Azienda sanitaria dell'Alto Adige organizza dal 1° al 3 dicembre la campagna di prevenzione «STOP HIV!» con test rapidi gratuiti e anonimi a Bolzano, Merano e Brunico.",
-              "fonte": "ANSA",
-              "url": "https://ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/in-italia-6-diagnosi-hiv-su-10-in-ritardo-e-150mila-con-virus-la-giornata-mondiale_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html"
-            }
-          ],
-          "incerto": [
-            "Il numero complessivo di centri prescrittori PrEP attivi in Italia al 1° dicembre 2026 non è stato verificabile con precisione dalle fonti disponibili."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Treccani sceglie «coraggio» come parola dell'anno 2026",
-          "slug": "treccani-parola-anno-2026-coraggio",
-          "tag": [
-            "treccani",
-            "lingua-italiana",
-            "parola-anno",
-            "cultura"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA",
-          "cerca_url": "https://www.google.com/search?q=Treccani+parola+anno+2026+coraggio",
-          "post_x": "Treccani sceglie «coraggio» come parola del 2026. L'anno delle guerre, dei tagli alla sanità, dei fondi PNRR da tracciare e dei chip spiati. «Coraggio», appunto. Ci vuole.",
-          "post_sito": "L'Istituto della Enciclopedia Italiana Treccani ha scelto «coraggio» come parola dell'anno 2026, definendola «incoraggiamento e stimolo di fronte alle crescenti incertezze — sociali, economiche, geopolitiche e culturali — del mondo contemporaneo». La scelta arriva dopo «Fiducia» (2025) e «Rispetto» (2024): una traiettoria che, letta in sequenza, racconta un Paese che prima ha perso il rispetto, poi la fiducia, e ora cerca il coraggio. La Treccani è un'istituzione pubblica finanziata con fondi statali e privati, e la «parola dell'anno» è anche un prodotto culturale e comunicativo con un suo mercato: genera articoli, dibattiti, copertine. Il coro compatto dei media che ogni anno trasforma questa scelta in un evento è, in parte, indotto dalla stessa Treccani attraverso un comunicato studiato. Non c'è nulla di male — è giornalismo culturale — ma vale la pena notare che la parola viene scelta dall'istituzione, non eletta dai parlanti. «Coraggio» è una bella parola. Chissà se basta.",
-          "fatti": [
-            {
-              "testo": "L'Istituto della Enciclopedia Italiana Treccani ha scelto «coraggio» come parola dell'anno 2026, quale «incoraggiamento e stimolo di fronte alle crescenti incertezze del mondo contemporaneo».",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/30/treccani-e-coraggio-la-parola-per-il-2026_462ea5d2-c657-41f9-97e8-a3f667ff050d.html"
-            },
-            {
-              "testo": "Le parole precedenti scelte dalla Treccani erano state «Fiducia» nel 2025 e «Rispetto» nel 2024.",
-              "fonte": "Libreriamo",
-              "url": "https://libreriamo.it/lingua-italiana/coraggio-parola-treccani-anno-2026/"
-            }
-          ],
-          "incerto": [],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 114,
-        "fatti_proposti": 30,
-        "fatti_scartati": 2,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-30T08:28:07.419559+00:00"
+  "ultimo_aggiornamento": "2026-12-31T08:27:43.787671+00:00"
 }

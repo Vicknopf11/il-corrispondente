@@ -1,77 +1,77 @@
 {
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "tweet": [
     {
-      "testo": "All'ONU tutti contro gli USA su Cuba — tranne la Colombia. Trump: «colloqui positivi». Cuba: «menzogne». Guterres cita la Carta ONU. Waltz mostra foto di armi. Scena da teatro dell'assurdo, poltrone di velluto rosso comprese. #Cuba #ONU",
-      "url": "https://corrispondente.filoclastos.it/2026/12/30/usa-soli-onu-cuba-guterres-condanna-trump-colloqui-avana-menzogne/",
-      "slug": "usa-soli-onu-cuba-guterres-condanna-trump-colloqui-avana-menzogne",
+      "testo": "48 ore di silenzio, 700 prigionieri scambiati, nuovi colloqui ad Abu Dhabi. La pace in Ucraina si negozia negli Emirati perché evidentemente né Ginevra né L'Aia sono abbastanza neutrali — o abbastanza lussuose. #Ucraina #Trump #Putin",
+      "url": "https://corrispondente.filoclastos.it/2026/12/31/tregua-capodanno-ucraina-trump-putin-negoziati-abu-dhabi-gennaio/",
+      "slug": "tregua-capodanno-ucraina-trump-putin-negoziati-abu-dhabi-gennaio",
       "categoria": "Politica Internazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Fazzolari al Foglio: «Preferirei votare a maggio-giugno». Salvini e Tajani: meglio l'autunno. Dentro il governo che ha appena chiuso l'«ultima manovra della legislatura» sono già in campagna elettorale su quando fare campagna elettorale. #Elezioni2027",
-      "url": "https://corrispondente.filoclastos.it/2026/12/30/fazzolari-voto-maggio-giugno-2027-salvini-tajani-frenano/",
-      "slug": "fazzolari-voto-maggio-giugno-2027-salvini-tajani-frenano",
+      "testo": "Mattarella stasera alle 20.30 parlerà agli italiani di pace, giovani e fiducia. Dodici anni di discorsi di fine anno: ha visto sette governi, tre crisi finanziarie e due pandemie. Stasera l'Italia che si prepara a votare ascolterà un capo dello Stato che — per definizione — non ha candidati. Strano lusso.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/31/mattarella-discorso-fine-anno-31-dicembre-2026-pace-giovani/",
+      "slug": "mattarella-discorso-fine-anno-31-dicembre-2026-pace-giovani",
       "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il bando UE per la gigafactory AI scade oggi alle 17. Tim ha cancellato il CdA del 29 dicembre. Poste non commenta. Il governo non commenta. L'Italia — che puntava a un contributo UE fino a 1 miliardo — non commenta. Silenzio di Stato, punteggio di rilevanza: alto. #AI #Tim",
-      "url": "https://corrispondente.filoclastos.it/2026/12/30/gigafactory-ai-tim-poste-no-candidatura-bando-eurohpc-scade-30-dicembre/",
-      "slug": "gigafactory-ai-tim-poste-no-candidatura-bando-eurohpc-scade-30-dicembre",
+      "testo": "La Fed vuole alzare ancora i tassi nel 2027. Trump risponde con dazi al 15% sul rame e vieta le auto cinesi. La Casa Bianca crea inflazione con una mano e la combatte con l'altra — poi si lamenta della banca centrale. Sistema rodato.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/31/fed-verbali-rialzi-tassi-2027-dazi-rame-auto-cinesi/",
+      "slug": "fed-verbali-rialzi-tassi-2027-dazi-rame-auto-cinesi",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Finale Musetti-Djokovic a Riad: 6 milioni al vincitore, 0 punti ranking. Arabia Saudita paga, Netflix trasmette, il tennis ci mette il logo. Modello di business perfetto. #Tennis #SixKingsSlam",
-      "url": "https://corrispondente.filoclastos.it/2026/12/30/musetti-djokovic-finale-six-kings-slam-riad-2026/",
-      "slug": "musetti-djokovic-finale-six-kings-slam-riad-2026",
+      "testo": "Nadia Battocletti oggi a Bolzano per la quarta BOclassic di fila. Nessuna donna ci è mai riuscita in 52 edizioni. Diretta gratis su Rai Sport. Sport minore, si dice. #BOclassic #Battocletti #atletica",
+      "url": "https://corrispondente.filoclastos.it/2026/12/31/boclassic-2026-battocletti-quarta-vittoria-bolzano/",
+      "slug": "boclassic-2026-battocletti-quarta-vittoria-bolzano",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Una ragazza brasiliana, 22 anni, arrivata in Italia per fare la babysitter senza contratto. L'hanno trovata morta in un appartamento non suo a Bologna. La Procura indaga per omicidio. L'Italia che non vuole vedere. #Bologna #Cronaca",
-      "url": "https://corrispondente.filoclastos.it/2026/12/30/lethicia-aline-willians-trovata-morta-bologna-procura-omicidio/",
-      "slug": "lethicia-aline-willians-trovata-morta-bologna-procura-omicidio",
+      "testo": "A Castiglione del Lago trovate morte anziana 98enne e badante il 28 dic. Figlio della badante rintracciato in Polonia, indagato per duplice omicidio — e già rilasciato. Buon anno.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/31/castiglione-del-lago-duplice-omicidio-figlio-badante-poland/",
+      "slug": "castiglione-del-lago-duplice-omicidio-figlio-badante-poland",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il primo vaccino a mRNA contro il cancro supera la fase 3: riduce del 42% la recidiva del melanoma. Moderna e Merck esultano. Le loro azioni anche. Coincidenza? #Scienza #Melanoma #mRNA",
-      "url": "https://corrispondente.filoclastos.it/2026/12/30/vaccino-mrna-melanoma-fase-3-riduce-rischio-recidiva-42-percento/",
-      "slug": "vaccino-mrna-melanoma-fase-3-riduce-rischio-recidiva-42-percento",
+      "testo": "Daraxonrasib quasi raddoppia la sopravvivenza nel tumore al pancreas: da 6,7 a 13,2 mesi. Nature lo mette tra i 10 eventi scientifici dell'anno. Royalty Pharma stima ricavi di picco fino a 11 miliardi. La scienza avanza. I portafogli anche.",
+      "url": "https://corrispondente.filoclastos.it/2026/12/31/natures-10-2026-daraxonrasib-tumore-pancreas-wolpin/",
+      "slug": "natures-10-2026-daraxonrasib-tumore-pancreas-wolpin",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "A Natale, mentre i dipendenti Google erano in ferie, un hacker è entrato nell'ambiente di test e ha rubato il codice di Gemini 4. L'FBI indaga. La lezione: i modelli più potenti del mondo sono protetti come la password del Wi-Fi di casa. #AI #Google #Gemini",
-      "url": "https://corrispondente.filoclastos.it/2026/12/30/hacker-ruba-codice-gemini-4-google-fbi-indaga/",
-      "slug": "hacker-ruba-codice-gemini-4-google-fbi-indaga",
+      "testo": "Il NYT rivela: SpaceX ha usato di nascosto Claude di Anthropic per addestrare Grok per oltre un anno. Musk non nega il numero di query («microscopico»). Anthropic ha ottenuto il diritto di audit. Chi forma chi, alla fine?",
+      "url": "https://corrispondente.filoclastos.it/2026/12/31/spacex-claude-anthropic-grok-addestramento-nyt/",
+      "slug": "spacex-claude-anthropic-grok-addestramento-nyt",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Uno studio su 84 pazienti HIV rallenta l'orologio biologico del 9%. Ovviamente il titolo è «Ozempic ferma l'invecchiamento». Novo Nordisk ringrazia. #Wellness #Ozempic",
-      "url": "https://corrispondente.filoclastos.it/2026/12/30/ozempic-semaglutide-anti-invecchiamento-studio-nature-communications/",
-      "slug": "ozempic-semaglutide-anti-invecchiamento-studio-nature-communications",
+      "testo": "RSA di Alassio, rette +15% da gennaio. Il Comune risponde con i pannelli solari. Gli anziani non autosufficienti aspetteranno l'ammortamento. #RSA #anziani #welfare",
+      "url": "https://corrispondente.filoclastos.it/2026/12/31/rsa-alassio-rette-aumento-15-percento-gennaio-2027/",
+      "slug": "rsa-alassio-rette-aumento-15-percento-gennaio-2027",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Treccani sceglie Ulisse tra i personaggi dell'anno 2026. Per trovare il mito bimillenario, l'enciclopedia nazionale ha aspettato un blockbuster di Hollywood da 7 milioni di spettatori. L'umanesimo siamo noi. #Cultura #Treccani",
-      "url": "https://corrispondente.filoclastos.it/2026/12/30/treccani-libro-anno-2026-ulisse-personaggio-letterario/",
-      "slug": "treccani-libro-anno-2026-ulisse-personaggio-letterario",
+      "testo": "La Prima della Scala era gratis su Rai 1 il 7 dicembre. Stasera replica gratis su Rai 5. Nel mezzo: biglietti da 50 a 3.500 euro. Verdi, tu che ci capisci qualcosa. #Scala #Otello #Rai5",
+      "url": "https://corrispondente.filoclastos.it/2026/12/31/otello-verdi-prima-scala-replica-rai5-31-dicembre-2026/",
+      "slug": "otello-verdi-prima-scala-replica-rai5-31-dicembre-2026",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }
