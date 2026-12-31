@@ -1,69 +1,69 @@
 {
-  "generato": "2026-12-31T06:32:30.876212+00:00",
+  "generato": "2026-12-31T18:32:35.305932+00:00",
   "item": [
     {
-      "sottocategoria": "Invernali",
+      "sottocategoria": "Mente e nicchia",
       "tipo": "notizia",
-      "titolo": "Biathlon, Coppa del Mondo maschile Pokljuka 2027. Si riparte da un contesto ostile agli italiani",
-      "link": "https://www.oasport.it/2026/12/biathlon-coppa-del-mondo-maschile-pokljuka-2027-si-riparte-da-un-contesto-ostile-agli-italiani/",
-      "fonte": "OA Sport — Sport invernali",
+      "titolo": "Scacchi, FIDE nel caos dopo i Mondiali blitz. Dal caso del prodigio Bodhana Sivanandan alle altre polemiche",
+      "link": "https://www.oasport.it/2026/12/scacchi-fide-nel-caos-dopo-i-mondiali-blitz-dal-caso-del-prodigio-bodhana-sivanandan-alle-altre-polemiche/",
+      "fonte": "OA Sport — Scacchi",
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Ginnastica",
+      "tipo": "notizia",
+      "titolo": "La nuova vita di Lorenzo Bonicelli: “Legame con la ginnastica ancora più viscerale. Voglio continuare a fare sport”",
+      "link": "https://www.oasport.it/2026/12/la-nuova-vita-di-lorenzo-bonicelli-legame-con-la-ginnastica-ancora-piu-viscerale-voglio-continuare-a-fare-sport/",
+      "fonte": "OA Sport — Ginnastica",
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Sollevamento pesi, i ranking olimpici aggiornati. Massidda e Toko Kegne gli unici azzurri (per ora) in lizza per il pass",
+      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-i-ranking-olimpici-aggiornati-massidda-e-toko-kegne-gli-unici-azzurri-per-ora-in-lizza-per-il-pass/",
+      "fonte": "OA Sport — Sollevamento pesi",
+      "data_evento": "2026-12-30"
+    },
+    {
+      "sottocategoria": "Squadra",
+      "tipo": "notizia",
+      "titolo": "Lo shock per Baresi, l'addio a Zanardi e il dramma di Protti: le leggende scomparse nel 2026",
+      "link": "https://www.gazzetta.it/Sport-Vari/storie/31-12-2026/da-baresi-a-zanardi-tutti-i-volti-dello-sport-che-ci-hanno-lasciato-nel-2026/leggende.shtml",
+      "fonte": "Gazzetta — Sport Vari",
       "data_evento": "2026-12-31"
     },
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Calendario Mondiali nuoto 2027: tutte le date e gli orari per nuoto in corsia, fondo, artistico, tuffi e pallanuoto",
-      "link": "https://www.oasport.it/2026/12/calendario-mondiali-nuoto-2027-tutte-le-date-e-gli-orari-per-nuoto-in-corsia-fondo-artistico-tuffi-e-pallanuoto/",
-      "fonte": "OA Sport — Tuffi",
-      "data_evento": "2026-12-31"
-    },
-    {
-      "sottocategoria": "Squadra",
-      "tipo": "notizia",
-      "titolo": "Super Michieletto: trascina Trento alle Final Four, Verona ko. Vincono anche Perugia e Civitanova",
-      "link": "https://www.gazzetta.it/Volley/31-12-2026/volley-coppa-italia-michieletto-trascina-trento-verona-ko.shtml",
-      "fonte": "Gazzetta — Volley",
+      "titolo": "Kimi a caccia del bis, il ritorno di Sinner e la Coppa America a Napoli: tutto lo sport del 2027",
+      "link": "https://www.gazzetta.it/Formula-1/storie/31-12-2026/lo-sport-del-2027-tutti-gli-appuntamenti/formula-1-antonelli-a-caccia-del-bis.shtml",
+      "fonte": "Gazzetta — Vela e Nautica",
       "data_evento": "2026-12-31"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html",
-      "fonte": "ANSA Sport",
+      "titolo": "Battocletti, sei infaticabile! Vince la BOclassic per la quarta volta di fila. Super Guerra: è 2°, Crippa cade",
+      "link": "https://www.gazzetta.it/Atletica/31-12-2026/battocletti-vince-la-boclassic-guerra-secondo-crippa-quinto.shtml",
+      "fonte": "Gazzetta — Atletica",
       "data_evento": "2026-12-31"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Musetti-Djokovic, highlights Six Kings Slam: impresa dell'italiano",
-      "link": "https://video.gazzetta.it/video-musetti-djokovic-highlights-six-kings-slam-impresa-dell-italiano/9dc3c440-cf09-4d96-ab26-3e05ae681xlk",
-      "fonte": "Gazzetta — Tennis",
-      "data_evento": "2026-12-31"
-    },
-    {
-      "sottocategoria": "Combattimento",
-      "tipo": "notizia",
-      "titolo": "Calendario taekwondo: tutti gli eventi del 2027. Mondiali a luglio in Kazakistan, confermato il Grand Prix a Roma",
-      "link": "https://www.oasport.it/2026/12/calendario-taekwondo-tutti-gli-eventi-del-2027-mondiali-a-luglio-in-kazakistan-confermato-il-grand-prix-a-roma/",
-      "fonte": "OA Sport — Taekwondo",
-      "data_evento": "2026-12-31"
-    },
-    {
-      "sottocategoria": "Calcio femminile",
-      "tipo": "notizia",
-      "titolo": "Dai mondiali donne all'America's Cup, tutto lo sport del 2027",
-      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/30/dai-mondiali-donne-allamericas-cup-tutto-lo-sport-del-2027_c6b29e34-ead3-4ee8-85b4-46e7acab099c.html",
+      "titolo": "Musetti batte Djokovic e vince il Six Kings Slam",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/musetti-batte-djokovic-e-vince-il-six-kings-slam_1946f4bc-52d1-423c-9888-d07e302bf458.html",
       "fonte": "ANSA Sport",
       "data_evento": "2026-12-30"
     },
     {
-      "sottocategoria": "Equitazione e ippica",
+      "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Demuro show in Giappone: storico bis nell’Arima Kinen, suona la trentesima G1 in carriera",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/27-153535788/demuro_show_in_giappone_storico_bis_nellarima_kinen_suona_la_trentesima_g1_in_carriera/",
+      "titolo": "In Basilicata nasce la pista da sci sintetica più lunga d'Italia",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/sci/2026/12/30-153584802/in_basilicata_nasce_la_pista_da_sci_sintetica_pi_lunga_d_italia/",
       "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-27"
+      "data_evento": "2026-12-30"
     }
   ]
 }
