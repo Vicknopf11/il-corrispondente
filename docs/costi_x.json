@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2026-12-31",
+      "slug": "otello-verdi-prima-scala-replica-rai5-31-dicembre-2026",
+      "categoria": "Cultura",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2026-12-31",
       "slug": "rsa-alassio-rette-aumento-15-percento-gennaio-2027",
       "categoria": "Wellness",
       "evidenza": false,
