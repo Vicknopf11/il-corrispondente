@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2026-12-31",
+      "slug": "tregua-capodanno-ucraina-trump-putin-negoziati-abu-dhabi-gennaio",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-30",
       "slug": "treccani-libro-anno-2026-ulisse-personaggio-letterario",
       "categoria": "Cultura",
