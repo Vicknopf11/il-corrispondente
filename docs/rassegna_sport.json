@@ -1,6 +1,54 @@
 {
-  "generato": "2026-12-30T18:32:52.157002+00:00",
+  "generato": "2026-12-31T06:32:30.876212+00:00",
   "item": [
+    {
+      "sottocategoria": "Invernali",
+      "tipo": "notizia",
+      "titolo": "Biathlon, Coppa del Mondo maschile Pokljuka 2027. Si riparte da un contesto ostile agli italiani",
+      "link": "https://www.oasport.it/2026/12/biathlon-coppa-del-mondo-maschile-pokljuka-2027-si-riparte-da-un-contesto-ostile-agli-italiani/",
+      "fonte": "OA Sport — Sport invernali",
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Acqua",
+      "tipo": "notizia",
+      "titolo": "Calendario Mondiali nuoto 2027: tutte le date e gli orari per nuoto in corsia, fondo, artistico, tuffi e pallanuoto",
+      "link": "https://www.oasport.it/2026/12/calendario-mondiali-nuoto-2027-tutte-le-date-e-gli-orari-per-nuoto-in-corsia-fondo-artistico-tuffi-e-pallanuoto/",
+      "fonte": "OA Sport — Tuffi",
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Squadra",
+      "tipo": "notizia",
+      "titolo": "Super Michieletto: trascina Trento alle Final Four, Verona ko. Vincono anche Perugia e Civitanova",
+      "link": "https://www.gazzetta.it/Volley/31-12-2026/volley-coppa-italia-michieletto-trascina-trento-verona-ko.shtml",
+      "fonte": "Gazzetta — Volley",
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Atletica",
+      "tipo": "notizia",
+      "titolo": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Racchette e precisione",
+      "tipo": "notizia",
+      "titolo": "Musetti-Djokovic, highlights Six Kings Slam: impresa dell'italiano",
+      "link": "https://video.gazzetta.it/video-musetti-djokovic-highlights-six-kings-slam-impresa-dell-italiano/9dc3c440-cf09-4d96-ab26-3e05ae681xlk",
+      "fonte": "Gazzetta — Tennis",
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Combattimento",
+      "tipo": "notizia",
+      "titolo": "Calendario taekwondo: tutti gli eventi del 2027. Mondiali a luglio in Kazakistan, confermato il Grand Prix a Roma",
+      "link": "https://www.oasport.it/2026/12/calendario-taekwondo-tutti-gli-eventi-del-2027-mondiali-a-luglio-in-kazakistan-confermato-il-grand-prix-a-roma/",
+      "fonte": "OA Sport — Taekwondo",
+      "data_evento": "2026-12-31"
+    },
     {
       "sottocategoria": "Calcio femminile",
       "tipo": "notizia",
@@ -10,60 +58,12 @@
       "data_evento": "2026-12-30"
     },
     {
-      "sottocategoria": "Invernali",
-      "tipo": "notizia",
-      "titolo": "Biathlon, Vittozzi a Pokljuka per la vetta della Coppa del Mondo",
-      "link": "https://www.gazzetta.it/sport-invernali/biathlon/30-12-2026/biathlon-vittozzi-a-pokljuka-per-la-vetta-della-coppa.shtml",
-      "fonte": "Gazzetta — Sport Invernali",
-      "data_evento": "2026-12-30"
-    },
-    {
-      "sottocategoria": "Acqua",
-      "tipo": "notizia",
-      "titolo": "Sandro Campagna: “Non siamo ancora al top della condizione, ma queste partite fanno crescere”",
-      "link": "https://www.oasport.it/2026/12/sandro-campagna-non-siamo-ancora-al-top-della-condizione-ma-queste-partite-fanno-crescere/",
-      "fonte": "OA Sport — Pallanuoto",
-      "data_evento": "2026-12-30"
-    },
-    {
-      "sottocategoria": "Squadra",
-      "tipo": "notizia",
-      "titolo": "Modena batte Piacenza con super Mati ed è alla Final Four di Coppa dopo sei anni",
-      "link": "https://www.gazzetta.it/Volley/30-12-2026/volley-coppa-italia-modena-in-semifinale.shtml",
-      "fonte": "Gazzetta — Volley",
-      "data_evento": "2026-12-30"
-    },
-    {
-      "sottocategoria": "Atletica",
-      "tipo": "notizia",
-      "titolo": "Lorenzo Finn, il predestinato: \"Pronto al salto. Io e Evenepoel? Golf e sgarri. Vorrei essere Kimi\"",
-      "link": "https://www.gazzetta.it/Ciclismo/30-12-2026/lorenzo-finn-intervista-giro-kimi-antonelli-red-bull-bora.shtml",
-      "fonte": "Gazzetta — Ciclismo",
-      "data_evento": "2026-12-30"
-    },
-    {
-      "sottocategoria": "Racchette e precisione",
-      "tipo": "notizia",
-      "titolo": "Tennis: Six Kings Slam, Alcaraz batte Zverev e chiude al terzo posto",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-six-kings-slam-alcaraz-batte-zverev-e-chiude-al-terzo-posto_194202da-b0e2-4e17-8725-35c00b149a09.html",
-      "fonte": "ANSA Sport",
-      "data_evento": "2026-12-30"
-    },
-    {
-      "sottocategoria": "Combattimento",
-      "tipo": "notizia",
-      "titolo": "Judo, i ranking olimpici aggiornati. Per l’Italia al momento 12 quote. Alice Bellandi ancora senza punti",
-      "link": "https://www.oasport.it/2026/12/judo-i-ranking-olimpici-aggiornati-per-litalia-al-momento-12-quote-alice-bellandi-ancora-senza-punti/",
-      "fonte": "OA Sport — Judo",
-      "data_evento": "2026-12-30"
-    },
-    {
       "sottocategoria": "Equitazione e ippica",
       "tipo": "notizia",
-      "titolo": "Equitazione: Steve Guerdat saluta il 2026 vincendo nel salto ostacoli a Mechelen. Casadei chiude a centro gruppo",
-      "link": "https://www.oasport.it/2026/12/equitazione-steve-guerdat-saluta-il-2026-vincendo-nel-salto-ostacoli-a-mechelen-casadei-chiude-a-centro-gruppo/",
-      "fonte": "OA Sport — Equitazione",
-      "data_evento": "2026-12-30"
+      "titolo": "Demuro show in Giappone: storico bis nell’Arima Kinen, suona la trentesima G1 in carriera",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/27-153535788/demuro_show_in_giappone_storico_bis_nellarima_kinen_suona_la_trentesima_g1_in_carriera/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-27"
     }
   ]
 }
