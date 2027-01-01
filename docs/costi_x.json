@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2027-01-01",
+      "slug": "tour-de-ski-2027-cassol-prima-qualificazioni-les-rousses",
+      "categoria": "Sport",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2027-01-01",
       "slug": "stop-ue-gnl-russo-contratti-lungo-termine-1-gennaio-2027",
       "categoria": "Economia",
       "evidenza": false,
