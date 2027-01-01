@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2027-01-01",
+      "slug": "crans-montana-un-anno-dopo-veglia-17-indagati-nessun-processo",
+      "categoria": "Cronaca",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2027-01-01",
       "slug": "tour-de-ski-2027-cassol-prima-qualificazioni-les-rousses",
       "categoria": "Sport",
       "evidenza": false,
