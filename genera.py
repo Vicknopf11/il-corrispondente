@@ -45,23 +45,24 @@ PAESI_SEGUITI = {
         "categoria": "Politica Internazionale",
         # Per riconoscere l'articolo se il modello dimentica il campo "paese".
         "parole": r"german|tedesc|berlin|bundestag|bundesrat|bundesbank|cancelliere merz|\bmerz\b|\bafd\b|\bspd\b|\bcdu\b",
-        "fonti": ("per i fatti il servizio pubblico (Tagesschau, Deutschlandfunk, ZDFheute, "
-                  "Deutsche Welle e le emittenti regionali ARD: MDR, BR, SWR, WDR, NDR, RBB, HR) e "
-                  "le fonti primarie (Destatis, Bundestag, governo federale, Bundesbank); per le "
-                  "posizioni le testate di orientamento diverso (taz, Süddeutsche Zeitung, Der "
-                  "Spiegel, Die Zeit da una parte; Focus Online, Frankfurter Allgemeine Zeitung, "
-                  "Die Welt, NZZ dall'altra)"),
+        "fonti": ("per i fatti ZDFheute, hessenschau e le fonti primarie (Destatis, "
+                  "Bundestag, governo federale, Bundesbank); per le posizioni le testate di "
+                  "orientamento diverso che la ricerca trova tra quelle ammesse (taz, Tagesspiegel, "
+                  "Frankfurter Rundschau, Stern, Der Standard da una parte; Cicero, Merkur, Die "
+                  "Presse dall'altra; n-tv, t-online, RND, ORF, SRF, Euractiv come cronaca)"),
         # La ricerca della richiesta dedicata vede SOLO questi siti (allowed_domains
-        # dello strumento di ricerca web): le fonti tedesche le garantisce il codice.
+        # dello strumento di ricerca web). Dal 1/1/2027 solo siti accessibili alla
+        # ricerca di Anthropic: Tagesschau, Deutschlandfunk, DW, le emittenti ARD,
+        # Spiegel, Süddeutsche, Zeit, FAZ, Welt, Focus e NZZ la rifiutano (log del
+        # 31/12/2026). Un sito che l'API rifiuta viene tolto dal codice per la run.
         "siti": [
-            # fatti: servizio pubblico nazionale e regionale
-            "tagesschau.de", "deutschlandfunk.de", "zdf.de", "dw.com",
-            "mdr.de", "br.de", "swr.de", "wdr.de", "ndr.de", "rbb24.de", "hessenschau.de",
-            # fatti: fonti primarie
+            # fatti: servizio pubblico e fonti primarie
+            "zdf.de", "hessenschau.de",
             "destatis.de", "bundestag.de", "bundesregierung.de", "bundesbank.de",
-            # posizioni: testate di orientamento diverso
-            "taz.de", "sueddeutsche.de", "spiegel.de", "zeit.de",
-            "focus.de", "faz.net", "welt.de", "nzz.ch",
+            # posizioni e cronaca (da n-tv in poi: da provare dal 1/1/2027)
+            "taz.de", "n-tv.de", "t-online.de", "tagesspiegel.de", "fr.de", "stern.de",
+            "rnd.de", "merkur.de", "cicero.de",
+            "orf.at", "derstandard.at", "diepresse.com", "srf.ch", "euractiv.de",
             # solo per il riquadro «Cosa c'entra l'Italia»: dati ufficiali
             "istat.it", "esteri.it", "ice.it", "ec.europa.eu",
         ],
@@ -1338,6 +1339,11 @@ def _nessuna_chiave_doppia(coppie):
 
 
 TENTATIVI_GENERAZIONE = 3
+
+# Siti che la ricerca di Anthropic ha rifiutato in questa run, per gruppo
+# (finiscono nei controlli dell'edizione come «siti_non_accessibili»).
+SITI_NON_ACCESSIBILI = {}
+RE_NON_ACCESSIBILI = re.compile(r"not accessible to our user agent:\s*\[([^\]]*)\]")
 PAUSA_TRA_TENTATIVI_SEC = 45
 
 
@@ -1711,7 +1717,10 @@ def genera_gruppo(client, gruppo: dict, oggi: date, gia_scelte: list):
                # seconda in poi si rilegge dalla cache, a un decimo del prezzo.
                "cache_control": {"type": "ephemeral"}}]
     ultimo_errore = None
-    for tentativo in range(1, TENTATIVI_GENERAZIONE + 1):
+    tool = strumento_ricerca(gruppo)
+    tentativo = 0
+    while tentativo < TENTATIVI_GENERAZIONE:
+        tentativo += 1
         etichetta = f"{gruppo['nome']}, tentativo {tentativo}/{TENTATIVI_GENERAZIONE}"
         try:
             response = client.messages.create(
@@ -1719,9 +1728,24 @@ def genera_gruppo(client, gruppo: dict, oggi: date, gia_scelte: list):
                 max_tokens=MAX_TOKENS_PER_RICHIESTA,
                 system=system,
                 messages=[{"role": "user", "content": prompt}],
-                tools=[strumento_ricerca(gruppo)],
+                tools=[tool],
             )
         except anthropic.APIError as e:
+            # Siti che bloccano la ricerca di Anthropic: si tolgono dall'elenco e
+            # si riprova subito, senza consumare un tentativo (dal 1/1/2027).
+            m = RE_NON_ACCESSIBILI.search(str(e)) if isinstance(e, anthropic.BadRequestError) else None
+            prima = tool.get("allowed_domains") or []
+            bloccati = {d.strip().strip("'\"") for d in m.group(1).split(",")} if m else set()
+            tolti = sorted(d for d in prima if d in bloccati)
+            if tolti:
+                tool["allowed_domains"] = [d for d in prima if d not in bloccati]
+                SITI_NON_ACCESSIBILI.setdefault(gruppo["nome"], []).extend(tolti)
+                print(f"⚠ {gruppo['nome']}: siti non accessibili alla ricerca, tolti: "
+                      f"{', '.join(tolti)}. Restano {len(tool['allowed_domains'])} siti.")
+                if not tool["allowed_domains"]:
+                    raise ValueError(f"{gruppo['nome']}: nessun sito accessibile nell'elenco.")
+                tentativo -= 1
+                continue
             # Sovraccarico, timeout, errore di rete: si riprova dopo una pausa.
             ultimo_errore = e
             print(f"⚠ {etichetta}: errore dell'API ({type(e).__name__}: {e})")
@@ -1812,6 +1836,8 @@ def genera_post() -> dict:
     edizione_valida = valida_edizione(edizione)
     base_controlli = {"richieste": len(richieste), "gruppi_saltati": falliti,
                       "virgolette_riparate": virgolette_riparate}
+    if SITI_NON_ACCESSIBILI:
+        base_controlli["siti_non_accessibili"] = {k: sorted(set(v)) for k, v in SITI_NON_ACCESSIBILI.items()}
     edizione_valida["controlli"] = dict(base_controlli)
     try:
         applica_controlli(edizione_valida, [r["response"] for r in richieste])
