@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2027-01-01",
+      "slug": "germania-salario-minimo-14-60-riforme-2027",
+      "categoria": "Politica Internazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2027-01-01",
       "slug": "trump-dazi-35-auto-canada-carney-usmca",
       "categoria": "Politica Internazionale",
       "evidenza": true,
