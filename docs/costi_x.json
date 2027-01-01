@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2027-01-01",
+      "slug": "trump-dazi-35-auto-canada-carney-usmca",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2026-12-31",
       "slug": "otello-verdi-prima-scala-replica-rai5-31-dicembre-2026",
       "categoria": "Cultura",
