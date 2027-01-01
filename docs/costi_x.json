@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2027-01-01",
+      "slug": "stop-ue-gnl-russo-contratti-lungo-termine-1-gennaio-2027",
+      "categoria": "Economia",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2027-01-01",
       "slug": "legge-bilancio-2027-vigore-pensioni-irpef-bollo",
       "categoria": "Politica Nazionale",
       "evidenza": false,
