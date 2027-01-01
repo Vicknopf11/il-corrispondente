@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2027-01-01",
+      "slug": "legge-bilancio-2027-vigore-pensioni-irpef-bollo",
+      "categoria": "Politica Nazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2027-01-01",
       "slug": "germania-salario-minimo-14-60-riforme-2027",
       "categoria": "Politica Internazionale",
       "evidenza": false,
