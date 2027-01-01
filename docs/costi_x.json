@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2027-01-01",
+      "slug": "gennaio-palestre-buoni-propositi-business-2027",
+      "categoria": "Wellness",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2027-01-01",
       "slug": "openai-chatgpt-desktop-codice-inviato-statistiche-disattivate",
       "categoria": "AI",
       "evidenza": false,
