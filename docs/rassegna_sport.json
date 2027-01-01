@@ -1,30 +1,6 @@
 {
-  "generato": "2026-12-31T18:32:35.305932+00:00",
+  "generato": "2027-01-01T06:32:56.776276+00:00",
   "item": [
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "Scacchi, FIDE nel caos dopo i Mondiali blitz. Dal caso del prodigio Bodhana Sivanandan alle altre polemiche",
-      "link": "https://www.oasport.it/2026/12/scacchi-fide-nel-caos-dopo-i-mondiali-blitz-dal-caso-del-prodigio-bodhana-sivanandan-alle-altre-polemiche/",
-      "fonte": "OA Sport — Scacchi",
-      "data_evento": "2026-12-31"
-    },
-    {
-      "sottocategoria": "Ginnastica",
-      "tipo": "notizia",
-      "titolo": "La nuova vita di Lorenzo Bonicelli: “Legame con la ginnastica ancora più viscerale. Voglio continuare a fare sport”",
-      "link": "https://www.oasport.it/2026/12/la-nuova-vita-di-lorenzo-bonicelli-legame-con-la-ginnastica-ancora-piu-viscerale-voglio-continuare-a-fare-sport/",
-      "fonte": "OA Sport — Ginnastica",
-      "data_evento": "2026-12-31"
-    },
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Sollevamento pesi, i ranking olimpici aggiornati. Massidda e Toko Kegne gli unici azzurri (per ora) in lizza per il pass",
-      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-i-ranking-olimpici-aggiornati-massidda-e-toko-kegne-gli-unici-azzurri-per-ora-in-lizza-per-il-pass/",
-      "fonte": "OA Sport — Sollevamento pesi",
-      "data_evento": "2026-12-30"
-    },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
@@ -60,10 +36,34 @@
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "In Basilicata nasce la pista da sci sintetica più lunga d'Italia",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/sci/2026/12/30-153584802/in_basilicata_nasce_la_pista_da_sci_sintetica_pi_lunga_d_italia/",
+      "titolo": "LIVE Tournée 4 Trampolini 2027, Garmisch-Partenkirchen in DIRETTA: tutti all’inseguimento di Lindvik!",
+      "link": "https://www.oasport.it/2027/01/live-tournee-4-trampolini-2027-garmisch-partenkirchen-in-diretta-tutti-contro-lindvik/",
+      "fonte": "OA Sport — Sport invernali",
+      "data_evento": "2027-01-01"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Canada, mondiale guidatori 2027: Italia con Andrea Guzzinati",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/31-153609108/canada_mondiale_guidatori_2027_italia_con_andrea_guzzinati/",
       "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-30"
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Combattimento",
+      "tipo": "notizia",
+      "titolo": "Calendario taekwondo: tutti gli eventi del 2027. Mondiali a luglio in Kazakistan, confermato il Grand Prix a Roma",
+      "link": "https://www.oasport.it/2026/12/calendario-taekwondo-tutti-gli-eventi-del-2027-mondiali-a-luglio-in-kazakistan-confermato-il-grand-prix-a-roma/",
+      "fonte": "OA Sport — Taekwondo",
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "Scacchi, FIDE nel caos dopo i Mondiali blitz. Dal caso del prodigio Bodhana Sivanandan alle altre polemiche",
+      "link": "https://www.oasport.it/2026/12/scacchi-fide-nel-caos-dopo-i-mondiali-blitz-dal-caso-del-prodigio-bodhana-sivanandan-alle-altre-polemiche/",
+      "fonte": "OA Sport — Scacchi",
+      "data_evento": "2026-12-31"
     }
   ]
 }
