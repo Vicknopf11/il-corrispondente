@@ -1,22 +1,6 @@
 {
-  "generato": "2027-01-01T12:32:49.005945+00:00",
+  "generato": "2027-01-01T18:32:59.025832+00:00",
   "item": [
-    {
-      "sottocategoria": "Ginnastica",
-      "tipo": "notizia",
-      "titolo": "La nuova vita di Lorenzo Bonicelli: “Legame con la ginnastica ancora più viscerale. Voglio continuare a fare sport”",
-      "link": "https://www.oasport.it/2026/12/la-nuova-vita-di-lorenzo-bonicelli-legame-con-la-ginnastica-ancora-piu-viscerale-voglio-continuare-a-fare-sport/",
-      "fonte": "OA Sport — Ginnastica",
-      "data_evento": "2026-12-31"
-    },
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Sollevamento pesi, i ranking olimpici aggiornati. Massidda e Toko Kegne gli unici azzurri (per ora) in lizza per il pass",
-      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-i-ranking-olimpici-aggiornati-massidda-e-toko-kegne-gli-unici-azzurri-per-ora-in-lizza-per-il-pass/",
-      "fonte": "OA Sport — Sollevamento pesi",
-      "data_evento": "2026-12-30"
-    },
     {
       "sottocategoria": "Squadra",
       "tipo": "notizia",
@@ -28,33 +12,33 @@
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Kimi a caccia del bis, il ritorno di Sinner e la Coppa America a Napoli: tutto lo sport del 2027",
-      "link": "https://www.gazzetta.it/Formula-1/storie/31-12-2026/lo-sport-del-2027-tutti-gli-appuntamenti/formula-1-antonelli-a-caccia-del-bis.shtml",
-      "fonte": "Gazzetta — Vela e Nautica",
-      "data_evento": "2026-12-31"
+      "titolo": "America’s Cup 2027: chi parteciperà? Tutte le barche iscritte alla Louis Vuitton Cup di Napoli",
+      "link": "https://www.oasport.it/2027/01/americas-cup-2027-chi-partecipera-tutte-le-barche-iscritte-alla-louis-vuitton-cup-di-napoli/",
+      "fonte": "OA Sport — Vela",
+      "data_evento": "2027-01-01"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Velodromo di Montichiari, la gestione passa alla Fci: accordo decennale",
-      "link": "https://www.gazzetta.it/Ciclismo/01-01-2027/velodromo-di-montichiari-la-gestione-passa-alla-fci-accordo-decennale.shtml",
+      "titolo": "Cross di Baal: Van der Poel domina anche a Capodanno",
+      "link": "https://www.gazzetta.it/Ciclismo/01-01-2027/cross-di-baal-van-der-poel-domina-anche-a-capodanno.shtml",
       "fonte": "Gazzetta — Ciclismo",
       "data_evento": "2027-01-01"
     },
     {
       "sottocategoria": "Racchette e precisione",
       "tipo": "notizia",
-      "titolo": "Tennis: Cocciaretto-Cobolli alla United Cup,'modo migliore per cominciare la stagione'",
-      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2027/01/01/tennis-cocciaretto-cobolli-alla-united-cupmodo-migliore-per-cominciare-la-stagione_a901fbfe-e1f3-4b06-be3f-5eb75b95c04f.html",
-      "fonte": "ANSA Sport",
+      "titolo": "Sorpresa... Azarenka torna in pubblico dopo mesi: ha avuto una bambina!",
+      "link": "https://www.gazzetta.it/Tennis/WTA/01-01-2027/azarenka-ricompare-sui-social-con-una-dolce-sopresa.shtml",
+      "fonte": "Gazzetta — Tennis",
       "data_evento": "2027-01-01"
     },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Classifica Tour de Ski femminile sci di fondo 2027",
-      "link": "https://www.oasport.it/2027/01/classifica-tour-de-ski-femminile-sci-di-fondo-2027/",
-      "fonte": "OA Sport — Sport invernali",
+      "titolo": "Sci: il 2027 parte con la sfida gigante Odermatt-Pinheiro",
+      "link": "https://www.ansa.it/sito/notizie/sport/2027/01/01/sci-il-2027-parte-con-la-sfida-gigante-odermatt-pinheiro_7bab7a75-354b-4561-8c28-d3cb13c5f45b.html",
+      "fonte": "ANSA Sport",
       "data_evento": "2027-01-01"
     },
     {
@@ -63,6 +47,22 @@
       "titolo": "Canada, mondiale guidatori 2027: Italia con Andrea Guzzinati",
       "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/31-153609108/canada_mondiale_guidatori_2027_italia_con_andrea_guzzinati/",
       "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Combattimento",
+      "tipo": "notizia",
+      "titolo": "Calendario taekwondo: tutti gli eventi del 2027. Mondiali a luglio in Kazakistan, confermato il Grand Prix a Roma",
+      "link": "https://www.oasport.it/2026/12/calendario-taekwondo-tutti-gli-eventi-del-2027-mondiali-a-luglio-in-kazakistan-confermato-il-grand-prix-a-roma/",
+      "fonte": "OA Sport — Taekwondo",
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "Scacchi, FIDE nel caos dopo i Mondiali blitz. Dal caso del prodigio Bodhana Sivanandan alle altre polemiche",
+      "link": "https://www.oasport.it/2026/12/scacchi-fide-nel-caos-dopo-i-mondiali-blitz-dal-caso-del-prodigio-bodhana-sivanandan-alle-altre-polemiche/",
+      "fonte": "OA Sport — Scacchi",
       "data_evento": "2026-12-31"
     }
   ]
