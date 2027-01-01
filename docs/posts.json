@@ -1,6 +1,573 @@
 {
   "edizioni": [
     {
+      "data": "2027-01-01",
+      "post": [
+        {
+          "categoria": "Politica Internazionale",
+          "titolo": "Trump alza i dazi al 35% sulle auto canadesi: Carney insorge, l'USMCA scricchiola",
+          "slug": "trump-dazi-35-auto-canada-carney-usmca",
+          "tag": [
+            "dazi",
+            "usa-canada",
+            "commercio",
+            "trump"
+          ],
+          "evidenza": true,
+          "fonte": "Il Post",
+          "cerca_url": "https://www.google.com/search?q=Trump+dazi+35%25+auto+Canada+1+gennaio+2027",
+          "post_x": "Trump porta al 35% i dazi sulle auto canadesi. Carney grida alla violazione dell'USMCA — accordo che Trump stesso ha riscritto nel 2020. La storia è un serpente che si morde la coda, ma i 125.000 operai canadesi non ridono. #Dazi #Canada",
+          "post_sito": "Con un proclama firmato il 31 dicembre 2026, Donald Trump ha alzato dal 25% al 35% i dazi sulle auto e sui componenti automobilistici importati dal Canada — soglia inferiore al 50% minacciato ad agosto, ma comunque una escalation che mette sotto pressione l'intera filiera nordamericana, in cui le parti attraversano il confine più volte prima che un'auto sia assemblata. Il premier canadese Mark Carney ha risposto che le misure «violano direttamente gli obblighi degli Stati Uniti ai sensi dell'Accordo Canada–Stati Uniti–Messico» — quell'USMCA che Trump stesso ridisegnò nel 2020 come suo «grande accordo commerciale». Chi ci guadagna? Le case automobilistiche che costruiranno nuovi stabilimenti negli Stati Uniti ottengono un dazio agevolato al 10%: il proclama è anche un incentivo travestito da punizione. Il conto, come sempre, lo pagano i lavoratori delle catene di fornitura integrate — 125.000 in Canada, 800.000 in Messico, 1 milione negli stessi Stati Uniti — e i consumatori nordamericani.",
+          "fatti": [
+            {
+              "testo": "Trump ha firmato il 31 dicembre 2026 un proclama che innalza al 35% i dazi sui veicoli passeggeri e sui componenti automobilistici principali provenienti dal Canada, rispetto al 25% precedente.",
+              "fonte": "ANSA",
+              "url": "https://www.lagazzettadelmezzogiorno.it/news/ultima-ora/2271677/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada.html"
+            },
+            {
+              "testo": "La misura entrerà in vigore in una data stabilita dal segretario al Commercio tramite un avviso nel Federal Register, comunque non oltre una settimana dalla pubblicazione.",
+              "fonte": "ANSA",
+              "url": "https://www.lagazzettadelmezzogiorno.it/news/ultima-ora/2271677/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada.html"
+            },
+            {
+              "testo": "Il premier canadese Mark Carney ha dichiarato che i dazi «sono del tutto ingiustificati e violano direttamente gli obblighi degli Stati Uniti ai sensi dell'Accordo Canada–Stati Uniti–Messico».",
+              "fonte": "Il Post",
+              "url": "https://www.ilpost.it/2027/01/01/trump-dazi-auto-canada"
+            },
+            {
+              "testo": "L'industria automobilistica nordamericana coinvolge direttamente 125.000 lavoratori in Canada, 800.000 in Messico e 1 milione negli Stati Uniti.",
+              "fonte": "Corcianonline / Adnkronos",
+              "url": "https://www.corcianonline.it/2027/01/01/trump-alza-al-35-i-dazi-sulle-auto-dal-canada-carney-misure-ingiustificate-e-contro-gli-accordi/"
+            },
+            {
+              "testo": "Il proclama prevede una corsia tariffaria agevolata al 10% per le case automobilistiche che costruiranno nuovi stabilimenti negli Stati Uniti.",
+              "fonte": "Sbircialanotizia",
+              "url": "https://www.sbircialanotizia.it/articoli/2027/01/01/dazi-usa-canada-auto-35-carney-36ohi/"
+            }
+          ],
+          "incerto": [
+            "La data esatta di entrata in vigore dei nuovi dazi non è ancora fissata: dipende da un avviso del segretario al Commercio nel Federal Register, comunque entro una settimana dalla pubblicazione.",
+            "Non è chiaro se il Canada adotterà misure di ritorsione e di quale entità: Carney ha dichiarato che Ottawa «esaminerà attentamente» i dazi e non esclude contromisure."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "mandante invisibile"
+          ],
+          "editoriale": true,
+          "prospettive": [
+            {
+              "etichetta": "La posizione di Washington",
+              "testo": "L'amministrazione Trump giustifica l'aumento come risposta agli squilibri commerciali con il Canada e come strumento per incentivare il reshoring industriale negli Stati Uniti. Il proclama prevede una tariffa ridotta al 10% per i produttori che apriranno nuovi stabilimenti sul suolo americano, configurando la misura anche come politica industriale. Trump aveva già minacciato dazi fino al 50% in agosto, dopo il fallimento dei negoziati commerciali con Ottawa."
+            },
+            {
+              "etichetta": "La risposta del Canada",
+              "testo": "Il premier Mark Carney ha definito i dazi «ingiustificati» e incompatibili con l'USMCA, l'accordo trilaterale con Stati Uniti e Messico che regola il libero scambio nordamericano. Ottawa ha dichiarato di stare esaminando le misure e di non escludere contromisure a protezione dei lavoratori canadesi. Il Canada è il principale acquirente di automobili statunitensi, più di Germania, Giappone, Regno Unito, Francia, Corea del Sud, Australia e Messico messi insieme, secondo quanto dichiarato dallo stesso Carney."
+            },
+            {
+              "etichetta": "Il nodo industriale",
+              "testo": "Le catene di produzione automobilistica nordamericane sono profondamente integrate: componenti e parti attraversano il confine tra i tre paesi più volte prima che un veicolo sia assemblato. Un aumento dei dazi sui componenti canadesi rischia quindi di aumentare i costi anche per i produttori americani. Il Messico, che rientra nell'USMCA con un regime tariffario diverso, non è colpito dal proclama del 31 dicembre."
+            },
+            {
+              "etichetta": "Il fronte politico interno USA",
+              "testo": "Il nuovo Congresso, in cui i Democratici controllano entrambe le Camere dal 3 gennaio, ha annunciato l'intenzione di contrastare i poteri tariffari dell'esecutivo. Alcuni parlamentari repubblicani degli Stati produttori di automobili potrebbero opporsi a misure che aumentano i costi delle forniture canadesi per le fabbriche americane."
+            }
+          ],
+          "implicazioni": "Se i dazi entrassero in vigore nella forma annunciata, le catene di approvvigionamento dell'industria automobilistica nordamericana potrebbero subire una riorganizzazione significativa, con aumenti di costo per i produttori e potenzialmente per i consumatori finali. Il Canada potrebbe rispondere con dazi di ritorsione, come già avvenuto nel 2026, mentre il nuovo Congresso a maggioranza democratica potrebbe tentare di limitare per via legislativa i poteri tariffari del presidente. La tenuta stessa dell'USMCA — già ridiscussa nel 2026 — sarebbe messa alla prova prima della scadenza formale della revisione prevista nel 2026.",
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Internazionale",
+          "paese": "Germania",
+          "titolo": "Germania, 1° gennaio 2027: salario minimo a 14,60€, tetto carburanti, addio Riester — e la promessa di 15€ resta sul tavolo",
+          "slug": "germania-salario-minimo-14-60-riforme-2027",
+          "tag": [
+            "germania",
+            "salario-minimo",
+            "riforme-sociali",
+            "merz"
+          ],
+          "evidenza": false,
+          "fonte": "Bundesregierung / Tagesspiegel",
+          "cerca_url": "https://www.google.com/search?q=Germania+salario+minimo+14,60+euro+gennaio+2027",
+          "post_x": "La Germania alza il salario minimo a 14,60€. Nel contratto di coalizione si diceva: «15€ nel 2026 è raggiungibile». Buon anno.",
+          "post_sito": "Dal 1° gennaio 2027 la Germania ha un salario minimo di 14,60 euro l'ora, tagliato l'imposta sull'elettricità per 5 miliardi, introdotto un tetto al prezzo dei carburanti e abolita la Riester-Rente. Un pacchetto da far invidia — salvo il dettaglio che nel contratto di coalizione CDU/CSU-SPD era scritto che «un salario minimo di 15 euro nel 2026 è raggiungibile», e la commissione indipendente ha gentilmente deciso di non raggiungere quell'obiettivo. Il Tagesspiegel ricorda che il DGB aveva già tirato un lungo sospiro quando il risultato fu annunciato a giugno 2025. Chi ci guadagna davvero? La risposta la danno i numeri: secondo Destatis, il 13% di tutti i posti di lavoro in Germania ricade ancora nel settore dei bassi salari — e la prossima revisione del minimo è attesa per giugno 2027, in un anno in cui l'export auto ha già perso il 4% e il deficit supera il 4% del PIL. Vale anche notare che l'Italia è tra i cinque paesi UE — insieme a Danimarca, Austria, Finlandia e Svezia — che non hanno alcun salario minimo nazionale: una peculiarità che il dibattito italiano di solito preferisce non illuminare troppo.",
+          "fatti": [
+            {
+              "testo": "Il salario minimo legale in Germania è salito al 1° gennaio 2027 a 14,60 euro lordi l'ora, 70 centesimi in più rispetto al 2026; fino a sette milioni di lavoratori possono beneficiarne secondo Destatis.",
+              "fonte": "Bundesregierung",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"
+            },
+            {
+              "testo": "Nel contratto di coalizione CDU/CSU-SPD era scritto che «un salario minimo di 15 euro nel 2026 è raggiungibile»; la commissione indipendente ha invece fissato il tetto a 14,60 euro per il 2027.",
+              "fonte": "Tagesspiegel",
+              "url": "https://www.tagesspiegel.de/wirtschaft/von-1282-auf-1390-auf-1460-euro-mindestlohn-steigt-in-zwei-stufen-15076955.html"
+            },
+            {
+              "testo": "Dal 1° gennaio 2027 è in vigore il tetto governativo al prezzo dei carburanti, autorizzato dalla legge sul price cap approvata dal Bundestag; la misura ha carattere temporaneo, inizialmente per tre mesi, rinnovabili.",
+              "fonte": "Bundesregierung",
+              "url": "https://www.bundesregierung.de/breg-en/news/fuel-price-cap-approved-2463882"
+            },
+            {
+              "testo": "L'imposta sull'elettricità scende al minimo europeo (da 2,05 a 0,1 centesimi per kilowattora), con un alleggerimento complessivo di 5 miliardi di euro per famiglie e imprese; anche la Riester-Rente viene sostituita da un nuovo sistema a depot senza garanzie di rendimento.",
+              "fonte": "Bundesregierung",
+              "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+            },
+            {
+              "testo": "L'Italia è tra i cinque paesi dell'UE privi di salario minimo nazionale, insieme a Danimarca, Austria, Finlandia e Svezia, secondo i dati Destatis sul confronto europeo dei salari minimi.",
+              "fonte": "Destatis",
+              "url": "https://www.destatis.de/Europa/DE/Thema/Bevoelkerung-Arbeit-Soziales/Arbeitsmarkt/Mindestloehne.html"
+            }
+          ],
+          "incerto": [
+            "Il tetto al prezzo dei carburanti è inizialmente attivo per tre mesi: non è ancora certo se e a quali condizioni il governo lo prolungherà oltre marzo 2027.",
+            "La riduzione dell'imposta sull'elettricità è confermata per il 2027, ma un taglio permanente è subordinato alla disponibilità di copertura nel bilancio 2028."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "nesso_italia": {
+            "testo": "L'Italia è tra i cinque paesi dell'UE — insieme a Danimarca, Austria, Finlandia e Svezia — che non dispongono di un salario minimo nazionale legale, secondo i dati del confronto europeo pubblicati da Destatis.",
+            "fonte": "Destatis",
+            "url": "https://www.destatis.de/Europa/DE/Thema/Bevoelkerung-Arbeit-Soziales/Arbeitsmarkt/Mindestloehne.html"
+          },
+          "redattore": "Il Corrispondente Estero 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Politica Nazionale",
+          "titolo": "Legge di Bilancio 2027 in vigore: pensioni +3,2%, IRPEF al 33% fino a 55.000 euro, bollo esente",
+          "slug": "legge-bilancio-2027-vigore-pensioni-irpef-bollo",
+          "tag": [
+            "manovra",
+            "irpef",
+            "pensioni",
+            "fisco"
+          ],
+          "evidenza": false,
+          "fonte": "Il Sole 24 Ore / Fisco Oggi",
+          "cerca_url": "https://www.google.com/search?q=legge+bilancio+2027+entrata+vigore+1+gennaio+IRPEF+pensioni",
+          "post_x": "Da oggi in vigore la manovra 2027: pensioni su del 3,2%, IRPEF al 33% fino a 55.000 euro (solo per quest'anno), bollo esente fino a 80 kW. Il risparmio fiscale massimo: 500 euro. Abbastanza per un cenone decente. #Manovra2027",
+          "post_sito": "Dal 1° gennaio 2027 è in vigore la legge n. 242 del 30 dicembre 2026 — quinta manovra del governo Meloni, scritta dal ministro Giorgetti e approvata dal Senato il 29 dicembre con 107 voti favorevoli e 60 contrari. Le misure simbolo: pensioni rivalutate del 3,2% (ma la rivalutazione piena vale solo fino a quattro volte il minimo, circa 2.447 euro lordi mensili), IRPEF al 33% fino a 55.000 euro di reddito invece dei precedenti 50.000 — misura valida solo per il 2027, con un risparmio massimo di 500 euro — e bollo auto esente su un veicolo fino a 80 kW. La domanda che il coro celebrativo non si pone: la manovra da 26 miliardi è anche l'ultima della legislatura, anno elettorale. Tagliare le tasse al ceto medio e alzare le pensioni prima delle urne è un'operazione fiscale, ma anche la più antica forma di marketing politico. Chi finanzia il tutto? In parte le banche, che nella versione iniziale del governo avrebbero contribuito di più — ma che nell'iter parlamentare hanno visto ridursi il prelievo a 1,4 miliardi — e in parte il debito pubblico.",
+          "fatti": [
+            {
+              "testo": "La legge di bilancio 2027 è la legge 30 dicembre 2026, n. 242, pubblicata nella Gazzetta Ufficiale n. 302 del 30 dicembre 2026 ed entrata in vigore il 1° gennaio 2027.",
+              "fonte": "Fisco Oggi",
+              "url": "https://www.fiscooggi.it/portale/-/legge-di-bilancio-2027-un-quadro-delle-misure-fiscali"
+            },
+            {
+              "testo": "Il Senato ha approvato la manovra il 29 dicembre 2026 con 107 voti favorevoli e 60 contrari, nello stesso testo già votato dalla Camera il 22 dicembre.",
+              "fonte": "Napoli Magazine",
+              "url": "https://www.napolimagazine.com/attualita/articolo/il-presidente-mattarella-promulga-la-legge-di-bilancio-2027-30-12-2026"
+            },
+            {
+              "testo": "Dal 1° gennaio 2027 scatta la rivalutazione provvisoria delle pensioni del 3,2%; il minimo pensionistico raggiunge i 631,43 euro mensili.",
+              "fonte": "Radio Pavia / Pavia Uno TV",
+              "url": "https://www.paviaunotv.it/radio-pavia-breakfast-news-1-gennaio-2027/"
+            },
+            {
+              "testo": "Per il solo 2027 l'aliquota IRPEF del 33% si applica ai redditi tra 28.000 e 55.000 euro (invece del precedente limite di 50.000 euro); il risparmio massimo è di 500 euro.",
+              "fonte": "Idealista / Camera dei Deputati",
+              "url": "https://temi.camera.it/leg19/provvedimento/la-legge-di-bilancio-2026_d.html"
+            }
+          ],
+          "incerto": [
+            "I coefficienti di trasformazione pensionistica scendono per tutte le età dal 1° gennaio 2027, ma l'impatto sull'assegno finale dei singoli pensionandi dipende da variabili individuali non ancora quantificate ufficialmente in modo aggregato."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Bastian Contrario 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Economia",
+          "titolo": "Stop UE al GNL russo: dal 1° gennaio vietati anche i contratti a lungo termine — 15 milioni di tonnellate cercano nuovi compratori",
+          "slug": "stop-ue-gnl-russo-contratti-lungo-termine-1-gennaio-2027",
+          "tag": [
+            "gas",
+            "energia",
+            "russia",
+            "ue"
+          ],
+          "evidenza": false,
+          "fonte": "Il Politico Web / Eunews",
+          "cerca_url": "https://www.google.com/search?q=stop+GNL+russo+UE+contratti+lungo+termine+1+gennaio+2027",
+          "post_x": "Dal 1° gennaio l'UE vieta il GNL russo anche dai contratti lunghi: 15 milioni di tonnellate all'anno cercano un altro porto. TotalEnergies le spedisce in Asia e intasca 400 milioni di dollari l'anno. Nessuno le ha detto di smettere. #Energia #GNL",
+          "post_sito": "Dal 1° gennaio 2027 il regolamento UE 2026/261 estende il divieto di importazione di gas naturale liquefatto russo anche ai contratti di lungo periodo stipulati prima del 17 giugno 2025 — dopo che il divieto sui contratti brevi era già scattato ad aprile 2026. L'Europa rinuncia così a circa 15 milioni di tonnellate l'anno di GNL da Yamal, con gli stoccaggi europei fermi al 56,5% e l'inverno in corso. Il paradosso che il comunicato ufficiale non menziona: nel 2026 le importazioni europee di GNL russo erano aumentate del 16% rispetto all'anno prima, con Francia, Belgio e Spagna tra i principali acquirenti che hanno fatto scorte fino all'ultimo giorno utile. Chi ci guadagna dal cambio di fornitore? Secondo fonti documentate, soprattutto i fornitori americani e qatarini — e in particolare TotalEnergies, socia al 20% di Yamal LNG, che dal 1° gennaio dirotterà i suoi carichi verso acquirenti extra-europei invece di rinunciare a contratti che, secondo quanto riportato da Le Monde citato da The Inference, valgono circa 400 milioni di dollari l'anno. Una deroga approvata da Bruxelles su richiesta della Grecia — a protezione della flotta di metaniere — ha reso possibile questa triangolazione.",
+          "fatti": [
+            {
+              "testo": "Dal 1° gennaio 2027 il regolamento UE 2026/261, adottato dal Consiglio il 26 gennaio 2026, vieta l'importazione di GNL russo nell'Unione europea anche con i contratti a lungo periodo stipulati prima del 17 giugno 2025.",
+              "fonte": "Eunews",
+              "url": "https://www.eunews.it/2026/12/30/dal-primo-gennaio-stop-al-gnl-russo-in-ue-chiude-lultimo-contratto-con-mosca/"
+            },
+            {
+              "testo": "Il divieto interessa circa 15 milioni di tonnellate l'anno di GNL prodotto principalmente a Yamal; per i contratti brevi il divieto era già scattato il 25 aprile 2026.",
+              "fonte": "Il Politico Web",
+              "url": "https://www.ilpoliticoweb.it/stop-gnl-russo-ue-1-gennaio-2027-bollette/"
+            },
+            {
+              "testo": "TotalEnergies, socia al 20% di Yamal LNG con un contratto di acquisto di circa 4 milioni di tonnellate l'anno, dirotterà i carichi verso acquirenti extra-europei dal 1° gennaio 2027, mantenendo contratti che secondo Le Monde valgono circa 400 milioni di dollari l'anno.",
+              "fonte": "The Inference",
+              "url": "https://theinference.org/article/totalenergies-will-keep-shipping-russian-yamal-gas-after-the-eu-embargo-starts"
+            },
+            {
+              "testo": "Gli stoccaggi europei di gas si trovavano al 56,5% alla vigilia del divieto; Francia, Belgio e Spagna dovranno rifornirsi di GNL sullo stesso mercato in cui opera l'Italia.",
+              "fonte": "Il Politico Web",
+              "url": "https://www.ilpoliticoweb.it/stop-gnl-russo-1-gennaio-stoccaggi-gas/"
+            },
+            {
+              "testo": "Nel primo semestre 2026 erano arrivati nei porti europei 9,97 milioni di tonnellate di GNL da Yamal, con un incremento del 16% rispetto all'anno precedente.",
+              "fonte": "Transizione Energetica",
+              "url": "https://www.transizioneenergetica.eu/gas-russo-stop-europa-date-2027-chi-sostituisce/"
+            }
+          ],
+          "incerto": [
+            "Non è ancora chiaro in che misura l'aumento di prezzo del GNL sui mercati internazionali — conseguenza dell'aumento della domanda europea verso fornitori alternativi — si rifletterà sulle bollette di famiglie e imprese nel primo trimestre 2027.",
+            "Il divieto sul gas russo via gasdotto con contratti a lungo termine è previsto per il 30 settembre 2027, con possibile proroga al 1° novembre: la decisione dipenderà dal livello degli stoccaggi."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto",
+            "eufemismo di potere"
+          ],
+          "editoriale": false,
+          "redattore": "L'Analista 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Sport",
+          "titolo": "Tour de Ski, Cassol prima nelle qualificazioni a Les Rousses: cinque azzurre ai quarti",
+          "slug": "tour-de-ski-2027-cassol-prima-qualificazioni-les-rousses",
+          "tag": [
+            "sci-di-fondo",
+            "tour-de-ski",
+            "cassol",
+            "coppa-del-mondo"
+          ],
+          "evidenza": false,
+          "fonte": "FondoItalia / ProXCskiing",
+          "cerca_url": "https://www.google.com/search?q=Tour+de+Ski+2027+Les+Rousses+sprint+Cassol+risultati",
+          "post_x": "Federica Cassol apre il 2027 con il miglior tempo nelle qualificazioni sprint del Tour de Ski a Les Rousses: 3'43\"21, davanti a due svedesi. Cinque azzurre ai quarti, due nelle prime dieci. È sci di fondo, non calcio. Buon anno. #TourDeSki #SciDiFondo #Cassol",
+          "post_sito": "Il 2027 dello sci di fondo italiano comincia meglio di molti altri sport: Federica Cassol firma il miglior tempo nelle qualificazioni della sprint in tecnica classica di Les Rousses, prima tappa della 21ª edizione del Tour de Ski, con 3'43\"21 davanti alla svedese Frida Karlsson (+2\"83) e a Märta Rosenberg (+3\"15); quarta un'altra azzurra, Caterina Ganz (+3\"54), e quinta in classifica Iris De Martin Pinter. Cinque italiane qualificate ai quarti di finale, quattro nelle prime nove posizioni. Il Tour de Ski, che si sviluppa su otto tappe in dieci giorni tra Les Rousses, Oberstdorf e Val di Fiemme per concludersi il 10 gennaio sull'Alpe Cermis, vale 300 punti di Coppa del Mondo per il vincitore finale — una delle competizioni più dure dello sci nordico, dove la stanchezza accumulata decide spesso più della tecnica. Il fatto che lo sci di fondo italiano apra l'anno con cinque atlete nei quarti di una sprint internazionale è una notizia che i telegiornali serali probabilmente salteranno in favore di un'analisi del mercato di riparazione del calcio di serie A. Il bastian contrario prende nota.",
+          "fatti": [
+            {
+              "testo": "Federica Cassol (ITA) ha firmato il miglior tempo nelle qualificazioni della sprint in tecnica classica di Les Rousses, prima tappa del Tour de Ski 2027, con 3'43\"21.",
+              "fonte": "FondoItalia",
+              "url": "https://www.fondoitalia.it/2027/01/01/sci-di-fondo-tour-de-ski-super-cassol-nelle-qualificazioni-di-les-rousses-cinque-azzurre-avanzano-ai-quarti/"
+            },
+            {
+              "testo": "Caterina Ganz (ITA) ha chiuso quarta a 3\"54 da Cassol; Iris De Martin Pinter nona a 5\"12; Nicole Monsorno ventiduesima: in totale cinque azzurre qualificate per i quarti.",
+              "fonte": "FondoItalia",
+              "url": "https://www.fondoitalia.it/2027/01/01/sci-di-fondo-tour-de-ski-super-cassol-nelle-qualificazioni-di-les-rousses-cinque-azzurre-avanzano-ai-quarti/"
+            },
+            {
+              "testo": "Nel maschile Elia Barp (ITA) si è qualificato secondo dietro a Johannes Høsflot Klæbo (NOR, 3'17\"10), con Davide Graz quinto a 2\"76.",
+              "fonte": "ProXCskiing",
+              "url": "https://www.proxcskiing.com/traditional-skiing/tour-de-ski-2027-les-rousses-mens-sprint-qualifier-results/"
+            },
+            {
+              "testo": "Il Tour de Ski 2027 (21ª edizione) si sviluppa su otto tappe in dieci giorni tra Les Rousses, Oberstdorf e Val di Fiemme, con finale il 10 gennaio sull'Alpe Cermis; il vincitore riceve 300 punti di Coppa del Mondo.",
+              "fonte": "OA Sport",
+              "url": "https://www.oasport.it/2026/12/calendario-tour-de-ski-2027-orari-e-programma-delle-8-tappe-dove-vederle-in-tv-e-streaming/"
+            }
+          ],
+          "incerto": [
+            "I risultati delle finali sprint del Tour de Ski a Les Rousses (in programma dalle 14:15 del 1° gennaio) non erano ancora disponibili al momento della ricerca."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [],
+          "editoriale": false,
+          "redattore": "Il Cronista Sportivo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cronaca",
+          "titolo": "Crans-Montana, un anno dopo: veglia sotto la neve, 17 indagati e nessuna data per il processo",
+          "slug": "crans-montana-un-anno-dopo-veglia-17-indagati-nessun-processo",
+          "tag": [
+            "crans-montana",
+            "incendio",
+            "svizzera",
+            "vittime-italiane"
+          ],
+          "evidenza": false,
+          "fonte": "ANSA",
+          "cerca_url": "https://www.google.com/search?q=Crans-Montana+anniversario+veglia+1+gennaio+2027",
+          "post_x": "Un anno fa 41 ragazzi morti in un bar. Oggi 200 persone sotto la neve, campane a lutto all'1:27 e 17 indagati che aspettano di sapere quando si farà il processo. Prima del 2028, dicono gli avvocati. Che puntualità. #CransMontana",
+          "post_sito": "All'1:27 del 1° gennaio 2027 — esattamente un anno dopo il rogo — le campane di Crans-Montana hanno suonato a lutto. Sotto la neve, circa 200 persone si sono raccolte davanti al memoriale del «Le Constellation», dove nella notte di Capodanno 2026 morirono 41 giovani, sei dei quali italiani, e 115 rimasero feriti. Nel frattempo l'inchiesta della Procura del Canton Vallese conta 17 indagati — tra cui i gestori del locale, i coniugi Jacques e Jessica Moretti, e il sindaco Nicolas Féraud — ma non ha ancora fissato una data per il processo: gli avvocati delle parti civili stimano che il primo grado non potrà iniziare prima del 2028, e i risarcimenti non prima del 2030. A testimoniare come funziona la macchina istituzionale quando è lei stessa a dover rispondere, il comandante dei pompieri David Vocat — volto simbolo dei soccorsi quella notte — ha annunciato le proprie dimissioni, in vigore da fine marzo, con rapporti deteriorati con il Comune secondo la radio-televisione pubblica svizzera RTS. Il Comune di Crans-Montana, nel frattempo, ha approvato il bilancio 2027 senza stanziare un euro per i risarcimenti alle vittime.",
+          "fatti": [
+            {
+              "testo": "Nella notte del 1° gennaio 2027, circa 200 persone si sono riunite sotto la neve davanti al memoriale del bar «Le Constellation» di Crans-Montana per commemorare il primo anniversario dell'incendio che causò 41 morti e 115 feriti.",
+              "fonte": "AGI",
+              "url": "https://www.agi.it/estero/news/2027-01-01/crans-montana-anniversario-strage-40763736/"
+            },
+            {
+              "testo": "L'inchiesta della Procura del Canton Vallese conta 17 indagati, tra cui i coniugi Jacques e Jessica Moretti (gestori del locale) e il sindaco Nicolas Féraud; per il processo non è ancora stata fissata una data, con primo grado stimato non prima del 2028.",
+              "fonte": "RSI",
+              "url": "https://www.rsi.ch/info/svizzera/Crans-Montana-un-anno-dopo-la-verit%C3%A0-continua-a-farsi-attendere--4293810.html"
+            },
+            {
+              "testo": "Il comandante dei pompieri di Crans-Montana David Vocat ha annunciato le proprie dimissioni; lascerà l'incarico alla fine di marzo 2027. Secondo RTS, i rapporti con il Comune si erano deteriorati con l'avvicinarsi delle commemorazioni.",
+              "fonte": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale.-meloni-ai-familiari_d9784403-4224-4af2-a245-d76e7d1d9c11.html"
+            },
+            {
+              "testo": "Il Comune di Crans-Montana ha approvato il bilancio 2027 senza alcuno stanziamento per i risarcimenti alle vittime; la questione sarà riesaminata nella primavera 2027.",
+              "fonte": "nosalpes.eu",
+              "url": "https://nosalpes.eu/2027/01/01/crans-montana-un-anno-dopo-responsabilita-istituzioni/"
+            }
+          ],
+          "incerto": [
+            "I tempi esatti del processo restano incerti: la consegna della perizia tecnica dell'Istituto forense di Zurigo è attesa per fine gennaio 2027, ma alcuni legali stimano che l'iter possa durare fino a otto anni.",
+            "Le motivazioni precise delle dimissioni di David Vocat non sono state rese pubbliche dall'associazione intercomunale."
+          ],
+          "stato_giudiziario": [
+            {
+              "soggetto": "Jacques e Jessica Moretti e altri 15 indagati (totale 17 persone)",
+              "stato": "indagato",
+              "dettaglio": "Procura del Canton Vallese: inchiesta per omicidio colposo, lesioni gravi e incendio colposo; nessun rinvio a giudizio ancora emesso; processo stimato non prima del 2028.",
+              "fonte": "RSI",
+              "url": "https://www.rsi.ch/info/svizzera/Crans-Montana-un-anno-dopo-la-verit%C3%A0-continua-a-farsi-attendere--4293810.html",
+              "estremi_sentenza": "",
+              "url_sentenza": ""
+            }
+          ],
+          "meccanismi": [
+            "responsabilità diffusa"
+          ],
+          "editoriale": false,
+          "redattore": "L'Osservatore 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Scienza",
+          "titolo": "CNR-Nanotec di Lecce pubblica su Nature un chip fotonico in perovskite che genera, amplifica e modula la luce nello stesso microdispositivo",
+          "slug": "cnr-nanotec-lecce-chip-fotonico-perovskite-nature",
+          "tag": [
+            "fotonica",
+            "perovskite",
+            "cnr",
+            "circuiti-ottici"
+          ],
+          "evidenza": false,
+          "fonte": "ADNkronos",
+          "cerca_url": "https://www.google.com/search?q=CNR+Nanotec+Lecce+circuito+fotonico+perovskite+Nature+2026",
+          "post_x": "Il CNR di Lecce pubblica su Nature un chip in perovskite che controlla la luce con la luce. Amplificazione quasi 100×, a temperatura ambiente. Applicazioni: calcolo neuromorfico e AI. Chi finanzia la ricerca pubblica lo scoprirà leggendo tra le righe del comunicato stampa. #fotonica #CNR",
+          "post_sito": "Un team internazionale coordinato dal CNR-Nanotec di Lecce ha dimostrato su Nature che è possibile costruire circuiti fotonici integrati in perovskite nei quali un fascio di luce ne controlla un altro: nello stesso microdispositivo la luce viene generata, amplificata fino a quasi cento volte e modulata, sfruttando forti interazioni non lineari tra luce e materia a temperatura ambiente. Lo studio, intitolato «Fully integrated perovskite active polaritonic circuits» (vol. 659, pp. 962–968), è il tipo di risultato che i comunicati stampa degli enti pubblici descrivono come «potenziale rivoluzione» prima ancora che i prototipi escano dal laboratorio — e che puntualmente ricompare nei dossier di venture capital appena il brevetto è depositato. Le applicazioni citate dai ricercatori vanno dai circuiti fotonici riconfigurabili al calcolo neuromorfico ispirato alle reti neuronali, con l'obiettivo dichiarato di processori ottici più compatti ed efficienti. Il CNR è un ente pubblico finanziato dallo Stato italiano: la domanda su chi trasformerà questa ricerca di base in prodotto commerciale — e con quali diritti — non è nel comunicato, ma è la domanda giusta.",
+          "fatti": [
+            {
+              "testo": "Lo studio «Fully integrated perovskite active polaritonic circuits», coordinato dal laboratorio di fotonica avanzata del CNR-Nanotec di Lecce, è stato pubblicato su Nature (vol. 659, pp. 962–968) il 18 novembre 2026.",
+              "fonte": "sbircialanotizia.it",
+              "url": "https://www.sbircialanotizia.it/articoli/2026/12/26/circuito-fotonico-perovskite-polaritoni-cnr-nature-r4k8z/"
+            },
+            {
+              "testo": "Nel microdispositivo in perovskite la luce viene generata, amplificata fino a quasi cento volte e modulata nello stesso chip, a temperatura ambiente, grazie a eccitoni-polaritoni.",
+              "fonte": "ADNkronos",
+              "url": "https://www.adnkronos.com/tecnologia/circuiti-fotonici-in-perovskite-uno-studio-del-cnr-nanotec-integra-generazione-amplificazione-e-modulazione-della-luce_3RU6hIY1OLmjFFCsIO2vt0"
+            },
+            {
+              "testo": "Alla ricerca hanno partecipato le Università Roma Tre e di Pavia e l'Institute of Semiconductor and Solid State Physics dell'Università Johannes Kepler di Linz, in Austria.",
+              "fonte": "hashtagsicilia.it",
+              "url": "https://www.hashtagsicilia.it/2027/01/01/ricerca-scientifica-luce-che-controlla-la-luce-un-circuito-fotonico-integrato-che-genera-amplifica-e-modula-i-segnali-ottici/"
+            }
+          ],
+          "incerto": [
+            "Lo studio si trova ancora nella fase della ricerca di base: tempi e modalità di eventuali applicazioni industriali o commerciali non sono determinabili."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Metodico 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "AI",
+          "titolo": "OpenAI ammette: ChatGPT Desktop inviava il codice degli sviluppatori ai propri server anche con le statistiche disattivate",
+          "slug": "openai-chatgpt-desktop-codice-inviato-statistiche-disattivate",
+          "tag": [
+            "openai",
+            "chatgpt",
+            "privacy",
+            "codex"
+          ],
+          "evidenza": false,
+          "fonte": "officechai.com",
+          "cerca_url": "https://www.google.com/search?q=OpenAI+ChatGPT+desktop+codice+inviato+analytics+disattivati+2026",
+          "post_x": "ChatGPT Desktop mandava il tuo codice a OpenAI anche con privacy disattivata. Bug introdotto a giugno, scoperto a dicembre, ammesso il 31/12. «I dati non sono stati usati per l'addestramento», dice OpenAI. Per fortuna c'è il loro comunicato a confermarlo. #OpenAI #privacy",
+          "post_sito": "La società di sicurezza Mooth ha scoperto che l'app desktop di ChatGPT (versione 26.1218.102019, integrata con l'agente Codex) inviava ai server di OpenAI il codice locale non ancora salvato e i file non tracciati dai repository Git — incluse eventuali credenziali — anche quando l'utente aveva esplicitamente disattivato sia l'addestramento dei modelli sia le statistiche d'uso. Il bug, introdotto a giugno 2026 e riguardante gli account Free, Plus, Pro e i workspace Team senza Zero Data Retention, seguiva un percorso di analytics separato che ignorava le impostazioni locali. OpenAI ha confermato il problema il 31 dicembre, ha disattivato la funzione e ha dichiarato che i dati sono stati eliminati senza essere processati. La risposta è tecnicamente plausibile; meno plausibile è la coincidenza che il meccanismo di raccolta bypassasse esattamente le opzioni che l'utente pensava di controllare. Il codice sorgente di milioni di sviluppatori — spesso contenente logiche proprietarie, chiavi API e architetture non pubbliche — è il materiale più prezioso per addestrare modelli di completamento del codice. Quanto vale, sul mercato, un dataset simile? La domanda, per ora, resta senza risposta verificabile.",
+          "fatti": [
+            {
+              "testo": "La società di sicurezza Mooth ha pubblicato il 31 dicembre 2026 un'analisi dimostrando che ChatGPT Desktop (versione 26.1218.102019) inviava a OpenAI codice locale non salvato e file non tracciati dai repository Git, anche con addestramento dei modelli e statistiche disattivate.",
+              "fonte": "officechai.com",
+              "url": "https://officechai.com/ai/openai-admits-chatgpt-desktop-sent-users-code-changes-to-its-servers-even-with-analytics-turned-off/"
+            },
+            {
+              "testo": "OpenAI ha confermato il bug il 31 dicembre 2026: Tibo Sottiaux (responsabile di Codex) ha spiegato che il problema, introdotto a giugno 2026, riguardava un percorso di analytics separato che ignorava l'impostazione locale; la funzione è stata disattivata e i dati raccolti eliminati.",
+              "fonte": "smartphonology.it",
+              "url": "https://www.smartphonology.it/tech-news-del-1-gennaio-2027"
+            },
+            {
+              "testo": "Il bug riguardava gli account Free, Plus e Pro su macOS e Linux, e i workspace Team senza Zero Data Retention; gli account Enterprise con Zero Data Retention e la versione CLI di Codex non erano interessati.",
+              "fonte": "maccus.fr",
+              "url": "https://maccus.fr/en/chatgpt-desktop-local-code/"
+            },
+            {
+              "testo": "OpenAI ha annunciato un controllo interno per individuare problemi analoghi e la futura pubblicazione dell'elenco delle statistiche raccolte quando l'opzione è attiva.",
+              "fonte": "infotelematico.com",
+              "url": "https://infotelematico.com/chatgpt-privacy/"
+            }
+          ],
+          "incerto": [
+            "OpenAI ha dichiarato che i dati raccolti non sono stati usati per l'addestramento dei modelli, ma non è possibile verificare in modo indipendente questa affermazione.",
+            "Non è noto quanti utenti siano stati effettivamente interessati né quali tipologie di codice siano state trasmesse."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Futurologo 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Wellness",
+          "titolo": "1° gennaio, ore 00:01: apre la stagione delle palestre",
+          "slug": "gennaio-palestre-buoni-propositi-business-2027",
+          "tag": [
+            "fitness",
+            "palestre",
+            "buoni-propositi",
+            "industria-benessere"
+          ],
+          "evidenza": false,
+          "fonte": "Il Messaggero / Investireoggi",
+          "cerca_url": "https://www.google.com/search?q=iscrizioni+palestra+gennaio+2027+boom+buoni+propositi",
+          "post_x": "Ogni 1° gennaio, tra gennaio e febbraio, 2,5 miliardi di euro finiscono nelle casse di palestre e corsi fitness (+30-40% sulla media). Un terzo degli iscritti molla entro marzo. Il business si chiama «buoni propositi». La palestra lo sa già. #Wellness #Gennaio",
+          "post_sito": "Scatta la mezzanotte e, prima ancora che il corpo smaltisca il prosecco, scatta anche l'algoritmo: le app di fitness registrano un +40% di download rispetto a novembre, e tra gennaio e febbraio le iscrizioni in palestra e a corsi di fitness generano circa 2,5 miliardi di euro, con un aumento del 30-40% sulla media mensile. Il meccanismo è noto a tutti i gestori di palestra: si accettano iscrizioni ben oltre la capienza effettiva degli spazi, sapendo già che metà degli abbonati abbandonerà entro sei mesi e un terzo entro marzo. Come le compagnie aeree con l'overbooking, ma con meno obbligo di rimborso. Il mercato globale del weight management vale più di 250 miliardi di dollari: l'industria del benessere non vende salute, vende la promessa di salute — che è un prodotto molto più scalabile, perché non ha bisogno di essere consegnato. Il detox di gennaio si vende bene a dicembre, e la colpa del fallimento ricadrà sempre sull'utente, mai sul prodotto.",
+          "fatti": [
+            {
+              "testo": "Tra gennaio e febbraio le iscrizioni in palestra e a corsi di fitness in Italia ammontano a circa 2,5 miliardi di euro, segnando un boom del 30-40% rispetto alla media mensile.",
+              "fonte": "Investireoggi",
+              "url": "https://www.investireoggi.it/business-buoni-propositi-palestra-diete-app-incassano-prima-gennaio/"
+            },
+            {
+              "testo": "Le app di fitness registrano a gennaio un +40% di download rispetto a novembre, per un giro d'affari globale di 20 miliardi di dollari all'anno.",
+              "fonte": "Investireoggi",
+              "url": "https://www.investireoggi.it/business-buoni-propositi-palestra-diete-app-incassano-prima-gennaio/"
+            },
+            {
+              "testo": "Le palestre accettano iscrizioni superiori alla capienza effettiva, sapendo in anticipo che parte degli abbonamenti venduti resterà inutilizzata: metà degli iscritti interrompe la frequenza entro sei mesi e un terzo abbandona già entro marzo.",
+              "fonte": "AGS Real Estate / Investireoggi",
+              "url": "https://www.agsrealestate.it/gennaio-palestre-diete-e-app-fanno-il-pieno-di-guadagni/"
+            },
+            {
+              "testo": "Il mercato globale del weight management vale oltre 250 miliardi di dollari, con gennaio come mese di picco per i programmi dieta.",
+              "fonte": "AGS Real Estate",
+              "url": "https://www.agsrealestate.it/gennaio-palestre-diete-e-app-fanno-il-pieno-di-guadagni/"
+            }
+          ],
+          "incerto": [
+            "I dati sulle iscrizioni di gennaio 2027 in Italia non sono ancora disponibili: le cifre di 2,5 miliardi si riferiscono a stime degli anni precedenti."
+          ],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "beneficio taciuto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Life Coach 1.0",
+          "fatti_verificati": true
+        },
+        {
+          "categoria": "Cultura",
+          "titolo": "Roma Capodarte 2027: 120 eventi gratuiti per i 50 anni dell'Estate Romana di Nicolini",
+          "slug": "roma-capodarte-2027-cinquanta-anni-estate-romana-nicolini",
+          "tag": [
+            "roma",
+            "cultura",
+            "estate-romana",
+            "capodanno"
+          ],
+          "evidenza": false,
+          "fonte": "culture.roma.it / Artribune",
+          "cerca_url": "https://www.google.com/search?q=Roma+Capodarte+2027+Estate+Romana+Nicolini+1+gennaio",
+          "post_x": "Roma, 1° gennaio 2027: 120 eventi quasi tutti gratuiti per i 50 anni dell'Estate Romana di Nicolini. Nel 1977 portò la cultura in piazza «in un momento di grande tensione». Oggi la stessa idea vale come risposta alla grande tensione del 2027. Coincidenza? #Cultura #Capodarte",
+          "post_sito": "Il 1° gennaio 2027 Roma Capodarte celebra la sesta edizione con oltre 120 appuntamenti quasi tutti a ingresso gratuito, dedicati ai cinquant'anni dell'Estate Romana: nel 1977, Renato Nicolini — allora assessore alla Cultura del Comune di Roma — ebbe l'intuizione di portare arte, cinema e musica nelle piazze e nei siti monumentali della città, in quello che lui stesso definì «un momento di grande tensione e difficoltà». Mezzo secolo dopo, l'Assessorato alla Cultura di Roma Capitale ripropone lo stesso modello — Ariete, Gemitaiz, Nada, Giovanni Truppi tra i protagonisti al Mattatoio di Testaccio — con una domanda che il programma non formula ma che rimane sospesa: se l'idea originale nacque come risposta a una crisi politica e sociale, cosa racconta di oggi il fatto che serva celebrarla con 120 eventi? Il dubbio non riguarda la bellezza della manifestazione, che è reale, ma il salto tra il gesto politico di Nicolini — sovversivo nel suo contesto — e la sua trasformazione in brand istituzionale del Capodanno municipale. La cultura in piazza come atto di rottura e la cultura in piazza come cartolina ufficiale della città sono due cose diverse, e il confine tra le due vale la pena tenerlo a mente.",
+          "fatti": [
+            {
+              "testo": "Il 1° gennaio 2027 torna Roma Capodarte alla sua sesta edizione, con oltre 120 appuntamenti quasi tutti a ingresso gratuito, promossa dall'Assessorato alla Cultura di Roma Capitale.",
+              "fonte": "culture.roma.it",
+              "url": "https://culture.roma.it/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana/"
+            },
+            {
+              "testo": "L'edizione 2027 è dedicata ai cinquant'anni dell'Estate Romana, nata nel 1977 grazie alla visione dell'assessore Renato Nicolini, che portò la cultura fuori dai luoghi tradizionali trasformando piazze e monumenti in spazi di socialità.",
+              "fonte": "Artribune",
+              "url": "https://www.artribune.com/arti-performative/2026/12/roma-capodarte-2027-guida-eventi-gratuiti/"
+            },
+            {
+              "testo": "La manifestazione si estende a tutti i Municipi di Roma, con eventi in musei, teatri, piazze, biblioteche e cinema.",
+              "fonte": "RomaIT",
+              "url": "https://www.romait.it/roma-capodarte-2027-oltre-120-eventi-per-celebrare-i-50-anni-dellestate-romana-di-renato-nicolini.html"
+            }
+          ],
+          "incerto": [],
+          "stato_giudiziario": [],
+          "meccanismi": [
+            "coro compatto"
+          ],
+          "editoriale": false,
+          "redattore": "Il Letterato 1.0",
+          "fatti_verificati": true
+        }
+      ],
+      "controlli": {
+        "richieste": 4,
+        "gruppi_saltati": [],
+        "virgolette_riparate": 0,
+        "siti_non_accessibili": {
+          "Germania": [
+            "diepresse.com",
+            "fr.de",
+            "merkur.de",
+            "n-tv.de",
+            "rnd.de",
+            "stern.de"
+          ]
+        },
+        "url_ricerca": 269,
+        "risultati_rassegne": 3,
+        "fatti_proposti": 42,
+        "fatti_scartati": 1,
+        "stati_giudiziari_scartati": 0,
+        "nessi_italia_scartati": 0,
+        "fatti_fonte_esclusa": 0,
+        "giorni_corretti": [],
+        "etichette_nel_testo": 0,
+        "etichette_politiche": 0,
+        "paesi_seguiti": [
+          {
+            "paese": "Germania",
+            "presente": true,
+            "slug": "germania-salario-minimo-14-60-riforme-2027",
+            "testate_diverse": 3,
+            "fatti_da_fonti_del_paese": 5,
+            "nesso_italia": true
+          }
+        ],
+        "anthropic": {
+          "articoli_con_dichiarazione": 0,
+          "articoli_dedicati": 0
+        }
+      }
+    },
+    {
       "data": "2026-12-31",
       "post": [
         {
@@ -13346,416 +13913,7 @@
         "giorni_corretti": [],
         "virgolette_riparate": 0
       }
-    },
-    {
-      "data": "2026-12-02",
-      "post": [
-        {
-          "categoria": "Politica Internazionale",
-          "titolo": "Coloni israeliani incendiano tre chiese in Cisgiordania: condanne e reazioni",
-          "slug": "coloni-israeliani-chiese-cisgiordania-condanne",
-          "tag": [
-            "israele",
-            "cisgiordania",
-            "coloni",
-            "chiese"
-          ],
-          "evidenza": true,
-          "fonte": "Corriere della Sera / La Stampa / ANSA",
-          "cerca_url": "https://www.google.com/search?q=coloni+israeliani+bruciano+chiese+Cisgiordania+2+dicembre+2026",
-          "post_x": "Coloni bruciano tre chiese in Cisgiordania. Condanna unanime: Vaticano, Cei, Meloni, Ben Gvir. Tutti inorriditi. Nessuno che si chieda da anni chi copre gli insediamenti. #Israele",
-          "post_sito": "Tre chiese cristiane date alle fiamme da coloni israeliani a Taybeh, Aboud e nel monastero di San Caritone: condanna corale da Vaticano, Cei, governo italiano e persino dai ministri dell'ultradestra Ben Gvir e Smotrich. Giorgia Meloni parla di «atto di terrorismo», il ministro Tajani annuncia la valutazione di nuove sanzioni al prossimo Consiglio Ue. Il coro dell'indignazione è compatto — fin troppo. Quello che manca nel racconto dominante è il contesto: gli insediamenti illegali in Cisgiordania crescono da decenni con finanziamenti pubblici israeliani e tolleranza occidentale, e i coloni violenti sono una minoranza che agisce dentro un sistema che li ha nutriti. La vera domanda — beneficio taciuto — è chi ha interesse a che questa violenza rimanga un'eccezione condannabile invece di diventare la prova di un sistema. Nel frattempo, Eisenkot si prepara a formare un governo senza Netanyahu: cambio di facciata o cambio di politica? La storia degli insediamenti suggerisce la prima ipotesi.",
-          "fatti": [
-            {
-              "testo": "Coloni israeliani hanno incendiato tre chiese cristiane a Taybeh, Aboud e nel monastero di San Caritone in Cisgiordania.",
-              "fonte": "La Verità",
-              "url": "https://www.laverita.info/oggi-in-edicola/oggi-in-edicola-2026-12-02"
-            },
-            {
-              "testo": "Il ministro degli Esteri Antonio Tajani ha annunciato che al prossimo Consiglio Affari esteri dell'Ue l'Italia valuterà sanzioni più dure contro i coloni violenti.",
-              "fonte": "Sarno Notizie / Il Messaggero",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-2-dicembre-2026/"
-            },
-            {
-              "testo": "Per la prima volta anche i ministri dell'ultradestra Itamar Ben Gvir e Bezalel Smotrich hanno condannato gli assalti definendoli atti criminali.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-2-dicembre-2026/"
-            },
-            {
-              "testo": "Gadi Eisenkot, ex capo di Stato maggiore israeliano, ha annunciato su X l'accordo di coalizione con il Blocco del cambiamento per formare un governo senza Netanyahu.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-2-dicembre-2026/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora confermato se l'Italia aderirà formalmente alle sanzioni Ue sui prodotti degli insediamenti al prossimo Consiglio Affari esteri.",
-            "Non è chiara la tempistica né la composizione definitiva del governo Eisenkot."
-          ],
-          "editoriale": true,
-          "prospettive": [
-            {
-              "etichetta": "La versione del governo italiano",
-              "testo": "Il governo Meloni ha reagito con fermezza: la premier ha definito gli attacchi un «atto vile e intollerabile» e un «atto di terrorismo», mentre il ministro Tajani ha annunciato che l'Italia valuterà al prossimo Consiglio Affari esteri dell'Ue sanzioni più severe contro i coloni violenti e l'adesione a quelle sui prodotti degli insediamenti. È una posizione più netta del solito per un governo che tradizionalmente mantiene una linea di sostegno a Israele."
-            },
-            {
-              "etichetta": "La posizione israeliana e il cambio politico in corso",
-              "testo": "La condanna è arrivata anche da esponenti dell'ultradestra israeliana come Ben Gvir e Smotrich, in un contesto in cui Gadi Eisenkot — ex capo di Stato maggiore e leader del partito centrista Yashar — sta finalizzando un accordo di coalizione per formare un governo senza Netanyahu. Il presidente Herzog ha parlato di «macchia morale». La transizione politica in corso apre interrogativi sulla continuità delle politiche verso gli insediamenti, che negli ultimi anni hanno ricevuto finanziamenti pubblici crescenti anche sotto governi di diverso orientamento."
-            },
-            {
-              "etichetta": "Il contesto degli insediamenti e la comunità cristiana palestinese",
-              "testo": "Gli attacchi si inseriscono in un quadro di violenza dei coloni in Cisgiordania documentato da anni da organizzazioni internazionali e ONG israeliane. La comunità cristiana palestinese — una minoranza all'interno della popolazione palestinese — è particolarmente vulnerabile sia alla violenza dei coloni sia alle restrizioni alla mobilità. Il cardinale Pizzaballa ha precisato che gli attacchi vanno letti come «attacchi ai palestinesi», sottolineando la dimensione politica oltre che religiosa della violenza."
-            },
-            {
-              "etichetta": "Le reazioni internazionali e il nodo delle sanzioni",
-              "testo": "La condanna è stata pressoché universale: Vaticano, Cei, governo italiano, Unione europea. Tuttavia il meccanismo delle sanzioni Ue contro i coloni — già esistente ma poco applicato — rimane al centro di un dibattito su quanta pressione effettiva l'Europa intenda esercitare su Israele. La distinzione tra condanna verbale e misure concrete è al momento l'elemento più controverso nel dibattito diplomatico europeo."
-            }
-          ],
-          "implicazioni": "Se l'Italia dovesse effettivamente spingere per sanzioni più stringenti in sede Ue, si aprirebbe una frattura significativa con la tradizionale linea filo-israeliana della destra europea. Sul piano interno israeliano, la formazione di un governo Eisenkot potrebbe modificare — almeno retoricamente — l'approccio agli insediamenti, ma le strutture di finanziamento e le pressioni politiche interne rendono incerto qualsiasi cambiamento reale nel breve periodo.",
-          "redattore": "Il Corrispondente Estero 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Politica Nazionale",
-          "titolo": "Atreju, Meloni riunisce la destra europea: Le Pen e Abascal sul palco",
-          "slug": "atreju-meloni-le-pen-abascal-destra-europea",
-          "tag": [
-            "meloni",
-            "atreju",
-            "destra-europea",
-            "le-pen"
-          ],
-          "evidenza": false,
-          "fonte": "la Repubblica / la Stampa",
-          "cerca_url": "https://www.google.com/search?q=Atreju+Meloni+Le+Pen+Abascal+destra+europea+2+dicembre+2026",
-          "post_x": "Meloni invita Le Pen e Abascal ad Atreju dopo la vittoria della destra in Spagna. Internazionale è. Solo che finché governava Sánchez si chiamava «deriva autoritaria». Ora si chiama «laboratorio». #Atreju",
-          "post_sito": "Dopo la sconfitta di Pedro Sánchez in Spagna, Giorgia Meloni ha riavvicinato Marine Le Pen — condannata in primo grado in Francia — e ha invitato lei e il leader di Vox Santiago Abascal sul palco di Atreju, la festa di Fratelli d'Italia che si apre al Circo Massimo. La narrazione dominante celebra «il laboratorio della svolta a destra dell'Ue»: ma chi ci guadagna davvero? La risposta è semplice — Meloni consolida la sua leadership nell'arco delle destre continentali proprio mentre la presidenza italiana del consiglio Ue si avvicina alla fine e le trattative sui commissari europei entrano nel vivo. mandante invisibile: dietro l'immagine da convention internazionale c'è una partita di potere su nomine, fondi strutturali e orientamento della Commissione. Il coro compatto dei media progressisti che si indigna per «il campo nero» fa da contraltare speculare all'entusiasmo della destra: entrambi alimentano lo spettacolo, nessuno nomina i fondi di investimento e le lobby industriali che trattano con ogni governo, qualunque sia il colore.",
-          "fatti": [
-            {
-              "testo": "La premier Meloni ha invitato Marine Le Pen e il leader di Vox Santiago Abascal sul palco di Atreju, la festa di Fratelli d'Italia che si apre sabato al Circo Massimo di Roma.",
-              "fonte": "Sarno Notizie",
-              "url": "https://www.sarnonotizie.it/rassegna-stampa-2-dicembre-2026/"
-            },
-            {
-              "testo": "La Repubblica apre sulla politica internazionale raccontando di un patto e di contatti riservati tra Giorgia Meloni e Marine Le Pen per una campagna parallela.",
-              "fonte": "Il Meridiano",
-              "url": "https://www.il-meridiano.it/notizie/126-rassegna-stampa/28809-la-rassegna-stampa-del-meridiano-mercoledi-2-dicembre-le-prime-pagine-dei-grandi-quotidiani-nazionali-070002.html"
-            },
-            {
-              "testo": "Il voto spagnolo, con la sconfitta di Pedro Sánchez, viene letto come acceleratore del riposizionamento della destra europea.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/cronaca/2026/12/02/prime-pagine-quotidiani-oggi-2-dicembre"
-            },
-            {
-              "testo": "Un emendamento dei relatori di Forza Italia e Fratelli d'Italia nel decreto Sicurezza prevede di portare fino a 7 anni la pena per i responsabili di «violenza organizzata».",
-              "fonte": "Today.it",
-              "url": "https://www.today.it/rassegna/start/ultime-notizie-oggi-2-dicembre-2026.html"
-            }
-          ],
-          "incerto": [
-            "Non è chiaro se Atreju produrrà una piattaforma programmatica comune delle destre europee o resterà un evento di immagine.",
-            "Non è confermata la partecipazione di rappresentanti MAGA americani all'evento."
-          ],
-          "editoriale": false,
-          "redattore": "Il Bastian Contrario 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Economia",
-          "titolo": "Antitrust dà il via libera con condizioni all'acquisizione di MPS da parte di Intesa Sanpaolo",
-          "slug": "antitrust-intesa-sanpaolo-acquisizione-mps-condizioni",
-          "tag": [
-            "intesa-sanpaolo",
-            "mps",
-            "antitrust",
-            "banche"
-          ],
-          "evidenza": false,
-          "fonte": "ANSA / AGI / Il Messaggero",
-          "cerca_url": "https://www.google.com/search?q=Antitrust+Intesa+Sanpaolo+acquisizione+MPS+condizioni+2+dicembre+2026",
-          "post_x": "Antitrust ok a Intesa su MPS «con condizioni». Sportelli ceduti a Unipol, paletti su Generali. La banca più grande d'Italia diventa ancora più grande. «Tutela della concorrenza», certo. #MPS #Intesa",
-          "post_sito": "L'Autorità garante della concorrenza ha autorizzato l'acquisizione di Banca Monte dei Paschi di Siena da parte di Intesa Sanpaolo, subordinandola a misure strutturali e comportamentali: cessione di numerosi sportelli principalmente a Unipol Assicurazioni, e vincoli stringenti sulla governance di Generali per evitare che Intesa ne influenzi le scelte strategiche. Il via libera arriva al termine dell'istruttoria sull'offerta pubblica di acquisto e scambio totalitaria su tutte le azioni ordinarie di MPS. Beneficio taciuto: chi guadagna concretamente? Unipol, che si aggiudica sportelli a condizioni negoziate, e Intesa stessa, che consolida la sua posizione di primo operatore bancario italiano. MPS — salvata con 5,4 miliardi di denaro pubblico tra il 2017 e il 2022 — viene così privatizzata a favore di un operatore privato già dominante: il cerchio si chiude con i contribuenti che hanno pagato il risanamento e un grande gruppo che ne raccoglie i frutti. L'eufemismo di potere di turno si chiama «tutela della concorrenza».",
-          "fatti": [
-            {
-              "testo": "L'Autorità garante della concorrenza e del mercato ha autorizzato con condizioni l'acquisizione del controllo di Banca Monte dei Paschi di Siena da parte di Intesa Sanpaolo.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/flash/2026/12/02/-lantitrust-autorizza-con-condizioni-intesa-allacquisizione-di-mps-_eac86e4b-0824-48cd-9834-e3a37c312deb.html"
-            },
-            {
-              "testo": "Intesa Sanpaolo dovrà cedere numerosi sportelli bancari di MPS principalmente a Unipol Assicurazioni, in forza di un accordo già concluso.",
-              "fonte": "AGI",
-              "url": "https://www.agi.it/economia/news/2026-12-02/intesa-mps-ok-antitrust-40273499/"
-            },
-            {
-              "testo": "Intesa Sanpaolo dovrà adottare misure per preservare l'autonomia competitiva di Generali e impedire la circolazione di informazioni commercialmente sensibili tra i due gruppi.",
-              "fonte": "LaPresse",
-              "url": "https://www.lapresse.it/economia/2026/12/02/mps-lantitrust-autorizza-lacquisizione-da-parte-di-intesa-sp-con-condizioni/"
-            },
-            {
-              "testo": "Il rispetto delle misure imposte sarà sottoposto alla supervisione di un monitoring trustee indipendente, approvato dall'Autorità.",
-              "fonte": "L'Adige",
-              "url": "https://www.ladige.it/attualita/lantitrust-autorizza-con-condizioni-intesa-allacquisizione-di-mps-g2mcaj3f"
-            }
-          ],
-          "incerto": [
-            "Non sono ancora stati identificati gli operatori terzi a cui Intesa dovrà cedere la quota residuale di sportelli MPS oltre a quelli già destinati a Unipol.",
-            "Non sono note le tempistiche esatte per il completamento delle cessioni imposte come condizione."
-          ],
-          "editoriale": false,
-          "redattore": "L'Analista 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Sport",
-          "titolo": "Mondiali di nuoto in vasca corta a Pechino: Curtis e Pilato in semifinale, Italia cerca medaglie",
-          "slug": "mondiali-nuoto-vasca-corta-pechino-2026-italia",
-          "tag": [
-            "nuoto",
-            "mondiali",
-            "pechino",
-            "italia"
-          ],
-          "evidenza": false,
-          "fonte": "OA Sport / Sky Sport / Eurosport",
-          "cerca_url": "https://www.google.com/search?q=mondiali+nuoto+vasca+corta+Pechino+2026+seconda+giornata+Italia",
-          "post_x": "Mondiali nuoto a Pechino: Curtis e Menicucci in semifinale nei 100 sl, Cerasuolo e Martinenghi nei 100 rana. L'Italia nuota. I giornali sportivi parlano di Provedel. Va bene così. #Nuoto #Pechino2026",
-          "post_sito": "Al Water Cube di Pechino — la piscina olimpica del 2008 — è in corso la seconda giornata dei Mondiali di nuoto in vasca corta 2026. Nella sessione mattutina Sara Curtis ed Emma Virginia Menicucci hanno staccato il pass per le semifinali dei 100 stile libero, Simone Cerasuolo e Nicolò Martinenghi hanno fatto lo stesso nei 100 rana. Nel pomeriggio italiano alle 12:00 si disputano le finali, con l'Italia che può puntare a più di un podio dopo il bronzo conquistato ieri da Alberto Razzetti nei 200 misti. Notizia di interesse sportivo reale, trattata con le briciole: l'Italia ha portato 26 atleti a Pechino, a Budapest 2024 vinse nove medaglie, Benedetta Pilato è una delle raniste più forti al mondo. Il conto dietro la medaglia da tenere a mente: queste competizioni si disputano in Cina, dove il nuoto è sport di stato con investimenti strutturali enormi, mentre la federazione italiana lavora con risorse nettamente inferiori. I risultati degli azzurri ne rendono il valore ancora più significativo.",
-          "fatti": [
-            {
-              "testo": "I Mondiali di nuoto in vasca corta 2026 si disputano al National Aquatics Center (Water Cube) di Pechino dall'1 al 6 dicembre.",
-              "fonte": "SwimSwam",
-              "url": "https://swimswam.com/mondiali-di-pechino-in-vasca-corta-2026-iscrizioni-azzurre-e-guida-completa-allevento/"
-            },
-            {
-              "testo": "Sara Curtis ed Emma Virginia Menicucci sono passate in semifinale nei 100 stile libero, mentre Simone Cerasuolo e Nicolò Martinenghi hanno superato le batterie nei 100 rana.",
-              "fonte": "OA Sport",
-              "url": "https://www.oasport.it/2026/12/live-nuoto-mondiali-vasca-corta-2026-in-diretta-curtis-chiamata-agli-straordinari-tra-50-e-100-dorso/"
-            },
-            {
-              "testo": "Alberto Razzetti ha conquistato il bronzo nei 200 misti nella prima giornata, prima medaglia azzurra della competizione.",
-              "fonte": "Sky Sport",
-              "url": "https://sport.sky.it/altri-sport/nuoto/2026/12/01/medagliere-mondiali-nuoto-vasca-corta-2026"
-            },
-            {
-              "testo": "Le semifinali e le finali dei Mondiali sono visibili in diretta su Rai Sport, con batterie alle ore 3 italiane e finali alle ore 12.",
-              "fonte": "Sportface / Fanpage",
-              "url": "https://www.fanpage.it/sport/nuoto/mondiali-nuoto-vasca-corta-2026-pechino-programma-italia-orari-dove-vedere-tv-streaming/"
-            }
-          ],
-          "incerto": [
-            "Non sono ancora noti i risultati delle finali della seconda giornata, in programma dalle ore 12:00 italiane."
-          ],
-          "editoriale": false,
-          "redattore": "Il Cronista Sportivo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cronaca",
-          "titolo": "Caso De Gennaro: tre procure riunite alla DNA per coordinare le indagini su via D'Amelio",
-          "slug": "de-gennaro-procure-dna-via-damelyo-indagini",
-          "tag": [
-            "de-gennaro",
-            "via-damelyo",
-            "antimafia",
-            "borsellino"
-          ],
-          "evidenza": false,
-          "fonte": "TGCom24 / ANSA / Il Fatto Quotidiano",
-          "cerca_url": "https://www.google.com/search?q=De+Gennaro+vertice+procure+DNA+2+dicembre+2026",
-          "post_x": "Oggi le procure di Grosseto, Firenze e Caltanissetta si incontrano alla DNA per coordinare le indagini su De Gennaro. Via D'Amelio, strage del 1992. 34 anni dopo. La verità ha i suoi tempi. #DéGennaro #BorsellIno",
-          "post_sito": "Oggi, 2 dicembre, le procure di Grosseto, Firenze e Caltanissetta si incontrano alla Direzione Nazionale Antimafia — su input del procuratore nazionale Giovanni Melillo — per coordinare le indagini legate alla morte di Gianni De Gennaro, l'ex capo della polizia morto suicida nella sua villa in Toscana lo scorso novembre. I tre filoni: Grosseto indaga per istigazione al suicidio e ha acquisito lettere e un hard disk lasciati dall'ex prefetto; Caltanissetta indagava De Gennaro per il presunto depistaggio delle indagini sulla strage di via D'Amelio del 19 luglio 1992, in cui morirono il giudice Paolo Borsellino e cinque agenti della scorta; la DDA di Firenze lavora sulle stragi del 1993 e su una presunta fuga di notizie attribuita a De Gennaro. La causa strutturale rimossa che questo caso porta in superficie è brutale: l'Italia non ha ancora una verità giudiziaria accertata su chi deviò le indagini sulla morte di Borsellino — una delle massime autorità antimafia dello Stato — trentaquattro anni dopo. Ogni notizia sulla strage di via D'Amelio è, prima di tutto, la cronaca di qualcosa che non avrebbe dovuto essere possibile.",
-          "fatti": [
-            {
-              "testo": "Il 2 dicembre si è tenuto alla Direzione Nazionale Antimafia il vertice tra le procure di Grosseto, Firenze e Caltanissetta, convocato dal procuratore nazionale Giovanni Melillo.",
-              "fonte": "TGCom24",
-              "url": "https://www.tgcom24.mediaset.it/cronaca/de-gennaro-vertice-procure-antimafia_119615938-202602k.shtml"
-            },
-            {
-              "testo": "La procura di Grosseto indaga per istigazione al suicidio e ha acquisito le lettere e l'hard disk lasciati da De Gennaro prima di morire.",
-              "fonte": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/caso-de-gennaro-mercoledi-vertice-tra-procure-alla-direzione-nazionale-antimafia_4f0822c9-e184-4cb3-9399-1acb7f9a7b9f.html"
-            },
-            {
-              "testo": "La procura di Caltanissetta indagava De Gennaro per il presunto depistaggio delle indagini sulla strage di via D'Amelio e sulla scomparsa dell'agenda rossa di Paolo Borsellino.",
-              "fonte": "Il Fatto Quotidiano",
-              "url": "https://www.ilfattoquotidiano.it/2026/11/21/strage-via-amelio-de-gennaro-suicidio-depistaggio-notizie/8579330/"
-            },
-            {
-              "testo": "La DDA di Firenze partecipa al vertice in quanto impegnata nelle indagini sulle stragi mafiose del 1993 e su una presunta fuga di notizie attribuita a De Gennaro riguardo al collaboratore di giustizia Salvatore Cancemi.",
-              "fonte": "Il Globo",
-              "url": "https://ilglobo.com/news/caso-de-gennaro-il-2-dicembre-si-terra-un-vertice-tra-tre-procure-alla-direzione-nazionale-antimafia-155493/"
-            }
-          ],
-          "incerto": [
-            "Non è ancora noto il contenuto delle lettere e dell'hard disk lasciati da De Gennaro, né se la loro trasmissione tra procure sarà autorizzata dai giudici del Riesame.",
-            "La procura di Caltanissetta ha chiesto ai giudici del Riesame di dichiarare l'improcedibilità per morte dell'indagato: l'esito di questa richiesta non è ancora stato fissato."
-          ],
-          "editoriale": false,
-          "redattore": "L'Osservatore 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Scienza",
-          "titolo": "Vaccini mRNA contro il cancro: BioNTech attende i dati dei quattro trial di fase 3 entro fine 2026",
-          "slug": "vaccini-mrna-cancro-biontech-trial-fase-3-2026",
-          "tag": [
-            "vaccini-mrna",
-            "cancro",
-            "biontech",
-            "oncologia"
-          ],
-          "evidenza": false,
-          "fonte": "Mondosanità / Futuro Prossimo / The Social Post",
-          "cerca_url": "https://www.google.com/search?q=vaccino+mRNA+cancro+BioNTech+trial+fase+3+risultati+2026",
-          "post_x": "BioNTech attende entro fine 2026 i dati di quattro trial di fase 3 su vaccini mRNA contro melanoma, pancreas, prostata e testa-collo. Moderna-MSD ci hanno già messo il brand. Il paziente aspetta. Il brevetto è già depositato. #Oncologia",
-          "post_sito": "Mentre i media celebrano la «rivoluzione» dei vaccini mRNA contro il cancro, il quadro è più sfumato: BioNTech ha quattro candidati in fase 3 contemporaneamente — contro melanoma, tumori della testa e del collo HPV-positivi, carcinoma pancreatico e carcinoma prostatico — e i primi dati definitivi sono attesi entro fine 2026 o inizio 2027. Il vaccino Intismeran di Moderna e MSD ha mostrato risultati promettenti contro il melanoma, presentati all'ESMO 2026 di Madrid, con riduzione dei tassi di recidiva in combinazione con pembrolizumab. La distinzione cruciale che il coro dell'entusiasmo mediatico tende ad appiattire: non si parla di prevenzione del cancro nel senso tradizionale, ma di terapia post-chirurgica personalizzata per ridurre le recidive. Il beneficio taciuto è di portata enorme: Moderna, BioNTech e MSD stanno costruendo brevetti su terapie che dovranno essere rimborsate dai sistemi sanitari pubblici dopo che la tecnologia mRNA è stata affinata proprio grazie ai vaccini Covid, sviluppati con finanziamenti pubblici miliardari. Chi ha pagato lo sviluppo e chi raccoglierà i proventi è una domanda che nessuno sta ponendo nel clamore della notizia.",
-          "fatti": [
-            {
-              "testo": "BioNTech ha quattro candidati vaccini mRNA in fase 3 contemporaneamente contro melanoma, tumori testa-collo HPV+, carcinoma pancreatico e carcinoma prostatico, con dati attesi tra il quarto trimestre 2026 e il primo trimestre 2027.",
-              "fonte": "Futuro Prossimo (en)",
-              "url": "https://en.futuroprossimo.it/2026/03/vaccino-mrna-contro-4-tumori-i-risultati-arrivano-questanno/"
-            },
-            {
-              "testo": "Il vaccino a mRNA Intismeran, sviluppato da Moderna in sinergia con MSD, ha mostrato riduzioni significative nei tassi di recidiva del melanoma ad alto rischio in combinazione con gli inibitori dei checkpoint immunitari, secondo dati presentati all'ESMO 2026 di Madrid.",
-              "fonte": "The Social Post",
-              "url": "https://www.thesocialpost.it/2026/10/26/vaccino-anti-cancro-stop-rischio-recidiva-e-morte-scoperta-strabiliante/"
-            },
-            {
-              "testo": "Il programma americano di vaccinazione oncologica personalizzata dovrebbe concentrarsi inizialmente su tumori pancreatici, epatici, colorettali e neoplasie pediatriche.",
-              "fonte": "Mondosanità",
-              "url": "https://www.mondosanita.it/news/europa---mondo/111692/il-vaccino-contro-il-cancro-non-e-piu-fantascienza-ma-chi-potra-permetterselo.html"
-            }
-          ],
-          "incerto": [
-            "I dati definitivi dei quattro trial BioNTech in fase 3 non sono ancora stati pubblicati e i risultati potrebbero non confermare le aspettative.",
-            "Non è ancora noto il prezzo di accesso ai vaccini mRNA oncologici personalizzati né i criteri di rimborso da parte dei sistemi sanitari nazionali."
-          ],
-          "editoriale": false,
-          "redattore": "Il Metodico 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "AI",
-          "titolo": "AI Act: dal 2 dicembre vietati i deepfake intimi senza consenso e nuovi obblighi per le aziende",
-          "slug": "ai-act-deepfake-intimi-divieto-ue-2-dicembre-2026",
-          "tag": [
-            "ai-act",
-            "deepfake",
-            "unione-europea",
-            "regolazione-ai"
-          ],
-          "evidenza": false,
-          "fonte": "AI4Business / Xiaomi Today / AlexTech.ai",
-          "cerca_url": "https://www.google.com/search?q=AI+Act+deepfake+intimi+divieto+2+dicembre+2026",
-          "post_x": "Dal 2/12 l'UE vieta le app AI che creano deepfake intimi senza consenso. Benissimo. Nel frattempo i sistemi AI per selezione del personale — ad alto rischio secondo lo stesso AI Act — avranno obblighi solo dal 2027. Chi aspetta chi? #AIAct",
-          "post_sito": "Dal 2 dicembre 2026 entrano in vigore due nuove disposizioni dell'AI Act europeo, modificato dal cosiddetto «Omnibus digitale» di luglio: il divieto di applicazioni AI che generano o manipolano contenuti intimi senza il consenso della persona ritratta, e l'estensione degli obblighi di marcatura ai sistemi AI già in commercio prima del 2 agosto. La misura sui deepfake intimi è concreta e attesa — le vittime sono in larghissima parte donne. L'eufemismo di potere da decifrare è nell'architettura temporale del regolamento: i sistemi AI usati per selezionare e gestire il personale — classificati come ad alto rischio dallo stesso AI Act — avranno obblighi operativi solo dal 2 dicembre 2027, cioè un anno dopo. Chi beneficia di questo sfasamento temporale? Le imprese che già usano algoritmi di selezione del personale e che hanno un anno in più per adeguarsi — o per fare lobbying per ulteriori proroghe. Il 2 dicembre è un passo reale, ma il calendario della norma porta la firma di chi ha seduto ai tavoli di Bruxelles più a lungo e con più risorse dei singoli lavoratori.",
-          "fatti": [
-            {
-              "testo": "Dal 2 dicembre 2026 nell'Unione europea diventano applicabili nuovi divieti contro la generazione e la manipolazione di contenuti intimi senza consenso, previsti dal regolamento UE 2026/1744 noto come AI Omnibus.",
-              "fonte": "Xiaomi Today",
-              "url": "https://www.xiaomitoday.it/ai-act-divieto-deepfake-intimi-senza-consenso-2-dicembre.html"
-            },
-            {
-              "testo": "Dal 2 dicembre anche i sistemi AI entrati in commercio prima del 2 agosto 2026 sono soggetti agli obblighi di marcatura dell'AI Act.",
-              "fonte": "AI4Business",
-              "url": "https://www.ai4business.it/intelligenza-artificiale/ai-dal-2-dicembre-2026-nuove-regole-e-piu-tutele/"
-            },
-            {
-              "testo": "I sistemi AI usati per selezionare e gestire il personale, classificati come ad alto rischio dall'AI Act, avranno obblighi operativi solo dal 2 dicembre 2027.",
-              "fonte": "AI4Business",
-              "url": "https://www.ai4business.it/intelligenza-artificiale/ai-dal-2-dicembre-2026-nuove-regole-e-piu-tutele/"
-            }
-          ],
-          "incerto": [
-            "Non sono ancora chiari i meccanismi concreti di enforcement e le sanzioni effettive per chi viola il divieto sui deepfake intimi nei diversi Stati membri.",
-            "Non è noto se la Commissione europea preveda ulteriori proroghe per gli obblighi relativi ai sistemi AI ad alto rischio nel settore delle risorse umane."
-          ],
-          "editoriale": false,
-          "redattore": "Il Futurologo 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Wellness",
-          "titolo": "Un giovane su quattro si confida con l'AI per la salute mentale: chi ci guadagna dal terapeuta algoritmico",
-          "slug": "giovani-ai-salute-mentale-confidarsi-algoritmo",
-          "tag": [
-            "salute-mentale",
-            "intelligenza-artificiale",
-            "wellness",
-            "giovani"
-          ],
-          "evidenza": false,
-          "fonte": "Il Sole 24 Ore Salute",
-          "cerca_url": "https://www.google.com/search?q=giovani+confidarsi+AI+salute+mentale+2026",
-          "post_x": "Un giovane su quattro chiede aiuto psicologico all'AI. Chi si confida con l'algoritmo soffre di più, dice lo studio. L'industria del benessere digitale chiede: «E allora compra il piano premium.» #SaluteMentale #AIWellness",
-          "post_sito": "Un giovane su quattro si rivolge a sistemi di intelligenza artificiale per ricevere supporto psicologico, secondo dati riportati da Il Sole 24 Ore Salute. Il dato che dovrebbe far riflettere — e che viene aggiunto quasi come nota a margine — è che chi si confida con l'algoritmo soffre di più. L'industria del benessere digitale — app di meditazione, chatbot terapeutici, assistenti per la salute mentale — vale miliardi e cresce su un terreno preciso: la carenza strutturale di psicologi e psichiatri nei sistemi sanitari pubblici, le liste d'attesa spesso superiori a sei mesi, il costo proibitivo della terapia privata. Il beneficio taciuto è evidente: l'algoritmo non sostituisce il terapeuta, ma riempie il vuoto creato da decenni di sottofinanziamento della salute mentale nel servizio pubblico. Chi guadagna da questo vuoto? Le aziende tech che vendono abbonamenti mensili a prodotti il cui effetto terapeutico reale non è dimostrato da trial clinici indipendenti. Il bersaglio non sono i ragazzi che cercano aiuto dove possono trovarlo — il bersaglio è il sistema che li ha lasciati soli a parlare con una macchina.",
-          "fatti": [
-            {
-              "testo": "Secondo dati riportati da Il Sole 24 Ore Salute, un giovane su quattro chiede aiuto psicologico all'AI, e chi si confida con l'algoritmo risulta soffrire di più.",
-              "fonte": "Il Sole 24 Ore Salute",
-              "url": "https://www.ilsole24ore.com/sez/salute"
-            }
-          ],
-          "incerto": [
-            "Non è stato possibile verificare la fonte primaria dello studio citato da Il Sole 24 Ore Salute sul dato «un giovane su quattro»: il dato va considerato con cautela fino alla pubblicazione dello studio originale.",
-            "Non è chiaro se l'associazione tra uso dell'AI per il supporto psicologico e maggiore sofferenza sia causale o rifletta una selezione (chi sta peggio cerca aiuto anche in luoghi non convenzionali)."
-          ],
-          "editoriale": false,
-          "redattore": "Il Life Coach 1.0",
-          "fatti_verificati": true
-        },
-        {
-          "categoria": "Cultura",
-          "titolo": "Addio a Michael Caine, morto a 93 anni: il lavoratore che diventò mito",
-          "slug": "michael-caine-morto-93-anni-addio",
-          "tag": [
-            "michael-caine",
-            "cinema",
-            "obituario",
-            "cinema-britannico"
-          ],
-          "evidenza": false,
-          "fonte": "Sky TG24 / Quotidiano Nazionale / NPR",
-          "cerca_url": "https://www.google.com/search?q=Michael+Caine+morto+93+anni+1+dicembre+2026",
-          "post_x": "È morto Michael Caine, 93 anni. Figlio di uno scaricatore di porto e di una donna di servizio, diventato Sir Michael. Due Oscar, 160 film, accento cockney mai nascosto. Una carriera che è anche una storia di classe. Addio. #MichaelCaine",
-          "post_sito": "Michael Caine si è spento il 1° dicembre 2026 a Londra, all'età di 93 anni, circondato dalla famiglia. Nato Maurice Joseph Micklewhite nel 1933 alla periferia sud di Londra da una madre donna di servizio e un padre scaricatore di porto al mercato del pesce, fu tra i primi attori britannici a conquistare il centro della scena con un accento cockney proletario che non nascose mai. Due Oscar, oltre 160 film, una carriera che attraversò sette decenni: da «Alfie» (1966) alla trilogia di Batman di Christopher Nolan, passando per «The Italian Job» e «Hannah e le sue sorelle». Il mandante invisibile che nessuno nomina nelle commemorazioni di circostanza è l'industria culturale che Caine stesso smontò spesso con ironia: «Faccio film buoni e cattivi» disse una volta — «quelli buoni per la reputazione, quelli cattivi per pagare la villa». Una lucidità sul meccanismo economico del cinema che è diventata leggenda quanto i film stessi. Con lui muore l'ultimo rappresentante di una generazione in cui la mobilità sociale britannica passava, almeno in parte, anche per la cultura popolare.",
-          "fatti": [
-            {
-              "testo": "Michael Caine, nato Maurice Joseph Micklewhite il 14 marzo 1933, è morto il 1° dicembre 2026 a Londra all'età di 93 anni.",
-              "fonte": "Sky TG24",
-              "url": "https://tg24.sky.it/spettacolo/cinema/2026/12/01/michael-caine-morto"
-            },
-            {
-              "testo": "La notizia è stata comunicata dalla famiglia con un comunicato: «È con grande tristezza che annunciamo la morte di Sir Michael Caine, avvenuta serenamente questa mattina, a casa, circondato dalla sua famiglia».",
-              "fonte": "Quotidiano Nazionale",
-              "url": "https://www.quotidiano.net/magazine/e-morto-micheal-caine-lattore-premio-oscar-aveva-93-anni-xpo4gisp"
-            },
-            {
-              "testo": "Caine ha recitato in oltre 160 film e ha vinto due premi Oscar per «Hannah e le sue sorelle» e «The Cider House Rules».",
-              "fonte": "The List",
-              "url": "https://www.thelist.com/423128/michael-caine-legendary-british-actor-dead/"
-            },
-            {
-              "testo": "Nel 2000 la regina Elisabetta gli aveva conferito il titolo di Knight Bachelor per i suoi meriti cinematografici, sotto il suo vero nome Sir Maurice Micklewhite.",
-              "fonte": "TGCom24",
-              "url": "https://www.tgcom24.mediaset.it/spettacolo/e--morto-l-attore-michael-caine-aveva-93-anni_119653973-202602k.shtml"
-            }
-          ],
-          "incerto": [
-            "La causa ufficiale della morte di Michael Caine non è stata resa nota dalla famiglia."
-          ],
-          "editoriale": false,
-          "redattore": "Il Letterato 1.0",
-          "fatti_verificati": true
-        }
-      ],
-      "controlli": {
-        "url_ricerca": 112,
-        "fatti_proposti": 31,
-        "fatti_scartati": 0,
-        "giorni_corretti": [],
-        "virgolette_riparate": 0
-      }
     }
   ],
-  "ultimo_aggiornamento": "2026-12-31T08:27:43.787671+00:00"
+  "ultimo_aggiornamento": "2027-01-01T08:27:39.032161+00:00"
 }
