@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2027-01-02",
+      "slug": "gigante-kranjska-gora-2027-odermatt-ritorno-braathen",
+      "categoria": "Sport",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2027-01-02",
       "slug": "aste-titoli-stato-europa-1535-miliardi-2027-italia-interessi-record",
       "categoria": "Economia",
       "evidenza": false,
