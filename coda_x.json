@@ -1,85 +1,85 @@
 {
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "tweet": [
     {
-      "testo": "Trump porta al 35% i dazi sulle auto canadesi. Carney grida alla violazione dell'USMCA — accordo che Trump stesso ha riscritto nel 2020. La storia è un serpente che si morde la coda, ma i 125.000 operai canadesi non ridono. #Dazi #Canada",
-      "url": "https://corrispondente.filoclastos.it/2027/01/01/trump-dazi-35-auto-canada-carney-usmca/",
-      "slug": "trump-dazi-35-auto-canada-carney-usmca",
+      "testo": "Scatta l'operazione «Vera Alleanza»: USA e Israele attaccano l'Iran la notte di Capodanno. Trump: «Dovevo agire». I dem: «Impeachment». Coincidenza: il nuovo Congresso si insedia il 3 gennaio. #Iran #TrumpWar",
+      "url": "https://corrispondente.filoclastos.it/2027/01/02/usa-israele-operazione-vera-alleanza-iran-2-gennaio-2027/",
+      "slug": "usa-israele-operazione-vera-alleanza-iran-2-gennaio-2027",
       "categoria": "Politica Internazionale",
       "evidenza": true,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "La Germania alza il salario minimo a 14,60€. Nel contratto di coalizione si diceva: «15€ nel 2026 è raggiungibile». Buon anno.",
-      "url": "https://corrispondente.filoclastos.it/2027/01/01/germania-salario-minimo-14-60-riforme-2027/",
-      "slug": "germania-salario-minimo-14-60-riforme-2027",
+      "testo": "Berlino, 2 jan. La capogruppo verde Dröge consiglia a Merz un corso di aggiornamento sul «come si governa». La riforma pensionistica tedesca, promessa per gennaio, è ancora sul tavolo. Buon anno. 🎓",
+      "url": "https://corrispondente.filoclastos.it/2027/01/02/droege-attacca-merz-gestumper-cancellierato-riforma-pensionistica-ferma/",
+      "slug": "droege-attacca-merz-gestumper-cancellierato-riforma-pensionistica-ferma",
       "categoria": "Politica Internazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Da oggi in vigore la manovra 2027: pensioni su del 3,2%, IRPEF al 33% fino a 55.000 euro (solo per quest'anno), bollo esente fino a 80 kW. Il risparmio fiscale massimo: 500 euro. Abbastanza per un cenone decente. #Manovra2027",
-      "url": "https://corrispondente.filoclastos.it/2027/01/01/legge-bilancio-2027-vigore-pensioni-irpef-bollo/",
-      "slug": "legge-bilancio-2027-vigore-pensioni-irpef-bollo",
+      "testo": "L'Italia non era stata informata in anticipo dell'attacco all'Iran. Tajani convoca gli ambasciatori e dice «evitare escalation». Messaggio chiaro: siamo alleati degli USA, ma scopriamo le guerre sui social come tutti. #Iran #Farnesina",
+      "url": "https://corrispondente.filoclastos.it/2027/01/02/iran-farnesina-ambasciatori-tajani-meloni-2-gennaio-2027/",
+      "slug": "iran-farnesina-ambasciatori-tajani-meloni-2-gennaio-2027",
       "categoria": "Politica Nazionale",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Dal 1° gennaio l'UE vieta il GNL russo anche dai contratti lunghi: 15 milioni di tonnellate all'anno cercano un altro porto. TotalEnergies le spedisce in Asia e intasca 400 milioni di dollari l'anno. Nessuno le ha detto di smettere. #Energia #GNL",
-      "url": "https://corrispondente.filoclastos.it/2027/01/01/stop-ue-gnl-russo-contratti-lungo-termine-1-gennaio-2027/",
-      "slug": "stop-ue-gnl-russo-contratti-lungo-termine-1-gennaio-2027",
+      "testo": "Nel 2027 i governi europei piazzeranno sul mercato 1.535 miliardi di titoli di Stato. L'Italia paga interessi al 4,33% del PIL: il picco degli ultimi 13 anni. La manovra taglia l'IRPEF e intanto il conto del debito sale. #BTP #DebitoPubblico",
+      "url": "https://corrispondente.filoclastos.it/2027/01/02/aste-titoli-stato-europa-1535-miliardi-2027-italia-interessi-record/",
+      "slug": "aste-titoli-stato-europa-1535-miliardi-2027-italia-interessi-record",
       "categoria": "Economia",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Federica Cassol apre il 2027 con il miglior tempo nelle qualificazioni sprint del Tour de Ski a Les Rousses: 3'43\"21, davanti a due svedesi. Cinque azzurre ai quarti, due nelle prime dieci. È sci di fondo, non calcio. Buon anno. #TourDeSki #SciDiFondo #Cassol",
-      "url": "https://corrispondente.filoclastos.it/2027/01/01/tour-de-ski-2027-cassol-prima-qualificazioni-les-rousses/",
-      "slug": "tour-de-ski-2027-cassol-prima-qualificazioni-les-rousses",
+      "testo": "Odermatt annuncia il forfait a Kranjska Gora, poi cambia idea via Instagram. Braathen guida la classifica con 112 punti di vantaggio. Lo sci alpino 2027 si gestisce sui social. #CoppaDelMondo",
+      "url": "https://corrispondente.filoclastos.it/2027/01/02/gigante-kranjska-gora-2027-odermatt-ritorno-braathen/",
+      "slug": "gigante-kranjska-gora-2027-odermatt-ritorno-braathen",
       "categoria": "Sport",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Un anno fa 41 ragazzi morti in un bar. Oggi 200 persone sotto la neve, campane a lutto all'1:27 e 17 indagati che aspettano di sapere quando si farà il processo. Prima del 2028, dicono gli avvocati. Che puntualità. #CransMontana",
-      "url": "https://corrispondente.filoclastos.it/2027/01/01/crans-montana-un-anno-dopo-veglia-17-indagati-nessun-processo/",
-      "slug": "crans-montana-un-anno-dopo-veglia-17-indagati-nessun-processo",
+      "testo": "294 feriti, un morto, 845 incendi. Ogni anno il bilancio dei botti cresce, ogni anno si aprono inchieste, ogni anno il petardo artigianale illegale è misteriosamente ancora in circolazione. Chissà perché. #Capodanno2027",
+      "url": "https://corrispondente.filoclastos.it/2027/01/02/pompei-petardo-giuseppe-longobardi-inchiesta-torre-annunziata/",
+      "slug": "pompei-petardo-giuseppe-longobardi-inchiesta-torre-annunziata",
       "categoria": "Cronaca",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Il CNR di Lecce pubblica su Nature un chip in perovskite che controlla la luce con la luce. Amplificazione quasi 100×, a temperatura ambiente. Applicazioni: calcolo neuromorfico e AI. Chi finanzia la ricerca pubblica lo scoprirà leggendo tra le righe del comunicato stampa. #fotonica #CNR",
-      "url": "https://corrispondente.filoclastos.it/2027/01/01/cnr-nanotec-lecce-chip-fotonico-perovskite-nature/",
-      "slug": "cnr-nanotec-lecce-chip-fotonico-perovskite-nature",
+      "testo": "Al CERN hanno trovato una possibile struttura nascosta nel vuoto. Finora il vuoto era solo vuoto, ora ha un curriculum. Significato fisico: enorme. Soglia statistica: 3,5 sigma, non ancora scoperta ufficiale. L'universo si prende i suoi tempi. #CERN #LHC",
+      "url": "https://corrispondente.filoclastos.it/2027/01/02/cern-atlas-istantoni-qcd-struttura-vuoto-2027/",
+      "slug": "cern-atlas-istantoni-qcd-struttura-vuoto-2027",
       "categoria": "Scienza",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "ChatGPT Desktop mandava il tuo codice a OpenAI anche con privacy disattivata. Bug introdotto a giugno, scoperto a dicembre, ammesso il 31/12. «I dati non sono stati usati per l'addestramento», dice OpenAI. Per fortuna c'è il loro comunicato a confermarlo. #OpenAI #privacy",
-      "url": "https://corrispondente.filoclastos.it/2027/01/01/openai-chatgpt-desktop-codice-inviato-statistiche-disattivate/",
-      "slug": "openai-chatgpt-desktop-codice-inviato-statistiche-disattivate",
+      "testo": "Lo Stato italiano ha trovato il modo di fermare gli attacchi degli agenti AI: proporre una partita a Tris. Funziona nel 90% dei casi. La difesa cyber del paese si basa sul fatto che l'intelligenza artificiale sia distraibile quanto un bambino di 6 anni. Avanti così. #CyberSecurity",
+      "url": "https://corrispondente.filoclastos.it/2027/01/02/csirt-cert-agid-agenti-ai-attacchi-informatici-tris-ingegneria-sociale-rovesciata/",
+      "slug": "csirt-cert-agid-agenti-ai-attacchi-informatici-tris-ingegneria-sociale-rovesciata",
       "categoria": "AI",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Ogni 1° gennaio, tra gennaio e febbraio, 2,5 miliardi di euro finiscono nelle casse di palestre e corsi fitness (+30-40% sulla media). Un terzo degli iscritti molla entro marzo. Il business si chiama «buoni propositi». La palestra lo sa già. #Wellness #Gennaio",
-      "url": "https://corrispondente.filoclastos.it/2027/01/01/gennaio-palestre-buoni-propositi-business-2027/",
-      "slug": "gennaio-palestre-buoni-propositi-business-2027",
+      "testo": "Il BMJ boccia peptidi, sego bovino e risonanze total body: nessuna prova scientifica, rischi concreti. Ma tranquilli: l'industria del benessere ha già pronto il trend 2027. #wellness",
+      "url": "https://corrispondente.filoclastos.it/2027/01/02/peptidi-sego-bovino-risonanze-bmj-boccia-mode-wellness-2026/",
+      "slug": "peptidi-sego-bovino-risonanze-bmj-boccia-mode-wellness-2026",
       "categoria": "Wellness",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     },
     {
-      "testo": "Roma, 1° gennaio 2027: 120 eventi quasi tutti gratuiti per i 50 anni dell'Estate Romana di Nicolini. Nel 1977 portò la cultura in piazza «in un momento di grande tensione». Oggi la stessa idea vale come risposta alla grande tensione del 2027. Coincidenza? #Cultura #Capodarte",
-      "url": "https://corrispondente.filoclastos.it/2027/01/01/roma-capodarte-2027-cinquanta-anni-estate-romana-nicolini/",
-      "slug": "roma-capodarte-2027-cinquanta-anni-estate-romana-nicolini",
+      "testo": "Monreale diventa Capitale italiana del Libro 2027: 200 eventi, 27 azioni, 8 obiettivi strategici e una mascotte. Il Ministero della Cultura ha scelto il paese dei mosaici normanni. Guglielmo II approverebbe.",
+      "url": "https://corrispondente.filoclastos.it/2027/01/02/monreale-capitale-italiana-libro-2027-dodici-temi-mensili/",
+      "slug": "monreale-capitale-italiana-libro-2027-dodici-temi-mensili",
       "categoria": "Cultura",
       "evidenza": false,
-      "pubblicato": true
+      "pubblicato": false
     }
   ]
 }
