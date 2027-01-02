@@ -1,6 +1,14 @@
 {
   "pubblicazioni": [
     {
+      "data": "2027-01-02",
+      "slug": "usa-israele-operazione-vera-alleanza-iran-2-gennaio-2027",
+      "categoria": "Politica Internazionale",
+      "evidenza": true,
+      "tipo_richiesta": "ContentCreateWithUrl",
+      "costo_usd": 0.2
+    },
+    {
       "data": "2027-01-01",
       "slug": "roma-capodarte-2027-cinquanta-anni-estate-romana-nicolini",
       "categoria": "Cultura",
