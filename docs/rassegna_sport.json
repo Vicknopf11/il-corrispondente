@@ -1,5 +1,5 @@
 {
-  "generato": "2027-01-02T12:32:51.693347+00:00",
+  "generato": "2027-01-02T18:32:55.526264+00:00",
   "item": [
     {
       "sottocategoria": "Combattimento",
@@ -8,30 +8,6 @@
       "link": "https://www.gazzetta.it/Sport-Vari/02-01-2027/attilio-fini-morte-intervista-gazzetta.shtml",
       "fonte": "Gazzetta — Sport Vari",
       "data_evento": "2027-01-02"
-    },
-    {
-      "sottocategoria": "Mente e nicchia",
-      "tipo": "notizia",
-      "titolo": "Scacchi, FIDE nel caos dopo i Mondiali blitz. Dal caso del prodigio Bodhana Sivanandan alle altre polemiche",
-      "link": "https://www.oasport.it/2026/12/scacchi-fide-nel-caos-dopo-i-mondiali-blitz-dal-caso-del-prodigio-bodhana-sivanandan-alle-altre-polemiche/",
-      "fonte": "OA Sport — Scacchi",
-      "data_evento": "2026-12-31"
-    },
-    {
-      "sottocategoria": "Ginnastica",
-      "tipo": "notizia",
-      "titolo": "La nuova vita di Lorenzo Bonicelli: “Legame con la ginnastica ancora più viscerale. Voglio continuare a fare sport”",
-      "link": "https://www.oasport.it/2026/12/la-nuova-vita-di-lorenzo-bonicelli-legame-con-la-ginnastica-ancora-piu-viscerale-voglio-continuare-a-fare-sport/",
-      "fonte": "OA Sport — Ginnastica",
-      "data_evento": "2026-12-31"
-    },
-    {
-      "sottocategoria": "Altri olimpici",
-      "tipo": "notizia",
-      "titolo": "Sollevamento pesi, i ranking olimpici aggiornati. Massidda e Toko Kegne gli unici azzurri (per ora) in lizza per il pass",
-      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-i-ranking-olimpici-aggiornati-massidda-e-toko-kegne-gli-unici-azzurri-per-ora-in-lizza-per-il-pass/",
-      "fonte": "OA Sport — Sollevamento pesi",
-      "data_evento": "2026-12-30"
     },
     {
       "sottocategoria": "Atletica",
@@ -52,18 +28,42 @@
     {
       "sottocategoria": "Acqua",
       "tipo": "notizia",
-      "titolo": "Canoa olimpica, il 2027 anno con obiettivi importanti",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/canoa/2026/12/30-153602594/canoa_olimpica_il_2027_anno_con_obiettivi_importanti/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-30"
+      "titolo": "America’s Cup 2027: chi parteciperà? Tutte le barche iscritte alla Louis Vuitton Cup di Napoli",
+      "link": "https://www.oasport.it/2027/01/americas-cup-2027-chi-partecipera-tutte-le-barche-iscritte-alla-louis-vuitton-cup-di-napoli/",
+      "fonte": "OA Sport — Vela",
+      "data_evento": "2027-01-01"
+    },
+    {
+      "sottocategoria": "Racchette e precisione",
+      "tipo": "notizia",
+      "titolo": "Musetti apre il 2027 a Hong Kong, al primo turno affronta Atmane",
+      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2027/01/02/musetti-apre-il-2027-a-hong-kong-al-primo-turno-affronta-atmane_ef66743e-ec06-41df-91e4-87f1857fb4c5.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2027-01-02"
     },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "Sci: il 2027 parte con la sfida gigante Odermatt-Pinheiro",
-      "link": "https://www.ansa.it/sito/notizie/sport/2027/01/01/sci-il-2027-parte-con-la-sfida-gigante-odermatt-pinheiro_7bab7a75-354b-4561-8c28-d3cb13c5f45b.html",
+      "titolo": "Sci nordico: Graz e Barp 8/o e 11/o nella mass start di Les Rousses",
+      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2027/01/02/sci-nordico-graz-e-barp-8o-e-11o-nella-mass-start-di-les-rousses_670343d2-dcc2-48c3-ab32-e6e0ab371ce8.html",
       "fonte": "ANSA Sport",
-      "data_evento": "2027-01-01"
+      "data_evento": "2027-01-02"
+    },
+    {
+      "sottocategoria": "Equitazione e ippica",
+      "tipo": "notizia",
+      "titolo": "Italia a caccia di nuovi pass per il Prix d'Amérique",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2027/01/02-153622327/italia_a_caccia_di_nuovi_pass_per_il_prix_d_amrique/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2027-01-02"
+    },
+    {
+      "sottocategoria": "Mente e nicchia",
+      "tipo": "notizia",
+      "titolo": "Scacchi, FIDE nel caos dopo i Mondiali blitz. Dal caso del prodigio Bodhana Sivanandan alle altre polemiche",
+      "link": "https://www.oasport.it/2026/12/scacchi-fide-nel-caos-dopo-i-mondiali-blitz-dal-caso-del-prodigio-bodhana-sivanandan-alle-altre-polemiche/",
+      "fonte": "OA Sport — Scacchi",
+      "data_evento": "2026-12-31"
     }
   ]
 }
