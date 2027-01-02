@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2027-01-02",
+      "slug": "cern-atlas-istantoni-qcd-struttura-vuoto-2027",
+      "categoria": "Scienza",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2027-01-02",
       "slug": "pompei-petardo-giuseppe-longobardi-inchiesta-torre-annunziata",
       "categoria": "Cronaca",
       "evidenza": false,
