@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2027-01-02",
+      "slug": "csirt-cert-agid-agenti-ai-attacchi-informatici-tris-ingegneria-sociale-rovesciata",
+      "categoria": "AI",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2027-01-02",
       "slug": "cern-atlas-istantoni-qcd-struttura-vuoto-2027",
       "categoria": "Scienza",
       "evidenza": false,
