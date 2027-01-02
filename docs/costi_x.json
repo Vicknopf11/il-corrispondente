@@ -2,6 +2,14 @@
   "pubblicazioni": [
     {
       "data": "2027-01-02",
+      "slug": "droege-attacca-merz-gestumper-cancellierato-riforma-pensionistica-ferma",
+      "categoria": "Politica Internazionale",
+      "evidenza": false,
+      "tipo_richiesta": "PostCreate",
+      "costo_usd": 0.015
+    },
+    {
+      "data": "2027-01-02",
       "slug": "usa-israele-operazione-vera-alleanza-iran-2-gennaio-2027",
       "categoria": "Politica Internazionale",
       "evidenza": true,
