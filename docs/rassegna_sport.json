@@ -1,53 +1,69 @@
 {
-  "generato": "2027-01-02T06:33:05.153565+00:00",
+  "generato": "2027-01-02T12:32:51.693347+00:00",
   "item": [
     {
-      "sottocategoria": "Squadra",
+      "sottocategoria": "Combattimento",
       "tipo": "notizia",
-      "titolo": "Perugia, la cooperativa sul tetto del mondo",
-      "link": "https://www.gazzetta.it/Volley/01-01-2027/perugia-la-cooperativa-sul-tetto-del-mondo-nel-volley.shtml",
-      "fonte": "Gazzetta — Volley",
-      "data_evento": "2027-01-01"
+      "titolo": "L'ultima intervista di Fini alla Gazzetta: \"Da Numa alla Trillini, una vita per la scherma\"",
+      "link": "https://www.gazzetta.it/Sport-Vari/02-01-2027/attilio-fini-morte-intervista-gazzetta.shtml",
+      "fonte": "Gazzetta — Sport Vari",
+      "data_evento": "2027-01-02"
     },
     {
-      "sottocategoria": "Acqua",
+      "sottocategoria": "Mente e nicchia",
       "tipo": "notizia",
-      "titolo": "America’s Cup 2027: chi parteciperà? Tutte le barche iscritte alla Louis Vuitton Cup di Napoli",
-      "link": "https://www.oasport.it/2027/01/americas-cup-2027-chi-partecipera-tutte-le-barche-iscritte-alla-louis-vuitton-cup-di-napoli/",
-      "fonte": "OA Sport — Vela",
-      "data_evento": "2027-01-01"
+      "titolo": "Scacchi, FIDE nel caos dopo i Mondiali blitz. Dal caso del prodigio Bodhana Sivanandan alle altre polemiche",
+      "link": "https://www.oasport.it/2026/12/scacchi-fide-nel-caos-dopo-i-mondiali-blitz-dal-caso-del-prodigio-bodhana-sivanandan-alle-altre-polemiche/",
+      "fonte": "OA Sport — Scacchi",
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Ginnastica",
+      "tipo": "notizia",
+      "titolo": "La nuova vita di Lorenzo Bonicelli: “Legame con la ginnastica ancora più viscerale. Voglio continuare a fare sport”",
+      "link": "https://www.oasport.it/2026/12/la-nuova-vita-di-lorenzo-bonicelli-legame-con-la-ginnastica-ancora-piu-viscerale-voglio-continuare-a-fare-sport/",
+      "fonte": "OA Sport — Ginnastica",
+      "data_evento": "2026-12-31"
+    },
+    {
+      "sottocategoria": "Altri olimpici",
+      "tipo": "notizia",
+      "titolo": "Sollevamento pesi, i ranking olimpici aggiornati. Massidda e Toko Kegne gli unici azzurri (per ora) in lizza per il pass",
+      "link": "https://www.oasport.it/2026/12/sollevamento-pesi-i-ranking-olimpici-aggiornati-massidda-e-toko-kegne-gli-unici-azzurri-per-ora-in-lizza-per-il-pass/",
+      "fonte": "OA Sport — Sollevamento pesi",
+      "data_evento": "2026-12-30"
     },
     {
       "sottocategoria": "Atletica",
       "tipo": "notizia",
-      "titolo": "Sara Casasola va all’attacco a Zonhoven: l’azzurra deve respingere l’assalto di Lucinda Brand",
-      "link": "https://www.oasport.it/2027/01/sara-casasola-va-allattacco-a-zonhoven-lazzurra-deve-respingere-lassalto-di-lucinda-brand/",
-      "fonte": "OA Sport — Ciclocross",
+      "titolo": "Curtis, Battocletti, Franzoni: caro 2027 ti scrivo! Sogni e obiettivi di 8 super campioni azzurri",
+      "link": "https://www.gazzetta.it/Volley/storie/02-01-2027/curtis-battocletti-franzoni-2027-sogni-e-obiettivi-campioni/simone-giannelli-pallavolo.shtml",
+      "fonte": "Gazzetta — Sport Vari",
       "data_evento": "2027-01-02"
     },
     {
-      "sottocategoria": "Racchette e precisione",
+      "sottocategoria": "Squadra",
       "tipo": "notizia",
-      "titolo": "Giorgi, in tacchi a spillo verso il ritorno in campo: l'11 gennaio a Monastir. \"Conto i giorni...\"",
-      "link": "https://www.gazzetta.it/Tennis/WTA/01-01-2027/tennis-camila-giorgi-torna-in-campo-l-11-gennaio-a-monastir.shtml",
-      "fonte": "Gazzetta — Tennis",
-      "data_evento": "2027-01-01"
+      "titolo": "Quella corsa di Capodanno da Treviso a Rovigo e la meta di Elettra",
+      "link": "https://www.gazzetta.it/Rugby/02-01-2027/la-sveglia-da-treviso-a-rovigo-la-meta-di-elettra.shtml",
+      "fonte": "Gazzetta — Rugby",
+      "data_evento": "2027-01-02"
+    },
+    {
+      "sottocategoria": "Acqua",
+      "tipo": "notizia",
+      "titolo": "Canoa olimpica, il 2027 anno con obiettivi importanti",
+      "link": "https://www.corrieredellosport.it/news/altri-sport/canoa/2026/12/30-153602594/canoa_olimpica_il_2027_anno_con_obiettivi_importanti/",
+      "fonte": "Corriere dello Sport — Altri sport",
+      "data_evento": "2026-12-30"
     },
     {
       "sottocategoria": "Invernali",
       "tipo": "notizia",
-      "titolo": "LIVE Biathlon, Staffetta femminile Pokljuka 2027 in DIRETTA: azzurre per dare un segnale, c’è Vittozzi",
-      "link": "https://www.oasport.it/2027/01/live-biathlon-staffetta-femminile-pokljuka-2027-in-diretta-azzurre-per-provare-a-salire-di-livello/",
-      "fonte": "OA Sport — Sport invernali",
-      "data_evento": "2027-01-02"
-    },
-    {
-      "sottocategoria": "Equitazione e ippica",
-      "tipo": "notizia",
-      "titolo": "Canada, mondiale guidatori 2027: Italia con Andrea Guzzinati",
-      "link": "https://www.corrieredellosport.it/news/altri-sport/ippica/2026/12/31-153609108/canada_mondiale_guidatori_2027_italia_con_andrea_guzzinati/",
-      "fonte": "Corriere dello Sport — Altri sport",
-      "data_evento": "2026-12-31"
+      "titolo": "Sci: il 2027 parte con la sfida gigante Odermatt-Pinheiro",
+      "link": "https://www.ansa.it/sito/notizie/sport/2027/01/01/sci-il-2027-parte-con-la-sfida-gigante-odermatt-pinheiro_7bab7a75-354b-4561-8c28-d3cb13c5f45b.html",
+      "fonte": "ANSA Sport",
+      "data_evento": "2027-01-01"
     }
   ]
 }
